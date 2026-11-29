@@ -1,4 +1,4 @@
-"""m07_check_artifact: полная постановка из master; точки в m07_check_artifact.blend."""
+"""m07_check_artifact: текущий сценарий; изменения отмечены REVIEW; точки в m07_check_artifact.blend."""
 from story.cutscenes.scene import Scene
 from story.cutscenes.content import (
     Character, Female, Light, LightAnimEvent, LookAtCamera, LookAtEvent, MAIN, Male, MotionEvent, MoveEvent, NeckIkEvent, Prop, RotateAxisEvent, StaticCamera,
@@ -196,189 +196,188 @@ class M07CheckArtifactScene(Scene):
 
         # Исходные точки взгляда.
 
-        # Вход.
-        t = 0
+        # Вход: таймеры движения идут независимо от первых реплик.
         RotateAxisEvent(root=self, group=MAIN, object_name=light_trentchars_jabbaside.name, angle=-25,
-            axis='Y_AXIS', duration=0, smooth=False, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=100, loop=True, time_delay=t)
+            axis='Y_AXIS', duration=0, smooth=False)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=100, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=monkeyking.name,
-            anim=Male.Sc_MLBODY_STND_IDLE_BIG_000LV_xa_05, duration=0.1, loop=True, time_delay=t)
+            anim=Male.Sc_MLBODY_STND_IDLE_BIG_000LV_xa_05, duration=0.1, loop=True)
         RotateAxisEvent(root=self, group=MAIN, object_name=worm.name, angle=-90, axis='Z_AXIS', duration=0,
-            smooth=True, time_delay=t)
+            smooth=True)
         MotionEvent(root=self, group=MAIN, object_name=worm.name, anim='Sc_Sc_s069x_worm_A', duration=10,
-            time_scale=0.25, time_delay=t)
+            time_scale=0.25)
         RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=-15, axis='Y_AXIS', duration=0,
-            smooth=True, time_delay=t)
-        cam_start.move_cam(group=MAIN, index=2, duration=10, smooth=True, time_delay=t)
+            smooth=True)
+        cam_start.move_cam(group=MAIN, index=2, duration=10, smooth=True)
         RotateAxisEvent(root=self, group=MAIN, object_name=prop_alien01.name, angle=-35, axis='Y_AXIS',
-            duration=0, smooth=True, time_delay=t)
-        t += 0.01
-        cam_start.set(group=MAIN, time_delay=t)
-        t += 0.49
+            duration=0, smooth=True)
+        main_group.append_time(0.01)
+        cam_start.set(group=MAIN)
+        main_group.append_time(0.49)
         RotateAxisEvent(root=self, group=MAIN, object_name=light_trentchars_jabbaside.name, angle=-15,
-            axis='X_AXIS', duration=0, smooth=False, time_delay=t)
-        main_group.append_time(10)
+            axis='X_AXIS', duration=0, smooth=False)
+        main_group.append_time(9.5)
 
         # m07_check_artifact 10: Trent.
         # Ничего себе. Похоже, у этого парня очень разносторонние интересы.
-        t = 0
-        cam_intro.set(group=MAIN, time_delay=t)
-        t += 3
-        RotateAxisEvent(root=self, group=MAIN, object_name=prop_alien01.name, angle=-15, axis='Y_AXIS',
-            duration=8, smooth=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=prop_alien01.name,
+        # Вход в комнату: ходьба и остановка не зависят от длины первых реплик.
+        enter_room_start = main_group.get_time()
+        enter_room_group = self.clone_group('enter_room', original=MAIN)
+        cam_intro.set(group='enter_room')
+        enter_room_group.append_time(3)
+        RotateAxisEvent(root=self, group='enter_room', object_name=prop_alien01.name, angle=-15, axis='Y_AXIS',
+            duration=8, smooth=True)
+        MoveEvent(root=self, group='enter_room', object_name=prop_alien01.name,
             target_name=self.get_automarker_name('point_alien01_top'), duration=8, smooth=True, adjust_pos=True,
-            adjust_orient=False, time_delay=t)
-        t += 2
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_WALK_TRNS_090LV_XA_02, duration=10, time_scale=0.6,
-            trans_time=0.25, time_delay=t)
-        t += 4
-        RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=30, axis='Y_AXIS', duration=0,
-            smooth=True, time_delay=t)
-        t += 1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_trentchars_init.name, duration=0, smooth=False,
-            on=False, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_trentchars_jabbaside.name, duration=0,
-            smooth=False, on=True, time_delay=t)
-        cam_roomview.set(group=MAIN, time_delay=t)
-        cam_roomview.move_cam(group=MAIN, index=2, duration=8, smooth=True, time_delay=t)
-        cam_roomview.move_focus(group=MAIN, index=2, duration=8, smooth=True, time_delay=t)
-        jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=2.6, loop=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=trent.name,
+            adjust_orient=False)
+        enter_room_group.append_time(2)
+        trent.motion(group='enter_room', anim=Male.Sc_MLBODY_STND_WALK_TRNS_090LV_XA_02, duration=10, time_scale=0.6,
+            trans_time=0.25)
+        enter_room_group.append_time(4)
+        RotateAxisEvent(root=self, group='enter_room', object_name=trent.name, angle=30, axis='Y_AXIS', duration=0,
+            smooth=True)
+        enter_room_group.append_time(1)
+        LightAnimEvent(root=self, group='enter_room', object_name=light_trentchars_init.name, duration=0, smooth=False,
+            on=False)
+        LightAnimEvent(root=self, group='enter_room', object_name=light_trentchars_jabbaside.name, duration=0,
+            smooth=False, on=True)
+        cam_roomview.set(group='enter_room')
+        cam_roomview.move_cam(group='enter_room', index=2, duration=8, smooth=True)
+        cam_roomview.move_focus(group='enter_room', index=2, duration=8, smooth=True)
+        jabba.motion(group='enter_room', anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=2.6, loop=True)
+        MoveEvent(root=self, group='enter_room', object_name=trent.name,
             target_name=self.get_automarker_name('point_trent_offscreen'), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=False, time_delay=t)
+            adjust_pos=True, adjust_orient=False)
+        enter_room_group.append_time(2)
+        RotateAxisEvent(root=self, group='enter_room', object_name=jabba.name, angle=25, axis='Y_AXIS', duration=2,
+            smooth=True)
+        trent.motion(group='enter_room', anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=2.6, loop=True)
+        enter_room_group.append_time(0.6)
+        jabba.motion(group='enter_room', anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=10)
+        enter_room_group.append_time(1.4)
+        MoveEvent(root=self, group='enter_room', object_name=darcy.name,
+            target_name=self.get_automarker_name('point_darcy_init'), duration=0, smooth=False, adjust_pos=True,
+            adjust_orient=False)
+        RotateAxisEvent(root=self, group='enter_room', object_name=darcy.name, angle=10, axis='Y_AXIS', duration=0,
+            smooth=True)
+        darcy.motion(group='enter_room', anim=Female.Sc_FMBODY_STROLL_000LV_XA_01, duration=3.4, loop=True)
+        enter_room_group.append_time(0.6)
+        trent.motion(group='enter_room', anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=10)
+        enter_room_group.append_time(2.4)
+        cam_jabba_lookatdarcy.set(group='enter_room')
+        enter_room_group.append_time(0.4)
+        darcy.motion(group='enter_room', anim=Female.Sc_FMBODY_STROLL_STND_TRNS_000LV_XA_01, duration=10)
+        enter_room_group.append_time(0.1)
+        NeckIkEvent(root=self, group='enter_room', char_name=jabba.name, target_name=darcy.name, target_type='PART',
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=1)
+        enter_room_group.append_time(0.5)
         trent.facial(group=MAIN, index=10, auto_lip=True, extra_delay=0)
 
         # m07_check_artifact 20: Jabba.
         # Я интересуюсь редкими вещами, которые можно выгодно купить и еще более выгодно продать.
-        t = 1.5
-        RotateAxisEvent(root=self, group=MAIN, object_name=jabba.name, angle=25, axis='Y_AXIS', duration=2,
-            smooth=True, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=2.6, loop=True, time_delay=t)
-        t += 0.6
-        jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=10, time_delay=t)
-        t += 1.4
-        MoveEvent(root=self, group=MAIN, object_name=darcy.name,
-            target_name=self.get_automarker_name('point_darcy_init'), duration=0, smooth=False, adjust_pos=True,
-            adjust_orient=False, time_delay=t)
-        RotateAxisEvent(root=self, group=MAIN, object_name=darcy.name, angle=10, axis='Y_AXIS', duration=0,
-            smooth=True, time_delay=t)
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STROLL_000LV_XA_01, duration=3.4, loop=True, time_delay=t)
-        t += 0.6
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=10, time_delay=t)
-        t += 2.4
-        cam_jabba_lookatdarcy.set(group=MAIN, time_delay=t)
-        t += 0.4
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STROLL_STND_TRNS_000LV_XA_01, duration=10, time_delay=t)
-        t += 0.1
-        NeckIkEvent(root=self, group=MAIN, char_name=jabba.name, target_name=darcy.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=1,
-            time_delay=t)
+        main_group.append_time(max(0, enter_room_start + 10.5 - main_group.get_time()))
         jabba.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0)
 
         # m07_check_artifact 30: Jabba.
         # Привет, Дерси.
-        t = 1
+        main_group.append_time(max(0, enter_room_start + 18 - main_group.get_time()))
         MoveEvent(root=self, group=MAIN, object_name=worm.name,
             target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True, time_delay=1)
         jabba.facial(group=MAIN, index=30, auto_lip=True, extra_delay=0)
 
         # m07_check_artifact 40: Darcy.
         # Привет Джабба. Я хочу, чтобы ты взглянул на одну вещицу.
-        t = 0
         LookAtEvent(root=self, group=MAIN, point=cam_darcy_final.name,
             focus=self.get_automarker_name('cam_darcy_final_marker'), duration=70, target_type='ROOT',
-            target_part='', up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
+            target_part='', up='Y_AXIS', front='NEG_Z_AXIS')
         NeckIkEvent(root=self, group=MAIN, char_name=darcy.name, target_name=jabba.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=1,
-            time_delay=t)
-        cam_darcy_offer.set(group=MAIN, time_delay=t)
-        t += 4
-        darcy.motion(group=MAIN, anim=Female.Sc_FMHEAD_BASEPOSE_000LV_02_01, duration=5, trans_time=1,
-            time_delay=t)
-        cam_jabba_check_artifact.set(group=MAIN, time_delay=t)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=1)
+        cam_darcy_offer.set(group=MAIN)
+        darcy.motion(group=MAIN, anim=Female.Sc_FMHEAD_BASEPOSE_000LV_02_01, duration=5, trans_time=1, time_delay=4)
         NeckIkEvent(root=self, group=MAIN, char_name=jabba.name,
             target_name=self.get_automarker_name('point_trent_hold_artifact_virtual'), target_type='ROOT',
-            target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=6, transition_duration=1, time_delay=t)
+            target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=6, transition_duration=1, time_delay=4)
+        shot_group = self.clone_group('shots_52', original=MAIN)
+        shot_group.append_time(4)
+        cam_jabba_check_artifact.set(group='shots_52')
         darcy.facial(group=MAIN, index=40, auto_lip=True, extra_delay=0)
 
         # m07_check_artifact 50: Jabba.
         # Ух ты! Весьма интересная вещица, явно инопланетного происхождения.
-        t = 0
         jabba.motion(group=MAIN, anim=Male.Sc_SPCBODY_s021x_Tobias_XA_STND_RUBH_000LV_05, duration=8,
-            time_scale=0.6, trans_time=1, time_delay=t)
-        t += 6
+            time_scale=0.6, trans_time=1)
         NeckIkEvent(root=self, group=MAIN, char_name=jabba.name,
             target_name=self.get_automarker_name('point_darcy_head_near_jabba_virtual'), target_type='ROOT',
-            target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=15, transition_duration=1, time_delay=t)
+            target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=15, transition_duration=1, time_delay=6)
         jabba.facial(group=MAIN, index=50, auto_lip=True, extra_delay=0)
 
         # m07_check_artifact 60: Jabba.
         # Если вы, вдруг, на мели готов дать вам за нее десять тысяч прямо сейчас.
-        t = 1.8
         jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06, duration=8, time_scale=0.58,
-            trans_time=1, time_delay=t)
+            trans_time=1, time_delay=1.8)
         jabba.facial(group=MAIN, index=60, auto_lip=True, extra_delay=0)
 
         # m07_check_artifact 70: Darcy.
         # Вот дерьмо... Попила пивка в баре, нечего сказать. Ладно, Трент, уходим.
-        t = 0
-        LookAtEvent(root=self, group=MAIN, point=cam_jabba_affirmative.name,
+        # Выход Дерси: шаг назад, обе реплики и скрытие персонажей сохраняют порядок.
+        leave_room_start = main_group.get_time()
+        leave_room_group = self.clone_group('leave_room', original=MAIN)
+        LookAtEvent(root=self, group='leave_room', point=cam_jabba_affirmative.name,
             focus=self.get_automarker_name('cam_jabba_affirmative_marker'), duration=70, target_type='ROOT',
-            target_part='', up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02, duration=5, trans_time=1,
-            time_delay=t)
-        cam_darcy_final.set(group=MAIN, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=cam_darcy_final.name,
+            target_part='', up='Y_AXIS', front='NEG_Z_AXIS')
+        jabba.motion(group='leave_room', anim=Male.Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02, duration=5, trans_time=1)
+        cam_darcy_final.set(group='leave_room')
+        MoveEvent(root=self, group='leave_room', object_name=cam_darcy_final.name,
             target_name=self.get_automarker_name('cam_darcy_final_pos2'), duration=15, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('cam_darcy_final_marker'),
+            adjust_pos=True, adjust_orient=True)
+        MoveEvent(root=self, group='leave_room', object_name=self.get_automarker_name('cam_darcy_final_marker'),
             target_name=self.get_automarker_name('cam_darcy_final_marker_pos2'), duration=15, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, duration=6,
-            time_delay=t)
-        t += 5
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, duration=6, time_delay=t)
-        t += 1
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_1STEP_BKWD_PVOTR_090LV_XA_05, duration=10,
-            trans_time=1, time_delay=t)
+            adjust_pos=True, adjust_orient=True)
+        darcy.motion(group='leave_room', anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, duration=6)
+        leave_room_group.append_time(5)
+        darcy.motion(group='leave_room', anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, duration=6)
+        leave_room_group.append_time(1)
+        darcy.motion(group='leave_room', anim=Female.Sc_FMBODY_STND_1STEP_BKWD_PVOTR_090LV_XA_05, duration=10,
+            trans_time=1)
+        leave_room_group.append_time(2)
+        NeckIkEvent(root=self, group='leave_room', char_name=darcy.name, target_name=jabba.name, target_type='PART',
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=15, transition_duration=2)
+        leave_room_group.append_time(6)
+        NeckIkEvent(root=self, group='leave_room', char_name=jabba.name,
+            target_name=self.get_automarker_name('point_darcy_head_near_jabba_virtual'), target_type='ROOT',
+            target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=6, transition_duration=1)
+        leave_room_group.append_time(1)
         darcy.facial(group=MAIN, index=70, auto_lip=True, extra_delay=0)
-        # Действие после исходного окна реплики.
-        t = 0.5
-        NeckIkEvent(root=self, group=MAIN, char_name=darcy.name, target_name=jabba.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=15, transition_duration=2,
-            time_delay=t)
         main_group.append_time(1.5)
 
         # m07_check_artifact 80: Darcy.
         # Джабба, ты же не дурак да? Ты же будешь держать язык за зубами?
-        t = 5
-        NeckIkEvent(root=self, group=MAIN, char_name=jabba.name,
-            target_name=self.get_automarker_name('point_darcy_head_near_jabba_virtual'), target_type='ROOT',
-            target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=6, transition_duration=1, time_delay=t)
+        main_group.append_time(max(0, leave_room_start + 9 - main_group.get_time()))
         darcy.facial(group=MAIN, index=80, auto_lip=True, extra_delay=0)
 
         # m07_check_artifact 90: Jabba.
         # Само собой, Дерси, само собой.
-        t = 0
+        main_group.append_time(max(0, leave_room_start + 15 - main_group.get_time()))
+        departure_start = main_group.get_time()
         MoveEvent(root=self, group=MAIN, object_name=darcy.name,
             target_name=self.get_automarker_name('offscreen_back'), duration=0, smooth=False, adjust_pos=True,
-            adjust_orient=True, time_delay=t)
+            adjust_orient=True)
         MoveEvent(root=self, group=MAIN, object_name=trent.name,
             target_name=self.get_automarker_name('offscreen_back'), duration=0, smooth=False, adjust_pos=True,
-            adjust_orient=True, time_delay=t)
-        cam_jabba_affirmative.set(group=MAIN, time_delay=t)
+            adjust_orient=True)
+        cam_jabba_affirmative.set(group=MAIN)
         jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_ATEASE_HSEC_RLEASE_000LV_XA_03, duration=10,
-            time_scale=0.6, time_delay=t)
-        t += 2
+            time_scale=0.6)
         MoveEvent(root=self, group=MAIN, object_name=cam_jabba_affirmative.name,
             target_name=self.get_automarker_name('cam_jabba_affirmative_pos2'), duration=8, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True, time_delay=2)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('cam_jabba_affirmative_marker'),
             target_name=self.get_automarker_name('cam_jabba_affirmative_marker_pos2'), duration=8, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 3
-        jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_WALK_TRNS_180LV_XA_02, duration=10, trans_time=2,
-            time_delay=t)
+            adjust_pos=True, adjust_orient=True, time_delay=2)
+        jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_WALK_TRNS_180LV_XA_02, duration=10, trans_time=2, time_delay=5)
         jabba.facial(group=MAIN, index=90, auto_lip=True, extra_delay=0)
+        # Сохранить время финального движения при короткой последней реплике.
+        main_group.append_time(max(0, departure_start + 7 - main_group.get_time()))
+        main_group.append_time(max(0, enter_room_group.get_time() - main_group.get_time()))
+        main_group.append_time(max(0, leave_room_group.get_time() - main_group.get_time()))

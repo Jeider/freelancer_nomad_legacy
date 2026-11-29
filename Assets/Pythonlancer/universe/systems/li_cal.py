@@ -260,7 +260,6 @@ class CalBaseRoidMiner(main_objects.RoidMiner):
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
 
-    CARGO_PODS_LOADOUT = 'roid_miner_li_cal_cargo'
     ASTEROID_ARCHETYPE = 'li_cal_mining_asteroid'
 
     AST_EXCLUSION_ZONE_SIZE = 3000

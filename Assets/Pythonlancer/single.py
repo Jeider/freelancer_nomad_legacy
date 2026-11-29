@@ -440,8 +440,8 @@ def generate_cutscene_voices():
 
     indexes = range(1, 14+1)
     indexes = [6]
-    # alias = 'osiris'
-    alias = None
+    alias = 'briefing'
+    # alias = None
     russian = False
     default_actor = 'Default'
 
@@ -478,7 +478,7 @@ def scene():
     # scene_name = 'debug'
 
     mission_index = 6
-    scene_name = 'torpedo_alert'
+    scene_name = 'order_prison'
     #
     tpl_manager = JinjaTemplateManager()
     script_manager = ScriptManager()

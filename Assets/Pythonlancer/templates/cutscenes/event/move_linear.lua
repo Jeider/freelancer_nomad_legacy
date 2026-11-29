@@ -7,8 +7,8 @@
     },
     {
         duration={{ duration }},
-        target_part="",
-        target_type=ROOT,
+        target_part="{{ target_part }}",
+        target_type={{ target_type }},
         spatialprops={
             {{ move_rules }}
         }

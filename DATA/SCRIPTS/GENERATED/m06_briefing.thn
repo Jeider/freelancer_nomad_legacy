@@ -1,4 +1,4 @@
-duration=229.51200000000003
+duration=133.61433333333335
 
 entities={
 	{
@@ -2251,7 +2251,7 @@ events={
 }
 ,
 {
-    5.0,
+    5,
     START_IK,
     {
         "Char_hatcher",
@@ -2266,7 +2266,7 @@ events={
 }
 ,
 {
-    5.0,
+    5,
     START_IK,
     {
         "Char_hatcher",
@@ -2281,7 +2281,7 @@ events={
 }
 ,
 {
-    8.0,
+    8,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -2303,7 +2303,7 @@ events={
 }
 ,
 {
-    8.0,
+    8,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -2361,7 +2361,7 @@ events={
 }
 ,
 {
-    10.3,
+    10.299999999999999,
     START_MOTION,
     {"Char_trent"},
     {animation="Sc_MLBODY_STND_IDLE_000LV_XB_04",
@@ -2372,7 +2372,7 @@ events={
 }
 ,
 {
-    10.3,
+    10.299999999999999,
     START_MOTION,
     {"Char_alaric"},
     {animation="Sc_MLBODY_STND_IDLE_000LV_XB_04",
@@ -2383,7 +2383,7 @@ events={
 }
 ,
 {
-    10.5,
+    10.499999999999998,
     START_IK,
     {
         "Char_alaric",
@@ -2398,7 +2398,7 @@ events={
 }
 ,
 {
-    10.5,
+    10.499999999999998,
     START_IK,
     {
         "Char_alaric",
@@ -2438,7 +2438,7 @@ events={
 }
 ,
 {
-    10.751999999999999,
+    11.052,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2447,7 +2447,7 @@ events={
 }
 ,
 {
-    12.251999999999999,
+    12.552,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -2469,7 +2469,7 @@ events={
 }
 ,
 {
-    12.251999999999999,
+    12.552,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -2491,14 +2491,14 @@ events={
 }
 ,
 {
-    10.751999999999999,
+    11.052,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=2.18,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.72 }
+    {animation="Sc_dx_s045b_1801_trent", duration=15,  time_scale=1, trans_time=0.25, weight=1, heading=-1}
 }
 ,
 {
-    10.751999999999999,
+    11.052,
     START_SOUND,
     {
         "DX_m06_briefing_0020_trent"
@@ -2509,7 +2509,7 @@ events={
 }
 ,
 {
-    11.927999999999999,
+    12.527999999999999,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2518,7 +2518,7 @@ events={
 }
 ,
 {
-    11.927999999999999,
+    12.527999999999999,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_hatcher",
@@ -2540,7 +2540,7 @@ events={
 }
 ,
 {
-    11.927999999999999,
+    12.527999999999999,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
@@ -2551,7 +2551,7 @@ events={
 }
 ,
 {
-    11.927999999999999,
+    12.527999999999999,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMHAND_HNEUT_PROBE_RGHT_000LV_00",
@@ -2562,7 +2562,7 @@ events={
 }
 ,
 {
-    11.927999999999999,
+    12.527999999999999,
     CONNECT_HARDPOINTS,
     {
         "prop_glasses",
@@ -2576,7 +2576,7 @@ events={
 }
 ,
 {
-    16.927999999999997,
+    17.528,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_SALUT_000LV_XA_03",
@@ -2587,7 +2587,7 @@ events={
 }
 ,
 {
-    17.927999999999997,
+    18.528,
     START_IK,
     {
         "Char_hatcher",
@@ -2602,7 +2602,7 @@ events={
 }
 ,
 {
-    17.927999999999997,
+    18.528,
     START_IK,
     {
         "Char_hatcher",
@@ -2617,7 +2617,7 @@ events={
 }
 ,
 {
-    17.927999999999997,
+    18.528,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -2639,7 +2639,7 @@ events={
 }
 ,
 {
-    17.927999999999997,
+    18.528,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -2661,7 +2661,7 @@ events={
 }
 ,
 {
-    17.927999999999997,
+    18.528,
     ATTACH_ENTITY,
     {
         "automarker_glass_connect_marker",
@@ -2683,7 +2683,7 @@ events={
 }
 ,
 {
-    17.927999999999997,
+    18.528,
     ATTACH_ENTITY,
     {
         "automarker_glass_connect_marker_second",
@@ -2705,7 +2705,7 @@ events={
 }
 ,
 {
-    18.078,
+    18.677999999999997,
     START_SPATIAL_PROP_ANIM,
     {
         "prop_glasses",
@@ -2723,21 +2723,21 @@ events={
 }
 ,
 {
-    18.177999999999997,
+    18.778,
     CONNECT_HARDPOINTS,
     {
         "prop_glasses",
         "Char_hatcher"
     },
     {
-        duration=5.199,
+        duration=3.9000000000000017,
         hardpoint="HpRightTouch",
         parent_hardpoint="HpRightGlassTouch"
     }
 }
 ,
 {
-    18.927999999999997,
+    19.528,
     START_IK,
     {
         "Char_trent",
@@ -2752,7 +2752,7 @@ events={
 }
 ,
 {
-    18.927999999999997,
+    19.528,
     START_IK,
     {
         "Char_trent",
@@ -2767,7 +2767,7 @@ events={
 }
 ,
 {
-    18.927999999999997,
+    19.528,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_IDLE_MED_000LV_xa_05",
@@ -2778,21 +2778,28 @@ events={
 }
 ,
 {
-    11.927999999999999,
+    12.527999999999999,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s069x_1301_Jacobi", duration=2.8, start_time=0.6,  time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    15.628,
+    15.328,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=3.42,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.28 }
+    {animation="Sc_dx_s069x_1701_Jacobi", duration=2.2,  time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    11.927999999999999,
+    17.528,
+    START_MOTION,
+    {"Char_hatcher"},
+    {animation="Sc_dx_s069x_1301_Jacobi", duration=3,  time_scale=1, start_time=1.5, trans_time=0.25,  weight=1, heading=-1}
+}
+,
+{
+    12.527999999999999,
     START_SOUND,
     {
         "DX_m06_briefing_0030_hatcher"
@@ -2803,7 +2810,7 @@ events={
 }
 ,
 {
-    19.048,
+    19.948,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -2825,7 +2832,7 @@ events={
 }
 ,
 {
-    19.048,
+    19.948,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -2847,7 +2854,7 @@ events={
 }
 ,
 {
-    20.548,
+    21.448,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_SALUT_000LV_XA_03",
@@ -2858,7 +2865,7 @@ events={
 }
 ,
 {
-    21.048,
+    21.948,
     ATTACH_ENTITY,
     {
         "automarker_glass_head_connect_marker",
@@ -2880,7 +2887,7 @@ events={
 }
 ,
 {
-    21.048,
+    21.948,
     ATTACH_ENTITY,
     {
         "automarker_glass_head_connect_marker_second",
@@ -2902,7 +2909,7 @@ events={
 }
 ,
 {
-    21.048,
+    21.948,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -2924,7 +2931,7 @@ events={
 }
 ,
 {
-    21.048,
+    21.948,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -2946,7 +2953,7 @@ events={
 }
 ,
 {
-    21.048,
+    21.948,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMHEAD_CONCNTRTE_000LV_XA_%",
@@ -2957,7 +2964,7 @@ events={
 }
 ,
 {
-    21.497999999999998,
+    22.398,
     START_SPATIAL_PROP_ANIM,
     {
         "prop_glasses",
@@ -2975,7 +2982,7 @@ events={
 }
 ,
 {
-    21.898,
+    22.798000000000002,
     CONNECT_HARDPOINTS,
     {
         "prop_glasses",
@@ -2989,14 +2996,14 @@ events={
 }
 ,
 {
-    18.048,
+    18.948,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=3.47,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.23 }
+    {animation="Sc_dx_s070x_0601_Jacobi", duration=6, start_time=1, time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    18.048,
+    18.948,
     START_SOUND,
     {
         "DX_m06_briefing_0040_hatcher"
@@ -3007,14 +3014,14 @@ events={
 }
 ,
 {
-    20.52,
+    22.72,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_hatcher",
         "automarker_cam_hatcher3"
     },
     {
-        duration=20,
+        duration=7,
         target_part="",
         target_type=ROOT,
         spatialprops={
@@ -3029,14 +3036,14 @@ events={
 }
 ,
 {
-    20.52,
+    22.72,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_cam_hatcher_focus",
         "automarker_cam_hatcher_focus3"
     },
     {
-        duration=20,
+        duration=7,
         target_part="",
         target_type=ROOT,
         spatialprops={
@@ -3051,7 +3058,7 @@ events={
 }
 ,
 {
-    21.02,
+    23.22,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_TALK_EMPH_000LV_A_04",
@@ -3062,7 +3069,7 @@ events={
 }
 ,
 {
-    22.52,
+    24.72,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -3084,7 +3091,7 @@ events={
 }
 ,
 {
-    22.52,
+    24.72,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -3106,7 +3113,7 @@ events={
 }
 ,
 {
-    26.52,
+    28.72,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -3128,7 +3135,7 @@ events={
 }
 ,
 {
-    26.52,
+    28.72,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -3150,18 +3157,7 @@ events={
 }
 ,
 {
-    27.52,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
-     duration=5, time_scale=0.7, start_time=0, weight=1, heading=-1
-       , trans_time=0.5 
-     
-     }
-}
-,
-{
-    29.52,
+    31.72,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_FSTHIPB_HOLD_000LV_XA_01",
@@ -3172,7 +3168,7 @@ events={
 }
 ,
 {
-    30.52,
+    32.72,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -3194,7 +3190,7 @@ events={
 }
 ,
 {
-    30.52,
+    32.72,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -3216,28 +3212,35 @@ events={
 }
 ,
 {
-    20.52,
+    22.72,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s069x_2201_Jacobi", duration=2.5, start_time=0.3, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    24.22,
+    25.22,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s069x_1301_Jacobi", duration=2, start_time=0.6,  time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    27.92,
+    27.22,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.02,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=0.68 }
+    {animation="Sc_dx_s069x_2201_Jacobi", duration=2.5, start_time=0.3, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    20.52,
+    29.72,
+    START_MOTION,
+    {"Char_hatcher"},
+    {animation="Sc_dx_s069x_0901_Jacobi", duration=4, start_time=2, time_scale=0.7, trans_time=0.25,  weight=1, heading=-1}
+}
+,
+{
+    22.72,
     START_SOUND,
     {
         "DX_m06_briefing_0050_hatcher"
@@ -3248,10 +3251,10 @@ events={
 }
 ,
 {
-    33.436,
+    29.936,
     START_MOTION,
     {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
+    {animation="Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
      duration=5, time_scale=0.7, start_time=0, weight=1, heading=-1
        , trans_time=0.5 
      
@@ -3259,18 +3262,18 @@ events={
 }
 ,
 {
-    35.436,
+    25.436,
     START_SPATIAL_PROP_ANIM,
     {
-        "automarker_hatcher_head_ik",
-        "automarker_head_alaric"
+        "infopanel_monitor",
+        "automarker_monitor_viewpoint"
     },
     {
-        duration=2,
+        duration=10,
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }
         }
         
         ,
@@ -3281,54 +3284,7 @@ events={
 }
 ,
 {
-    35.436,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_alaric"
-    },
-    {
-        duration=1.35,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    30.936,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    34.636,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=3.23,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.47 }
-}
-,
-{
-    30.936,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0060_hatcher"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    37.163999999999994,
+    33.736,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_CROSS_ARMS_000LV_xa_03",
@@ -3339,7 +3295,7 @@ events={
 }
 ,
 {
-    38.364,
+    34.936,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -3361,7 +3317,7 @@ events={
 }
 ,
 {
-    38.364,
+    34.936,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -3383,21 +3339,21 @@ events={
 }
 ,
 {
-    36.864,
+    33.436,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s069x_2201_Jacobi", duration=2.5, start_time=0.3, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    40.564,
+    35.936,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=1.50,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.20 }
+    {animation="Sc_dx_s069x_0901_Jacobi", duration=4, start_time=3, time_scale=0.7, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    36.864,
+    33.436,
     START_SOUND,
     {
         "DX_m06_briefing_0070_hatcher"
@@ -3408,405 +3364,11 @@ events={
 }
 ,
 {
-    41.064,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_alaric"
-    }
-}
-,
-{
-    41.064,
+    37.936,
     START_SPATIAL_PROP_ANIM,
     {
-        "automarker_alaric_head_ik",
-        "automarker_head_trent_alaric_middle"
-    },
-    {
-        duration=3.5,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    41.064,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_alaric_eye_ik",
-        "automarker_head_trent"
-    },
-    {
-        duration=1.5,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    42.064,
-    START_MOTION,
-    {"Char_trent"},
-    {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
-     duration=10, time_scale=1, start_time=0, weight=1, heading=-1
-     , event_flags=2   
-     
-     }
-}
-,
-{
-    43.564,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_trent_head_ik",
-        "automarker_head_trent_alaric_middle"
-    },
-    {
-        duration=1,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    43.564,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_trent_eye_ik",
-        "automarker_head_alaric"
-    },
-    {
-        duration=1,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    41.064,
-    START_MOTION,
-    {"Char_alaric"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=4.00,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.90 }
-}
-,
-{
-    41.064,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0080_alaric"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    44.064,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_trent"
-    }
-}
-,
-{
-    44.064,
-    START_MOTION,
-    {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=1.84,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.06 }
-}
-,
-{
-    44.064,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0090_trent"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    44.904,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_hatcher"
-    }
-}
-,
-{
-    44.904,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_IDLE_MED_000LV_xa_05",
-     duration=5, time_scale=1, start_time=0, weight=1, heading=-1
-       , trans_time=2 
-     
-     }
-}
-,
-{
-    45.404,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_head_ik",
-        "automarker_head_alaric"
-    },
-    {
-        duration=2,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    45.404,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_alaric"
-    },
-    {
-        duration=1.35,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    44.904,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    48.604000000000006,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=1.81,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.89 }
-}
-,
-{
-    44.904,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0100_hatcher"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    49.416000000000004,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_trent_head_ik",
-        "automarker_head_trent_front"
-    },
-    {
-        duration=2,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    49.416000000000004,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_trent_eye_ik",
-        "automarker_head_trent_front"
-    },
-    {
-        duration=1.3,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    49.416000000000004,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_trent"
-    }
-}
-,
-{
-    49.416000000000004,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "cam_trent",
-        "automarker_cam_trent2"
-    },
-    {
-        duration=13,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    49.416000000000004,
-    START_MOTION,
-    {"Char_trent"},
-    {animation="Sc_MLBODY_STND_GESTR_THMBSUP_000LV_XA_02",
-     duration=4, time_scale=0.7, start_time=0, weight=1, heading=-1
-       
-     
-     }
-}
-,
-{
-    53.416000000000004,
-    START_MOTION,
-    {"Char_trent"},
-    {animation="Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
-     duration=3, time_scale=0.7, start_time=0, weight=1, heading=-1
-       , trans_time=0.5 
-     
-     }
-}
-,
-{
-    55.416000000000004,
-    START_MOTION,
-    {"Char_trent"},
-    {animation="Sc_MLBODY_STND_FSTHIPB_HOLD_000LV_XA_02",
-     duration=3, time_scale=0.7, start_time=0, weight=1, heading=-1
-     , event_flags=2   , trans_time=0.5 
-     
-     }
-}
-,
-{
-    61.916000000000004,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_head_ik",
-        "automarker_head_trent"
-    },
-    {
-        duration=1,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    61.916000000000004,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_trent"
-    },
-    {
-        duration=1,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    61.916000000000004,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "infopanel_monitor",
-        "automarker_monitor_start_point"
+        "ship_monitor",
+        "automarker_monitor_viewpoint"
     },
     {
         duration=0.01,
@@ -3820,39 +3382,7 @@ events={
 }
 ,
 {
-    49.416000000000004,
-    START_MOTION,
-    {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    55.316,
-    START_MOTION,
-    {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    61.21600000000001,
-    START_MOTION,
-    {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=1.68,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.22 }
-}
-,
-{
-    49.416000000000004,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0110_trent"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    62.096000000000004,
+    37.936,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -3861,7 +3391,7 @@ events={
 }
 ,
 {
-    62.596000000000004,
+    32.936,
     START_SPATIAL_PROP_ANIM,
     {
         "infopanel_monitor",
@@ -3883,7 +3413,7 @@ events={
 }
 ,
 {
-    63.096000000000004,
+    38.936,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_hatcher",
@@ -3905,7 +3435,7 @@ events={
 }
 ,
 {
-    63.096000000000004,
+    38.936,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_cam_hatcher_focus",
@@ -3927,7 +3457,7 @@ events={
 }
 ,
 {
-    65.596,
+    41.436,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -3949,7 +3479,7 @@ events={
 }
 ,
 {
-    65.596,
+    41.436,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -3971,7 +3501,7 @@ events={
 }
 ,
 {
-    71.596,
+    47.436,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -3993,7 +3523,7 @@ events={
 }
 ,
 {
-    71.596,
+    47.436,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -4015,28 +3545,28 @@ events={
 }
 ,
 {
-    62.096000000000004,
+    37.936,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    65.796,
+    41.636,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    69.49600000000001,
+    45.336,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.35,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=0.35 }
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=2.78,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.92 }
 }
 ,
 {
-    62.096000000000004,
+    37.936,
     START_SOUND,
     {
         "DX_m06_briefing_0120_hatcher"
@@ -4047,54 +3577,23 @@ events={
 }
 ,
 {
-    72.848,
-    START_SPATIAL_PROP_ANIM,
+    47.41433333333333,
+    SET_CAMERA,
     {
-        "infopanel_shipyard_view",
-        "automarker_monitor_viewpoint"
-    },
-    {
-        duration=0.01,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }
-        }
-        
+        "Monitor_1",
+        "cam_hatcher"
     }
 }
 ,
 {
-    72.848,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01",
-     duration=7, time_scale=0.7, start_time=0, weight=1, heading=-1
-       , trans_time=0.25 
-     
-     }
-}
-,
-{
-    74.848,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_CONV_RHND_CASL_000LV_xa_03",
-     duration=6, time_scale=0.75, start_time=0, weight=1, heading=-1
-     , event_flags=2   , trans_time=1 
-     
-     }
-}
-,
-{
-    77.348,
+    48.41433333333333,
     START_SPATIAL_PROP_ANIM,
     {
-        "automarker_hatcher_head_ik",
-        "automarker_head_alaric"
+        "cam_hatcher",
+        "automarker_cam_hatcher_brief_pos1"
     },
     {
-        duration=3,
+        duration=20,
         target_part="",
         target_type=ROOT,
         spatialprops={
@@ -4109,14 +3608,14 @@ events={
 }
 ,
 {
-    77.348,
+    48.41433333333333,
     START_SPATIAL_PROP_ANIM,
     {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_alaric"
+        "automarker_cam_hatcher_focus",
+        "automarker_cam_hatcher_brief_marker_pos1"
     },
     {
-        duration=1.5,
+        duration=20,
         target_part="",
         target_type=ROOT,
         spatialprops={
@@ -4131,130 +3630,7 @@ events={
 }
 ,
 {
-    78.848,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMHAND_NEUT_RGHT_000LV_A_00",
-     duration=2, time_scale=1, start_time=0, weight=1, heading=-1
-       , trans_time=0.25 
-     
-     }
-}
-,
-{
-    80.848,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_01",
-     duration=3, time_scale=0.75, start_time=0, weight=1, heading=-1
-       , trans_time=1 
-     
-     }
-}
-,
-{
-    81.848,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMHAND_HNEUT_GESTR_CASL_000LV_00",
-     duration=6, time_scale=0.8, start_time=0, weight=1, heading=-1
-     , event_flags=2   , trans_time=0.25 
-     
-     }
-}
-,
-{
-    83.348,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_head_ik",
-        "automarker_hatcher_front"
-    },
-    {
-        duration=3,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    83.348,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_trent"
-    },
-    {
-        duration=1.5,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    72.848,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    76.548,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    80.248,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    83.94800000000001,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    87.648,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=2.09,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.61 }
-}
-,
-{
-    72.848,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0130_hatcher"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    89.236,
+    47.91433333333333,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
@@ -4265,7 +3641,7 @@ events={
 }
 ,
 {
-    89.236,
+    47.91433333333333,
     START_SPATIAL_PROP_ANIM,
     {
         "infopanel_shipyard_view",
@@ -4283,25 +3659,7 @@ events={
 }
 ,
 {
-    89.23601000000001,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "infopanel_stealth_connection",
-        "automarker_monitor_viewpoint"
-    },
-    {
-        duration=1e-06,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }
-        }
-        
-    }
-}
-,
-{
-    92.236,
+    50.91433333333333,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_FSTHIPB_HOLD_000LV_XA_01",
@@ -4312,7 +3670,7 @@ events={
 }
 ,
 {
-    97.236,
+    55.91433333333333,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -4334,7 +3692,7 @@ events={
 }
 ,
 {
-    97.236,
+    55.91433333333333,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -4356,46 +3714,35 @@ events={
 }
 ,
 {
-    98.236,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
-     duration=2, time_scale=0.5, start_time=0, weight=1, heading=-1
-       , trans_time=0.5 
-     
-     }
-}
-,
-{
-    88.736,
+    47.41433333333333,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    92.436,
+    51.114333333333335,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    96.13600000000001,
+    54.81433333333333,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    99.83600000000001,
+    58.51433333333333,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=3.51,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.19 }
 }
 ,
 {
-    88.736,
+    47.41433333333333,
     START_SOUND,
     {
         "DX_m06_briefing_0140_hatcher"
@@ -4406,107 +3753,43 @@ events={
 }
 ,
 {
-    102.34400000000001,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_stealth"
-    }
+    57.32233333333333,
+    START_MOTION,
+    {"Char_hatcher"},
+    {animation="Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
+     duration=2, time_scale=0.5, start_time=0, weight=1, heading=-1
+       , trans_time=0.5 
+     
+     }
 }
 ,
 {
-    102.34400000000001,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "cam_stealth",
-        "automarker_cam_stealth2"
-    },
-    {
-        duration=8,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    103.34400000000001,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_head_ik",
-        "automarker_hatcher_front"
-    },
-    {
-        duration=3,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    103.34400000000001,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_trent"
-    },
-    {
-        duration=1.5,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    107.34400000000001,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "infopanel_stealth_connection",
-        "automarker_offscreen_point"
-    },
-    {
-        duration=0.01,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }
-        }
-        
-    }
-}
-,
-{
-    107.35400000000001,
+    61.812333333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "ship_monitor",
+        "offscreen"
+    },
+    {
+        duration=0,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+    }
+}
+,
+{
+    61.822343333333336,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "infopanel_stealth_connection",
         "automarker_monitor_viewpoint"
     },
     {
-        duration=0.01,
+        duration=0,
         target_part="",
         target_type=ROOT,
         spatialprops={
@@ -4517,71 +3800,7 @@ events={
 }
 ,
 {
-    102.84400000000001,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0150_hatcher"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    110.34400000000001,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_hatcher"
-    }
-}
-,
-{
-    110.34400000000001,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "cam_hatcher",
-        "automarker_cam_hatcher_brief_pos2"
-    },
-    {
-        duration=25,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    110.34400000000001,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_cam_hatcher_focus",
-        "automarker_cam_hatcher_brief_marker_pos2"
-    },
-    {
-        duration=25,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    111.84400000000001,
+    62.82233333333333,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_CROSS_ARMS_000LV_xa_03",
@@ -4592,7 +3811,7 @@ events={
 }
 ,
 {
-    115.444,
+    66.42233333333333,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_HOLD_ARMS_CROSSED_000LV_XA_03",
@@ -4603,7 +3822,7 @@ events={
 }
 ,
 {
-    117.34400000000001,
+    68.32233333333333,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -4625,7 +3844,7 @@ events={
 }
 ,
 {
-    117.34400000000001,
+    68.32233333333333,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -4647,7 +3866,7 @@ events={
 }
 ,
 {
-    118.84400000000001,
+    69.82233333333333,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03",
@@ -4658,35 +3877,35 @@ events={
 }
 ,
 {
-    110.34400000000001,
+    61.32233333333333,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    114.04400000000001,
+    65.02233333333334,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    117.74400000000001,
+    68.72233333333334,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    121.44400000000002,
+    72.42233333333334,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=2.84,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.86 }
 }
 ,
 {
-    110.34400000000001,
+    61.32233333333333,
     START_SOUND,
     {
         "DX_m06_briefing_0160_hatcher"
@@ -4697,7 +3916,38 @@ events={
 }
 ,
 {
-    123.28,
+    74.55833333333334,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_stealth"
+    }
+}
+,
+{
+    74.55833333333334,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "cam_stealth",
+        "automarker_cam_stealth2"
+    },
+    {
+        duration=10,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    75.05833333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -4719,7 +3969,7 @@ events={
 }
 ,
 {
-    123.28,
+    75.05833333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -4741,7 +3991,7 @@ events={
 }
 ,
 {
-    123.78,
+    75.55833333333334,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01",
@@ -4752,7 +4002,7 @@ events={
 }
 ,
 {
-    123.78,
+    75.55833333333334,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMHAND_HNEUT_GESTR_CASL_000LV_00",
@@ -4763,7 +4013,7 @@ events={
 }
 ,
 {
-    125.78,
+    77.55833333333334,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_CONV_RHND_CASL_000LV_xa_03",
@@ -4774,7 +4024,7 @@ events={
 }
 ,
 {
-    128.78,
+    80.55833333333334,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_01",
@@ -4785,28 +4035,28 @@ events={
 }
 ,
 {
-    123.28,
+    75.05833333333334,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    126.98,
+    78.75833333333334,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    130.68,
+    82.45833333333334,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=2.05,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.65 }
 }
 ,
 {
-    123.28,
+    75.05833333333334,
     START_SOUND,
     {
         "DX_m06_briefing_0170_hatcher"
@@ -4817,29 +4067,7 @@ events={
 }
 ,
 {
-    132.228,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
-     duration=3, time_scale=0.4, start_time=0, weight=1, heading=-1
-       , trans_time=0.5 
-     
-     }
-}
-,
-{
-    135.228,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_HOLD_000LV_XA_01",
-     duration=4, time_scale=0.6, start_time=0, weight=1, heading=-1
-     , event_flags=2   , trans_time=0.5 
-     
-     }
-}
-,
-{
-    138.228,
+    81.80633333333334,
     START_MOTION,
     {"Char_trent"},
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
@@ -4850,66 +4078,7 @@ events={
 }
 ,
 {
-    131.728,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    135.428,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    139.12800000000001,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=1.35,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.35 }
-}
-,
-{
-    131.728,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0180_hatcher"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    139.48000000000002,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_trent"
-    }
-}
-,
-{
-    139.48000000000002,
-    START_MOTION,
-    {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=2.70,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.20 }
-}
-,
-{
-    139.48000000000002,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0190_trent"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    141.18400000000003,
+    83.80633333333334,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -4918,14 +4087,14 @@ events={
 }
 ,
 {
-    141.18400000000003,
+    83.80633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_hatcher",
-        "automarker_cam_hatcher_brief_pos3"
+        "automarker_cam_hatcher_brief_pos2"
     },
     {
-        duration=25,
+        duration=10,
         target_part="",
         target_type=ROOT,
         spatialprops={
@@ -4940,14 +4109,14 @@ events={
 }
 ,
 {
-    141.18400000000003,
+    83.80633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_cam_hatcher_focus",
-        "automarker_cam_hatcher_brief_marker_pos1"
+        "automarker_cam_hatcher_brief_marker_pos2"
     },
     {
-        duration=25,
+        duration=10,
         target_part="",
         target_type=ROOT,
         spatialprops={
@@ -4962,96 +4131,7 @@ events={
 }
 ,
 {
-    141.18400000000003,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_hatcher"
-    }
-}
-,
-{
-    141.18400000000003,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
-     duration=5, time_scale=0.7, start_time=0, weight=1, heading=-1
-       , trans_time=0.5 
-     
-     }
-}
-,
-{
-    144.68400000000003,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_head_ik",
-        "automarker_head_alaric"
-    },
-    {
-        duration=3,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    144.68400000000003,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_alaric"
-    },
-    {
-        duration=1.5,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    141.18400000000003,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    144.88400000000001,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=2.46,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.24 }
-}
-,
-{
-    141.18400000000003,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0200_hatcher"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    147.34400000000002,
+    84.30633333333334,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_CROSS_ARMS_000LV_xa_03",
@@ -5062,7 +4142,7 @@ events={
 }
 ,
 {
-    150.84400000000002,
+    87.80633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -5084,7 +4164,7 @@ events={
 }
 ,
 {
-    150.84400000000002,
+    87.80633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -5106,7 +4186,7 @@ events={
 }
 ,
 {
-    150.94400000000002,
+    87.90633333333334,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_HOLD_ARMS_CROSSED_000LV_XA_03",
@@ -5117,7 +4197,7 @@ events={
 }
 ,
 {
-    157.34400000000002,
+    94.30633333333334,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03",
@@ -5128,35 +4208,28 @@ events={
 }
 ,
 {
-    146.84400000000002,
+    83.80633333333334,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s070x_2701_Jacobi", duration=4, time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    150.544,
+    87.80633333333334,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s070x_2701_Jacobi", duration=5, time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    154.24400000000003,
+    91.80633333333334,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s070x_3001_Jacobi", duration=7, time_scale=0.85, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    157.94400000000002,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=3.68,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.02 }
-}
-,
-{
-    146.84400000000002,
+    83.80633333333334,
     START_SOUND,
     {
         "DX_m06_briefing_0210_hatcher"
@@ -5167,183 +4240,7 @@ events={
 }
 ,
 {
-    161.12000000000003,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01",
-     duration=7, time_scale=0.7, start_time=0, weight=1, heading=-1
-       , trans_time=0.25 
-     
-     }
-}
-,
-{
-    161.12000000000003,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMHAND_HNEUT_GESTR_CASL_000LV_00",
-     duration=7, time_scale=0.8, start_time=0, weight=1, heading=-1
-     , event_flags=2   , trans_time=0.25 
-     
-     }
-}
-,
-{
-    163.12000000000003,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_CONV_RHND_CASL_000LV_xa_03",
-     duration=3, time_scale=0.75, start_time=0, weight=1, heading=-1
-     , event_flags=2   , trans_time=1 
-     
-     }
-}
-,
-{
-    164.62000000000003,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_head_ik",
-        "automarker_head_alaric"
-    },
-    {
-        duration=3,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    164.62000000000003,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_alaric"
-    },
-    {
-        duration=1.5,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    166.12000000000003,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_01",
-     duration=1, time_scale=0.75, start_time=0, weight=1, heading=-1
-       , trans_time=1 
-     
-     }
-}
-,
-{
-    170.62000000000003,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_head_ik",
-        "automarker_hatcher_front"
-    },
-    {
-        duration=3,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    170.62000000000003,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_trent"
-    },
-    {
-        duration=1.5,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    170.62000000000003,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_alaric_head_ik",
-        "automarker_head_hatcher"
-    },
-    {
-        duration=2,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    170.62000000000003,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_alaric_eye_ik",
-        "automarker_head_hatcher"
-    },
-    {
-        duration=1.5,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    175.62000000000003,
+    97.38233333333335,
     START_MOTION,
     {"Char_alaric"},
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
@@ -5354,228 +4251,25 @@ events={
 }
 ,
 {
-    160.62000000000003,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    164.32000000000002,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    168.02000000000004,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    171.72000000000003,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    175.42000000000004,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=1.78,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.92 }
-}
-,
-{
-    160.62000000000003,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0220_hatcher"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    176.69600000000003,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_alaric"
-    }
-}
-,
-{
-    176.69600000000003,
-    START_MOTION,
-    {"Char_alaric"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=5.22,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.68 }
-}
-,
-{
-    176.69600000000003,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0230_alaric"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    180.92000000000002,
+    96.88233333333335,
     START_SPATIAL_PROP_ANIM,
     {
-        "automarker_hatcher_head_ik",
-        "automarker_head_alaric"
+        "infopanel_stealth_connection",
+        "offscreen"
     },
     {
-        duration=1.5,
+        duration=0,
         target_part="",
         target_type=ROOT,
         spatialprops={
             pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
     }
 }
 ,
 {
-    180.92000000000002,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_alaric"
-    },
-    {
-        duration=0.9,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    180.92000000000002,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_hatcher"
-    }
-}
-,
-{
-    181.42000000000002,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
-     duration=3, time_scale=0.9, start_time=0, weight=1, heading=-1
-       , trans_time=0.5 
-     
-     }
-}
-,
-{
-    183.92000000000002,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_HOLD_000LV_XA_01",
-     duration=3, time_scale=0.8, start_time=0, weight=1, heading=-1
-     , event_flags=2   , trans_time=0.5 
-     
-     }
-}
-,
-{
-    186.92000000000002,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_head_ik",
-        "automarker_hatcher_front"
-    },
-    {
-        duration=3,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    186.92000000000002,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_hatcher_eye_ik",
-        "automarker_head_trent"
-    },
-    {
-        duration=1.5,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    186.92000000000002,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
-     duration=3, time_scale=0.6, start_time=0, weight=1, heading=-1
-       , trans_time=0.5 
-     
-     }
-}
-,
-{
-    194.92000000000002,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "ship_monitor",
-        "automarker_offscreen_point"
-    },
-    {
-        duration=0.01,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }
-        }
-        
-    }
-}
-,
-{
-    194.92000000000002,
+    96.88233333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "infopanel_monitor",
@@ -5597,64 +4291,7 @@ events={
 }
 ,
 {
-    195.92000000000002,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01",
-     duration=7, time_scale=0.7, start_time=0, weight=1, heading=-1
-       , trans_time=0.25 
-     
-     }
-}
-,
-{
-    180.92000000000002,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    184.62,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    188.32000000000002,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    192.02,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    195.72000000000003,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=1.56,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.14 }
-}
-,
-{
-    180.92000000000002,
-    START_SOUND,
-    {
-        "DX_m06_briefing_0240_hatcher"
-    },
-    {
-        duration=20
-    }
-}
-,
-{
-    196.28000000000003,
+    97.88233333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_hatcher",
@@ -5676,7 +4313,7 @@ events={
 }
 ,
 {
-    196.28000000000003,
+    97.88233333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_cam_hatcher_focus",
@@ -5698,7 +4335,7 @@ events={
 }
 ,
 {
-    196.28000000000003,
+    97.88233333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "sphere_map",
@@ -5716,7 +4353,7 @@ events={
 }
 ,
 {
-    196.28100000000003,
+    97.88333333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "sphere_map"
@@ -5735,7 +4372,7 @@ events={
 }
 ,
 {
-    197.28000000000003,
+    98.88233333333335,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_CONV_RHND_CASL_000LV_xa_03",
@@ -5746,7 +4383,7 @@ events={
 }
 ,
 {
-    200.28000000000003,
+    101.88233333333335,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_01",
@@ -5757,21 +4394,14 @@ events={
 }
 ,
 {
-    196.28000000000003,
+    97.88233333333335,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s070x_2701_Jacobi", duration=5, time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    199.98000000000002,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=2.12,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.58 }
-}
-,
-{
-    196.28000000000003,
+    97.88233333333335,
     START_SOUND,
     {
         "DX_m06_briefing_0250_hatcher"
@@ -5782,7 +4412,7 @@ events={
 }
 ,
 {
-    201.10400000000004,
+    103.00633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_alaric_head_ik",
@@ -5804,7 +4434,7 @@ events={
 }
 ,
 {
-    201.10400000000004,
+    103.00633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_alaric_eye_ik",
@@ -5826,7 +4456,7 @@ events={
 }
 ,
 {
-    202.10400000000004,
+    104.00633333333334,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -5835,7 +4465,7 @@ events={
 }
 ,
 {
-    205.10400000000004,
+    107.00633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "infopanel_monitor",
@@ -5853,14 +4483,14 @@ events={
 }
 ,
 {
-    202.10400000000004,
+    104.00633333333334,
     START_MOTION,
     {"Char_alaric"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=4.48,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.42 }
+    {animation="Sc_dx_s037a_2001_tobias", duration=12, start_time=1, time_scale=1, trans_time=0.25, weight=1, heading=-1}
 }
 ,
 {
-    202.10400000000004,
+    104.00633333333334,
     START_SOUND,
     {
         "DX_m06_briefing_0260_alaric"
@@ -5871,7 +4501,7 @@ events={
 }
 ,
 {
-    205.58400000000003,
+    107.78633333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -5893,7 +4523,7 @@ events={
 }
 ,
 {
-    205.58400000000003,
+    107.78633333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -5915,7 +4545,7 @@ events={
 }
 ,
 {
-    205.58400000000003,
+    107.78633333333335,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -5924,7 +4554,7 @@ events={
 }
 ,
 {
-    213.58400000000003,
+    115.78633333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -5946,7 +4576,7 @@ events={
 }
 ,
 {
-    213.58400000000003,
+    115.78633333333335,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -5968,28 +4598,21 @@ events={
 }
 ,
 {
-    205.58400000000003,
+    107.78633333333335,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s070x_0801_Jacobi", duration=5, start_time=2.5, time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    209.28400000000002,
+    110.78633333333335,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s070x_2701_Jacobi", duration=7, time_scale=0.7, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    212.98400000000004,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=2.12,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.58 }
-}
-,
-{
-    205.58400000000003,
+    107.78633333333335,
     START_SOUND,
     {
         "DX_m06_briefing_0270_hatcher"
@@ -6000,7 +4623,7 @@ events={
 }
 ,
 {
-    214.10400000000004,
+    116.60633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_hatcher",
@@ -6022,7 +4645,7 @@ events={
 }
 ,
 {
-    214.10400000000004,
+    116.60633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_cam_hatcher_focus",
@@ -6044,7 +4667,7 @@ events={
 }
 ,
 {
-    214.20400000000004,
+    116.70633333333333,
     START_SPATIAL_PROP_ANIM,
     {
         "sphere_map",
@@ -6062,7 +4685,7 @@ events={
 }
 ,
 {
-    217.10400000000004,
+    119.60633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -6084,7 +4707,7 @@ events={
 }
 ,
 {
-    217.10400000000004,
+    119.60633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -6106,7 +4729,7 @@ events={
 }
 ,
 {
-    221.10400000000004,
+    123.60633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -6128,7 +4751,7 @@ events={
 }
 ,
 {
-    221.10400000000004,
+    123.60633333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -6150,46 +4773,28 @@ events={
 }
 ,
 {
-    225.10400000000004,
+    116.60633333333334,
     START_MOTION,
     {"Char_hatcher"},
-    {animation="Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
-     duration=3, time_scale=0.4, start_time=0, weight=1, heading=-1
-       , trans_time=0.5 
-     
-     }
+    {animation="Sc_dx_s070x_0801_Jacobi", duration=5, start_time=4, time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    214.10400000000004,
+    117.60633333333334,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s070x_2501_Jacobi", duration=7,  time_scale=0.95, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    217.80400000000003,
+    124.10633333333334,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    {animation="Sc_dx_s070x_2701_Jacobi", duration=7, time_scale=0.8, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    221.50400000000005,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    225.20400000000004,
-    START_MOTION,
-    {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=2.48,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.22 }
-}
-,
-{
-    214.10400000000004,
+    116.60633333333334,
     START_SOUND,
     {
         "DX_m06_briefing_0280_hatcher"
@@ -6200,7 +4805,18 @@ events={
 }
 ,
 {
-    226.68000000000004,
+    127.48233333333334,
+    START_MOTION,
+    {"Char_hatcher"},
+    {animation="Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
+     duration=3, time_scale=0.4, start_time=0, weight=1, heading=-1
+       , trans_time=0.5 
+     
+     }
+}
+,
+{
+    129.48233333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -6222,7 +4838,7 @@ events={
 }
 ,
 {
-    226.68000000000004,
+    129.48233333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -6244,7 +4860,7 @@ events={
 }
 ,
 {
-    226.68000000000004,
+    129.48233333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_hatcher",
@@ -6266,7 +4882,7 @@ events={
 }
 ,
 {
-    226.68000000000004,
+    129.48233333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_cam_hatcher_focus",
@@ -6288,7 +4904,7 @@ events={
 }
 ,
 {
-    228.68000000000004,
+    131.48233333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_head_ik",
@@ -6310,7 +4926,7 @@ events={
 }
 ,
 {
-    228.68000000000004,
+    131.48233333333334,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_hatcher_eye_ik",
@@ -6332,14 +4948,14 @@ events={
 }
 ,
 {
-    226.68000000000004,
+    129.48233333333334,
     START_MOTION,
     {"Char_hatcher"},
-    { animation='Sc_dx_s070x_2701_Jacobi',duration=3.83,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=0.87 }
+    {animation="Sc_dx_s070x_2701_Jacobi", duration=7, start_time=1, time_scale=1, trans_time=0.25,  weight=1, heading=-1}
 }
 ,
 {
-    226.68000000000004,
+    129.48233333333334,
     START_SOUND,
     {
         "DX_m06_briefing_0290_hatcher"

@@ -2095,29 +2095,6 @@ class GasMinerOld(Station):
     DEFENCE_LEVEL = None
     RU_TYPE = MS('Газодобытчик', 'Gas Miner')
 
-    CARGO_PODS_POSITION_Y_DRIFT = -60
-
-    CARGO_PODS_TEMPLATE = '''[Object]
-nickname = {parent_gasminer}_cargo
-pos = {position}
-rotate = {rotate}
-archetype = gas_mining_cargo
-reputation = {faction}
-behavior = NOTHING'''
-
-    def get_cargo_pods(self):
-        pos_x, pos_y, pos_z = self.get_position()
-
-        return self.CARGO_PODS_TEMPLATE.format(
-            parent_gasminer=self.get_inspace_nickname(),
-            position='{}, {}, {}'.format(pos_x, pos_y+self.CARGO_PODS_POSITION_Y_DRIFT, pos_z),
-            rotate='{}, {}, {}'.format(*self.get_rotate()),
-            faction=self.get_space_faction_code(),
-        )
-
-    def get_sattelites(self):
-        return [self.get_cargo_pods()]
-
 
 class SolarPlant(Station):
     ALIAS = 'solar'
@@ -2155,19 +2132,6 @@ rotate = {rotate}
 archetype = {archetype}
 visit = 128'''
 
-    CARGO_PODS_POSITION_Y_DRIFT = 5
-    CARGO_PODS_LOADOUT = ''
-
-    CARGO_PODS_TEMPLATE = '''[Object]
-nickname = {parent_roidminer}_cargo
-pos = {position}
-rotate = {rotate}
-archetype = mining_cargo
-reputation = {faction}
-loadout = {loadout}
-behavior = NOTHING
-ids_name = 261161
-ids_info = 66150'''
 
     def get_asteroid(self):
         pos_x, pos_y, pos_z = self.get_position()
@@ -2180,19 +2144,9 @@ ids_info = 66150'''
             archetype=self.ASTEROID_ARCHETYPE,
         )
 
-    def get_cargo_pods(self):
-        pos_x, pos_y, pos_z = self.get_position()
-
-        return self.CARGO_PODS_TEMPLATE.format(
-            parent_roidminer=self.get_inspace_nickname(),
-            position='{}, {}, {}'.format(pos_x, pos_y+self.CARGO_PODS_POSITION_Y_DRIFT, pos_z),
-            rotate='{}, {}, {}'.format(*self.get_rotate()),
-            faction=self.get_space_faction_code(),
-            loadout=self.CARGO_PODS_LOADOUT,
-        )
 
     def get_sattelites(self):
-        return [self.get_cargo_pods(), self.get_asteroid()]
+        return [self.get_asteroid()]
 
     def get_rotate(self):
         return 0, 0, 0

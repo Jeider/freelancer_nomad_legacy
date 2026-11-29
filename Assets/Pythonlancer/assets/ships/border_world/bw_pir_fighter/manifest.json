@@ -1,0 +1,29 @@
+{
+  "source": "D:\\work\\Freelancer-Decomp\\out\\ship_design\\bw_family\\fighter\\bw_pir_fighter",
+  "files": {
+    "bw_pir_fighter.cmp": {
+      "sha256": "6277110da1817a0aa343e7d24fad97cf864da26dcd7b2e2c836e52866368b08f",
+      "bytes": 892736
+    },
+    "bw_pir_fighter.sur": {
+      "sha256": "ce9a3615353a4b38889140397d593b1ff32aa3c4659e747df0ca906d48b6c35b",
+      "bytes": 106132
+    }
+  },
+  "shared_damage": [
+    "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_port_wing01.3db",
+    "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_star_wing01.3db",
+    "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_engine01.3db"
+  ],
+  "installation": "User controlled; no automatic DATA synchronization",
+  "hardpoint_limits_revision": {
+    "source": "D:\\work\\Freelancer-Decomp\\out\\ship_design\\bw_family\\wing_weapon_arcs",
+    "inward_degrees": 15,
+    "outward_degrees": 60,
+    "selected_hardpoints": [
+      "HpWeapon03",
+      "HpWeapon04"
+    ],
+    "geometry_unchanged": true
+  }
+}

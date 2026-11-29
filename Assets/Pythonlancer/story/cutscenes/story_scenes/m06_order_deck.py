@@ -135,109 +135,104 @@ class M06OrderDeckScene(Scene):
 
         # Исходные точки взгляда.
 
-        # Вход.
-        t = 0
+        # Вход: таймеры движения идут независимо от первых реплик.
         MotionEvent(root=self, group=MAIN, object_name=trent.name, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04,
-            duration=50, loop=True, time_delay=t)
+            duration=50, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=prisoner1.name, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04,
-            duration=10, time_delay=t)
+            duration=10)
         MotionEvent(root=self, group=MAIN, object_name=prisoner2.name, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04,
-            duration=10, time_delay=t)
+            duration=10)
         MotionEvent(root=self, group=MAIN, object_name=prisoner3.name, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04,
-            duration=10, time_delay=t)
+            duration=10)
         MotionEvent(root=self, group=MAIN, object_name=prisoner4.name, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04,
-            duration=10, time_delay=t)
+            duration=10)
         MotionEvent(root=self, group=MAIN, object_name=gunner01.name,
-            anim=Male.Sc_MLBODY_STND_AIM_GUN_FRWD_000LV_XA_02, duration=2, loop=True, time_delay=t)
+            anim=Male.Sc_MLBODY_STND_AIM_GUN_FRWD_000LV_XA_02, duration=2, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=gunner02.name,
-            anim=Male.Sc_SPCBODY_s019b_Drake_XA_STND_000LV_13, duration=2, loop=True, time_delay=t)
+            anim=Male.Sc_SPCBODY_s019b_Drake_XA_STND_000LV_13, duration=2, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=gunner03.name,
-            anim=Male.Sc_SPCBODY_s019b_Drake_XA_STND_000LV_13, duration=2, loop=True, time_delay=t)
+            anim=Male.Sc_SPCBODY_s019b_Drake_XA_STND_000LV_13, duration=2, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=gunner04.name,
-            anim=Male.Sc_MLBODY_STND_AIM_GUN_FRWD_000LV_XA_02, duration=2, loop=True, time_delay=t)
-        syd.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_ATEASE_HOLD_000LV_XA_01, duration=1, loop=True,
-            time_delay=t)
+            anim=Male.Sc_MLBODY_STND_AIM_GUN_FRWD_000LV_XA_02, duration=2, loop=True)
+        syd.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_ATEASE_HOLD_000LV_XA_01, duration=1, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=syd_guard.name,
-            anim=Male.Sc_MLBODY_STND_HOLD_RIFLE_MILI_000LV_XA_05, duration=555, loop=True, time_delay=t)
-        cam_entry.set(group=MAIN, time_delay=t)
+            anim=Male.Sc_MLBODY_STND_HOLD_RIFLE_MILI_000LV_XA_05, duration=555, loop=True)
+        cam_entry.set(group=MAIN)
         PathAnimationEvent(root=self, group=MAIN, target_name=cam_entry.name, path=path_cam_entry, duration=25,
-            adjust_pos=True, adjust_orient=True, start_percent=0, stop_percent=1, smooth=True, time_delay=t)
-        music_main.start(group=MAIN, duration=47, loop=True, start_time=0, time_delay=t)
-        t += 22.9
+            adjust_pos=True, adjust_orient=True, start_percent=0, stop_percent=1, smooth=True)
+        music_main.start(group=MAIN, duration=47, loop=True, start_time=0)
+        main_group.append_time(22.9)
         MoveEvent(root=self, group=MAIN, object_name=commander.name,
             target_name=self.get_automarker_name('point_commander_start'), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 0.1
+            adjust_pos=True, adjust_orient=True)
+        main_group.append_time(0.1)
         MotionEvent(root=self, group=MAIN, object_name=commander.name, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01,
-            duration=7, loop=True, time_delay=t)
-        t += 5
-        cam_trent.set(group=MAIN, time_delay=t)
+            duration=7, loop=True)
+        main_group.append_time(5)
+        cam_trent.set(group=MAIN)
         NeckIkEvent(root=self, group=MAIN, char_name=trent.name,
             target_name=self.get_automarker_name('trent_lookpoint_commander'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=2, time_delay=t)
-        t += 1
+            up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=2)
+        main_group.append_time(1)
         MotionEvent(root=self, group=MAIN, object_name=trent.name, anim=Trent.Sc_MLHEAD_CONCNTRTE_TRENT_000LV_XA_,
-            duration=5, trans_time=0.25, time_delay=t)
-        t += 3
+            duration=5, trans_time=0.25)
+        main_group.append_time(3)
         MoveEvent(root=self, group=MAIN, object_name=commander.name,
             target_name=self.get_automarker_name('point_commander_around_syd'), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True)
         NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
             target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=55, transition_duration=1, time_delay=t)
+            up='NEG_Y_AXIS', front='Z_AXIS', duration=55, transition_duration=1)
         EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
             target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=55,
-            transition_duration=1, time_delay=t)
-        t += 1
+            transition_duration=1)
+        main_group.append_time(1)
         MotionEvent(root=self, group=MAIN, object_name=commander.name,
-            anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=15, time_delay=t)
-        cam_syd.set(group=MAIN, time_delay=t)
-        cam_syd.move_cam(group=MAIN, index=2, duration=10, smooth=True, time_delay=t)
-        music_main.change_attenuation(group=MAIN, duration=5, attenuation=-15, time_delay=t)
-        main_group.append_time(35)
+            anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=15)
+        cam_syd.set(group=MAIN)
+        cam_syd.move_cam(group=MAIN, index=2, duration=10, smooth=True)
+        music_main.change_attenuation(group=MAIN, duration=5, attenuation=-15)
+        main_group.append_time(2)
 
         # m06_order_deck 10: OrderPilot.
         # Капитан Сид, мы обнаружили артефакты на борту этого фриленсера.
-        t = 0
         MotionEvent(root=self, group=MAIN, object_name=commander.name, anim=Male.Sc_MLBODY_STND_SALUT_000LV_XA_03,
-            duration=5, time_scale=0.8, trans_time=1, time_delay=t)
+            duration=5, time_scale=0.8, trans_time=1)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
             target_name=self.get_automarker_name('lookpoint_syd_at_commander'), duration=2, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
             target_name=self.get_automarker_name('lookpoint_syd_at_commander'), duration=1.5, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True)
         line_sound = self.lookup_single_sound(10)
         SoundEvent(root=self, group=MAIN, sound_name=line_sound.get_nickname())
         main_group.append_time(4)
+        # Реплика без исходного facial: сохранить таймер и дождаться звука.
+        main_group.append_time(max(0, line_sound.get_duration(self.russian) - 4))
 
         # m06_order_deck 20: Ceed.
         # Отлично. Спасибо за работу, ребята. Артефакты – на склад, пленных – в кают-компанию.
-        t = 0.5
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
             target_name=self.get_automarker_name('lookpoint_syd_forward'), duration=2, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True, time_delay=0.5)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
             target_name=self.get_automarker_name('lookpoint_syd_forward'), duration=1.5, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 3.5
+            adjust_pos=True, adjust_orient=True, time_delay=0.5)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
             target_name=self.get_automarker_name('lookpoint_syd_at_commander'), duration=1.5, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True, time_delay=4)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
             target_name=self.get_automarker_name('lookpoint_syd_at_commander'), duration=1.1, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 3
+            adjust_pos=True, adjust_orient=True, time_delay=4)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
             target_name=self.get_automarker_name('lookpoint_syd_forward'), duration=3, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True, time_delay=7)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
             target_name=self.get_automarker_name('lookpoint_syd_forward'), duration=2, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 0.5
-        syd.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_ATEASE_RLEASE_000LV_XA_01, duration=15, time_scale=0.5,
-            trans_time=1, time_delay=t)
-        t += 0.5
-        syd.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=15, time_scale=0.7,
-            trans_time=0.5, time_delay=t)
+            adjust_pos=True, adjust_orient=True, time_delay=7)
         syd.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0)
+        # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
+        syd.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_ATEASE_RLEASE_000LV_XA_01, duration=15, time_scale=0.5,
+            trans_time=1, time_delay=-3.5)
+        syd.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=15, time_scale=0.7,
+            trans_time=0.5, time_delay=-3)

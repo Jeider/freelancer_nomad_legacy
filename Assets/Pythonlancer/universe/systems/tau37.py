@@ -174,7 +174,6 @@ class Tau37BaseRoidMiner(main_objects.RoidMiner):
     LOCKED_DOCK = True
 
     ASTEROID_ARCHETYPE = 'tau37_mining_asteroid'
-    CARGO_PODS_LOADOUT = 'roid_miner_tau37_cargo'
 
     AST_EXCLUSION_ZONE_SIZE = 3000
     EXCLUSION_PARAMS = BARRIER_EXCLUSION_PARAMS

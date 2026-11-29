@@ -1,4 +1,4 @@
-"""m07_offer: полная постановка из master; точки в m07_offer.blend."""
+"""m07_offer: текущий сценарий; изменения отмечены REVIEW; точки в m07_offer.blend."""
 from story.cutscenes.scene import Scene
 from story.cutscenes.content import (
     Character, ConnectHardpointEvent, EyeIkEvent, LookAtCamera, MAIN, Male, MotionEvent, MoveEvent, NeckIkEvent, Prop, RotateAxisEvent,
@@ -39,6 +39,14 @@ class M07OfferScene(Scene):
 
     def action(self):
         main_group = self.get_group(MAIN)
+
+        # REVIEW M07: в части m06_freeport реплика 60 удалена, её смысл включён в 50.
+        # Убраны отдельный повтор жеста Дельты и повтор фоновой анимации курильщика
+        # из удалённого окна 60; оставшиеся движения и реквизит сохранены.
+        # Старые 90/100 заменены текущими 80/90: предупреждение, затем прощание.
+        # Для 80 нужен текущий m06_freeport_0080_delta1.wav из Assets/AUDIO_CUTSCENE_RU.
+        # В разговоре с барменом используются текущие тексты 60–100 по порядку;
+        # 110 остаётся в отдельной сцене offer_accept. Проверить при подключении.
         from story.scripts.main.mission6 import Msn6Freeport
         m06_freeport_props = Msn6Freeport(self.props.mission)
 
@@ -83,315 +91,250 @@ class M07OfferScene(Scene):
 
         # Исходные точки взгляда.
 
-        # Вход.
-        t = 0
+        # Вход: таймеры движения идут независимо от первых реплик.
         MoveEvent(root=self, group=MAIN, object_name=bartender_fixture.name,
             target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True)
         MoveEvent(root=self, group=MAIN, object_name=trent_base.name,
             target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, duration=4, loop=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True)
+        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, duration=4, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=prisoner2b.name, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05,
-            duration=25, loop=True, time_delay=t)
+            duration=25, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=prisoner3b.name, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05,
-            duration=25, loop=True, time_delay=t)
+            duration=25, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05,
-            duration=25, loop=True, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=10, loop=True, time_delay=t)
-        cam_start.set(group=MAIN, time_delay=t)
-        cam_start.move_cam(group=MAIN, index=2, duration=7, smooth=True, time_delay=t)
+            duration=25, loop=True)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=10, loop=True)
+        cam_start.set(group=MAIN)
+        cam_start.move_cam(group=MAIN, index=2, duration=7, smooth=True)
         NeckIkEvent(root=self, group=MAIN, char_name=trent.name, target_name=delta.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=3,
-            time_delay=t)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=3)
         NeckIkEvent(root=self, group=MAIN, char_name=delta.name, target_name=trent.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=2,
-            time_delay=t)
-        t += 0.01
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=2)
+        main_group.append_time(0.01)
         MotionEvent(root=self, group=MAIN, object_name=trent_base.name, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04,
-            duration=1, time_scale=0.8, trans_time=1, time_delay=t)
-        t += 1.99
+            duration=1, time_scale=0.8, trans_time=1)
+        main_group.append_time(1.99)
         MotionEvent(root=self, group=MAIN, object_name=prisoner3b.name,
-            anim=Male.Sc_MLBODY_CHRB_TWSTU_CCL_LESS_000LV_A_14, duration=21, start_time=7, trans_time=1,
-            time_delay=t)
+            anim=Male.Sc_MLBODY_CHRB_TWSTU_CCL_LESS_000LV_A_14, duration=21, start_time=7, trans_time=1)
         RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=28, axis='Y_AXIS', duration=4,
-            smooth=True, time_delay=t)
-        cam_start.move_focus(group=MAIN, index=2, duration=5, smooth=True, time_delay=t)
-        t += 2
+            smooth=True)
+        cam_start.move_focus(group=MAIN, index=2, duration=5, smooth=True)
+        main_group.append_time(2)
         MotionEvent(root=self, group=MAIN, object_name=prisoner2b.name,
-            anim=Male.Sc_MLBODY_CHRF_TWSTS_LOOK_090LV_XA_02, duration=21, time_scale=0.6, trans_time=1,
-            time_delay=t)
+            anim=Male.Sc_MLBODY_CHRF_TWSTS_LOOK_090LV_XA_02, duration=21, time_scale=0.6, trans_time=1)
         delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_CHRF_TRNS_000LV_XA_02, duration=15, time_scale=0.6,
-            trans_time=1, time_delay=t)
-        t += 1
+            trans_time=1)
+        main_group.append_time(1)
         NeckIkEvent(root=self, group=MAIN, char_name=prisoner4b.name, target_name=trent.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=3,
-            time_delay=t)
-        main_group.append_time(10)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=3)
+        main_group.append_time(5)
 
         # m06_freeport 10: DeltaOne.
-        # Мистер Трент, Хочу вас поблагодарить за проделанную работу. Прошу извинить нас за то, что попали в
-        # неприятности по нашей вине, и я обещаю, что сделаю все возможное, чтобы восстановить вашу репутацию.
-        t = 0
+        # REVIEW: исходная 10 (DeltaOne) → текущая 10 (DeltaOne); текст из VOICE_LINES.
+        # Мистер Трент, мы благодарим вас за вашу работу. Мы виноваты в том, что вы попали в неприятности. И
+        # мы постараемся исправить ситуацию.
         MotionEvent(root=self, group=MAIN, object_name=prisoner2b.name,
-            anim=Male.Sc_MLBODY_CHRF_TWSTS_FROM_090LV_XA_02, duration=21, time_scale=0.6, trans_time=1,
-            time_delay=t)
+            anim=Male.Sc_MLBODY_CHRF_TWSTS_FROM_090LV_XA_02, duration=21, time_scale=0.6, trans_time=1)
         MoveEvent(root=self, group=MAIN, object_name=trent.name,
             target_name=self.get_automarker_name('point_trent_sit_down'), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        cam_delta_sit_trent_sit_down.set(group=MAIN, time_delay=t)
+            adjust_pos=True, adjust_orient=True)
+        cam_delta_sit_trent_sit_down.set(group=MAIN)
         MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            anim=Male.Sc_MLBODY_CHRF_TAP_RHND_000LV_A_02, duration=17, time_scale=0.3, trans_time=1, loop=True,
-            time_delay=t)
-        t += 0.01
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_SITCR_TRNS_180DN_XA_06, duration=15, time_delay=t)
-        t += 0.99
-        cam_delta_sit_trent_sit_down.move_cam(group=MAIN, index=2, duration=13, smooth=True, time_delay=t)
-        cam_delta_sit_trent_sit_down.move_focus(group=MAIN, index=2, duration=13, smooth=True, time_delay=t)
-        t += 4
+            anim=Male.Sc_MLBODY_CHRF_TAP_RHND_000LV_A_02, duration=17, time_scale=0.3, trans_time=1, loop=True)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_SITCR_TRNS_180DN_XA_06, duration=15, time_delay=0.01)
+        cam_delta_sit_trent_sit_down.move_cam(group=MAIN, index=2, duration=13, smooth=True, time_delay=1)
+        cam_delta_sit_trent_sit_down.move_focus(group=MAIN, index=2, duration=13, smooth=True, time_delay=1)
         delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, duration=15, time_scale=0.5,
-            trans_time=1, time_delay=t)
-        t += 7.9
-        delta.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=4.444, time_scale=0.9,
-            trans_time=1, time_delay=t)
+            trans_time=1, time_delay=5)
         delta.facial(group=MAIN, index=10, auto_lip=True, extra_delay=0, props=m06_freeport_props)
+        # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
+        delta.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=4.444, time_scale=0.9,
+            trans_time=1, time_delay=-0.4)
         main_group.append_time(0.2)
 
         # m06_freeport 20: Trent.
         # Это все хорошо, конечно, но что мне, собственно, делать сейчас?
-        t = 0
-        cam_trent_sit.set(group=MAIN, time_delay=t)
+        cam_trent_sit.set(group=MAIN)
         trent.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0, props=m06_freeport_props)
 
         # m06_freeport 30: DeltaOne.
-        # Ведите себя тихо, принимайте контракты на этом фрипорте, в других независимых или пиратских
-        # системах, но ни в коем случае не возвращайтесь в легальные системы.
-        t = 0
-        cam_delta_explaining.set(group=MAIN, time_delay=t)
-        cam_delta_explaining.move_cam(group=MAIN, index=2, duration=20, smooth=True, time_delay=t)
+        # REVIEW: исходная 30 (DeltaOne) → текущая 30 (DeltaOne); текст из VOICE_LINES.
+        # Ведите себя тихо, пока можете выполнять контрактны на местных базах, но ни в коем случае не
+        # возвращайтесь в легальные системы.
+        cam_delta_explaining.set(group=MAIN)
+        cam_delta_explaining.move_cam(group=MAIN, index=2, duration=20, smooth=True)
         delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_TALK_HNSTBL_000LV_A_34, duration=20, time_scale=0.8,
-            trans_time=1, time_delay=t)
+            trans_time=1)
         trent.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_IDLE_MED_000LV_XA_07, duration=62, time_scale=0.6,
-            loop=True, time_delay=t)
+            loop=True)
         MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            anim=Male.Sc_MLBODY_CHRF_IDLE_BIG_000LV_XA_06, duration=10, time_scale=0.6, start_time=2, loop=True,
-            time_delay=t)
+            anim=Male.Sc_MLBODY_CHRF_IDLE_BIG_000LV_XA_06, duration=10, time_scale=0.6, start_time=2, loop=True)
         ConnectHardpointEvent(root=self, group=MAIN, target_name=prop_cigarette_2.name,
             parent_name=prisoner4b.name, duration=50, target_hardpoint='hprightconnect_cigarette',
-            parent_hardpoint='hprightconnect', time_delay=t)
+            parent_hardpoint='hprightconnect')
         EyeIkEvent(root=self, group=MAIN, char_name=delta.name, target_name=trent.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=72, transition_duration=2,
-            time_delay=t)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=72, transition_duration=2)
         NeckIkEvent(root=self, group=MAIN, char_name=delta.name, target_name=trent.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=72, transition_duration=4,
-            time_delay=t)
-        t += 10
-        delta.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=1, time_scale=0.9,
-            trans_time=0.5, time_delay=t)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=72, transition_duration=4)
         MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            anim=Male.Sc_MLBODY_CHRF_TAP_RHND_000LV_A_02, duration=5, time_scale=0.4, trans_time=1, loop=True,
-            time_delay=t)
+            anim=Male.Sc_MLBODY_CHRF_TAP_RHND_000LV_A_02, duration=5, time_scale=0.4, trans_time=1, loop=True, time_delay=10)
         delta.facial(group=MAIN, index=30, auto_lip=True, extra_delay=0, props=m06_freeport_props)
+        # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
+        delta.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=1, time_scale=0.9,
+            trans_time=0.5, time_delay=-1)
 
         # m06_freeport 40: DeltaOne.
-        # Если вас там задержат, мы будем бессильны что-то с этим сделать. А вас превратят в козла отпущения.
-        t = 4
+        # REVIEW: исходная 40 (DeltaOne) → текущая 40 (DeltaOne); текст из VOICE_LINES.
+        # А я пока постараюсь наладить связь со штабом СБА и выработать дальнейший план действий.
         MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            anim=Male.Sc_MLBODY_CHRF_GRABR_CHIN_RLEASE_000LV_XA_02, duration=5, time_scale=0.5, trans_time=1,
-            time_delay=t)
-        t += 3
-        delta.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=1, time_scale=0.9,
-            trans_time=0.5, time_delay=t)
+            anim=Male.Sc_MLBODY_CHRF_GRABR_CHIN_RLEASE_000LV_XA_02, duration=5, time_scale=0.5, trans_time=1, time_delay=4)
         delta.facial(group=MAIN, index=40, auto_lip=True, extra_delay=0, props=m06_freeport_props)
+        # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
+        delta.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=1, time_scale=0.9,
+            trans_time=0.5, time_delay=-1)
 
         # m06_freeport 50: DeltaOne.
-        # А сейчас мне нужно выйти на связь со штабом СБА, обсудить создавшуюся ситуацию и выработать
-        # дальнейший план действий.
-        t = 0
+        # REVIEW: исходная 50 (DeltaOne) → текущая 50 (DeltaOne); текст из VOICE_LINES.
+        # В благодарность за вашу работу я сейчас переведу вам пять тысяч кредитов. Обещанное вознаграждение
+        # за миссию так же остается за вами и будет выплачено позже.
         MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
             anim=Male.Sc_MLBODY_CHRF_CHIN_HOLDR_000LV_XA_03, duration=5, time_scale=0.5, trans_time=0.5,
-            loop=True, time_delay=t)
-        t += 1
-        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_IDLE_000LV_XA_06, duration=15, trans_time=3, loop=True,
-            time_delay=t)
-        t += 4
+            loop=True)
+        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_IDLE_000LV_XA_06, duration=15, trans_time=3, loop=True, time_delay=1)
         MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            anim=Male.Sc_MLBODY_CHRF_HOLD_CHIN_RLEASE_000LV_XA_03, duration=5, time_scale=0.5, trans_time=0.5,
-            time_delay=t)
-        t += 1
-        cam_delta_explaining.move_cam(group=MAIN, index=3, duration=15, smooth=True, time_delay=t)
-        t += 1
-        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_CONV_RHNDUP_TRNS_000LV_XA_02, duration=2,
-            time_scale=0.75, trans_time=0.25, time_delay=t)
+            anim=Male.Sc_MLBODY_CHRF_HOLD_CHIN_RLEASE_000LV_XA_03, duration=5, time_scale=0.5, trans_time=0.5, time_delay=5)
+        cam_delta_explaining.move_cam(group=MAIN, index=3, duration=15, smooth=True, time_delay=6)
         delta.facial(group=MAIN, index=50, auto_lip=True, extra_delay=0, props=m06_freeport_props)
-
-        # m06_freeport 60: DeltaOne.
-        # В благодарность за вашу работу я перевожу вам со своего счета пять тысяч кредитов. Кроме того,
-        # вознаграждение за предыдущую миссию остается за вами, и как только мы разрешим эту ситуацию, вы его
-        # получите.
-        t = 1
-        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_CONV_RHND_CASL_000LV_XA_04, duration=3.7,
-            time_scale=0.75, trans_time=0.25, loop=True, time_delay=t)
-        MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            anim=Male.Sc_MLBODY_CHRF_TAP_RHND_000LV_A_02, duration=5, time_scale=0.4, trans_time=1, loop=True,
-            time_delay=t)
-        t += 3
-        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_CONV_RHNDDN_TRNS_000LV_XA_02, duration=3,
-            time_scale=0.5, trans_time=1, time_delay=t)
-        t += 2
-        MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            anim=Male.Sc_MLBODY_CHRF_GRABR_CHIN_RLEASE_000LV_XA_02, duration=5, time_scale=0.5, trans_time=1,
-            time_delay=t)
-        t += 2.5
-        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, duration=15, time_scale=0.4,
-            trans_time=1, time_delay=t)
-        t += 1.5
-        MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            anim=Male.Sc_MLBODY_CHRF_CHIN_HOLDR_000LV_XA_03, duration=5, time_scale=0.5, trans_time=0.5,
-            loop=True, time_delay=t)
-        t += 4
-        MotionEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            anim=Male.Sc_MLBODY_CHRF_HOLD_CHIN_RLEASE_000LV_XA_03, duration=5, time_scale=0.5, trans_time=0.5,
-            time_delay=t)
-        delta.facial(group=MAIN, index=60, auto_lip=True, extra_delay=0, props=m06_freeport_props)
 
         # m06_freeport 70: Trent.
         # А как же компенсация за моральный ущерб?
-        t = 0
-        cam_trent_sit.set(group=MAIN, time_delay=t)
+        cam_trent_sit.set(group=MAIN)
         trent.facial(group=MAIN, index=70, auto_lip=True, extra_delay=0, props=m06_freeport_props)
 
-        # m06_freeport 90: DeltaOne.
-        # Мистер Трент, вы никогда не производили впечатление жадного человека. Вы достаточно долго и успешно
-        # действуете в непростых ситуациях.
-        t = 0
-        cam_delta_warning.set(group=MAIN, time_delay=t)
-        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_IDLE_000LV_XA_06, duration=15, loop=True, time_delay=t)
-        t += 1
+        # m06_freeport 80: DeltaOne.
+        # REVIEW: исходная 90 (DeltaOne) → текущая 80 (DeltaOne); текст из VOICE_LINES.
+        # Будьте реалистом, мистер Трент. Сейчас больше стоит вопрос вашей жизни, а не лишних денег.
+        cam_delta_warning.set(group=MAIN)
+        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_IDLE_000LV_XA_06, duration=15, loop=True)
         delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_CONV_RHNDUP_TRNS_000LV_XA_02, duration=2,
-            time_scale=0.75, trans_time=0.25, time_delay=t)
-        t += 2
+            time_scale=0.75, trans_time=0.25, time_delay=1)
         delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_CONV_RHND_CASL_000LV_XA_04, duration=3.7,
-            time_scale=0.75, trans_time=0.25, loop=True, time_delay=t)
-        t += 3
+            time_scale=0.75, trans_time=0.25, loop=True, time_delay=3)
         delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_CONV_RHNDDN_TRNS_000LV_XA_02, duration=3,
-            time_scale=0.5, trans_time=1, time_delay=t)
-        t += 4
-        cam_delta_warning.move_cam(group=MAIN, index=2, duration=5, smooth=True, time_delay=t)
-        delta.facial(group=MAIN, index=90, auto_lip=True, extra_delay=0, props=m06_freeport_props)
+            time_scale=0.5, trans_time=1, time_delay=6)
+        cam_delta_warning.move_cam(group=MAIN, index=2, duration=5, smooth=True, time_delay=10)
+        delta.facial(group=MAIN, index=80, auto_lip=True, extra_delay=0, props=m06_freeport_props)
 
-        # m06_freeport 100: DeltaOne.
-        # А вот жадные люди, я слышал, долго не живут... Как только появятся новости, я свяжусь с вами, мистер
-        # Трент.
-        t = 0.5
+        # m06_freeport 90: DeltaOne.
+        # REVIEW: исходная 100 (DeltaOne) → текущая 90 (DeltaOne); текст из VOICE_LINES.
+        # Так что... как только появятся новости, мы с вами свяжемся.
+        # Связанное движение и реквизит сохраняют общий таймер через конец facial.
+        action_start = main_group.get_time()
         delta.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, duration=15, time_scale=0.5,
-            trans_time=1, time_delay=t)
-        t += 3
+            trans_time=1, time_delay=0.5)
         barman.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_BART_000LV_XA_10, duration=12, time_scale=0.8,
-            start_time=1, loop=True, time_delay=t)
-        t += 1
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_WALK_TRNS_090LV_XA_10, duration=15, trans_time=1,
-            time_delay=t)
-        t += 1
-        cam_trent_standup.move_cam(group=MAIN, index=2, duration=10, smooth=True, time_delay=t)
-        cam_trent_standup.move_focus(group=MAIN, index=2, duration=10, smooth=True, time_delay=t)
-        t += 2
+            start_time=1, loop=True, time_delay=3.5)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_WALK_TRNS_090LV_XA_10, duration=15, trans_time=1, time_delay=4.5)
+        cam_trent_standup.move_cam(group=MAIN, index=2, duration=10, smooth=True, time_delay=5.5)
+        cam_trent_standup.move_focus(group=MAIN, index=2, duration=10, smooth=True, time_delay=5.5)
         RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=-97, axis='Y_AXIS', duration=5,
-            smooth=True, time_delay=t)
-        t += 1
-        cam_trent_standup.set(group=MAIN, time_delay=t)
-        t += 1.15
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=5.2, loop=True, time_delay=t)
-        delta.facial(group=MAIN, index=100, auto_lip=True, extra_delay=0, props=m06_freeport_props)
-        # Действие после исходного окна реплики.
-        t = 2.5
+            smooth=True, time_delay=7.5)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=5.2, loop=True, time_delay=9.65)
         NeckIkEvent(root=self, group=MAIN, char_name=trent.name,
             target_name=self.get_automarker_name('head_barman_near'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=100, transition_duration=1, time_delay=t)
-        t += 1.35
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=4, time_delay=t)
+            up='NEG_Y_AXIS', front='Z_AXIS', duration=100, transition_duration=1, time_delay=13.5)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=4, time_delay=14.85)
+        shot_group = self.clone_group('shots_99', original=MAIN)
+        shot_group.append_time(8.5)
+        cam_trent_standup.set(group='shots_99')
+        delta.facial(group=MAIN, index=90, auto_lip=True, extra_delay=0, props=m06_freeport_props)
         main_group.append_time(4.5)
+        main_group.append_time(max(0, action_start + 15.5 - main_group.get_time()))
 
         # m07_offer 10: CorsairBarman.
         # Чего налить?
-        t = 0
-        MotionEvent(root=self, group=MAIN, object_name=prisoner2b.name,
-            anim=Male.Sc_MLBODY_CHRB_WALK_TRNS_090LV_XA_10, duration=15, time_scale=0.7, trans_time=1,
-            time_delay=t)
-        cam_second_start.set(group=MAIN, time_delay=t)
-        cam_second_start.move_cam(group=MAIN, index=2, duration=5, smooth=True, time_delay=t)
-        cam_second_start.move_focus(group=MAIN, index=2, duration=5, smooth=True, time_delay=t)
+        # Фоновый выход Дельты и сопровождающих; камеры разговора остаются у facial.
+        background_exit_start = main_group.get_time()
+        background_exit_group = self.clone_group('background_exit', original=MAIN)
+        MotionEvent(root=self, group='background_exit', object_name=prisoner2b.name,
+            anim=Male.Sc_MLBODY_CHRB_WALK_TRNS_090LV_XA_10, duration=15, time_scale=0.7, trans_time=1)
+        background_exit_group.append_time(2)
+        MotionEvent(root=self, group='background_exit', object_name=prisoner3b.name,
+            anim=Male.Sc_MLBODY_CHRB_WALK_TRNS_270LV_XA_10, duration=15, time_scale=0.7, trans_time=1)
+        background_exit_group.append_time(4)
+        MoveEvent(root=self, group='background_exit', object_name=prisoner2b.name,
+            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        MoveEvent(root=self, group='background_exit', object_name=prisoner3b.name,
+            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        MoveEvent(root=self, group='background_exit', object_name=prisoner4b.name,
+            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        background_exit_group.append_time(2)
+        MoveEvent(root=self, group='background_exit', object_name=delta.name,
+            target_name=self.get_automarker_name('point_delta_walkout'), duration=0.001, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        background_exit_group.append_time(2.5)
+        delta.motion(group='background_exit', anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=55, loop=True)
+        cam_second_start.set(group=MAIN)
+        cam_second_start.move_cam(group=MAIN, index=2, duration=5, smooth=True)
+        cam_second_start.move_focus(group=MAIN, index=2, duration=5, smooth=True)
         NeckIkEvent(root=self, group=MAIN, char_name=barman.name, target_name=trent.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=55, transition_duration=2,
-            time_delay=t)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=55, transition_duration=2)
         barman.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=100, time_scale=0.8,
-            trans_time=1, loop=True, time_delay=t)
+            trans_time=1, loop=True)
         barman.facial(group=MAIN, index=10, auto_lip=True, extra_delay=0)
 
         # m07_offer 20: Trent.
         # Дельца какого-нибудь, желательно с хорошей оплатой.
-        t = 0.5
-        MotionEvent(root=self, group=MAIN, object_name=prisoner3b.name,
-            anim=Male.Sc_MLBODY_CHRB_WALK_TRNS_270LV_XA_10, duration=15, time_scale=0.7, trans_time=1,
-            time_delay=t)
         trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, duration=15,
-            time_scale=0.6, trans_time=1, time_delay=t)
+            time_scale=0.6, trans_time=1, time_delay=0.5)
         trent.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0)
 
         # m07_offer 30: CorsairBarman.
         # Да у нас тут вроде и в своих фрилансерах недостатка нет, понимаете же в какой системе находитесь.
-        t = 0
-        cam_barman.set(group=MAIN, time_delay=t)
-        t += 0.5
-        MoveEvent(root=self, group=MAIN, object_name=prisoner2b.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=prisoner3b.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=prisoner4b.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 2
-        MoveEvent(root=self, group=MAIN, object_name=delta.name,
-            target_name=self.get_automarker_name('point_delta_walkout'), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+        cam_barman.set(group=MAIN)
         barman.facial(group=MAIN, index=30, auto_lip=True, extra_delay=0)
 
         # m07_offer 40: Trent.
         # А я… скидку хорошую сделаю! Выручай дружище, я совсем на мели.
-        t = 0
-        delta.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=55, loop=True, time_delay=t)
-        cam_trent_deal.set(group=MAIN, time_delay=t)
-        t += 1.5
+        cam_trent_deal.set(group=MAIN)
         trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, duration=15, time_scale=0.6,
-            trans_time=1, time_delay=t)
+            trans_time=1, time_delay=1.5)
         trent.facial(group=MAIN, index=40, auto_lip=True, extra_delay=0)
 
         # m07_offer 50: CorsairBarman.
         # Окей, мистер...
-        t = 0
-        cam_second_start.set(group=MAIN, time_delay=t)
+        cam_second_start.set(group=MAIN)
         barman.facial(group=MAIN, index=50, auto_lip=True, extra_delay=0)
 
         # m07_offer 60: Trent.
+        # REVIEW: исходная 60 (Trent) → текущая 60 (Trent); текст из VOICE_LINES.
+        # Трент
         trent.facial(group=MAIN, index=60, auto_lip=True, extra_delay=0)
 
         # m07_offer 70: CorsairBarman.
-        # Трент.
-        t = 0
-        cam_barman.set(group=MAIN, time_delay=t)
+        # REVIEW: исходная 70 (CorsairBarman) → текущая 70 (CorsairBarman); текст из VOICE_LINES.
+        # Окей, мистер Трент. Будет для вас дельце.
+        cam_barman.set(group=MAIN)
         barman.facial(group=MAIN, index=70, auto_lip=True, extra_delay=0)
 
         # m07_offer 80: CorsairBarman.
-        # Окей, мистер Трент. Будет для вас дельце.
+        # REVIEW: исходная 80 (CorsairBarman) → текущая 80 (CorsairBarman); текст из VOICE_LINES.
+        # К нам тут гастролеры пожаловали из Либерти. Называют себя бандой Старлайна.
         barman.facial(group=MAIN, index=80, auto_lip=True, extra_delay=0)
 
         # m07_offer 90: CorsairBarman.
-        # К нам тут гастролеры пожаловали из Либерти. Называют себя бандой Старлайна.
+        # REVIEW: исходная 90 (CorsairBarman) → текущая 90 (CorsairBarman); текст из VOICE_LINES.
+        # Найдите их и убейте Билла Айронсайда - их лидера. Координаты их предположительного местонахождения я
+        # вам скину.
         barman.facial(group=MAIN, index=90, auto_lip=True, extra_delay=0)
 
         # m07_offer 100: CorsairBarman.
-        # Найдите их и убейте Билла Айронсайда - их лидера. Координаты их предположительного местонахождения я
-        # вам скину.
+        # REVIEW: исходная 100 (CorsairBarman) → текущая 100 (CorsairBarman); текст из VOICE_LINES.
+        # Но учтите, гонорар будет ниже, чем обычно...
         barman.facial(group=MAIN, index=100, auto_lip=True, extra_delay=0)
+        main_group.append_time(max(0, background_exit_group.get_time() - main_group.get_time()))

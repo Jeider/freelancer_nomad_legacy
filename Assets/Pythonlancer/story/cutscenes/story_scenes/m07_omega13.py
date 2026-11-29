@@ -1,4 +1,4 @@
-"""m07_omega13: полная постановка из master; точки в m07_omega13.blend."""
+"""m07_omega13: текущий сценарий; изменения отмечены REVIEW; точки в m07_omega13.blend."""
 from story.cutscenes.scene import Scene
 from story.cutscenes.content import (
     Alchemy, AttachEvent, AudioAnimEvent, Character, ConnectHardpointEvent, Equipment, Light, LightAnimEvent, LookAtCamera, LookAtEvent, MAIN, Male, MotionEvent, MoveEvent, NeckIkEvent, Prop, RotateAxisEvent, Ship, Solar, Sound, SoundEvent, SpatialSound, StaticCamera,
@@ -83,6 +83,9 @@ class M07Omega13Scene(Scene):
 
     def action(self):
         main_group = self.get_group(MAIN)
+
+        # REVIEW M07: 30 и 35 — варианты одной фразы для разных FX, а не две реплики.
+        # Оставлена 35 с facial в кабине; одновременный звуковой дубль 30 убран.
 
         # Персонажи, камеры, реквизит и звук.
         music_background = Sound(root=self, name='music_background', sound='rtc_m07_the_hitman', attenuation=-20,
@@ -309,743 +312,745 @@ class M07Omega13Scene(Scene):
 
         # Исходные точки взгляда.
 
-        # Вход.
-        t = 0
+        # Вход: таймеры движения идут независимо от первых реплик.
         RotateAxisEvent(root=self, group=MAIN, object_name=planet_1.name, angle=125, axis='Y_AXIS', duration=100,
-            smooth=False, time_delay=t)
+            smooth=False)
         RotateAxisEvent(root=self, group=MAIN, object_name=planet_1.name, angle=450, axis='Z_AXIS', duration=100,
-            smooth=False, time_delay=t)
-        blackhole_ring.start(group=MAIN, duration=36000, time_delay=t)
-        blackhole_lighting.start(group=MAIN, duration=36000, time_delay=t)
+            smooth=False)
+        blackhole_ring.start(group=MAIN, duration=36000)
+        blackhole_lighting.start(group=MAIN, duration=36000)
         RotateAxisEvent(root=self, group=MAIN, object_name=planet_1.name, angle=125, axis='Y_AXIS', duration=100,
-            smooth=False, time_delay=t)
+            smooth=False)
         MotionEvent(root=self, group=MAIN, object_name=rockford_cockpit.name, anim='Sc_launch extend', duration=2,
-            time_scale=35, time_delay=t)
+            time_scale=35)
         LookAtEvent(root=self, group=MAIN, point=cam_shield_destroyed.name, focus=playership.name, duration=70,
-            target_type='HARDPOINT', target_part='HpPilot', up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
+            target_type='HARDPOINT', target_part='HpPilot', up='Y_AXIS', front='NEG_Z_AXIS')
         LookAtEvent(root=self, group=MAIN, point=cam_player_disappeared.name,
             focus=self.get_automarker_name('cam_player_disappeared_marker'), duration=70, target_type='HARDPOINT',
-            target_part='HpPilot', up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
+            target_part='HpPilot', up='Y_AXIS', front='NEG_Z_AXIS')
         ConnectHardpointEvent(root=self, group=MAIN, target_name=gun01.name, parent_name=rockford_front.name,
-            duration=1000, target_hardpoint='HpConnect', parent_hardpoint='HpWeapon04', time_delay=t)
+            duration=1000, target_hardpoint='HpConnect', parent_hardpoint='HpWeapon04')
         ConnectHardpointEvent(root=self, group=MAIN, target_name=gun02.name, parent_name=rockford_front.name,
-            duration=1000, target_hardpoint='HpConnect', parent_hardpoint='HpWeapon03', time_delay=t)
+            duration=1000, target_hardpoint='HpConnect', parent_hardpoint='HpWeapon03')
         ConnectHardpointEvent(root=self, group=MAIN, target_name=launcher01.name, parent_name=rockford_front.name,
-            duration=1000, target_hardpoint='HpConnect', parent_hardpoint='HpWeapon02', time_delay=t)
+            duration=1000, target_hardpoint='HpConnect', parent_hardpoint='HpWeapon02')
         AttachEvent(root=self, group=MAIN, target_name=fx_rockford_engine01.name, parent_name=rockford_front.name,
             duration=1555, target_part='HpEngine01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
+            up='Y_AXIS', front='NEG_Z_AXIS')
         AttachEvent(root=self, group=MAIN, target_name=fx_rockford_engine02.name, parent_name=rockford_front.name,
             duration=1555, target_part='HpEngine02', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        fx_rockford_engine01.start(group=MAIN, duration=36000, time_delay=t)
-        fx_rockford_engine02.start(group=MAIN, duration=36000, time_delay=t)
-        fx_rockford_engine01.set_sparam(group=MAIN, duration=0.5, sparam=0.4, smooth=False, time_delay=t)
-        fx_rockford_engine02.set_sparam(group=MAIN, duration=0.5, sparam=0.4, smooth=False, time_delay=t)
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        fx_rockford_engine01.start(group=MAIN, duration=36000)
+        fx_rockford_engine02.start(group=MAIN, duration=36000)
+        fx_rockford_engine01.set_sparam(group=MAIN, duration=0.5, sparam=0.4, smooth=False)
+        fx_rockford_engine02.set_sparam(group=MAIN, duration=0.5, sparam=0.4, smooth=False)
         AttachEvent(root=self, group=MAIN, target_name=rockford_chair.name, parent_name=rockford_front.name,
             duration=1555, target_part='HpPilot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        rockford.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, duration=0.001, time_delay=t)
-        fx_player_trapped.start(group=MAIN, duration=55, time_delay=t)
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        rockford.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, duration=0.001)
+        fx_player_trapped.start(group=MAIN, duration=55)
         AttachEvent(root=self, group=MAIN, target_name=fx_player_trapped.name, parent_name=playership.name,
             duration=260, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        cam_start.move_cam(group=MAIN, index=2, duration=6, smooth=True, time_delay=t)
-        cam_start.move_focus(group=MAIN, index=2, duration=6, smooth=True, time_delay=t)
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        cam_start.move_cam(group=MAIN, index=2, duration=6, smooth=True)
+        cam_start.move_focus(group=MAIN, index=2, duration=6, smooth=True)
         AttachEvent(root=self, group=MAIN, target_name=ship_l_elite_1_engine_li_small_1.name,
             parent_name=rockford_front.name, duration=60, target_part='HpEngine01', target_type='HARDPOINT',
-            adjust_pos=True, adjust_orient=True, entity_relative=True, up='Y_AXIS', front='NEG_Z_AXIS',
-            time_delay=t)
-        ship_l_elite_1_engine_li_small_1.start(group=MAIN, duration=7, loop=True, start_time=0, time_delay=t)
+            adjust_pos=True, adjust_orient=True, entity_relative=True, up='Y_AXIS', front='NEG_Z_AXIS')
+        ship_l_elite_1_engine_li_small_1.start(group=MAIN, duration=7, loop=True, start_time=0)
         AttachEvent(root=self, group=MAIN, target_name=gun_flash_01.name, parent_name=gun01.name, duration=11111,
             target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
-            front='NEG_Z_AXIS', time_delay=t)
+            front='NEG_Z_AXIS')
         AttachEvent(root=self, group=MAIN, target_name=gun_flash_02.name, parent_name=gun02.name, duration=11111,
             target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
-            front='NEG_Z_AXIS', time_delay=t)
+            front='NEG_Z_AXIS')
         AttachEvent(root=self, group=MAIN, target_name=gun01_proj_01.name, parent_name=gun01.name, duration=11111,
             target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
-            front='NEG_Z_AXIS', offset_z=-4, time_delay=t)
+            front='NEG_Z_AXIS', offset_z=-4)
         AttachEvent(root=self, group=MAIN, target_name=gun01_proj_02.name, parent_name=gun01.name, duration=11111,
             target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
-            front='NEG_Z_AXIS', offset_z=-4, time_delay=t)
+            front='NEG_Z_AXIS', offset_z=-4)
         AttachEvent(root=self, group=MAIN, target_name=gun02_proj_01.name, parent_name=gun02.name, duration=11111,
             target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
-            front='NEG_Z_AXIS', offset_z=-4, time_delay=t)
+            front='NEG_Z_AXIS', offset_z=-4)
         AttachEvent(root=self, group=MAIN, target_name=gun02_proj_02.name, parent_name=gun02.name, duration=11111,
             target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
-            front='NEG_Z_AXIS', offset_z=-4, time_delay=t)
-        t += 0.01
+            front='NEG_Z_AXIS', offset_z=-4)
+        main_group.append_time(0.01)
         AttachEvent(root=self, group=MAIN, target_name=rockford.name, parent_name=rockford_front.name,
             duration=1555, target_part='HpPilot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        t += 0.09
-        cam_start.set(group=MAIN, time_delay=t)
-        main_group.append_time(1)
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        main_group.append_time(0.09)
+        cam_start.set(group=MAIN)
+        main_group.append_time(0.9)
 
         # m07_omega13 15: Trent.
         # Чёрт, Рокфорд, я обездвижен!
         line_sound = self.lookup_single_sound(15)
         SoundEvent(root=self, group=MAIN, sound_name=line_sound.get_nickname())
         main_group.append_time(3)
+        # Реплика без исходного facial: сохранить таймер и дождаться звука.
+        main_group.append_time(max(0, line_sound.get_duration(self.russian) - 3))
 
         # m07_omega13 20: Rockford.
         # Я знаю.
-        t = 1
         MoveEvent(root=self, group=MAIN, object_name=rockford_front.name,
             target_name=self.get_automarker_name('mrk_rockford_fly_forward'), duration=4, smooth=True,
-            adjust_pos=True, adjust_orient=False, time_delay=t)
-        fx_rockford_engine01.set_sparam(group=MAIN, duration=9, sparam=1, smooth=False, time_delay=t)
-        fx_rockford_engine02.set_sparam(group=MAIN, duration=9, sparam=1, smooth=False, time_delay=t)
-        t += 2
-        cam_trent_pilot.set(group=MAIN, time_delay=t)
+            adjust_pos=True, adjust_orient=False, time_delay=1)
+        fx_rockford_engine01.set_sparam(group=MAIN, duration=9, sparam=1, smooth=False, time_delay=1)
+        fx_rockford_engine02.set_sparam(group=MAIN, duration=9, sparam=1, smooth=False, time_delay=1)
         trent.motion(group=MAIN, anim=Male.Sc_SPCBODY_s020x_VanPelt_XC_CHRF_TYPE_000DN_06, duration=20,
-            time_scale=1.6, start_time=0.2, loop=True, time_delay=t)
+            time_scale=1.6, start_time=0.2, loop=True, time_delay=3)
+        shot_group = self.clone_group('shots_40', original=MAIN)
+        shot_group.append_time(3)
+        cam_trent_pilot.set(group='shots_40')
         line_sound = self.lookup_single_sound(20)
         SoundEvent(root=self, group=MAIN, sound_name=line_sound.get_nickname())
         main_group.append_time(3.5)
-
-        # m07_omega13 30: Trent.
-        # Рокфорд, что происходит? Ты же агент СБА, ты должен мне помочь
-        line_sound = self.lookup_single_sound(30)
-        SoundEvent(root=self, group=MAIN, sound_name=line_sound.get_nickname())
-        main_group.append_time(0)
+        # Реплика без исходного facial: сохранить таймер и дождаться звука.
+        main_group.append_time(max(0, line_sound.get_duration(self.russian) - 3.5))
 
         # m07_omega13 35: Trent.
         # Рокфорд, что происходит? Ты же агент СБА, ты должен мне помочь
-        t = 0.2
-        click1.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.3
-        LightAnimEvent(root=self, group=MAIN, object_name=light_space_rockford_intro.name, duration=0,
-            smooth=False, on=False, time_delay=t)
-        fx_rockford_engine01.set_sparam(group=MAIN, duration=2, sparam=0.5, smooth=False, time_delay=t)
-        fx_rockford_engine02.set_sparam(group=MAIN, duration=2, sparam=0.5, smooth=False, time_delay=t)
-        t += 0.2
-        music_background.change_attenuation(group=MAIN, duration=1, attenuation=0, time_delay=t)
-        t += 0.02
-        music_background.start(group=MAIN, duration=555, loop=True, start_time=0, time_delay=t)
-        t += 0.18
-        click2.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.6
-        LightAnimEvent(root=self, group=MAIN, object_name=light_space_rockford_front.name, duration=0,
-            smooth=False, on=True, time_delay=t)
-        t += 0.1
-        click3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=rockford_front.name,
+        # Разворот, пушки, вспышки и щиты сохраняют физические интервалы.
+        gunfire_start = main_group.get_time()
+        gunfire_group = self.clone_group('gunfire', original=MAIN)
+        gunfire_group.append_time(0.2)
+        click1.start(group='gunfire', duration=5, loop=False, start_time=0)
+        gunfire_group.append_time(0.3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_space_rockford_intro.name, duration=0,
+            smooth=False, on=False)
+        fx_rockford_engine01.set_sparam(group='gunfire', duration=2, sparam=0.5, smooth=False)
+        fx_rockford_engine02.set_sparam(group='gunfire', duration=2, sparam=0.5, smooth=False)
+        gunfire_group.append_time(0.2)
+        music_background.change_attenuation(group='gunfire', duration=1, attenuation=0)
+        gunfire_group.append_time(0.02)
+        music_background.start(group='gunfire', duration=555, loop=True, start_time=0)
+        gunfire_group.append_time(0.18)
+        click2.start(group='gunfire', duration=5, loop=False, start_time=0)
+        gunfire_group.append_time(0.6)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_space_rockford_front.name, duration=0,
+            smooth=False, on=True)
+        gunfire_group.append_time(0.1)
+        click3.start(group='gunfire', duration=5, loop=False, start_time=0)
+        MoveEvent(root=self, group='gunfire', object_name=rockford_front.name,
             target_name=self.get_automarker_name('mrk_rockford_standing_before_fire'), duration=0.001,
-            smooth=True, adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 0.05
-        LookAtEvent(root=self, group=MAIN, point=rockford_front.name,
+            smooth=True, adjust_pos=True, adjust_orient=True)
+        gunfire_group.append_time(0.05)
+        LookAtEvent(root=self, group='gunfire', point=rockford_front.name,
             focus=self.get_automarker_name('mrk_rockford_ready_to_fire_looking_point'), duration=1500,
-            target_type='ROOT', target_part='', up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        t += 0.05
-        MoveEvent(root=self, group=MAIN,
+            target_type='ROOT', target_part='', up='Y_AXIS', front='NEG_Z_AXIS')
+        gunfire_group.append_time(0.05)
+        MoveEvent(root=self, group='gunfire',
             object_name=self.get_automarker_name('mrk_rockford_ready_to_fire_looking_point'),
             target_name=self.get_automarker_name('mrk_rockford_ready_to_fire_playerpoint'), duration=5,
-            smooth=True, adjust_pos=True, adjust_orient=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=rockford_front.name,
+            smooth=True, adjust_pos=True, adjust_orient=True)
+        MoveEvent(root=self, group='gunfire', object_name=rockford_front.name,
             target_name=self.get_automarker_name('mrk_rockford_ready_to_fire'), duration=6.3, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 0.6
-        click1.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.2
-        AudioAnimEvent(root=self, group=MAIN, sound_name='DX_m07_omega13_0030_trent', duration=0.01,
-            attenuation=-100, time_delay=t)
-        AudioAnimEvent(root=self, group=MAIN, sound_name='DX_m07_omega13_0035_trent', duration=0.01,
-            attenuation=0, time_delay=t)
-        cam_rockford_gunfire.set(group=MAIN, time_delay=t)
-        cam_rockford_gunfire.move_cam(group=MAIN, index=2, duration=6.5, smooth=True, time_delay=t)
-        cam_rockford_gunfire.move_focus(group=MAIN, index=2, duration=5.5, smooth=True, time_delay=t)
-        MotionEvent(root=self, group=MAIN, object_name=rockford_front.name, anim='Sc_launch extend', duration=221,
-            time_scale=0.9, start_time=4, time_delay=t)
-        ConnectHardpointEvent(root=self, group=MAIN, target_name=cockpit_gun01.name,
+            adjust_pos=True, adjust_orient=True)
+        gunfire_group.append_time(0.6)
+        click1.start(group='gunfire', duration=5, loop=False, start_time=0)
+        gunfire_group.append_time(0.2)
+        AudioAnimEvent(root=self, group='gunfire', sound_name='DX_m07_omega13_0030_trent', duration=0.01,
+            attenuation=-100)
+        AudioAnimEvent(root=self, group='gunfire', sound_name='DX_m07_omega13_0035_trent', duration=0.01,
+            attenuation=0)
+        cam_rockford_gunfire.set(group='gunfire')
+        cam_rockford_gunfire.move_cam(group='gunfire', index=2, duration=6.5, smooth=True)
+        cam_rockford_gunfire.move_focus(group='gunfire', index=2, duration=5.5, smooth=True)
+        MotionEvent(root=self, group='gunfire', object_name=rockford_front.name, anim='Sc_launch extend', duration=221,
+            time_scale=0.9, start_time=4)
+        ConnectHardpointEvent(root=self, group='gunfire', target_name=cockpit_gun01.name,
             parent_name=rockford_cockpit.name, duration=1000, target_hardpoint='HpConnect',
-            parent_hardpoint='HpWeapon04', time_delay=t)
-        ConnectHardpointEvent(root=self, group=MAIN, target_name=cockpit_gun02.name,
+            parent_hardpoint='HpWeapon04')
+        ConnectHardpointEvent(root=self, group='gunfire', target_name=cockpit_gun02.name,
             parent_name=rockford_cockpit.name, duration=1000, target_hardpoint='HpConnect',
-            parent_hardpoint='HpWeapon03', time_delay=t)
+            parent_hardpoint='HpWeapon03')
+        gunfire_group.append_time(2)
+        fx_rockford_engine01.set_sparam(group='gunfire', duration=2, sparam=0.2, smooth=False)
+        fx_rockford_engine02.set_sparam(group='gunfire', duration=2, sparam=0.2, smooth=False)
+        MotionEvent(root=self, group='gunfire', object_name=gun01.name, anim='Sc_fire', duration=9, loop=True)
+        MotionEvent(root=self, group='gunfire', object_name=gun02.name, anim='Sc_fire', duration=9, loop=True)
+        MotionEvent(root=self, group='gunfire', object_name=cockpit_gun01.name, anim='Sc_fire', duration=25, loop=True)
+        MotionEvent(root=self, group='gunfire', object_name=cockpit_gun02.name, anim='Sc_fire', duration=25, loop=True)
+        AttachEvent(root=self, group='gunfire', target_name=gun_fireblast01.name, parent_name=cockpit_gun01.name,
+            duration=11111, target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
+            up='NEG_Z_AXIS', front='NEG_Y_AXIS', offset_z=-2)
+        gun_fireblast01.start(group='gunfire', duration=10)
+        LookAtEvent(root=self, group='gunfire', point=gun_fireblast01.name, focus=trent.name, duration=70,
+            target_type='ROOT', target_part='', up='NEG_Z_AXIS', front='Y_AXIS')
+        AttachEvent(root=self, group='gunfire', target_name=gun_fireblast02.name, parent_name=cockpit_gun02.name,
+            duration=11111, target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
+            up='NEG_Z_AXIS', front='NEG_Y_AXIS', offset_z=-2)
+        gun_fireblast02.start(group='gunfire', duration=10)
+        LookAtEvent(root=self, group='gunfire', point=gun_fireblast02.name, focus=trent.name, duration=70,
+            target_type='ROOT', target_part='', up='NEG_Z_AXIS', front='Y_AXIS')
+        gunfire_group.append_time(1.5)
+        gatling.start(group='gunfire', duration=2.5, loop=False, start_time=0)
+        gunfire_group.append_time(0.5)
+        gun_flash_01.start(group='gunfire', duration=6)
+        gun_flash_02.start(group='gunfire', duration=6)
+        gun01_proj_01.start(group='gunfire', duration=0.5)
+        gun02_proj_01.start(group='gunfire', duration=0.5)
+        AttachEvent(root=self, group='gunfire', target_name=light_gun01_flash.name, parent_name=gun01.name,
+            duration=10, target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        AttachEvent(root=self, group='gunfire', target_name=light_gun02_flash.name, parent_name=gun02.name,
+            duration=10, target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5)
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8], lt_range=3)
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1])
+        gunfire_group.append_time(0.05)
+        gun01_proj_02.start(group='gunfire', duration=0.5)
+        gun02_proj_02.start(group='gunfire', duration=0.5)
+        gunfire_group.append_time(0.05)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0], lt_range=5)
+        gunfire_group.append_time(0.1)
+        gun01_proj_01.start(group='gunfire', duration=0.5)
+        gun02_proj_01.start(group='gunfire', duration=0.5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3)
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=4)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        gunfire_group.append_time(0.05)
+        gun01_proj_02.start(group='gunfire', duration=0.5)
+        gun02_proj_02.start(group='gunfire', duration=0.5)
+        gunfire_group.append_time(0.05)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8])
+        gunfire_group.append_time(0.1)
+        gun01_proj_01.start(group='gunfire', duration=0.5)
+        gun02_proj_01.start(group='gunfire', duration=0.5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=4)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_room.name, duration=0, smooth=False,
+            diffuse=[0.1, 0.1, 0.1], ambient=[0.05, 0.05, 0.05])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0], lt_range=3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3)
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[0, 0, 0])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        gunfire_group.append_time(0.05)
+        gun01_proj_02.start(group='gunfire', duration=0.5)
+        gun02_proj_02.start(group='gunfire', duration=0.5)
+        gunfire_group.append_time(0.05)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1])
+        gunfire_group.append_time(0.1)
+        gun01_proj_01.start(group='gunfire', duration=0.5)
+        gun02_proj_01.start(group='gunfire', duration=0.5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=4)
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.3, 0.3, 0.3], ambient=[0.3, 0.3, 0.3])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.3, 0.3, 0.3], ambient=[0.3, 0.3, 0.3], lt_range=3)
+        gunfire_group.append_time(0.05)
+        gun01_proj_02.start(group='gunfire', duration=0.5)
+        gun02_proj_02.start(group='gunfire', duration=0.5)
+        gunfire_group.append_time(0.05)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=4)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        gunfire_group.append_time(0.1)
+        gun01_proj_01.start(group='gunfire', duration=0.5)
+        gun02_proj_01.start(group='gunfire', duration=0.5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1])
+        cam_trent_shield_damage.set(group='gunfire')
+        cam_trent_shield_damage.move_cam(group='gunfire', index=2, duration=2, smooth=False)
+        gun_impact_01.start(group='gunfire', duration=60)
+        shield1.start(group='gunfire', duration=60, loop=False, start_time=0)
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1])
+        gunfire_group.append_time(0.05)
+        gun01_proj_02.start(group='gunfire', duration=0.5)
+        gun02_proj_02.start(group='gunfire', duration=0.5)
+        gunfire_group.append_time(0.05)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0], lt_range=3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5)
+        gunfire_group.append_time(0.1)
+        gun01_proj_01.start(group='gunfire', duration=0.5)
+        gun02_proj_01.start(group='gunfire', duration=0.5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8], lt_range=3)
+        gun_impact_02.start(group='gunfire', duration=60)
+        shield2.start(group='gunfire', duration=60, loop=False, start_time=0)
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        gunfire_group.append_time(0.05)
+        gun01_proj_02.start(group='gunfire', duration=0.5)
+        gun02_proj_02.start(group='gunfire', duration=0.5)
+        gunfire_group.append_time(0.05)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5)
+        gun_impact_03.start(group='gunfire', duration=60)
+        shield3.start(group='gunfire', duration=60, loop=False, start_time=0)
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5])
+        gunfire_group.append_time(0.1)
+        gun01_proj_01.start(group='gunfire', duration=0.5)
+        gun02_proj_01.start(group='gunfire', duration=0.5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5])
+        gunfire_group.append_time(0.1)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun01_flash.name, duration=0.05, smooth=False,
+            on=False)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_gun02_flash.name, duration=0.05, smooth=False,
+            on=False)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1])
+        gunfire_group.append_time(0.05)
+        gun01_proj_02.start(group='gunfire', duration=0.5)
+        gun02_proj_02.start(group='gunfire', duration=0.5)
+        gunfire_group.append_time(0.05)
+        gun_impact_04.start(group='gunfire', duration=60)
+        shield2.start(group='gunfire', duration=60, loop=False, start_time=0)
+        gunfire_group.append_time(0.2)
+        gun01_proj_01.start(group='gunfire', duration=0.5)
+        gun02_proj_01.start(group='gunfire', duration=0.5)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5])
+        gunfire_group.append_time(0.2)
+        gun_impact_05.start(group='gunfire', duration=60)
+        shield1.start(group='gunfire', duration=60, loop=False, start_time=0)
+        gunfire_group.append_time(0.05)
+        gun01_proj_02.start(group='gunfire', duration=0.5)
+        gun02_proj_02.start(group='gunfire', duration=0.5)
+        gunfire_group.append_time(0.05)
+        LightAnimEvent(root=self, group='gunfire', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1])
+        gunfire_group.append_time(0.2)
         trent.facial(group=MAIN, index=35, auto_lip=True, extra_delay=0)
 
         # m07_omega13 40: Rockford.
         # Я не агент СБА.
-        t = 0
-        fx_rockford_engine01.set_sparam(group=MAIN, duration=2, sparam=0.2, smooth=False, time_delay=t)
-        fx_rockford_engine02.set_sparam(group=MAIN, duration=2, sparam=0.2, smooth=False, time_delay=t)
-        MotionEvent(root=self, group=MAIN, object_name=gun01.name, anim='Sc_fire', duration=9, loop=True,
-            time_delay=t)
-        MotionEvent(root=self, group=MAIN, object_name=gun02.name, anim='Sc_fire', duration=9, loop=True,
-            time_delay=t)
-        MotionEvent(root=self, group=MAIN, object_name=cockpit_gun01.name, anim='Sc_fire', duration=25, loop=True,
-            time_delay=t)
-        MotionEvent(root=self, group=MAIN, object_name=cockpit_gun02.name, anim='Sc_fire', duration=25, loop=True,
-            time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=gun_fireblast01.name, parent_name=cockpit_gun01.name,
-            duration=11111, target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
-            up='NEG_Z_AXIS', front='NEG_Y_AXIS', offset_z=-2, time_delay=t)
-        gun_fireblast01.start(group=MAIN, duration=10, time_delay=t)
-        LookAtEvent(root=self, group=MAIN, point=gun_fireblast01.name, focus=trent.name, duration=70,
-            target_type='ROOT', target_part='', up='NEG_Z_AXIS', front='Y_AXIS', time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=gun_fireblast02.name, parent_name=cockpit_gun02.name,
-            duration=11111, target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
-            up='NEG_Z_AXIS', front='NEG_Y_AXIS', offset_z=-2, time_delay=t)
-        gun_fireblast02.start(group=MAIN, duration=10, time_delay=t)
-        LookAtEvent(root=self, group=MAIN, point=gun_fireblast02.name, focus=trent.name, duration=70,
-            target_type='ROOT', target_part='', up='NEG_Z_AXIS', front='Y_AXIS', time_delay=t)
-        t += 1.5
-        gatling.start(group=MAIN, duration=2.5, loop=False, start_time=0, time_delay=t)
-        t += 0.5
-        gun_flash_01.start(group=MAIN, duration=6, time_delay=t)
-        gun_flash_02.start(group=MAIN, duration=6, time_delay=t)
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=light_gun01_flash.name, parent_name=gun01.name,
-            duration=10, target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=light_gun02_flash.name, parent_name=gun02.name,
-            duration=10, target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8], lt_range=3, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], time_delay=t)
-        t += 0.05
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], lt_range=5, time_delay=t)
-        t += 0.1
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=4, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        t += 0.05
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8], time_delay=t)
-        t += 0.1
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=4, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_room.name, duration=0, smooth=False,
-            diffuse=[0.1, 0.1, 0.1], ambient=[0.05, 0.05, 0.05], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], lt_range=3, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[0, 0, 0], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        t += 0.05
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], time_delay=t)
-        t += 0.1
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=4, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.3, 0.3, 0.3], ambient=[0.3, 0.3, 0.3], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.3, 0.3, 0.3], ambient=[0.3, 0.3, 0.3], lt_range=3, time_delay=t)
-        t += 0.05
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=4, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        t += 0.1
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1], time_delay=t)
-        cam_trent_shield_damage.set(group=MAIN, time_delay=t)
-        cam_trent_shield_damage.move_cam(group=MAIN, index=2, duration=2, smooth=False, time_delay=t)
-        gun_impact_01.start(group=MAIN, duration=60, time_delay=t)
-        shield1.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], time_delay=t)
-        t += 0.05
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], lt_range=3, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5, time_delay=t)
-        t += 0.1
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.8, 0.8, 0.8], ambient=[0.8, 0.8, 0.8], lt_range=3, time_delay=t)
-        gun_impact_02.start(group=MAIN, duration=60, time_delay=t)
-        shield2.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        t += 0.05
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5, time_delay=t)
-        gun_impact_03.start(group=MAIN, duration=60, time_delay=t)
-        shield3.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5], time_delay=t)
-        t += 0.1
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[1, 1, 1], ambient=[1, 1, 1], lt_range=5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], lt_range=3, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            diffuse=[0.5, 0.5, 0.5], ambient=[0.5, 0.5, 0.5], time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun01_flash.name, duration=0.05, smooth=False,
-            on=False, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_gun02_flash.name, duration=0.05, smooth=False,
-            on=False, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1], time_delay=t)
-        t += 0.05
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        gun_impact_04.start(group=MAIN, duration=60, time_delay=t)
-        shield2.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        t += 0.2
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5], time_delay=t)
-        t += 0.2
-        gun_impact_05.start(group=MAIN, duration=60, time_delay=t)
-        shield1.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        t += 0.05
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1], time_delay=t)
+        main_group.append_time(max(0, gunfire_start + 4.5 - main_group.get_time()))
         line_sound = self.lookup_single_sound(40)
         SoundEvent(root=self, group=MAIN, sound_name=line_sound.get_nickname())
         main_group.append_time(6)
+        # Реплика без исходного facial: сохранить таймер и дождаться звука.
+        main_group.append_time(max(0, line_sound.get_duration(self.russian) - 6))
 
         # m07_omega13 50: Trent.
         # Ты же уничтожишь артефакты.
-        t = 0
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun_impact_01.start(group=MAIN, duration=60, time_delay=t)
-        shield1.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        NeckIkEvent(root=self, group=MAIN, char_name=trent.name,
+        main_group.append_time(max(0, gunfire_start + 10.5 - main_group.get_time()))
+        # Ракеты, артефакт и исчезновение корабля идут на общем таймере.
+        missile_start = main_group.get_time()
+        missile_group = self.clone_group('missile', original=MAIN)
+        gun01_proj_01.start(group='missile', duration=0.5)
+        gun02_proj_01.start(group='missile', duration=0.5)
+        gun_impact_01.start(group='missile', duration=60)
+        shield1.start(group='missile', duration=60, loop=False, start_time=0)
+        NeckIkEvent(root=self, group='missile', char_name=trent.name,
             target_name=self.get_automarker_name('trent_head_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=1, time_delay=t)
-        cam_trent_pilot.set(group=MAIN, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5], time_delay=t)
-        t += 0.15
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.25
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1], time_delay=t)
-        gun_impact_02.start(group=MAIN, duration=60, time_delay=t)
-        shield2.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        t += 0.25
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5], time_delay=t)
-        gun_impact_03.start(group=MAIN, duration=60, time_delay=t)
-        shield3.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        t += 0.2
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1], time_delay=t)
-        t += 0.15
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.05
-        gun_impact_04.start(group=MAIN, duration=60, time_delay=t)
-        shield2.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        t += 0.1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5], time_delay=t)
-        t += 0.1
-        gun01_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_01.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.2
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.3, smooth=True,
-            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1], time_delay=t)
-        gun_impact_05.start(group=MAIN, duration=60, time_delay=t)
-        shield1.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        t += 0.05
-        gun01_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        gun02_proj_02.start(group=MAIN, duration=0.5, time_delay=t)
-        t += 0.25
-        LightAnimEvent(root=self, group=MAIN, object_name=light_shield_damage.name, duration=0.5, smooth=True,
-            diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        gun_impact_01.start(group=MAIN, duration=60, time_delay=t)
-        shield1.start(group=MAIN, duration=60, loop=False, start_time=0, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=fx_shield_offline.name, parent_name=playership.name,
+            up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=1)
+        cam_trent_pilot.set(group='missile')
+        missile_group.append_time(0.1)
+        LightAnimEvent(root=self, group='missile', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5])
+        missile_group.append_time(0.15)
+        gun01_proj_02.start(group='missile', duration=0.5)
+        gun02_proj_02.start(group='missile', duration=0.5)
+        missile_group.append_time(0.25)
+        gun01_proj_01.start(group='missile', duration=0.5)
+        gun02_proj_01.start(group='missile', duration=0.5)
+        LightAnimEvent(root=self, group='missile', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1])
+        gun_impact_02.start(group='missile', duration=60)
+        shield2.start(group='missile', duration=60, loop=False, start_time=0)
+        missile_group.append_time(0.25)
+        gun01_proj_02.start(group='missile', duration=0.5)
+        gun02_proj_02.start(group='missile', duration=0.5)
+        missile_group.append_time(0.05)
+        LightAnimEvent(root=self, group='missile', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5])
+        gun_impact_03.start(group='missile', duration=60)
+        shield3.start(group='missile', duration=60, loop=False, start_time=0)
+        missile_group.append_time(0.2)
+        gun01_proj_01.start(group='missile', duration=0.5)
+        gun02_proj_01.start(group='missile', duration=0.5)
+        missile_group.append_time(0.1)
+        LightAnimEvent(root=self, group='missile', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1])
+        missile_group.append_time(0.15)
+        gun01_proj_02.start(group='missile', duration=0.5)
+        gun02_proj_02.start(group='missile', duration=0.5)
+        missile_group.append_time(0.05)
+        gun_impact_04.start(group='missile', duration=60)
+        shield2.start(group='missile', duration=60, loop=False, start_time=0)
+        missile_group.append_time(0.1)
+        LightAnimEvent(root=self, group='missile', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.25, 0.3, 0.5], ambient=[0.25, 0.3, 0.5])
+        missile_group.append_time(0.1)
+        gun01_proj_01.start(group='missile', duration=0.5)
+        gun02_proj_01.start(group='missile', duration=0.5)
+        missile_group.append_time(0.2)
+        LightAnimEvent(root=self, group='missile', object_name=light_shield_damage.name, duration=0.3, smooth=True,
+            diffuse=[0.5, 0.6, 1], ambient=[0.5, 0.6, 1])
+        gun_impact_05.start(group='missile', duration=60)
+        shield1.start(group='missile', duration=60, loop=False, start_time=0)
+        missile_group.append_time(0.05)
+        gun01_proj_02.start(group='missile', duration=0.5)
+        gun02_proj_02.start(group='missile', duration=0.5)
+        missile_group.append_time(0.25)
+        LightAnimEvent(root=self, group='missile', object_name=light_shield_damage.name, duration=0.5, smooth=True,
+            diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        gun_impact_01.start(group='missile', duration=60)
+        shield1.start(group='missile', duration=60, loop=False, start_time=0)
+        AttachEvent(root=self, group='missile', target_name=fx_shield_offline.name, parent_name=playership.name,
             duration=260, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=self.get_automarker_name('mrk_missile01_start_pos'),
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        AttachEvent(root=self, group='missile', target_name=self.get_automarker_name('mrk_missile01_start_pos'),
             parent_name=launcher01.name, duration=1, target_part='HpFire01', target_type='HARDPOINT',
-            adjust_pos=True, adjust_orient=True, up='Y_AXIS', front='NEG_Z_AXIS', offset_z=0.7, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=self.get_automarker_name('mrk_missile01_ready_to_load'),
+            adjust_pos=True, adjust_orient=True, up='Y_AXIS', front='NEG_Z_AXIS', offset_z=0.7)
+        AttachEvent(root=self, group='missile', target_name=self.get_automarker_name('mrk_missile01_ready_to_load'),
             parent_name=launcher01.name, duration=1, target_part='HpFire01', target_type='HARDPOINT',
-            adjust_pos=True, adjust_orient=True, up='Y_AXIS', front='NEG_Z_AXIS', offset_z=-0.5, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=self.get_automarker_name('mrk_missile01_final_hp'),
+            adjust_pos=True, adjust_orient=True, up='Y_AXIS', front='NEG_Z_AXIS', offset_z=-0.5)
+        AttachEvent(root=self, group='missile', target_name=self.get_automarker_name('mrk_missile01_final_hp'),
             parent_name=launcher01.name, duration=15, target_part='HpFire01', target_type='HARDPOINT',
-            adjust_pos=True, adjust_orient=True, up='Y_AXIS', front='NEG_Z_AXIS', offset_z=-0.7, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=self.get_automarker_name('mrk_missile01_firepoint'),
+            adjust_pos=True, adjust_orient=True, up='Y_AXIS', front='NEG_Z_AXIS', offset_z=-0.7)
+        AttachEvent(root=self, group='missile', target_name=self.get_automarker_name('mrk_missile01_firepoint'),
             parent_name=launcher01.name, duration=1, target_part='HpFire01', target_type='HARDPOINT',
-            adjust_pos=True, adjust_orient=True, up='Y_AXIS', front='NEG_Z_AXIS', offset_z=-220, time_delay=t)
-        t += 0.2
-        cam_shield_destroyed.set(group=MAIN, time_delay=t)
-        t += 0.2
-        LightAnimEvent(root=self, group=MAIN, object_name=light_space_playership_shield_fx.name, duration=0,
-            smooth=False, on=True, diffuse=[0.8, 0.9, 1], ambient=[0.8, 0.9, 1], time_delay=t)
-        fx_shield_offline.start(group=MAIN, duration=60, time_delay=t)
-        shield_offline.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.01
-        LightAnimEvent(root=self, group=MAIN, object_name=light_space_playership_shield_fx.name, duration=0.75,
-            smooth=False, diffuse=[0, 0, 0], ambient=[0, 0, 0], time_delay=t)
-        t += 0.09
-        gun_impact_02.start(group=MAIN, duration=60, time_delay=t)
-        t += 0.3
-        gun_impact_03.start(group=MAIN, duration=60, time_delay=t)
-        t += 0.2
-        LightAnimEvent(root=self, group=MAIN, object_name=light_room.name, duration=0, smooth=False,
-            diffuse=[0.6, 0.6, 0.6], ambient=[0.3, 0.3, 0.3], time_delay=t)
-        t += 0.3
-        gun_impact_04.start(group=MAIN, duration=60, time_delay=t)
-        t += 0.4
-        gun_impact_05.start(group=MAIN, duration=60, time_delay=t)
-        t += 0.3
-        LightAnimEvent(root=self, group=MAIN, object_name=light_space_playership_shield_fx.name, duration=0,
-            smooth=False, on=False, time_delay=t)
-        cam_launcher_start.move_cam(group=MAIN, index=2, duration=6, smooth=True, time_delay=t)
-        t += 0.5
-        cam_launcher_start.set(group=MAIN, time_delay=t)
+            adjust_pos=True, adjust_orient=True, up='Y_AXIS', front='NEG_Z_AXIS', offset_z=-220)
+        missile_group.append_time(0.2)
+        cam_shield_destroyed.set(group='missile')
+        missile_group.append_time(0.2)
+        LightAnimEvent(root=self, group='missile', object_name=light_space_playership_shield_fx.name, duration=0,
+            smooth=False, on=True, diffuse=[0.8, 0.9, 1], ambient=[0.8, 0.9, 1])
+        fx_shield_offline.start(group='missile', duration=60)
+        shield_offline.start(group='missile', duration=5, loop=False, start_time=0)
+        missile_group.append_time(0.01)
+        LightAnimEvent(root=self, group='missile', object_name=light_space_playership_shield_fx.name, duration=0.75,
+            smooth=False, diffuse=[0, 0, 0], ambient=[0, 0, 0])
+        missile_group.append_time(0.09)
+        gun_impact_02.start(group='missile', duration=60)
+        missile_group.append_time(0.3)
+        gun_impact_03.start(group='missile', duration=60)
+        missile_group.append_time(0.2)
+        LightAnimEvent(root=self, group='missile', object_name=light_room.name, duration=0, smooth=False,
+            diffuse=[0.6, 0.6, 0.6], ambient=[0.3, 0.3, 0.3])
+        missile_group.append_time(0.3)
+        gun_impact_04.start(group='missile', duration=60)
+        missile_group.append_time(0.4)
+        gun_impact_05.start(group='missile', duration=60)
+        missile_group.append_time(0.3)
+        LightAnimEvent(root=self, group='missile', object_name=light_space_playership_shield_fx.name, duration=0,
+            smooth=False, on=False)
+        cam_launcher_start.move_cam(group='missile', index=2, duration=6, smooth=True)
+        missile_group.append_time(0.5)
+        cam_launcher_start.set(group='missile')
+        missile_group.append_time(0.5)
+        cam_launcher_start.move_focus(group='missile', index=2, duration=5, smooth=True)
+        MoveEvent(root=self, group='missile', object_name=missile01.name,
+            target_name=self.get_automarker_name('mrk_missile01_start_pos'), duration=0.01, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        missile_group.append_time(2)
+        MotionEvent(root=self, group='missile', object_name=launcher01.name, anim='Sc_br_slugger_launcher', duration=1)
+        MoveEvent(root=self, group='missile', object_name=missile01.name,
+            target_name=self.get_automarker_name('mrk_missile01_final_hp'), duration=1.99, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        missile_group.append_time(0.5)
+        missile_rolling.start(group='missile', duration=15, loop=False, start_time=0)
+        missile_group.append_time(1.3)
+        missile_loaded.start(group='missile', duration=15, loop=False, start_time=0)
+        missile_group.append_time(0.199)
+        AttachEvent(root=self, group='missile', target_name=missile01.name, parent_name=launcher01.name, duration=2,
+            target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True, up='Y_AXIS',
+            front='NEG_Z_AXIS', offset_z=-0.7)
+        missile_group.append_time(0.001)
+        MotionEvent(root=self, group='missile', object_name=launcher01.name, anim='Sc_br_slugger_launcher', duration=1,
+            start_time=1, trans_time=0.25)
+        missile_group.append_time(1)
+        RotateAxisEvent(root=self, group='missile', object_name=crystal.name, angle=90, axis='X_AXIS', duration=0,
+            smooth=False)
+        fx_crystal_light.start(group='missile', duration=36000)
+        AttachEvent(root=self, group='missile', target_name=fx_crystal_light.name, parent_name=crystal.name,
+            duration=60, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        transponder_reveal.start(group='missile', duration=15, loop=False, start_time=0)
+        LightAnimEvent(root=self, group='missile', object_name=light_room.name, duration=0, smooth=False, on=False)
+        LightAnimEvent(root=self, group='missile', object_name=light_room_backside.name, duration=0, smooth=False,
+            on=True)
+        cam_trent_lookback.set(group='missile')
+        trent.motion(group='missile', anim=Male.Sc_MLBODY_CHRB_TWSTS_LOOK_270LV_XA_03, duration=113, time_scale=0.75)
+        missile_group.append_time(0.01)
+        RotateAxisEvent(root=self, group='missile', object_name=crystal.name, angle=35, axis='Y_AXIS', duration=0,
+            smooth=False)
+        missile_group.append_time(0.49)
+        RotateAxisEvent(root=self, group='missile', object_name=trent.name, angle=90, axis='Y_AXIS', duration=3,
+            smooth=False)
+        RotateAxisEvent(root=self, group='missile', object_name=chair.name, angle=90, axis='Y_AXIS', duration=3,
+            smooth=False)
+        missile_group.append_time(3.5)
+        cam_trent_walkback.set(group='missile')
+        RotateAxisEvent(root=self, group='missile', object_name=chair.name, angle=90, axis='Y_AXIS', duration=2,
+            smooth=False)
+        trent.motion(group='missile', anim=Male.Sc_MLBODY_CHRB_WALK_TRNS_270LV_XA_10, duration=25, time_scale=0.6,
+            start_time=1.8, trans_time=1)
+        NeckIkEvent(root=self, group='missile', char_name=trent.name, target_name=crystal.name, target_type='ROOT',
+            target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=7, transition_duration=2)
+        MoveEvent(root=self, group='missile', object_name=panel.name,
+            target_name=self.get_automarker_name('mrk_panel_open'), duration=3, smooth=True, adjust_pos=True,
+            adjust_orient=False)
+        MoveEvent(root=self, group='missile', object_name=crystal.name,
+            target_name=self.get_automarker_name('mrk_crystal_open'), duration=3, smooth=True, adjust_pos=True,
+            adjust_orient=False)
+        MoveEvent(root=self, group='missile', object_name=tome.name,
+            target_name=self.get_automarker_name('mrk_tome_open'), duration=3, smooth=True, adjust_pos=True,
+            adjust_orient=False)
+        missile_group.append_time(0.5)
+        RotateAxisEvent(root=self, group='missile', object_name=trent.name, angle=-5, axis='Y_AXIS', duration=1,
+            smooth=False)
+        missile_group.append_time(2.5)
+        LookAtEvent(root=self, group='missile', point=cam_flying_missile.name, focus=missile01.name, duration=70,
+            target_type='ROOT', target_part='', up='Y_AXIS', front='NEG_Z_AXIS')
+        AttachEvent(root=self, group='missile', target_name=fx_missile.name, parent_name=missile01.name, duration=25,
+            target_part='HpExhaust', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
+            front='NEG_Z_AXIS')
+        missile_group.append_time(1)
+        cam_flying_missile.set(group='missile')
+        MoveEvent(root=self, group='missile', object_name=missile01.name,
+            target_name=self.get_automarker_name('mrk_missile01_final_hp'), duration=0, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        MoveEvent(root=self, group='missile', object_name=missile01.name,
+            target_name=self.get_automarker_name('mrk_missile01_firepoint'), duration=18, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        MotionEvent(root=self, group='missile', object_name=launcher01.name, anim='Sc_br_slugger_launcher', duration=1)
+        fx_missile.start(group='missile', duration=10)
+        RotateAxisEvent(root=self, group='missile', object_name=missile01.name, angle=3600, axis='Z_AXIS', duration=25,
+            smooth=False)
+        AttachEvent(root=self, group='missile', target_name=missile_travel.name, parent_name=missile01.name,
+            duration=15, target_part='HpEngine01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
+            entity_relative=True, up='Y_AXIS', front='NEG_Z_AXIS')
+        missile_travel.start(group='missile', duration=15, loop=True, start_time=0)
+        missile_launch.start(group='missile', duration=5, loop=False, start_time=0)
+        missile_travel.change_attenuation(group='missile', duration=3, attenuation=-5)
+        missile_group.append_time(4)
+        MoveEvent(root=self, group='missile', object_name=missile02.name,
+            target_name=self.get_automarker_name('mrk_missile02_start_pos'), duration=0, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        missile_group.append_time(1)
+        LightAnimEvent(root=self, group='missile', object_name=light_room_backside.name, duration=0, smooth=False,
+            on=False)
+        LightAnimEvent(root=self, group='missile', object_name=light_room.name, duration=0, smooth=False, on=True)
+        MoveEvent(root=self, group='missile', object_name=trent.name,
+            target_name=self.get_automarker_name('point_trent_before_touch'), duration=0, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        missile_group.append_time(0.25)
+        RotateAxisEvent(root=self, group='missile', object_name=trent.name, angle=-35, axis='Y_AXIS', duration=0,
+            smooth=False)
+        missile_group.append_time(0.75)
+        MoveEvent(root=self, group='missile', object_name=crystal.name,
+            target_name=self.get_automarker_name('mrk_crystal_open2'), duration=0, smooth=True, adjust_pos=True,
+            adjust_orient=False)
+        cam_trent_touch.move_focus(group='missile', index=2, duration=7, smooth=True)
+        missile_group.append_time(1)
+        missile_travel.change_attenuation(group='missile', duration=5, attenuation=-100)
+        cam_trent_touch.set(group='missile')
+        cam_trent_touch.move_cam(group='missile', index=2, duration=10, smooth=True)
+        trent.motion(group='missile', anim=Male.Sc_SPCBODY_s027x_Trent_XA_STND_000DN_16, duration=8.5, time_scale=0.3,
+            start_time=4)
+        missile_group.append_time(1)
+        AttachEvent(root=self, group='missile', target_name=fx_missile_alt.name, parent_name=missile02.name,
+            duration=25, target_part='HpExhaust', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        missile_group.append_time(1)
+        MoveEvent(root=self, group='missile', object_name=missile02.name,
+            target_name=self.get_automarker_name('mrk_missile02_final_pos'), duration=15, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        RotateAxisEvent(root=self, group='missile', object_name=missile02.name, angle=3600, axis='Z_AXIS', duration=25,
+            smooth=False)
+        fx_missile_alt.start(group='missile', duration=25)
+        missile_group.append_time(0.5)
+        ConnectHardpointEvent(root=self, group='missile', target_name=crystal.name, parent_name=trent.name,
+            duration=20, target_hardpoint='HpProp_Connect', parent_hardpoint='HpLeftConnect')
+        AttachEvent(root=self, group='missile', target_name=fx_crystal_touch.name, parent_name=crystal.name,
+            duration=60, target_part='HpFX', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
+            up='Y_AXIS', front='NEG_Z_AXIS', offset_y=0.05)
+        fx_crystal_touch.start(group='missile', duration=30)
+        fx_crystal_touch_mega_effect.start(group='missile', duration=30)
+        transponder_activates.start(group='missile', duration=15, loop=False, start_time=0)
+        missile_group.append_time(4.5)
+        LightAnimEvent(root=self, group='missile', object_name=light_room_backside_nomad_light.name, duration=0,
+            smooth=False, on=True)
+        LightAnimEvent(root=self, group='missile', object_name=light_room_backside.name, duration=0, smooth=False,
+            on=False)
+        LightAnimEvent(root=self, group='missile', object_name=light_room.name, duration=0, smooth=False, on=False)
+        fx_crystal_touch_mega_effect2.start(group='missile', duration=30)
+        cam_trent_missilewatch.set(group='missile')
+        cam_trent_missilewatch.change_fov(group='missile', duration=3, fov=4, smooth=True)
+        AttachEvent(root=self, group='missile', target_name=fx_player_transponding.name, parent_name=playership.name,
+            duration=260, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        AttachEvent(root=self, group='missile', target_name=fx_player_transponding2.name, parent_name=playership.name,
+            duration=260, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        AttachEvent(root=self, group='missile', target_name=fx_player_transponding3.name, parent_name=playership.name,
+            duration=1, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
+            up='Y_AXIS', front='NEG_Z_AXIS')
+        missile_group.append_time(4)
+        RotateAxisEvent(root=self, group='missile', object_name=cam_flying_missile_near.name, angle=5, axis='Y_AXIS',
+            duration=0, smooth=False)
+        AttachEvent(root=self, group='missile', target_name=fx_missile.name, parent_name=missile01.name, duration=25,
+            target_part='HpExhaust', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
+            front='NEG_Z_AXIS')
+        missile_group.append_time(0.01)
+        RotateAxisEvent(root=self, group='missile', object_name=cam_flying_missile_near.name, angle=-3, axis='X_AXIS',
+            duration=0, smooth=False)
+        missile_group.append_time(0.49)
+        MoveEvent(root=self, group='missile', object_name=missile01.name,
+            target_name=self.get_automarker_name('mrk_missile01_fly2_start_pos'), duration=0, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        missile_group.append_time(0.5)
+        fx_player_transponding.start(group='missile', duration=235)
+        cam_flying_missile_near.set(group='missile')
+        MoveEvent(root=self, group='missile', object_name=cam_flying_missile_near.name,
+            target_name=self.get_automarker_name('cam_flying_missile_near_pos2'), duration=10, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        MoveEvent(root=self, group='missile', object_name=missile01.name,
+            target_name=self.get_automarker_name('mrk_missile01_fly2_final_pos'), duration=10, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        AttachEvent(root=self, group='missile', target_name=missile_travel2.name, parent_name=missile01.name,
+            duration=60, target_part='HpEngine01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
+            entity_relative=True, up='Y_AXIS', front='NEG_Z_AXIS')
+        missile_travel2.start(group='missile', duration=55, loop=True, start_time=0)
+        fx_missile.start(group='missile', duration=25)
+        missile_group.append_time(2)
+        fx_player_transponding2.start(group='missile', duration=2)
+        missile_group.append_time(1)
+        fx_player_transponding3.start(group='missile', duration=5)
+        missile_group.append_time(1)
+        cam_player_disappeared.set(group='missile')
+        MoveEvent(root=self, group='missile', object_name=playership.name,
+            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
+            adjust_pos=True, adjust_orient=True)
+        missile_group.append_time(3)
+        missile_travel.change_attenuation(group='missile', duration=5, attenuation=-100)
+        missile_group.append_time(5)
+        music_background.change_attenuation(group='missile', duration=1, attenuation=-100)
+        missile_group.append_time(1)
         trent.facial(group=MAIN, index=50, auto_lip=True, extra_delay=0)
 
         # m07_omega13 60: Rockford.
         # Артефакты переживут уничтожение корабля.
-        t = 0
-        cam_launcher_start.move_focus(group=MAIN, index=2, duration=5, smooth=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=missile01.name,
-            target_name=self.get_automarker_name('mrk_missile01_start_pos'), duration=0.01, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 2
-        MotionEvent(root=self, group=MAIN, object_name=launcher01.name, anim='Sc_br_slugger_launcher', duration=1,
-            time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=missile01.name,
-            target_name=self.get_automarker_name('mrk_missile01_final_hp'), duration=1.99, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 0.5
-        missile_rolling.start(group=MAIN, duration=15, loop=False, start_time=0, time_delay=t)
-        t += 1.3
-        missile_loaded.start(group=MAIN, duration=15, loop=False, start_time=0, time_delay=t)
-        t += 0.199
-        AttachEvent(root=self, group=MAIN, target_name=missile01.name, parent_name=launcher01.name, duration=2,
-            target_part='HpFire01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True, up='Y_AXIS',
-            front='NEG_Z_AXIS', offset_z=-0.7, time_delay=t)
-        t += 0.001
-        MotionEvent(root=self, group=MAIN, object_name=launcher01.name, anim='Sc_br_slugger_launcher', duration=1,
-            start_time=1, trans_time=0.25, time_delay=t)
-        t += 1
-        RotateAxisEvent(root=self, group=MAIN, object_name=crystal.name, angle=90, axis='X_AXIS', duration=0,
-            smooth=False, time_delay=t)
-        fx_crystal_light.start(group=MAIN, duration=36000, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=fx_crystal_light.name, parent_name=crystal.name,
-            duration=60, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        transponder_reveal.start(group=MAIN, duration=15, loop=False, start_time=0, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_room.name, duration=0, smooth=False, on=False,
-            time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_room_backside.name, duration=0, smooth=False,
-            on=True, time_delay=t)
-        cam_trent_lookback.set(group=MAIN, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_TWSTS_LOOK_270LV_XA_03, duration=113, time_scale=0.75,
-            time_delay=t)
-        t += 0.01
-        RotateAxisEvent(root=self, group=MAIN, object_name=crystal.name, angle=35, axis='Y_AXIS', duration=0,
-            smooth=False, time_delay=t)
-        t += 0.49
-        RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=90, axis='Y_AXIS', duration=3,
-            smooth=False, time_delay=t)
-        RotateAxisEvent(root=self, group=MAIN, object_name=chair.name, angle=90, axis='Y_AXIS', duration=3,
-            smooth=False, time_delay=t)
-        t += 3.5
-        cam_trent_walkback.set(group=MAIN, time_delay=t)
-        RotateAxisEvent(root=self, group=MAIN, object_name=chair.name, angle=90, axis='Y_AXIS', duration=2,
-            smooth=False, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_WALK_TRNS_270LV_XA_10, duration=25, time_scale=0.6,
-            start_time=1.8, trans_time=1, time_delay=t)
-        NeckIkEvent(root=self, group=MAIN, char_name=trent.name, target_name=crystal.name, target_type='ROOT',
-            target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=7, transition_duration=2, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=panel.name,
-            target_name=self.get_automarker_name('mrk_panel_open'), duration=3, smooth=True, adjust_pos=True,
-            adjust_orient=False, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=crystal.name,
-            target_name=self.get_automarker_name('mrk_crystal_open'), duration=3, smooth=True, adjust_pos=True,
-            adjust_orient=False, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=tome.name,
-            target_name=self.get_automarker_name('mrk_tome_open'), duration=3, smooth=True, adjust_pos=True,
-            adjust_orient=False, time_delay=t)
-        t += 0.5
-        RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=-5, axis='Y_AXIS', duration=1,
-            smooth=False, time_delay=t)
-        t += 2.5
-        LookAtEvent(root=self, group=MAIN, point=cam_flying_missile.name, focus=missile01.name, duration=70,
-            target_type='ROOT', target_part='', up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=fx_missile.name, parent_name=missile01.name, duration=25,
-            target_part='HpExhaust', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
-            front='NEG_Z_AXIS', time_delay=t)
-        t += 1
-        cam_flying_missile.set(group=MAIN, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=missile01.name,
-            target_name=self.get_automarker_name('mrk_missile01_final_hp'), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=missile01.name,
-            target_name=self.get_automarker_name('mrk_missile01_firepoint'), duration=18, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        MotionEvent(root=self, group=MAIN, object_name=launcher01.name, anim='Sc_br_slugger_launcher', duration=1,
-            time_delay=t)
-        fx_missile.start(group=MAIN, duration=10, time_delay=t)
-        RotateAxisEvent(root=self, group=MAIN, object_name=missile01.name, angle=3600, axis='Z_AXIS', duration=25,
-            smooth=False, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=missile_travel.name, parent_name=missile01.name,
-            duration=15, target_part='HpEngine01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            entity_relative=True, up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        missile_travel.start(group=MAIN, duration=15, loop=True, start_time=0, time_delay=t)
-        missile_launch.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        missile_travel.change_attenuation(group=MAIN, duration=3, attenuation=-5, time_delay=t)
-        t += 4
-        MoveEvent(root=self, group=MAIN, object_name=missile02.name,
-            target_name=self.get_automarker_name('mrk_missile02_start_pos'), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 1
-        LightAnimEvent(root=self, group=MAIN, object_name=light_room_backside.name, duration=0, smooth=False,
-            on=False, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_room.name, duration=0, smooth=False, on=True,
-            time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=trent.name,
-            target_name=self.get_automarker_name('point_trent_before_touch'), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 0.25
-        RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=-35, axis='Y_AXIS', duration=0,
-            smooth=False, time_delay=t)
-        t += 0.75
-        MoveEvent(root=self, group=MAIN, object_name=crystal.name,
-            target_name=self.get_automarker_name('mrk_crystal_open2'), duration=0, smooth=True, adjust_pos=True,
-            adjust_orient=False, time_delay=t)
-        cam_trent_touch.move_focus(group=MAIN, index=2, duration=7, smooth=True, time_delay=t)
-        t += 1
-        missile_travel.change_attenuation(group=MAIN, duration=5, attenuation=-100, time_delay=t)
-        cam_trent_touch.set(group=MAIN, time_delay=t)
-        cam_trent_touch.move_cam(group=MAIN, index=2, duration=10, smooth=True, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_SPCBODY_s027x_Trent_XA_STND_000DN_16, duration=8.5, time_scale=0.3,
-            start_time=4, time_delay=t)
-        t += 1
-        AttachEvent(root=self, group=MAIN, target_name=fx_missile_alt.name, parent_name=missile02.name,
-            duration=25, target_part='HpExhaust', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        t += 1
-        MoveEvent(root=self, group=MAIN, object_name=missile02.name,
-            target_name=self.get_automarker_name('mrk_missile02_final_pos'), duration=15, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        RotateAxisEvent(root=self, group=MAIN, object_name=missile02.name, angle=3600, axis='Z_AXIS', duration=25,
-            smooth=False, time_delay=t)
-        fx_missile_alt.start(group=MAIN, duration=25, time_delay=t)
-        t += 0.5
-        ConnectHardpointEvent(root=self, group=MAIN, target_name=crystal.name, parent_name=trent.name,
-            duration=20, target_hardpoint='HpProp_Connect', parent_hardpoint='HpLeftConnect', time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=fx_crystal_touch.name, parent_name=crystal.name,
-            duration=60, target_part='HpFX', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', offset_y=0.05, time_delay=t)
-        fx_crystal_touch.start(group=MAIN, duration=30, time_delay=t)
-        fx_crystal_touch_mega_effect.start(group=MAIN, duration=30, time_delay=t)
-        transponder_activates.start(group=MAIN, duration=15, loop=False, start_time=0, time_delay=t)
-        t += 4.5
-        LightAnimEvent(root=self, group=MAIN, object_name=light_room_backside_nomad_light.name, duration=0,
-            smooth=False, on=True, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_room_backside.name, duration=0, smooth=False,
-            on=False, time_delay=t)
-        LightAnimEvent(root=self, group=MAIN, object_name=light_room.name, duration=0, smooth=False, on=False,
-            time_delay=t)
-        fx_crystal_touch_mega_effect2.start(group=MAIN, duration=30, time_delay=t)
-        cam_trent_missilewatch.set(group=MAIN, time_delay=t)
-        cam_trent_missilewatch.change_fov(group=MAIN, duration=3, fov=4, smooth=True, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=fx_player_transponding.name, parent_name=playership.name,
-            duration=260, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=fx_player_transponding2.name, parent_name=playership.name,
-            duration=260, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=fx_player_transponding3.name, parent_name=playership.name,
-            duration=1, target_part='HpRoot', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        t += 4
-        RotateAxisEvent(root=self, group=MAIN, object_name=cam_flying_missile_near.name, angle=5, axis='Y_AXIS',
-            duration=0, smooth=False, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=fx_missile.name, parent_name=missile01.name, duration=25,
-            target_part='HpExhaust', target_type='HARDPOINT', adjust_pos=True, adjust_orient=False, up='Y_AXIS',
-            front='NEG_Z_AXIS', time_delay=t)
-        t += 0.01
-        RotateAxisEvent(root=self, group=MAIN, object_name=cam_flying_missile_near.name, angle=-3, axis='X_AXIS',
-            duration=0, smooth=False, time_delay=t)
-        t += 0.49
-        MoveEvent(root=self, group=MAIN, object_name=missile01.name,
-            target_name=self.get_automarker_name('mrk_missile01_fly2_start_pos'), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 0.5
-        fx_player_transponding.start(group=MAIN, duration=235, time_delay=t)
-        cam_flying_missile_near.set(group=MAIN, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=cam_flying_missile_near.name,
-            target_name=self.get_automarker_name('cam_flying_missile_near_pos2'), duration=10, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=missile01.name,
-            target_name=self.get_automarker_name('mrk_missile01_fly2_final_pos'), duration=10, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        AttachEvent(root=self, group=MAIN, target_name=missile_travel2.name, parent_name=missile01.name,
-            duration=60, target_part='HpEngine01', target_type='HARDPOINT', adjust_pos=True, adjust_orient=True,
-            entity_relative=True, up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        missile_travel2.start(group=MAIN, duration=55, loop=True, start_time=0, time_delay=t)
-        fx_missile.start(group=MAIN, duration=25, time_delay=t)
-        t += 2
-        fx_player_transponding2.start(group=MAIN, duration=2, time_delay=t)
-        t += 1
-        fx_player_transponding3.start(group=MAIN, duration=5, time_delay=t)
-        t += 1
-        cam_player_disappeared.set(group=MAIN, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=playership.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        t += 3
-        missile_travel.change_attenuation(group=MAIN, duration=5, attenuation=-100, time_delay=t)
-        t += 5
-        music_background.change_attenuation(group=MAIN, duration=1, attenuation=-100, time_delay=t)
+        main_group.append_time(max(0, missile_start + 5 - main_group.get_time()))
         line_sound = self.lookup_single_sound(60)
         SoundEvent(root=self, group=MAIN, sound_name=line_sound.get_nickname())
         main_group.append_time(45)
+        # Реплика без исходного facial: сохранить таймер и дождаться звука.
+        main_group.append_time(max(0, line_sound.get_duration(self.russian) - 45))
+        main_group.append_time(max(0, gunfire_group.get_time() - main_group.get_time()))
+        main_group.append_time(max(0, missile_group.get_time() - main_group.get_time()))

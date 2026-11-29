@@ -249,7 +249,6 @@ class Om15BaseRoidMiner(main_objects.RoidMiner):
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
 
-    CARGO_PODS_LOADOUT = 'roid_miner_om15_cargo'
 
     AST_EXCLUSION_ZONE_SIZE = 2500
     ASTEROID_ZONES = [Om15AsteroidZone1]

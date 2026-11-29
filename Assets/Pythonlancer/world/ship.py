@@ -2204,6 +2204,7 @@ class PirateValkyrie(Valkyrie):
 
 
 class PirateDagger(Dagger):
+    SHIPARCH_TEMPLATE = 'bw_pir_fighter'
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 4
 
@@ -2232,6 +2233,7 @@ class PirateBanshee(Banshee):
 
 
 class PirateStiletto(Stiletto):
+    SHIPARCH_TEMPLATE = 'bw_pir_elite'
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 5
 
@@ -2245,6 +2247,7 @@ class PirateStiletto(Stiletto):
 
 
 class PirateSabre(Sabre):
+    SHIPARCH_TEMPLATE = 'bw_pir_vheavy_fighter'
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 9
 

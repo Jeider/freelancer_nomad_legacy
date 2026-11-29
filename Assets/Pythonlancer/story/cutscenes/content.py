@@ -288,10 +288,14 @@ class MoveEvent(Event):
 
     def __init__(self, object_name, target_name, duration, smooth=True,
                  adjust_pos=True, adjust_orient=True,
-                 rotate_y=0, offset=(0, 0, 0), *args, **kwargs):
+                 rotate_y=0, offset=(0, 0, 0),
+                 target_type=TARGET_ROOT, target_part='',
+                 *args, **kwargs):
         super().__init__(*args, **kwargs)
         self.object_name = object_name
         self.target_name = target_name
+        self.target_type = target_type
+        self.target_part = target_part
         self.duration = duration
         self.smooth = smooth
         self.adjust_orient = adjust_orient
@@ -321,6 +325,8 @@ class MoveEvent(Event):
         return {
             'object_name': self.object_name,
             'target_name': self.target_name,
+            'target_type': self.target_type,
+            'target_part': self.target_part,
             'duration': self.duration,
             'smooth': self.smooth,
             'move_rules': self.get_move_rules(),

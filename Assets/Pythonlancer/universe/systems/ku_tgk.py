@@ -164,7 +164,6 @@ class TekagiBaseRoidMiner(main_objects.RoidMiner):
     LOCKED_DOCK = True
 
     ASTEROID_ARCHETYPE = 'ku_tgk_mining_asteroid'
-    CARGO_PODS_LOADOUT = 'roid_miner_ku_tgk_cargo'
 
     AST_EXCLUSION_ZONE_SIZE = 3000
 

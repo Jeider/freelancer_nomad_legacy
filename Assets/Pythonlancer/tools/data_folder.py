@@ -434,6 +434,15 @@ class DataFolder:
         asteroid_file = self.get_universe() / 'GENERATED_ROOMS' / f'{room_file_name}.ini'
         asteroid_file.write_text(content, encoding='utf-8')
 
+    def sync_tractor_beams(self, configs=None):
+        """Publish the configured magnet fields through the central DATA API."""
+        from world.tractor_beam import configure_tractors
+        relative = 'EQUIPMENT/misc_equip.ini'
+        source = self.data_path(relative)
+        if not source.exists():
+            source = pathlib.Path(__file__).resolve().parents[3] / 'DATA' / relative
+        return self.sync_data_file(relative, configure_tractors(source.read_bytes(), configs))
+
     def sync_equip_root(self, equip_file_name, content):
         equip_file = self.get_equip() / f'{equip_file_name}.ini'
         equip_file.write_text(content, encoding='utf-8')

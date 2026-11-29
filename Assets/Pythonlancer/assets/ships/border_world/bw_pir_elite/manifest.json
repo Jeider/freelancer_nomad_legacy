@@ -1,0 +1,76 @@
+{
+  "source": "D:\\work\\Freelancer-Decomp\\out\\ship_design\\bw_family\\elite\\bw_pir_elite",
+  "files": {
+    "bw_pir_elite.cmp": {
+      "sha256": "0a904277962021fee07d3b5d02493859cce0d4362ca82e79f5470c99e10e3541",
+      "bytes": 1267548
+    },
+    "bw_pir_elite.sur": {
+      "sha256": "801935871ebb8de9cf8f008fd66bffe9b29c7a6609e59cf0a925a98a56812363",
+      "bytes": 148772
+    },
+    "bw_pir_elite_dmg_engine01.3db": {
+      "sha256": "11a24eb4acf9a3412a9b3df4ef43bc9d4b6a7d20335430d4429e6004a0b3121e",
+      "bytes": 36212
+    },
+    "bw_pir_elite_dmg_engine01.sur": {
+      "sha256": "ff1bafdb5a8acc5e5ceed05bcf99a0876e6e35ecf01987dea27ee4a2f9881c22",
+      "bytes": 7164
+    },
+    "bw_pir_elite_dmg_engine02.3db": {
+      "sha256": "25e023bbd5ff75b45c1bff02c00eeab1e13bb8a23bc64b6c850ce8fa9462a7a5",
+      "bytes": 39320
+    },
+    "bw_pir_elite_dmg_engine02.sur": {
+      "sha256": "d50a2c79a9e6326ca3cfbba945a6663b1f5cae5529344defb915d60438b917f5",
+      "bytes": 8076
+    },
+    "bw_pir_elite_dmg_port_wing01.3db": {
+      "sha256": "e6d5d81d8fc6d6047e17200b9e31c20df5ffa5e79a3f2977241f421adc7ac684",
+      "bytes": 72472
+    },
+    "bw_pir_elite_dmg_port_wing01.sur": {
+      "sha256": "d225ab23d3b74ae0163f1f90f48bb189ad46a819eed9174eab1b586b9a4f4a6e",
+      "bytes": 6012
+    },
+    "bw_pir_elite_dmg_port_wing02.3db": {
+      "sha256": "8fbbf7463a3eefc74daa6276befe6e69701663e5e83fa5808b05a7150557d36b",
+      "bytes": 44608
+    },
+    "bw_pir_elite_dmg_port_wing02.sur": {
+      "sha256": "51f461feae7cdc5a77e9ba65c5b85531c30827ce7dd8783aa9fbed746a627b17",
+      "bytes": 5100
+    },
+    "bw_pir_elite_dmg_star_wing01.3db": {
+      "sha256": "f1bb6eff69b597d98c8758d770718ca5d74582f4df7e8ce87e72ca20e48b84d3",
+      "bytes": 72124
+    },
+    "bw_pir_elite_dmg_star_wing01.sur": {
+      "sha256": "0750be2af007baa8f0407523e0dbbde673cc3ea4173c88c15a5e444f1ca14517",
+      "bytes": 6108
+    },
+    "bw_pir_elite_dmg_star_wing02.3db": {
+      "sha256": "e7de784b4b6159e421520dd2521d4b393fe07429cf234268107ae76586f8a40b",
+      "bytes": 44316
+    },
+    "bw_pir_elite_dmg_star_wing02.sur": {
+      "sha256": "2469fdcdcedfc13418852589d898f20e1ba481b5a4c624da5f2493d4adfd1089",
+      "bytes": 5772
+    }
+  },
+  "installation": "User controlled; no automatic DATA synchronization",
+  "material_policy": "Use shared bw_pir_ships.mat only; per-ship MAT files are prohibited",
+  "revision": "exhaust_alignment",
+  "hardpoint_limits_revision": {
+    "source": "D:\\work\\Freelancer-Decomp\\out\\ship_design\\bw_family\\wing_weapon_arcs",
+    "inward_degrees": 15,
+    "outward_degrees": 60,
+    "selected_hardpoints": [
+      "HpWeapon03",
+      "HpWeapon05",
+      "HpWeapon04",
+      "HpWeapon06"
+    ],
+    "geometry_unchanged": true
+  }
+}

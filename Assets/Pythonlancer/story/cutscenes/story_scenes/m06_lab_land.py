@@ -29,7 +29,6 @@ class M06LabLandScene(Scene):
 
     def action(self):
         main_group = self.get_group(MAIN)
-        self.set_duration(40.0)
 
         # Персонажи, камеры, реквизит и звук.
         prop_pda = PropPdaProp(root=self, name='prop_pda', light_group=0, init_point='prop_pda',
@@ -74,97 +73,86 @@ class M06LabLandScene(Scene):
 
         # Исходные точки взгляда.
 
-        # Абсолютное время исходной сцены; часы MAIN не сдвигаются.
-        t = 0
-        ConnectHardpointEvent(root=self, group=MAIN, target_name=prop_pda.name, parent_name=alaric.name,
-            duration=66.389, target_hardpoint='Hp_LHand_PDA', parent_hardpoint='HpLeftConnect', time_delay=t)
-        LookAtEvent(root=self, group=MAIN, point=cam_land.name, focus=playership.name, duration=30,
-            target_type='HARDPOINT', target_part='HpRoot', up='Y_AXIS', front='NEG_Z_AXIS', time_delay=t)
-        cam_land.set(group=MAIN, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=cam_land.name,
+        # Вход: таймеры движения идут независимо от первых реплик.
+        entrance_group = self.clone_group('entrance', original=MAIN)
+        ConnectHardpointEvent(root=self, group='entrance', target_name=prop_pda.name, parent_name=alaric.name,
+            duration=66.389, target_hardpoint='Hp_LHand_PDA', parent_hardpoint='HpLeftConnect')
+        LookAtEvent(root=self, group='entrance', point=cam_land.name, focus=playership.name, duration=30,
+            target_type='HARDPOINT', target_part='HpRoot', up='Y_AXIS', front='NEG_Z_AXIS')
+        cam_land.set(group='entrance')
+        MoveEvent(root=self, group='entrance', object_name=cam_land.name,
             target_name=self.get_automarker_name('cam_land_pos2'), duration=14, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=t)
-        PathAnimationEvent(root=self, group=MAIN, target_name=playership.name, path=path_landing, duration=15,
+            adjust_orient=True)
+        PathAnimationEvent(root=self, group='entrance', target_name=playership.name, path=path_landing, duration=15,
             adjust_pos=True, adjust_orient=True, start_percent=0, stop_percent=1,
-            curve_points=[[0, 0, 0, 0], [0.791667, 0.977564, 0.2, 0.214286], [1, 1, 0, 0]], curve_period=-1,
-            time_delay=t)
-        turbine_sound.start(group=MAIN, duration=20, loop=True, start_time=0, time_delay=t)
-        turbine_sound.change_attenuation(group=MAIN, duration=4, attenuation=0, time_delay=t)
-        t += 0.25
-        doors_sound.start(group=MAIN, duration=15, loop=False, start_time=0, time_delay=t)
-        t += 9.75
-        turbine_sound.change_attenuation(group=MAIN, duration=3, attenuation=-5, time_delay=t)
-        t += 3
-        turbine_sound.change_attenuation(group=MAIN, duration=7, attenuation=-100, time_delay=t)
-        t += 1
-        landed_sound.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 1.999
-        MoveEvent(root=self, group=MAIN, object_name=alaric.name,
+            curve_points=[[0, 0, 0, 0], [0.791667, 0.977564, 0.2, 0.214286], [1, 1, 0, 0]], curve_period=-1)
+        turbine_sound.start(group='entrance', duration=20, loop=True, start_time=0)
+        turbine_sound.change_attenuation(group='entrance', duration=4, attenuation=0)
+        entrance_group.append_time(0.25)
+        doors_sound.start(group='entrance', duration=15, loop=False, start_time=0)
+        entrance_group.append_time(9.75)
+        turbine_sound.change_attenuation(group='entrance', duration=3, attenuation=-5)
+        entrance_group.append_time(3)
+        turbine_sound.change_attenuation(group='entrance', duration=7, attenuation=-100)
+        entrance_group.append_time(1)
+        landed_sound.start(group='entrance', duration=5, loop=False, start_time=0)
+        entrance_group.append_time(1.999)
+        MoveEvent(root=self, group='entrance', object_name=alaric.name,
             target_name=self.get_automarker_name('point_alaric'), duration=0.001, smooth=False, adjust_pos=True,
-            adjust_orient=True, time_delay=t)
-        MoveEvent(root=self, group=MAIN, object_name=trent.name,
+            adjust_orient=True)
+        MoveEvent(root=self, group='entrance', object_name=trent.name,
             target_name=self.get_automarker_name('point_trent'), duration=0.001, smooth=False, adjust_pos=True,
-            adjust_orient=True, time_delay=t)
-        t += 0.001
-        alaric.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_DEALR_PDA_000LV_XA_09, duration=5, start_time=2,
-            time_delay=t)
-        cam_start.set(group=MAIN, time_delay=t)
-        cam_start.move_cam(group=MAIN, index=2, duration=10, smooth=True, time_delay=t)
-        cam_start.move_focus(group=MAIN, index=2, duration=10, smooth=True, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=5, time_scale=0.75,
-            start_time=0.15, loop=True, time_delay=t)
-        t += 5
-        alaric.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_TURN_090LV_XA_02, duration=6, time_scale=0.8,
-            trans_time=1.5, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=4, time_scale=0.75,
-            time_delay=t)
-        t += 5
-        alaric.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=1, trans_time=2,
-            time_delay=t)
-        t += 1
-        cam_trent.set(group=MAIN, time_delay=t)
-        t += 0.5
+            adjust_orient=True)
+        entrance_group.append_time(0.001)
+        alaric.motion(group='entrance', anim=Male.Sc_MLBODY_STND_DEALR_PDA_000LV_XA_09, duration=5, start_time=2)
+        cam_start.set(group='entrance')
+        cam_start.move_cam(group='entrance', index=2, duration=10, smooth=True)
+        cam_start.move_focus(group='entrance', index=2, duration=10, smooth=True)
+        trent.motion(group='entrance', anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=5, time_scale=0.75,
+            start_time=0.15, loop=True)
+        entrance_group.append_time(5)
+        alaric.motion(group='entrance', anim=Male.Sc_MLBODY_STND_TURN_090LV_XA_02, duration=6, time_scale=0.8,
+            trans_time=1.5)
+        trent.motion(group='entrance', anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=4, time_scale=0.75)
+        entrance_group.append_time(5)
+        alaric.motion(group='entrance', anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=1, trans_time=2)
+        entrance_group.append_time(1)
+        main_group.append_time(22)
+
+        # m06_lab_land 10: Alaric.
+        # Трент, у нас мало времени. Я уже установил взрывчатку с таймером обратного отсчета.
+        alaric.facial(group=MAIN, index=10, auto_lip=True, extra_delay=0)
+
+        # m06_lab_land 20: Trent.
+        # Мы же хотели просто закрыть сферу?
+        # Дождаться конца входа, если первые реплики оказались короче.
+        main_group.append_time(max(0, entrance_group.get_time() - main_group.get_time()))
+        cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, duration=6,
-            time_scale=0.6, time_delay=t)
-        t += 2.5
-        cam_alaric.set(group=MAIN, time_delay=t)
-        cam_alaric.move_cam(group=MAIN, index=2, duration=5, smooth=True, time_delay=t)
-        cam_alaric.move_focus(group=MAIN, index=2, duration=5, smooth=True, time_delay=t)
-        t += 1
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, duration=6, time_scale=0.6,
-            time_delay=t)
-        t += 1
-        alaric.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_TURN_270LV_XA_04, duration=6, trans_time=1.5,
-            time_delay=t)
-        t += 2.7
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_1STEP_SIDWYSL_000LV_XA_02, duration=3, time_scale=1.2,
-            time_delay=t)
-        t += 0.3
-        alaric.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_DEALR_PDA_000LV_XA_09, duration=6, trans_time=1.5,
-            time_delay=t)
+            time_scale=0.6, time_delay=0.5)
+        trent.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0)
+
+        # m06_lab_land 30: Alaric.
+        # Вот мы и закроем. Хетчер решила подстраховаться. Мы уничтожим лабораторию.
+        cam_alaric.set(group=MAIN)
+        cam_alaric.move_cam(group=MAIN, index=2, duration=5, smooth=True)
+        cam_alaric.move_focus(group=MAIN, index=2, duration=5, smooth=True)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, duration=6, time_scale=0.6, time_delay=1)
+        alaric.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_TURN_270LV_XA_04, duration=6, trans_time=1.5, time_delay=2)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_1STEP_SIDWYSL_000LV_XA_02, duration=3, time_scale=1.2, time_delay=4.7)
+        alaric.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_DEALR_PDA_000LV_XA_09, duration=6, trans_time=1.5, time_delay=5)
         RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=12, axis='Y_AXIS', duration=1.5,
-            smooth=True, time_delay=t)
-        t += 0.5
-        cam_final.set(group=MAIN, time_delay=t)
-        cam_final.move_focus(group=MAIN, index=2, duration=5, smooth=True, time_delay=t)
-        t += 1
+            smooth=True, time_delay=5)
+        alaric.facial(group=MAIN, index=30, auto_lip=True, extra_delay=0)
+
+        # m06_lab_land 40: Trent.
+        # Ясно.
+        departure_start = main_group.get_time()
+        cam_final.set(group=MAIN)
+        cam_final.move_focus(group=MAIN, index=2, duration=5, smooth=True)
         trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_RUN_TRNS_000LV_XA_02, duration=16, time_scale=0.8,
-            trans_time=1, time_delay=t)
-        t += 2.5
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_RNNG_000LV_XA_01, duration=16, time_scale=0.6, time_delay=t)
-
-        # m06_lab_land 10: Трент, у нас мало времени. Я уже установил взрывчатку с таймером обратного отсчета.
-        self.add_group('voice_17', time=22)
-        alaric.facial(group='voice_17', index=10, auto_lip=True, extra_delay=0, append=False)
-
-        # m06_lab_land 20: Мы же хотели просто закрыть сферу?
-        self.add_group('voice_22', time=27)
-        trent.facial(group='voice_22', index=20, auto_lip=True, extra_delay=0, append=False)
-
-        # m06_lab_land 30: Вот мы и закроем. Хетчер решила подстраховаться. Мы уничтожим лабораторию.
-        self.add_group('voice_28', time=30)
-        alaric.facial(group='voice_28', index=30, auto_lip=True, extra_delay=0, append=False)
-
-        # m06_lab_land 40: Ясно.
-        self.add_group('voice_39', time=35.5)
-        trent.facial(group='voice_39', index=40, auto_lip=True, extra_delay=0, append=False)
+            trans_time=1, time_delay=1)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_RNNG_000LV_XA_01, duration=16, time_scale=0.6, time_delay=3.5)
+        trent.facial(group=MAIN, index=40, auto_lip=True, extra_delay=0)
+        # Сохранить время финального движения при короткой последней реплике.
+        main_group.append_time(max(0, departure_start + 4.5 - main_group.get_time()))

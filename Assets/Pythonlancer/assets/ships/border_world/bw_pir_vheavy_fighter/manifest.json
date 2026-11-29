@@ -1,0 +1,72 @@
+{
+  "source": "D:\\work\\Freelancer-Decomp\\out\\ship_design\\bw_family\\vheavy_fighter\\bw_pir_vheavy_fighter",
+  "files": {
+    "bw_pir_vheavy_fighter.cmp": {
+      "sha256": "efaae874def7f31aaa7a3e1a4849e059cec9ad01771e438515f403ab6a7cb5bc",
+      "bytes": 1549036
+    },
+    "bw_pir_vheavy_fighter.sur": {
+      "sha256": "425493b23111ffbb6d0505251f6a5d33ab14d8f7e51dcb715d17ce1bda149bb6",
+      "bytes": 238388
+    },
+    "bw_pir_vheavy_fighter_dmg_port_wing02.3db": {
+      "sha256": "ec668db184bc9be497687d7caa98ad9cb47ad5741bfed1586d3479518b2a89eb",
+      "bytes": 76152
+    },
+    "bw_pir_vheavy_fighter_dmg_port_wing02.sur": {
+      "sha256": "3137553690fc66a0217fea572798f1714e4a30cb95577b3aca9ef73434c2b585",
+      "bytes": 8124
+    },
+    "bw_pir_vheavy_fighter_dmg_star_wing02.3db": {
+      "sha256": "aab1861972d3088d03a9df91bae25bff3638ed7b5e90ad55eaa6cdbe892e5ed5",
+      "bytes": 80240
+    },
+    "bw_pir_vheavy_fighter_dmg_star_wing02.sur": {
+      "sha256": "837ccfa1b50593edf2fb093b8186eb7ec6877f634a032480904b1fd1e980f1b5",
+      "bytes": 9132
+    }
+  },
+  "shared_damage": [
+    {
+      "file": "bw_pir_elite_dmg_port_wing01.3db",
+      "source": "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_port_wing01.3db",
+      "sha256": "e6d5d81d8fc6d6047e17200b9e31c20df5ffa5e79a3f2977241f421adc7ac684",
+      "sur_source": "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_port_wing01.sur",
+      "sur_sha256": "d225ab23d3b74ae0163f1f90f48bb189ad46a819eed9174eab1b586b9a4f4a6e"
+    },
+    {
+      "file": "bw_pir_elite_dmg_star_wing01.3db",
+      "source": "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_star_wing01.3db",
+      "sha256": "f1bb6eff69b597d98c8758d770718ca5d74582f4df7e8ce87e72ca20e48b84d3",
+      "sur_source": "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_star_wing01.sur",
+      "sur_sha256": "0750be2af007baa8f0407523e0dbbde673cc3ea4173c88c15a5e444f1ca14517"
+    },
+    {
+      "file": "bw_pir_elite_dmg_engine01.3db",
+      "source": "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_engine01.3db",
+      "sha256": "11a24eb4acf9a3412a9b3df4ef43bc9d4b6a7d20335430d4429e6004a0b3121e",
+      "sur_source": "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_engine01.sur",
+      "sur_sha256": "ff1bafdb5a8acc5e5ceed05bcf99a0876e6e35ecf01987dea27ee4a2f9881c22"
+    },
+    {
+      "file": "bw_pir_elite_dmg_engine02.3db",
+      "source": "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_engine02.3db",
+      "sha256": "25e023bbd5ff75b45c1bff02c00eeab1e13bb8a23bc64b6c850ce8fa9462a7a5",
+      "sur_source": "D:\\Games\\FL_MOD\\Assets\\Pythonlancer\\assets\\ships\\border_world\\bw_pir_elite\\bw_pir_elite_dmg_engine02.sur",
+      "sur_sha256": "d50a2c79a9e6326ca3cfbba945a6663b1f5cae5529344defb915d60438b917f5"
+    }
+  ],
+  "installation": "User controlled; no automatic DATA synchronization",
+  "hardpoint_limits_revision": {
+    "source": "D:\\work\\Freelancer-Decomp\\out\\ship_design\\bw_family\\wing_weapon_arcs",
+    "inward_degrees": 15,
+    "outward_degrees": 60,
+    "selected_hardpoints": [
+      "HpWeapon03",
+      "HpWeapon05",
+      "HpWeapon04",
+      "HpWeapon06"
+    ],
+    "geometry_unchanged": true
+  }
+}

@@ -648,7 +648,7 @@ def _ordinary_world_mesh_band(field, params):
 
 
 # BEGIN server asteroid ordinary world v1
-_SERVER_ASTEROID_SYSTEMS = ('br_avl', 'br_cam', 'br_uls', 'br_wrw', 'co_cur', 'co_och', 'ku_hkd', 'ku_hns', 'ku_ksu', 'ku_tgk', 'li_cal', 'li_col', 'li_for', 'li_mnh', 'om13', 'om15', 'omicron1', 'rh_ber', 'rh_biz', 'rh_mnh', 'rh_stut', 'sig17', 'sig22', 'sig42', 'sig8', 'tau26', 'tau37', 'tau4', 'upsilon1')
+_SERVER_ASTEROID_SYSTEMS = ('br_avl', 'br_cam', 'br_uls', 'br_wrw', 'co_cur', 'co_och', 'ku_hkd', 'ku_hns', 'ku_ksu', 'ku_tgk', 'li_cal', 'li_col', 'li_for', 'li_mnh', 'om11', 'om13', 'om15', 'omicron1', 'rh_ber', 'rh_biz', 'rh_mnh', 'rh_stut', 'sig17', 'sig22', 'sig42', 'sig8', 'tau26', 'tau29', 'tau37', 'tau4', 'upsilon1')
 _SERVER_ASTEROID_MODELS = ('ast_co_cur_normal_a', 'ast_co_cur_normal_b', 'ast_co_cur_normal_c', 'ast_co_cur_x2', 'ast_ku_tgk_normal_a', 'ast_ku_tgk_normal_b', 'ast_ku_tgk_normal_c', 'ast_lava_normal_a', 'ast_lava_normal_b', 'ast_lava_normal_c', 'ast_li_cal_normal_a', 'ast_li_cal_normal_b', 'ast_li_cal_normal_c', 'ast_om15_normal_a', 'ast_om15_normal_b', 'ast_om15_normal_c', 'ast_tau29_normal_a', 'ast_tau29_normal_b', 'ast_tau29_normal_c', 'ast_tau37_normal_a', 'ast_tau37_normal_b', 'ast_tau37_normal_c', 'din_debris_xlarge_a', 'din_debris_xlarge_b', 'din_debris_xlarge_c', 'din_debris_xlarge_d', 'mod_dbadlands_large', 'mod_nomad_large', 'mod_nomad_medium')
 
 def _convert_server_field(content, models, population_scale=1):
@@ -713,6 +713,10 @@ def _server_world_field(field, content):
     if (getattr(system, 'SYSTEMS_ROOT', None) != 'SYSTEMS_MOD'
             or getattr(system, 'IS_STORY', False)
             or str(getattr(system, 'NAME', '')).lower() not in _SERVER_ASTEROID_SYSTEMS):
+        return content
+    # Planetary rings retain their authored client population and thin slab.
+    import re
+    if re.search(r'(?im)^\s*asteroid\s*=\s*ast_tau29_ring_', content):
         return content
     scale = 2 if str(system.NAME).lower() in ('sig8', 'om15') else 1
     return _convert_server_field(content, _SERVER_ASTEROID_MODELS, scale)

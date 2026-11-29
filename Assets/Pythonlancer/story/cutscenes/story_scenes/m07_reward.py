@@ -1,4 +1,4 @@
-"""m07_reward: полная постановка из master; точки в m07_reward.blend."""
+"""m07_reward: текущий сценарий; изменения отмечены REVIEW; точки в m07_reward.blend."""
 from story.cutscenes.scene import Scene
 from story.cutscenes.content import (
     Character, EyeIkEvent, Female, Light, LightAnimEvent, LookAtCamera, MAIN, Male, MotionEvent, MoveEvent, NeckIkEvent, Prop, RotateAxisEvent, Sound,
@@ -100,6 +100,10 @@ class M07RewardScene(Scene):
 
     def action(self):
         main_group = self.get_group(MAIN)
+
+        # REVIEW M07: реплики 30 и 40 удалены из VOICE_LINES; пустые окна не оставлены.
+        # Камера удалённого ответа 40 убрана, его переход Трента в idle перенесён
+        # к сохранившемуся ответу 60. Реплика 50 использует текущий текст о бонусе.
 
         # Персонажи, камеры, реквизит и звук.
         step1 = Sound(root=self, name='step1', sound='fs_fl_stone01', attenuation=-100, dmin=50, dmax=300,
@@ -252,224 +256,193 @@ class M07RewardScene(Scene):
 
         # Исходные точки взгляда.
 
-        # Вход.
-        t = 0
+        # Вход: таймеры движения идут независимо от первых реплик.
         RotateAxisEvent(root=self, group=MAIN, object_name=light_trentchars_jabbaside.name, angle=-25,
-            axis='Y_AXIS', duration=0, smooth=False, time_delay=t)
+            axis='Y_AXIS', duration=0, smooth=False)
         RotateAxisEvent(root=self, group=MAIN, object_name=light_darcy_and_girlfriend.name, angle=25,
-            axis='Y_AXIS', duration=0, smooth=False, time_delay=t)
+            axis='Y_AXIS', duration=0, smooth=False)
         MotionEvent(root=self, group=MAIN, object_name=monkeyking.name,
-            anim=Male.Sc_MLBODY_STND_IDLE_BIG_000LV_xa_05, duration=0.1, loop=True, time_delay=t)
+            anim=Male.Sc_MLBODY_STND_IDLE_BIG_000LV_xa_05, duration=0.1, loop=True)
         RotateAxisEvent(root=self, group=MAIN, object_name=worm.name, angle=-90, axis='Z_AXIS', duration=0,
-            smooth=True, time_delay=t)
+            smooth=True)
         MotionEvent(root=self, group=MAIN, object_name=worm.name, anim='Sc_Sc_s069x_worm_A', duration=12.5,
-            time_scale=0.125, time_delay=t)
-        jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=100, loop=True, time_delay=t)
+            time_scale=0.125)
+        jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=100, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=gunner.name,
-            anim=Male.Sc_MLBODY_WALK_HOLD_GUN_RHAND_000LV_XB_01, duration=100, loop=True, time_delay=t)
+            anim=Male.Sc_MLBODY_WALK_HOLD_GUN_RHAND_000LV_XB_01, duration=100, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=doorkeeper.name,
-            anim=Male.Sc_MLBODY_STND_HOLD_RIFLE_MILI_000LV_XA_05, duration=100, loop=True, time_delay=t)
+            anim=Male.Sc_MLBODY_STND_HOLD_RIFLE_MILI_000LV_XA_05, duration=100, loop=True)
         MotionEvent(root=self, group=MAIN, object_name=leader.name,
-            anim=Male.Sc_MLBODY_STND_LOOK_AROU_CASL_000LV_XA_08, duration=100, loop=True, time_delay=t)
+            anim=Male.Sc_MLBODY_STND_LOOK_AROU_CASL_000LV_XA_08, duration=100, loop=True)
         RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=15, axis='Y_AXIS', duration=0,
-            smooth=True, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_FSTHIPB_HOLD_000LV_XA_02, duration=5, time_scale=0.5,
-            time_delay=t)
+            smooth=True)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_FSTHIPB_HOLD_000LV_XA_02, duration=5, time_scale=0.5)
         NeckIkEvent(root=self, group=MAIN, char_name=trent.name, target_name=jabba.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=9.01, transition_duration=2,
-            time_delay=t)
-        cam_start.move_cam(group=MAIN, index=2, duration=10, smooth=True, time_delay=t)
-        cam_start.move_focus(group=MAIN, index=2, duration=10, smooth=True, time_delay=t)
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_ATEASE_HOLD_000LV_XA_01, duration=100, time_delay=t)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=9.01, transition_duration=2)
+        cam_start.move_cam(group=MAIN, index=2, duration=10, smooth=True)
+        cam_start.move_focus(group=MAIN, index=2, duration=10, smooth=True)
+        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_ATEASE_HOLD_000LV_XA_01, duration=100)
         MotionEvent(root=self, group=MAIN, object_name=assistant.name,
-            anim=Female.Sc_FMBODY_STND_IDLE_000LV_xa_05, duration=100, loop=True, time_delay=t)
-        step1.change_attenuation(group=MAIN, duration=3, attenuation=-15, time_delay=t)
-        step2.change_attenuation(group=MAIN, duration=3, attenuation=-15, time_delay=t)
-        step3.change_attenuation(group=MAIN, duration=3, attenuation=-15, time_delay=t)
-        t += 0.01
-        cam_start.set(group=MAIN, time_delay=t)
-        t += 0.19
-        step3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.3
+            anim=Female.Sc_FMBODY_STND_IDLE_000LV_xa_05, duration=100, loop=True)
+        step1.change_attenuation(group=MAIN, duration=3, attenuation=-15)
+        step2.change_attenuation(group=MAIN, duration=3, attenuation=-15)
+        step3.change_attenuation(group=MAIN, duration=3, attenuation=-15)
+        main_group.append_time(0.01)
+        cam_start.set(group=MAIN)
+        main_group.append_time(0.19)
+        step3.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.3)
         RotateAxisEvent(root=self, group=MAIN, object_name=light_trentchars_jabbaside.name, angle=-15,
-            axis='X_AXIS', duration=0, smooth=False, time_delay=t)
-        t += 0.2
-        step1.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.7
-        step2.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.7
-        step3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.7
-        step2.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.7
-        step1.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.7
-        step3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.5
-        step4.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.6
-        step2.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.6
-        step3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.7
-        step1.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.7
-        step3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.7
-        step2.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        step1.change_attenuation(group=MAIN, duration=3, attenuation=-30, time_delay=t)
-        step2.change_attenuation(group=MAIN, duration=3, attenuation=-30, time_delay=t)
-        step3.change_attenuation(group=MAIN, duration=3, attenuation=-30, time_delay=t)
-        t += 0.7
-        step3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.7
-        step4.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.6
+            axis='X_AXIS', duration=0, smooth=False)
+        main_group.append_time(0.2)
+        step1.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.7)
+        step2.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.7)
+        step3.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.7)
+        step2.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.7)
+        step1.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.7)
+        step3.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.5)
+        step4.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.6)
+        step2.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.6)
+        step3.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.7)
+        step1.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.7)
+        step3.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.7)
+        step2.start(group=MAIN, duration=5, loop=False, start_time=0)
+        step1.change_attenuation(group=MAIN, duration=3, attenuation=-30)
+        step2.change_attenuation(group=MAIN, duration=3, attenuation=-30)
+        step3.change_attenuation(group=MAIN, duration=3, attenuation=-30)
+        main_group.append_time(0.7)
+        step3.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.7)
+        step4.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.6)
         RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=-15, axis='Y_AXIS', duration=2,
-            smooth=True, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_WALK_TRNS_090LV_XA_02, duration=5, trans_time=1,
-            time_delay=t)
+            smooth=True)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_WALK_TRNS_090LV_XA_02, duration=5, trans_time=1)
         NeckIkEvent(root=self, group=MAIN, char_name=trent.name, target_name=darcy.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=2,
-            time_delay=t)
-        t += 0.1
-        step3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.5
-        step1.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.4
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=2)
+        main_group.append_time(0.1)
+        step3.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.5)
+        step1.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.4)
         MotionEvent(root=self, group=MAIN, object_name=assistant.name,
-            anim=Female.Sc_FMBODY_STND_CONV_HNDS_CASL_000LV_xa_03, duration=100, time_delay=t)
-        step3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.2
-        step1_cmdr.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.3
-        step2.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.2
-        step2_cmdr.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.4
-        step3.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.1
-        step1_cmdr.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.3
+            anim=Female.Sc_FMBODY_STND_CONV_HNDS_CASL_000LV_xa_03, duration=100)
+        step3.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.2)
+        step1_cmdr.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.3)
+        step2.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.2)
+        step2_cmdr.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.4)
+        step3.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.1)
+        step1_cmdr.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.3)
         LightAnimEvent(root=self, group=MAIN, object_name=light_barocameras_trentlook.name, duration=0,
-            smooth=False, on=False, time_delay=t)
+            smooth=False, on=False)
         LightAnimEvent(root=self, group=MAIN, object_name=light_trentchars_jabbaside.name, duration=0,
-            smooth=False, on=True, time_delay=t)
-        cam_darcy_meeting.set(group=MAIN, time_delay=t)
-        cam_darcy_meeting.move_cam(group=MAIN, index=2, duration=5, smooth=True, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=5.2, loop=True, time_delay=t)
-        step3_cmdr.start(group=MAIN, duration=5, loop=False, start_time=0, time_delay=t)
-        t += 0.01
+            smooth=False, on=True)
+        cam_darcy_meeting.set(group=MAIN)
+        cam_darcy_meeting.move_cam(group=MAIN, index=2, duration=5, smooth=True)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, duration=5.2, loop=True)
+        step3_cmdr.start(group=MAIN, duration=5, loop=False, start_time=0)
+        main_group.append_time(0.01)
         RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=-12, axis='Y_AXIS', duration=3,
-            smooth=True, time_delay=t)
-        t += 0.49
+            smooth=True)
+        main_group.append_time(0.49)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_ATEASE_RLEASE_000LV_XA_02, duration=2, time_scale=0.7,
-            trans_time=1, time_delay=t)
+            trans_time=1)
         darcy.motion(group=MAIN, anim=Female.Sc_dx_s070x_3001_Jacobi, duration=25, time_scale=0.8,
-            trans_time=0.25, time_delay=t)
-        t += 1
+            trans_time=0.25)
+        main_group.append_time(1)
         MotionEvent(root=self, group=MAIN, object_name=assistant.name,
-            anim=Female.Sc_FMBODY_STND_CONV_HNDSDN_TRNS_000LV_XA_01, duration=100, time_scale=0.8, trans_time=1,
-            time_delay=t)
-        t += 1
+            anim=Female.Sc_FMBODY_STND_CONV_HNDSDN_TRNS_000LV_XA_01, duration=100, time_scale=0.8, trans_time=1)
+        main_group.append_time(1)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_POINT_RHND_000LV_A_03, duration=100, time_scale=0.8,
-            trans_time=0.5, time_delay=t)
-        t += 1
+            trans_time=0.5)
+        main_group.append_time(1)
         MotionEvent(root=self, group=MAIN, object_name=assistant.name,
-            anim=Female.Sc_FMBODY_STND_SALUT_000LV_XA_03, duration=100, trans_time=1, time_delay=t)
-        t += 1
+            anim=Female.Sc_FMBODY_STND_SALUT_000LV_XA_03, duration=100, trans_time=1)
+        main_group.append_time(1)
         RotateAxisEvent(root=self, group=MAIN, object_name=trent.name, angle=7, axis='Y_AXIS', duration=4,
-            smooth=True, time_delay=t)
-        t += 0.7
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=6.5, time_delay=t)
-        t += 0.3
+            smooth=True)
+        main_group.append_time(0.7)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02, duration=6.5)
+        main_group.append_time(0.3)
         LightAnimEvent(root=self, group=MAIN, object_name=light_trentchars_jabbaside.name, duration=2,
-            smooth=False, diffuse=[1, 1, 1], ambient=[0.3, 0.4, 0.55], time_delay=t)
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_TURN_180LV_XA_04, duration=100, trans_time=1,
-            time_delay=t)
+            smooth=False, diffuse=[1, 1, 1], ambient=[0.3, 0.4, 0.55])
+        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_TURN_180LV_XA_04, duration=100, trans_time=1)
         MotionEvent(root=self, group=MAIN, object_name=assistant.name,
-            anim=Female.Sc_FMBODY_STND_WALK_TRNS_180LV_XA_02, duration=100, trans_time=1, time_delay=t)
-        main_group.append_time(20)
+            anim=Female.Sc_FMBODY_STND_WALK_TRNS_180LV_XA_02, duration=100, trans_time=1)
+        main_group.append_time(2)
 
         # m07_reward 10: Darcy.
         # Спасибо, Трент. Я понимаю что долг платежом красен, но чуть попозже, хорошо? Оказывается этот урод
         # далеко не всегда «покупал» свои вещички.
-        t = 0
         NeckIkEvent(root=self, group=MAIN, char_name=darcy.name, target_name=trent.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=2,
-            time_delay=t)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=2)
         MoveEvent(root=self, group=MAIN, object_name=assistant.name,
             target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
-        cam_darcy_official.set(group=MAIN, time_delay=t)
-        cam_darcy_official.move_cam(group=MAIN, index=2, duration=10, smooth=False, time_delay=t)
-        cam_darcy_official.move_focus(group=MAIN, index=2, duration=10, smooth=False, time_delay=t)
-        t += 2
+            adjust_pos=True, adjust_orient=True)
+        cam_darcy_official.set(group=MAIN)
+        cam_darcy_official.move_cam(group=MAIN, index=2, duration=10, smooth=False)
+        cam_darcy_official.move_focus(group=MAIN, index=2, duration=10, smooth=False)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_CROSS_ARMS_000LV_xa_03, duration=100, time_scale=0.9,
-            trans_time=1, time_delay=t)
-        t += 5
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, duration=100, time_scale=0.8,
-            trans_time=1, time_delay=t)
+            trans_time=1, time_delay=2)
         darcy.facial(group=MAIN, index=10, auto_lip=True, extra_delay=0)
+        # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
+        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, duration=100, time_scale=0.8,
+            trans_time=1, time_delay=-3)
 
         # m07_reward 20: Darcy.
         # С особо несговорчивыми покупателями ему помогали те самые ребятки, которых мы сожгли рядом со
         # станцией. Нам надо с этим всем разобраться...
-        t = 0
-        cam_darcy_top.set(group=MAIN, time_delay=t)
-        cam_darcy_top.move_cam(group=MAIN, index=2, duration=17, smooth=False, time_delay=t)
-        cam_darcy_top.move_focus(group=MAIN, index=2, duration=17, smooth=False, time_delay=t)
-        t += 1
+        cam_darcy_top.set(group=MAIN)
+        cam_darcy_top.move_cam(group=MAIN, index=2, duration=17, smooth=False)
+        cam_darcy_top.move_focus(group=MAIN, index=2, duration=17, smooth=False)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, duration=100,
-            time_scale=0.6, trans_time=1, time_delay=t)
-        t += 5
+            time_scale=0.6, trans_time=1, time_delay=1)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, duration=100,
-            time_scale=0.4, trans_time=1, time_delay=t)
-        t += 4
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_ATEASE_HSEC_RLEASE_000LV_XA_02, duration=100,
-            time_scale=0.8, trans_time=1, time_delay=t)
+            time_scale=0.4, trans_time=1, time_delay=6)
         darcy.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0)
-
-        # m07_reward 30: Darcy.
-        # Кстати, вот вам официально от правительства Бретонии за помощь. Десять тысяч.
-        t = 5.5
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=10, loop=True, time_delay=t)
-        darcy.facial(group=MAIN, index=30, auto_lip=True, extra_delay=0)
-
-        # m07_reward 40: Trent.
-        # Но артефакт я тебе все равно не продам.
-        t = 0
-        cam_trent.set(group=MAIN, time_delay=t)
-        trent.facial(group=MAIN, index=40, auto_lip=True, extra_delay=0)
+        # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
+        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_ATEASE_HSEC_RLEASE_000LV_XA_02, duration=100,
+            time_scale=0.8, trans_time=1, time_delay=-0.5)
 
         # m07_reward 50: Darcy.
-        # Да-да. Очень смешно, Трент. До скорого.
-        t = 0
+        # REVIEW: исходная 50 (Darcy) → текущая 50 (Darcy); текст из VOICE_LINES.
+        # Я выплачу бонус за твою работу. До скорого, Трент.
         NeckIkEvent(root=self, group=MAIN, char_name=darcy.name, target_name=trent.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=2,
-            time_delay=t)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=2)
         EyeIkEvent(root=self, group=MAIN, char_name=darcy.name, target_name=trent.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=1,
-            time_delay=t)
-        cam_darcy.set(group=MAIN, time_delay=t)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=1)
+        cam_darcy.set(group=MAIN)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_ATEASE_HSEC_RLEASE_000LV_XA_02, duration=100,
-            time_scale=0.8, trans_time=1, time_delay=t)
+            time_scale=0.8, trans_time=1)
         darcy.facial(group=MAIN, index=50, auto_lip=True, extra_delay=0)
-        # Действие после исходного окна реплики.
-        t = 0
         darcy.motion(group=MAIN, anim=Female.Sc_FMHEAD_MOTION_WINK_000LV_XA_, duration=25, time_scale=0.5,
-            start_time=0.8, trans_time=0.2, time_delay=t)
-        t += 1
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_WALK_TRNS_090LV_XA_02, duration=100, trans_time=1,
-            time_delay=t)
-        t += 1
+            start_time=0.8, trans_time=0.2)
+        main_group.append_time(1)
+        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_WALK_TRNS_090LV_XA_02, duration=100, trans_time=1)
+        main_group.append_time(1)
         NeckIkEvent(root=self, group=MAIN, char_name=trent.name, target_name=darcy.name, target_type='PART',
-            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=4,
-            time_delay=t)
-        main_group.append_time(3)
+            target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=4)
+        main_group.append_time(1)
 
         # m07_reward 60: Trent.
         # Постарайтесь побыстрее, Дерси.
-        t = 0
-        cam_trent.set(group=MAIN, time_delay=t)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=10, loop=True)
+        cam_trent.set(group=MAIN)
         trent.facial(group=MAIN, index=60, auto_lip=True, extra_delay=0)

@@ -32,44 +32,41 @@ class M06OfferAcceptScene(Scene):
 
         # Исходные точки взгляда.
 
-        # Вход.
-        t = 0
+        # Вход: таймеры движения идут независимо от первых реплик.
         NeckIkEvent(root=self, group=MAIN, char_name=trent.name,
             target_name=self.get_automarker_name('trent_head_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=51, transition_duration=1, time_delay=t)
+            up='NEG_Y_AXIS', front='Z_AXIS', duration=51, transition_duration=1)
         EyeIkEvent(root=self, group=MAIN, char_name=trent.name,
             target_name=self.get_automarker_name('trent_eye_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=51, transition_duration=1, time_delay=t)
-        hatcher.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRB_IDLE_000LV_XA_06, duration=13, loop=True,
-            time_delay=t)
-        alaric.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, duration=25, loop=True, time_delay=t)
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, duration=25, loop=True, time_delay=t)
-        cam_trent.set(group=MAIN, time_delay=t)
+            up='NEG_Y_AXIS', front='Z_AXIS', duration=51, transition_duration=1)
+        hatcher.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRB_IDLE_000LV_XA_06, duration=13, loop=True)
+        alaric.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, duration=25, loop=True)
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, duration=25, loop=True)
+        cam_trent.set(group=MAIN)
         main_group.append_time(1)
 
         # m06_offer 150: Trent.
         # У меня дежавю. Вот только в прошлый раз меня называли не "мистер Трент", а "герр Трент"... С другой
         # стороны, временами было весело... Хорошо, я в деле.
-        t = 1
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('trent_head_ik'),
             target_name=self.get_automarker_name('head_alaric_near_far'), duration=2.25, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=t)
+            adjust_pos=True, adjust_orient=True, time_delay=1)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('trent_eye_ik'),
             target_name=self.get_automarker_name('head_alaric_near'), duration=1.25, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=t)
-        t += 4
+            adjust_orient=True, time_delay=1)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('trent_head_ik'),
             target_name=self.get_automarker_name('head_hatcher'), duration=2, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=t)
+            adjust_orient=True, time_delay=5)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('trent_eye_ik'),
             target_name=self.get_automarker_name('head_hatcher'), duration=1.25, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=t)
+            adjust_orient=True, time_delay=5)
         trent.facial(group=MAIN, index=150, auto_lip=True, extra_delay=0)
 
         # m06_offer 160: Hatcher.
         # Тогда встретимся на орбите и продолжим разговор там.
-        t = 0
-        cam_hatcher.set(group=MAIN, time_delay=t)
-        t += 2.5
-        hatcher.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRB_WALK_TRNS_270LV_XA_02, duration=15, time_delay=t)
+        departure_start = main_group.get_time()
+        cam_hatcher.set(group=MAIN)
+        hatcher.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRB_WALK_TRNS_270LV_XA_02, duration=15, time_delay=2.5)
         hatcher.facial(group=MAIN, index=160, auto_lip=True, extra_delay=0)
+        # Сохранить время финального движения при короткой последней реплике.
+        main_group.append_time(max(0, departure_start + 5.5 - main_group.get_time()))

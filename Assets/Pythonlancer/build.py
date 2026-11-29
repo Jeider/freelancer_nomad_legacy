@@ -63,6 +63,7 @@ def build(build_props: BuildProp):
         FileWriter.write_to_subfolder('en', db.get_file_name(), db.compile_en())
 
     data_folder = DataFolder(build_to_folder=build_props.folder)
+    # data_folder.sync_tractor_beams()  # хуета от ИИ
 
     data_folder.sync_equip('weapon_equip', GENERATED, core.weapons.get_weapon_equip())
     data_folder.sync_equip('weapon_good', GENERATED, core.weapons.get_weapon_good())
