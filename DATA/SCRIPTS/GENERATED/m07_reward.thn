@@ -1,0 +1,4154 @@
+duration=59.75037499999999
+
+entities={
+	{
+		entity_name="Scene_m07_reward",
+		type=SCENE,
+		template_name="",
+		template_id=0,
+		spatialprops={
+			pos={0,0,0},
+			orient={
+				{1,0,0},
+				{0,1,0},
+				{0,0,1}
+			}
+		},
+		up=Y_AXIS,
+		front=Z_AXIS,
+		ambient={
+		    0,
+		    0,
+		    0
+		}
+	},
+
+	{
+		entity_name="Monitor_1",
+		type=MONITOR,
+		template_name="",
+		template_id=0
+	},
+	{
+		entity_name="offscreen",
+		type=MARKER,
+		template_name="",
+		lt_grp=0,
+		srt_grp=0,
+		usr_flg=0,
+		flags=HIDDEN,
+		spatialprops={pos={-10000000,-10000,0},orient={ {1,0,0},{0,1,0},{0,0,1} } },
+	},
+
+	{
+		entity_name="offscreen_back",
+		type=MARKER,
+		template_name="",
+		lt_grp=0,
+		srt_grp=0,
+		usr_flg=0,
+		flags=HIDDEN,
+		spatialprops={pos={0,-10000,-10000000},orient={ {1,0,0},{0,1,0},{0,0,1} } },
+	},
+
+    
+	
+{
+    entity_name="DX_m07_reward_0010_darcy",
+    template_name="DX_m07_reward_0010_darcy",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0, spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}}, audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0}, userprops={category="Audio"}
+}
+        
+,
+
+{
+    entity_name="DX_m07_reward_0020_darcy",
+    template_name="DX_m07_reward_0020_darcy",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0, spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}}, audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0}, userprops={category="Audio"}
+}
+        
+,
+
+{
+    entity_name="DX_m07_reward_0030_darcy",
+    template_name="DX_m07_reward_0030_darcy",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0, spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}}, audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0}, userprops={category="Audio"}
+}
+        
+,
+
+{
+    entity_name="DX_m07_reward_0040_trent",
+    template_name="DX_m07_reward_0040_trent",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0, spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}}, audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0}, userprops={category="Audio"}
+}
+        
+,
+
+{
+    entity_name="DX_m07_reward_0050_darcy",
+    template_name="DX_m07_reward_0050_darcy",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0, spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}}, audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0}, userprops={category="Audio"}
+}
+        
+,
+
+{
+    entity_name="DX_m07_reward_0060_trent",
+    template_name="DX_m07_reward_0060_trent",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0, spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}}, audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0}, userprops={category="Audio"}
+}
+        
+     ,
+    
+
+	{
+    entity_name="automarker_default_point",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_offscreen_point",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, -10000.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_offscreen_back",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, -10000.00, -10000000.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocameras_left",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocameras_trentlook",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_trentchars_jabbaside",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_darcy_and_girlfriend",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_server01",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -2.50, 0.00, 0.50 },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_server03",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -2.50, 0.00, 3.80 },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_server04",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.70, 0.00, 0.50 },
+        orient={ 
+            { 0.0000000,0.0000001,1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { -1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_server05",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.70, 0.00, 4.20 },
+        orient={ 
+            { 0.0000000,0.0000001,1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { -1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_barocamera01",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.80, 0.00, 2.40 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_barocamera03",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -2.50, 0.00, 2.00 },
+        orient={ 
+            { -1.0000000,0.0000000,0.0000000 },
+            { -0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,-0.0000000,-1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_barocamera05",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 5.70, 0.00, -9.00 },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_alien05",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 5.60, 1.00, -9.10 },
+        orient={ 
+            { 0.7071068,-0.0000000,0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_barocamera06",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 4.10, 0.00, -10.60 },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_alien06",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 3.90, 0.32, -10.50 },
+        orient={ 
+            { 0.7071068,-0.0000000,0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_barocamera07",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.50, 0.00, -12.20 },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_alien07",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.40, -0.10, -12.20 },
+        orient={ 
+            { 0.7071068,-0.0000000,0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_barocamera08",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -5.70, 0.00, -9.00 },
+        orient={ 
+            { -0.7071068,0.0000000,-0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_alien08",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -5.70, 0.95, -9.00 },
+        orient={ 
+            { -0.7071068,-0.0000000,0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,0.0000001,-0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_barocamera09",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -4.10, 0.00, -10.60 },
+        orient={ 
+            { -0.7071068,0.0000000,-0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_alien09",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -4.10, 0.00, -10.60 },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_barocamera10",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -2.50, 0.00, -12.20 },
+        orient={ 
+            { -0.7071068,0.0000000,-0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Char_monkeyking",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -2.40, 0.00, -12.00 },
+        orient={ 
+            { -0.7071068,-0.0000000,0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,0.0000001,-0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Prop_alien01",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.80, 1.30, 2.32 },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_point_alien01_init",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.50, 1.30, 2.32 },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_point_alien01_top",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.50, 1.55, 2.32 },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Char_worm",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -2.65, 0.00, 2.10 },
+        orient={ 
+            { 0.0000000,0.0000001,1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { -1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_point_worm_init",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -1.65, 0.00, 2.10 },
+        orient={ 
+            { 0.0000000,0.0000001,1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { -1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocamera_inside01",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocamera_inside02",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocamera_objects",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocamera_objects02",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 15.00, -0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocamera_inside_samus",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={ 
+            { -0.7071068,0.0000000,-0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocamera_inside_jarjar",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={ 
+            { -0.7071068,0.0000000,-0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocamera_inside_olaf",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocamera_inside_elon",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_LIGHT_barocamera_inside_monkeyking",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={ 
+            { -0.7071068,-0.0000000,0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,0.0000001,-0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Char_trent",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.00, 0.00, 3.80 },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Char_jabba",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -1.00, 0.00, -3.00 },
+        orient={ 
+            { -1.0000000,0.0000000,0.0000000 },
+            { -0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,-0.0000000,-1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Char_darcy",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.00, 0.00, -7.50 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Char_assistant",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.00, 0.00, -8.50 },
+        orient={ 
+            { -1.0000000,0.0000000,0.0000000 },
+            { -0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,-0.0000000,-1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Char_gunner",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -1.00, 0.00, -5.00 },
+        orient={ 
+            { -1.0000000,0.0000000,0.0000000 },
+            { -0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,-0.0000000,-1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Char_doorkeeper",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -1.80, 0.00, -0.50 },
+        orient={ 
+            { -0.7071068,-0.0000000,0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,0.0000001,-0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_Char_leader",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -1.80, 0.00, -8.50 },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_start",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.00, 2.50, 5.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_start2",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.50, 1.70, 5.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_start_focus",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -2.00, 1.30, 3.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_start_focus2",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ -0.50, 1.30, 2.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_meeting",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.50, 4.00, -12.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_meeting2",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.50, 3.80, -12.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_meeting_focus",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.50, 0.50, -5.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.40, 1.70, -5.80 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_focus",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.90, 1.50, -7.50 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_top",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.30, 2.00, -5.30 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_top2",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.60, 2.00, -5.30 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_top_focus",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.90, 1.20, -8.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_top_focus2",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.80, 1.20, -8.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_official",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 3.50, 0.60, -4.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_official2",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 3.60, 0.60, -4.30 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_official_focus",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.40, 1.60, -8.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_darcy_official_focus2",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.40, 1.60, -7.90 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_trent",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 2.40, 1.57, -6.50 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_cam_trent_focus",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 1.80, 1.65, -5.30 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_ROOM_br_cambridge_trader",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, -0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="step1",
+    template_name="fs_fl_stone01",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0,
+    
+    spatialprops={
+        pos={0,0,0},
+        orient={
+            {1,0,0},{0,1,0},{0,0,1}
+        }
+    },
+    audioprops={attenuation=-100,pan=0,dmin=50,dmax=300,ain=360,aout=360,atout=0,rmix=0},
+    userprops={category="Audio"  , Priority="Story_Sound_1"  }
+}
+,
+{
+    entity_name="step2",
+    template_name="fs_fl_stone02",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0,
+    
+    spatialprops={
+        pos={0,0,0},
+        orient={
+            {1,0,0},{0,1,0},{0,0,1}
+        }
+    },
+    audioprops={attenuation=-100,pan=0,dmin=50,dmax=300,ain=360,aout=360,atout=0,rmix=0},
+    userprops={category="Audio"  , Priority="Story_Sound_1"  }
+}
+,
+{
+    entity_name="step3",
+    template_name="fs_fl_stone03",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0,
+    
+    spatialprops={
+        pos={0,0,0},
+        orient={
+            {1,0,0},{0,1,0},{0,0,1}
+        }
+    },
+    audioprops={attenuation=-100,pan=0,dmin=50,dmax=300,ain=360,aout=360,atout=0,rmix=0},
+    userprops={category="Audio"  , Priority="Story_Sound_1"  }
+}
+,
+{
+    entity_name="step4",
+    template_name="fs_fl_stone04",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0,
+    
+    spatialprops={
+        pos={0,0,0},
+        orient={
+            {1,0,0},{0,1,0},{0,0,1}
+        }
+    },
+    audioprops={attenuation=-100,pan=0,dmin=50,dmax=300,ain=360,aout=360,atout=0,rmix=0},
+    userprops={category="Audio"  , Priority="Story_Sound_1"  }
+}
+,
+{
+    entity_name="step1_cmdr",
+    template_name="fs_fl_stone02",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0,
+    
+    spatialprops={
+        pos={0,0,0},
+        orient={
+            {1,0,0},{0,1,0},{0,0,1}
+        }
+    },
+    audioprops={attenuation=-20,pan=0,dmin=50,dmax=300,ain=360,aout=360,atout=0,rmix=0},
+    userprops={category="Audio"  , Priority="Story_Sound_1"  }
+}
+,
+{
+    entity_name="step2_cmdr",
+    template_name="fs_fl_stone03",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0,
+    
+    spatialprops={
+        pos={0,0,0},
+        orient={
+            {1,0,0},{0,1,0},{0,0,1}
+        }
+    },
+    audioprops={attenuation=-20,pan=0,dmin=50,dmax=300,ain=360,aout=360,atout=0,rmix=0},
+    userprops={category="Audio"  , Priority="Story_Sound_1"  }
+}
+,
+{
+    entity_name="step3_cmdr",
+    template_name="fs_fl_stone04",
+    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0,
+    
+    spatialprops={
+        pos={0,0,0},
+        orient={
+            {1,0,0},{0,1,0},{0,0,1}
+        }
+    },
+    audioprops={attenuation=-20,pan=0,dmin=50,dmax=300,ain=360,aout=360,atout=0,rmix=0},
+    userprops={category="Audio"  , Priority="Story_Sound_1"  }
+}
+,
+{
+    entity_name="LIGHT_barocameras_left",
+    type=LIGHT,
+    template_name="",
+    lt_grp=55,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={
+            
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.6, 0.6, 0.8
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.2, 0.4, 0.1
+        },
+        direction={
+            -1, 0, 0
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocameras_trentlook",
+    type=LIGHT,
+    template_name="",
+    lt_grp=56,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={
+            
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.6, 0.6, 0.8
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.2, 0.4, 0.1
+        },
+        direction={
+            -1, 0, 0
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_trentchars_jabbaside",
+    type=LIGHT,
+    template_name="",
+    lt_grp=56,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={
+            
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+        
+        }
+    },
+    lightprops={
+        on=N,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.5, 0.5, 0.5
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.2, 0.2, 0.2
+        },
+        direction={
+            1, 0, 0
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_darcy_and_girlfriend",
+    type=LIGHT,
+    template_name="",
+    lt_grp=60,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={
+            
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            1, 1, 1
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.3, 0.4, 0.55
+        },
+        direction={
+            1, 0, 0
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="Prop_server01",
+    type=COMPOUND,
+    template_name="m7_server",
+    lt_grp=6,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -2.50, 0.00, 0.50
+        },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 }, 
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_server03",
+    type=COMPOUND,
+    template_name="m7_server",
+    lt_grp=6,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -2.50, 0.00, 3.80
+        },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 }, 
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_server04",
+    type=COMPOUND,
+    template_name="m7_server",
+    lt_grp=6,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            2.70, 0.00, 0.50
+        },
+        orient={ 
+            { 0.0000000,0.0000001,1.0000000 }, 
+            { 0.0000000,1.0000000,-0.0000001 },
+            { -1.0000000,0.0000000,0.0000000 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_server05",
+    type=COMPOUND,
+    template_name="m7_server",
+    lt_grp=6,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            2.70, 0.00, 4.20
+        },
+        orient={ 
+            { 0.0000000,0.0000001,1.0000000 }, 
+            { 0.0000000,1.0000000,-0.0000001 },
+            { -1.0000000,0.0000000,0.0000000 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_barocamera01",
+    type=COMPOUND,
+    template_name="m7_barocamera",
+    lt_grp=6,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            2.80, 0.00, 2.40
+        },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 }, 
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_barocamera03",
+    type=COMPOUND,
+    template_name="m7_barocamera",
+    lt_grp=6,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -2.50, 0.00, 2.00
+        },
+        orient={ 
+            { -1.0000000,0.0000000,0.0000000 }, 
+            { -0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,-0.0000000,-1.0000000 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_barocamera05",
+    type=COMPOUND,
+    template_name="m7_barocamera",
+    lt_grp=7,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            5.70, 0.00, -9.00
+        },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 }, 
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_alien05",
+    type=COMPOUND,
+    template_name="m7_olaf",
+    lt_grp=52,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            5.60, 1.00, -9.10
+        },
+        orient={ 
+            { 0.7071068,-0.0000000,0.7071068 }, 
+            { -0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,-0.0000001,0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_barocamera06",
+    type=COMPOUND,
+    template_name="m7_barocamera_tall",
+    lt_grp=7,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            4.10, 0.00, -10.60
+        },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 }, 
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_alien06",
+    type=COMPOUND,
+    template_name="m7_jarjar",
+    lt_grp=51,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            3.90, 0.32, -10.50
+        },
+        orient={ 
+            { 0.7071068,-0.0000000,0.7071068 }, 
+            { -0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,-0.0000001,0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_barocamera07",
+    type=COMPOUND,
+    template_name="m7_barocamera_tall",
+    lt_grp=7,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            2.50, 0.00, -12.20
+        },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 }, 
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_alien07",
+    type=COMPOUND,
+    template_name="m7_samus",
+    lt_grp=50,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            2.40, -0.10, -12.20
+        },
+        orient={ 
+            { 0.7071068,-0.0000000,0.7071068 }, 
+            { -0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,-0.0000001,0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_barocamera08",
+    type=COMPOUND,
+    template_name="m7_barocamera",
+    lt_grp=7,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -5.70, 0.00, -9.00
+        },
+        orient={ 
+            { -0.7071068,0.0000000,-0.7071068 }, 
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_alien08",
+    type=COMPOUND,
+    template_name="m7_mole",
+    lt_grp=55,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -5.70, 0.95, -9.00
+        },
+        orient={ 
+            { -0.7071068,-0.0000000,0.7071068 }, 
+            { 0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,0.0000001,-0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_barocamera09",
+    type=COMPOUND,
+    template_name="m7_barocamera_tall",
+    lt_grp=7,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -4.10, 0.00, -10.60
+        },
+        orient={ 
+            { -0.7071068,0.0000000,-0.7071068 }, 
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_alien09",
+    type=COMPOUND,
+    template_name="m7_elon",
+    lt_grp=53,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -4.10, 0.00, -10.60
+        },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 }, 
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Prop_barocamera10",
+    type=COMPOUND,
+    template_name="m7_barocamera_tall",
+    lt_grp=7,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -2.50, 0.00, -12.20
+        },
+        orient={ 
+            { -0.7071068,0.0000000,-0.7071068 }, 
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Char_monkeyking",
+    type=DEFORMABLE,
+    template_name="m07_monkeyking",
+    lt_grp=54,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -2.40, 0.00, -12.00
+        },
+        orient={ 
+            { -0.7071068,-0.0000000,0.7071068 }, 
+            { 0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,0.0000001,-0.7071068 }
+         }
+    },
+    compoundprops={
+        floor_height=0
+    },
+    userprops={
+        
+        category="Character"
+    }
+}
+,
+{
+    entity_name="char_ik_Char_monkeyking_head_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="char_ik_Char_monkeyking_eye_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="Prop_alien01",
+    type=COMPOUND,
+    template_name="m7_facehugger",
+    lt_grp=15,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            2.80, 1.30, 2.32
+        },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 }, 
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    },
+    userprops={
+        category="Prop"
+    }
+}
+,
+{
+    entity_name="Char_worm",
+    type=DEFORMABLE,
+    template_name="worm",
+    lt_grp=5,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -2.65, 0.00, 2.10
+        },
+        orient={ 
+            { 0.0000000,0.0000001,1.0000000 }, 
+            { 0.0000000,1.0000000,-0.0000001 },
+            { -1.0000000,0.0000000,0.0000000 }
+         }
+    },
+    compoundprops={
+        floor_height=1.2
+    },
+    userprops={
+        
+        category="Character"
+    }
+}
+,
+{
+    entity_name="char_ik_Char_worm_head_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="char_ik_Char_worm_eye_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocamera_inside01",
+    type=LIGHT,
+    template_name="",
+    lt_grp=5,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={
+            
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.9, 1, 0
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            1, 0.5, 0.25
+        },
+        direction={
+            0, -0.8, -0.2
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocamera_inside02",
+    type=LIGHT,
+    template_name="",
+    lt_grp=15,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={
+            
+            { 0.7071068,0.0000000,-0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.4, 0.5, 0
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.5, 0.25, 0
+        },
+        direction={
+            0, 0, 1
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocamera_objects",
+    type=LIGHT,
+    template_name="",
+    lt_grp=6,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 1.00, -0.00 },
+        orient={
+            
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.2, 0.2, 0.5
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.3, 0.3, 0.2
+        },
+        direction={
+            0.2, 0, -0.5
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocamera_objects02",
+    type=LIGHT,
+    template_name="",
+    lt_grp=7,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 15.00, -0.00 },
+        orient={
+            
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.5, 0.5, 0.9
+        },
+        specular={
+            0, 1, 0
+        },
+        ambient={
+            0.9, 0.3, 0
+        },
+        direction={
+            0.2, 0, -0.5
+        },
+        range=5000,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocamera_inside_samus",
+    type=LIGHT,
+    template_name="",
+    lt_grp=50,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={
+            
+            { -0.7071068,0.0000000,-0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.9, 1, 0
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.8, 0.5, 0.5
+        },
+        direction={
+            -0.5, -0.5, 0
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocamera_inside_jarjar",
+    type=LIGHT,
+    template_name="",
+    lt_grp=51,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={
+            
+            { -0.7071068,0.0000000,-0.7071068 },
+            { -0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,0.0000001,-0.7071068 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.9, 1, 0
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.8, 0.2, 0.1
+        },
+        direction={
+            1, 0, 0
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocamera_inside_olaf",
+    type=LIGHT,
+    template_name="",
+    lt_grp=52,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={
+            
+            { 0.0000000,-0.0000001,-1.0000000 },
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.9, 1, 0
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.5, 0.5, 0.25
+        },
+        direction={
+            0, -0.5, -0.5
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocamera_inside_elon",
+    type=LIGHT,
+    template_name="",
+    lt_grp=53,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={
+            
+            { 0.7071068,0.0000000,-0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.6, 0.6, 0
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.7, 0.5, 0.2
+        },
+        direction={
+            -1, 0, 0
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_barocamera_inside_monkeyking",
+    type=LIGHT,
+    template_name="",
+    lt_grp=54,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 0.00, 10.00, -0.00 },
+        orient={
+            
+            { -0.7071068,-0.0000000,0.7071068 },
+            { 0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,0.0000001,-0.7071068 }
+        
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.9, 1, 0
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0.2, 0.3, 0.6
+        },
+        direction={
+            -1, 0, 0
+        },
+        range=150555,
+        cutoff=30,
+        type=L_DIRECT,
+        theta=26.999985,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="Char_trent",
+    type=DEFORMABLE,
+    template_name="trent",
+    lt_grp=56,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            1.00, 0.00, 3.80
+        },
+        orient={ 
+            { 0.0000000,-0.0000001,-1.0000000 }, 
+            { 0.0000000,1.0000000,-0.0000001 },
+            { 1.0000000,0.0000000,0.0000000 }
+         }
+    },
+    compoundprops={
+        floor_height=0
+    },
+    userprops={
+        Actor="Player",
+        category="Character"
+    }
+}
+,
+{
+    entity_name="char_ik_Char_trent_head_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="char_ik_Char_trent_eye_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="Char_jabba",
+    type=DEFORMABLE,
+    template_name="jabba",
+    lt_grp=55,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -1.00, 0.00, -3.00
+        },
+        orient={ 
+            { -1.0000000,0.0000000,0.0000000 }, 
+            { -0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,-0.0000000,-1.0000000 }
+         }
+    },
+    compoundprops={
+        floor_height=0
+    },
+    userprops={
+        Actor="Jabba",
+        category="Character"
+    }
+}
+,
+{
+    entity_name="char_ik_Char_jabba_head_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="char_ik_Char_jabba_eye_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="Char_darcy",
+    type=DEFORMABLE,
+    template_name="darcy",
+    lt_grp=60,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            2.00, 0.00, -7.50
+        },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 }, 
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    },
+    compoundprops={
+        floor_height=0
+    },
+    userprops={
+        Actor="Darcy",
+        category="Character"
+    }
+}
+,
+{
+    entity_name="char_ik_Char_darcy_head_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="char_ik_Char_darcy_eye_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="Char_assistant",
+    type=DEFORMABLE,
+    template_name="m07_female_br_officer",
+    lt_grp=60,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            2.00, 0.00, -8.50
+        },
+        orient={ 
+            { -1.0000000,0.0000000,0.0000000 }, 
+            { -0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,-0.0000000,-1.0000000 }
+         }
+    },
+    compoundprops={
+        floor_height=0
+    },
+    userprops={
+        Actor="Assistant",
+        category="Character"
+    }
+}
+,
+{
+    entity_name="char_ik_Char_assistant_head_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="char_ik_Char_assistant_eye_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="Char_gunner",
+    type=DEFORMABLE,
+    template_name="m07_male_br_officer_gunner",
+    lt_grp=55,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC,
+    spatialprops={
+        pos={
+            -1.00, 0.00, -5.00
+        },
+        orient={ 
+            { -1.0000000,0.0000000,0.0000000 }, 
+            { -0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,-0.0000000,-1.0000000 }
+         }
+    },
+    compoundprops={
+        floor_height=0
+    },
+    userprops={
+        Actor="Gunner",
+        category="Character"
+    }
+}
+,
+{
+    entity_name="char_ik_Char_gunner_head_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="char_ik_Char_gunner_eye_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="Char_doorkeeper",
+    type=DEFORMABLE,
+    template_name="m07_male_br_officer_marksman",
+    lt_grp=55,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -1.80, 0.00, -0.50
+        },
+        orient={ 
+            { -0.7071068,-0.0000000,0.7071068 }, 
+            { 0.0000000,1.0000000,0.0000001 },
+            { -0.7071068,0.0000001,-0.7071068 }
+         }
+    },
+    compoundprops={
+        floor_height=0
+    },
+    userprops={
+        Actor="Doorkeeper",
+        category="Character"
+    }
+}
+,
+{
+    entity_name="char_ik_Char_doorkeeper_head_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="char_ik_Char_doorkeeper_eye_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="Char_leader",
+    type=DEFORMABLE,
+    template_name="m07_male_br_officer",
+    lt_grp=3,
+    srt_grp=0,
+    usr_flg=0,
+    flags=LIT_DYNAMIC + LIT_AMBIENT,
+    spatialprops={
+        pos={
+            -1.80, 0.00, -8.50
+        },
+        orient={ 
+            { 0.7071068,0.0000000,-0.7071068 }, 
+            { 0.0000000,1.0000000,0.0000001 },
+            { 0.7071068,-0.0000001,0.7071068 }
+         }
+    },
+    compoundprops={
+        floor_height=0
+    },
+    userprops={
+        Actor="Policeleader",
+        category="Character"
+    }
+}
+,
+{
+    entity_name="char_ik_Char_leader_head_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="char_ik_Char_leader_eye_ik",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 0.00, 0.00, 0.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="cam_start",
+    type=CAMERA,
+    template_name="", lt_grp=0, srt_grp=0, usr_flg=0,
+    flags=HIDDEN,
+    spatialprops={
+        pos={ 1.00, 2.50, 5.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    },
+    cameraprops={
+        fovh=20,
+        hvaspect=1.85,
+        nearplane=0.2,
+        farplane=5000
+    }
+}
+,
+{
+    entity_name="cam_darcy_meeting",
+    type=CAMERA,
+    template_name="", lt_grp=0, srt_grp=0, usr_flg=0,
+    flags=HIDDEN,
+    spatialprops={
+        pos={ 0.50, 4.00, -12.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    },
+    cameraprops={
+        fovh=20,
+        hvaspect=1.85,
+        nearplane=0.2,
+        farplane=5000
+    }
+}
+,
+{
+    entity_name="cam_darcy",
+    type=CAMERA,
+    template_name="", lt_grp=0, srt_grp=0, usr_flg=0,
+    flags=HIDDEN,
+    spatialprops={
+        pos={ 2.40, 1.70, -5.80 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    },
+    cameraprops={
+        fovh=15,
+        hvaspect=1.85,
+        nearplane=0.2,
+        farplane=5000
+    }
+}
+,
+{
+    entity_name="cam_darcy_top",
+    type=CAMERA,
+    template_name="", lt_grp=0, srt_grp=0, usr_flg=0,
+    flags=HIDDEN,
+    spatialprops={
+        pos={ 2.30, 2.00, -5.30 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    },
+    cameraprops={
+        fovh=18,
+        hvaspect=1.85,
+        nearplane=0.2,
+        farplane=5000
+    }
+}
+,
+{
+    entity_name="cam_darcy_official",
+    type=CAMERA,
+    template_name="", lt_grp=0, srt_grp=0, usr_flg=0,
+    flags=HIDDEN,
+    spatialprops={
+        pos={ 3.50, 0.60, -4.00 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    },
+    cameraprops={
+        fovh=13,
+        hvaspect=1.85,
+        nearplane=0.2,
+        farplane=5000
+    }
+}
+,
+{
+    entity_name="cam_trent",
+    type=CAMERA,
+    template_name="", lt_grp=0, srt_grp=0, usr_flg=0,
+    flags=HIDDEN,
+    spatialprops={
+        pos={ 2.40, 1.57, -6.50 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    },
+    cameraprops={
+        fovh=18,
+        hvaspect=1.85,
+        nearplane=0.2,
+        farplane=5000
+    }
+}
+}
+
+events={
+
+    {
+    0,
+    ATTACH_ENTITY,
+    {
+        "cam_start",
+        "automarker_cam_start_focus"
+    },
+    {
+        duration=70, offset={0,0,0},
+        up=Y_AXIS, front=NEG_Z_AXIS, target_part="", target_type=ROOT, flags=LOOK_AT
+    }
+}
+,
+{
+    0,
+    ATTACH_ENTITY,
+    {
+        "cam_darcy_meeting",
+        "automarker_cam_darcy_meeting_focus"
+    },
+    {
+        duration=70, offset={0,0,0},
+        up=Y_AXIS, front=NEG_Z_AXIS, target_part="", target_type=ROOT, flags=LOOK_AT
+    }
+}
+,
+{
+    0,
+    ATTACH_ENTITY,
+    {
+        "cam_darcy",
+        "automarker_cam_darcy_focus"
+    },
+    {
+        duration=70, offset={0,0,0},
+        up=Y_AXIS, front=NEG_Z_AXIS, target_part="", target_type=ROOT, flags=LOOK_AT
+    }
+}
+,
+{
+    0,
+    ATTACH_ENTITY,
+    {
+        "cam_darcy_top",
+        "automarker_cam_darcy_top_focus"
+    },
+    {
+        duration=70, offset={0,0,0},
+        up=Y_AXIS, front=NEG_Z_AXIS, target_part="", target_type=ROOT, flags=LOOK_AT
+    }
+}
+,
+{
+    0,
+    ATTACH_ENTITY,
+    {
+        "cam_darcy_official",
+        "automarker_cam_darcy_official_focus"
+    },
+    {
+        duration=70, offset={0,0,0},
+        up=Y_AXIS, front=NEG_Z_AXIS, target_part="", target_type=ROOT, flags=LOOK_AT
+    }
+}
+,
+{
+    0,
+    ATTACH_ENTITY,
+    {
+        "cam_trent",
+        "automarker_cam_trent_focus"
+    },
+    {
+        duration=70, offset={0,0,0},
+        up=Y_AXIS, front=NEG_Z_AXIS, target_part="", target_type=ROOT, flags=LOOK_AT
+    }
+}
+,
+{
+    0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "LIGHT_trentchars_jabbaside"
+    },
+    {
+        duration=0,
+        target_type=ROOT,
+        spatialprops={
+            axisrot={
+                -25,
+                Y_AXIS
+            }
+        }
+        
+    }
+}
+,
+{
+    0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "LIGHT_darcy_and_girlfriend"
+    },
+    {
+        duration=0,
+        target_type=ROOT,
+        spatialprops={
+            axisrot={
+                25,
+                Y_AXIS
+            }
+        }
+        
+    }
+}
+,
+{
+    0,
+    START_MOTION,
+    {"Char_monkeyking"},
+    {animation="Sc_MLBODY_STND_IDLE_BIG_000LV_xa_05",
+     duration=0.1, time_scale=1, start_time=0, weight=1, heading=-1
+     , event_flags=2   
+     
+     }
+}
+,
+{
+    0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "Char_worm"
+    },
+    {
+        duration=0,
+        target_type=ROOT,
+        spatialprops={
+            axisrot={
+                -90,
+                Z_AXIS
+            }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    0,
+    START_MOTION,
+    {"Char_worm"},
+    {animation="Sc_Sc_s069x_worm_A",
+     duration=12.5, time_scale=0.125, start_time=0, weight=1, heading=-1
+       
+     
+     }
+}
+,
+{
+    0,
+    START_MOTION,
+    {"Char_jabba"},
+    {animation="Sc_MLBODY_WLKG_000LV_XA_01",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+     , event_flags=2   
+     
+     }
+}
+,
+{
+    0,
+    START_MOTION,
+    {"Char_gunner"},
+    {animation="Sc_MLBODY_WALK_HOLD_GUN_RHAND_000LV_XB_01",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+     , event_flags=2   
+     
+     }
+}
+,
+{
+    0,
+    START_MOTION,
+    {"Char_doorkeeper"},
+    {animation="Sc_MLBODY_STND_HOLD_RIFLE_MILI_000LV_XA_05",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+     , event_flags=2   
+     
+     }
+}
+,
+{
+    0,
+    START_MOTION,
+    {"Char_leader"},
+    {animation="Sc_MLBODY_STND_LOOK_AROU_CASL_000LV_XA_08",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+     , event_flags=2   
+     
+     }
+}
+,
+{
+    0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "Char_trent"
+    },
+    {
+        duration=0,
+        target_type=ROOT,
+        spatialprops={
+            axisrot={
+                15,
+                Y_AXIS
+            }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    0,
+    START_MOTION,
+    {"Char_trent"},
+    {animation="Sc_MLBODY_STND_FSTHIPB_HOLD_000LV_XA_02",
+     duration=5, time_scale=0.5, start_time=0, weight=1, heading=-1
+       
+     
+     }
+}
+,
+{
+    0,
+    START_IK,
+    {
+        "Char_trent",
+        "Char_jabba"
+    },
+    {
+        duration=9.01,
+        end_effector="Body_Head", transition_duration=2,
+        target_part="Body_Head", target_type=PART,
+        count_to_root=1, damping=1, up=NEG_Y_AXIS, front=Z_AXIS, point_at=1, move_to=0, event_flags=128
+    }
+}
+,
+{
+    0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "cam_start",
+        "automarker_cam_start2"
+    },
+    {
+        duration=10,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "automarker_cam_start_focus",
+        "automarker_cam_start_focus2"
+    },
+    {
+        duration=10,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    0,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_AT-EASE_HOLD_000LV_XA_01",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+       
+     
+     }
+}
+,
+{
+    0,
+    START_MOTION,
+    {"Char_assistant"},
+    {animation="Sc_FMBODY_STND_IDLE_000LV_xa_05",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+     , event_flags=2   
+     
+     }
+}
+,
+{
+    0,
+    START_AUDIO_PROP_ANIM,
+    {
+        "step1"
+    },
+    {
+        duration=3,
+        audioprops={
+            attenuation=-15
+        }
+    }
+}
+,
+{
+    0,
+    START_AUDIO_PROP_ANIM,
+    {
+        "step2"
+    },
+    {
+        duration=3,
+        audioprops={
+            attenuation=-15
+        }
+    }
+}
+,
+{
+    0,
+    START_AUDIO_PROP_ANIM,
+    {
+        "step3"
+    },
+    {
+        duration=3,
+        audioprops={
+            attenuation=-15
+        }
+    }
+}
+,
+{
+    0.01,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_start"
+    }
+}
+,
+{
+    0.2,
+    START_SOUND,
+    {"step3"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    0.5,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "LIGHT_trentchars_jabbaside"
+    },
+    {
+        duration=0,
+        target_type=ROOT,
+        spatialprops={
+            axisrot={
+                -15,
+                X_AXIS
+            }
+        }
+        
+    }
+}
+,
+{
+    0.7,
+    START_SOUND,
+    {"step1"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    1.4,
+    START_SOUND,
+    {"step2"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    2.0999999999999996,
+    START_SOUND,
+    {"step3"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    2.8,
+    START_SOUND,
+    {"step2"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    3.5,
+    START_SOUND,
+    {"step1"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    4.2,
+    START_SOUND,
+    {"step3"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    4.7,
+    START_SOUND,
+    {"step4"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    5.3,
+    START_SOUND,
+    {"step2"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    5.8999999999999995,
+    START_SOUND,
+    {"step3"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    6.6,
+    START_SOUND,
+    {"step1"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    7.3,
+    START_SOUND,
+    {"step3"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    8.0,
+    START_SOUND,
+    {"step2"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    8.0,
+    START_AUDIO_PROP_ANIM,
+    {
+        "step1"
+    },
+    {
+        duration=3,
+        audioprops={
+            attenuation=-30
+        }
+    }
+}
+,
+{
+    8.0,
+    START_AUDIO_PROP_ANIM,
+    {
+        "step2"
+    },
+    {
+        duration=3,
+        audioprops={
+            attenuation=-30
+        }
+    }
+}
+,
+{
+    8.0,
+    START_AUDIO_PROP_ANIM,
+    {
+        "step3"
+    },
+    {
+        duration=3,
+        audioprops={
+            attenuation=-30
+        }
+    }
+}
+,
+{
+    8.7,
+    START_SOUND,
+    {"step3"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    9.399999999999999,
+    START_SOUND,
+    {"step4"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    9.999999999999998,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "Char_trent"
+    },
+    {
+        duration=2,
+        target_type=ROOT,
+        spatialprops={
+            axisrot={
+                -15,
+                Y_AXIS
+            }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    9.999999999999998,
+    START_MOTION,
+    {"Char_trent"},
+    {animation="Sc_MLBODY_STND_WALK_TRNS_090LV_XA_02",
+     duration=5, time_scale=1, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    9.999999999999998,
+    START_IK,
+    {
+        "Char_trent",
+        "Char_darcy"
+    },
+    {
+        duration=25,
+        end_effector="Body_Head", transition_duration=2,
+        target_part="Body_Head", target_type=PART,
+        count_to_root=1, damping=1, up=NEG_Y_AXIS, front=Z_AXIS, point_at=1, move_to=0, event_flags=128
+    }
+}
+,
+{
+    10.099999999999998,
+    START_SOUND,
+    {"step3"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    10.599999999999998,
+    START_SOUND,
+    {"step1"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    10.999999999999998,
+    START_MOTION,
+    {"Char_assistant"},
+    {animation="Sc_FMBODY_STND_CONV_HNDS_CASL_000LV_xa_03",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+       
+     
+     }
+}
+,
+{
+    10.999999999999998,
+    START_SOUND,
+    {"step3"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    11.199999999999998,
+    START_SOUND,
+    {"step1_cmdr"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    11.499999999999998,
+    START_SOUND,
+    {"step2"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    11.699999999999998,
+    START_SOUND,
+    {"step2_cmdr"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    12.099999999999998,
+    START_SOUND,
+    {"step3"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    12.199999999999998,
+    START_SOUND,
+    {"step1_cmdr"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    12.499999999999998,
+    START_LIGHT_PROP_ANIM,
+    {
+        "LIGHT_barocameras_trentlook"
+    },
+    {
+        duration=0,
+        lightprops={
+            on = N
+        }
+        
+    }
+}
+,
+{
+    12.499999999999998,
+    START_LIGHT_PROP_ANIM,
+    {
+        "LIGHT_trentchars_jabbaside"
+    },
+    {
+        duration=0,
+        lightprops={
+            on = Y
+        }
+        
+    }
+}
+,
+{
+    12.499999999999998,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_darcy_meeting"
+    }
+}
+,
+{
+    12.499999999999998,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "cam_darcy_meeting",
+        "automarker_cam_darcy_meeting2"
+    },
+    {
+        duration=5,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    12.499999999999998,
+    START_MOTION,
+    {"Char_trent"},
+    {animation="Sc_MLBODY_WLKG_000LV_XA_01",
+     duration=5.2, time_scale=1, start_time=0, weight=1, heading=-1
+     , event_flags=2   
+     
+     }
+}
+,
+{
+    12.499999999999998,
+    START_SOUND,
+    {"step3_cmdr"},
+    {
+        duration=5, start_time=0
+        
+    }
+}
+,
+{
+    12.509999999999998,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "Char_trent"
+    },
+    {
+        duration=3,
+        target_type=ROOT,
+        spatialprops={
+            axisrot={
+                -12,
+                Y_AXIS
+            }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    12.999999999999998,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_AT-EASE_RLEASE_000LV_XA_02",
+     duration=2, time_scale=0.7, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    12.999999999999998,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_dx_s070x_3001_Jacobi",
+     duration=25, time_scale=0.8, start_time=0, weight=1, heading=-1
+       , trans_time=0.25 
+     
+     }
+}
+,
+{
+    13.999999999999998,
+    START_MOTION,
+    {"Char_assistant"},
+    {animation="Sc_FMBODY_STND_CONV_HNDSDN_TRNS_000LV_XA_01",
+     duration=100, time_scale=0.8, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    14.999999999999998,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_POINT_RHND_000LV_A_03",
+     duration=100, time_scale=0.8, start_time=0, weight=1, heading=-1
+       , trans_time=0.5 
+     
+     }
+}
+,
+{
+    15.999999999999998,
+    START_MOTION,
+    {"Char_assistant"},
+    {animation="Sc_FMBODY_STND_SALUT_000LV_XA_03",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    17.0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "Char_trent"
+    },
+    {
+        duration=4,
+        target_type=ROOT,
+        spatialprops={
+            axisrot={
+                7,
+                Y_AXIS
+            }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    17.7,
+    START_MOTION,
+    {"Char_trent"},
+    {animation="Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02",
+     duration=6.5, time_scale=1, start_time=0, weight=1, heading=-1
+       
+     
+     }
+}
+,
+{
+    18.0,
+    START_LIGHT_PROP_ANIM,
+    {
+        "LIGHT_trentchars_jabbaside"
+    },
+    {
+        duration=2,
+        lightprops={
+             diffuse = { 1, 1, 1 },  ambient = { 0.3, 0.4, 0.55 }
+        }
+        
+    }
+}
+,
+{
+    18.0,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_TURN_180LV_XA_04",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    18.0,
+    START_MOTION,
+    {"Char_assistant"},
+    {animation="Sc_FMBODY_STND_WALK_TRNS_180LV_XA_02",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    20.0,
+    START_IK,
+    {
+        "Char_darcy",
+        "Char_trent"
+    },
+    {
+        duration=25,
+        end_effector="Body_Head", transition_duration=2,
+        target_part="Body_Head", target_type=PART,
+        count_to_root=1, damping=1, up=NEG_Y_AXIS, front=Z_AXIS, point_at=1, move_to=0, event_flags=128
+    }
+}
+,
+{
+    20.0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "Char_assistant",
+        "automarker_offscreen_point"
+    },
+    {
+        duration=0,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+    }
+}
+,
+{
+    20.0,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_darcy_official"
+    }
+}
+,
+{
+    20.0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "cam_darcy_official",
+        "automarker_cam_darcy_official2"
+    },
+    {
+        duration=10,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+    }
+}
+,
+{
+    20.0,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "automarker_cam_darcy_official_focus",
+        "automarker_cam_darcy_official_focus2"
+    },
+    {
+        duration=10,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+    }
+}
+,
+{
+    22.0,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_CROSS_ARMS_000LV_xa_03",
+     duration=100, time_scale=0.9, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    20.0,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+}
+,
+{
+    23.7,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+}
+,
+{
+    27.4,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.16,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=0.54 }
+}
+,
+{
+    20.0,
+    START_SOUND,
+    {
+        "DX_m07_reward_0010_darcy"
+    },
+    {
+        duration=20
+    }
+}
+,
+{
+    27.8558125,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03",
+     duration=100, time_scale=0.8, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    30.8558125,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_darcy_top"
+    }
+}
+,
+{
+    30.8558125,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "cam_darcy_top",
+        "automarker_cam_darcy_top2"
+    },
+    {
+        duration=17,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+    }
+}
+,
+{
+    30.8558125,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "automarker_cam_darcy_top_focus",
+        "automarker_cam_darcy_top_focus2"
+    },
+    {
+        duration=17,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+    }
+}
+,
+{
+    31.8558125,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
+     duration=100, time_scale=0.6, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    36.8558125,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
+     duration=100, time_scale=0.4, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    30.8558125,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+}
+,
+{
+    34.5558125,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+}
+,
+{
+    38.2558125,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=2.17,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.53 }
+}
+,
+{
+    30.8558125,
+    START_SOUND,
+    {
+        "DX_m07_reward_0020_darcy"
+    },
+    {
+        duration=20
+    }
+}
+,
+{
+    39.2244375,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_AT-EASE_HSEC_RLEASE_000LV_XA_02",
+     duration=100, time_scale=0.8, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    39.7244375,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+}
+,
+{
+    43.4244375,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=2.74,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.96 }
+}
+,
+{
+    39.7244375,
+    START_SOUND,
+    {
+        "DX_m07_reward_0030_darcy"
+    },
+    {
+        duration=20
+    }
+}
+,
+{
+    44.663333333333334,
+    START_MOTION,
+    {"Char_trent"},
+    {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
+     duration=10, time_scale=1, start_time=0, weight=1, heading=-1
+     , event_flags=2   
+     
+     }
+}
+,
+{
+    45.46333333333333,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_trent"
+    }
+}
+,
+{
+    45.46333333333333,
+    START_MOTION,
+    {"Char_trent"},
+    { animation='Sc_dx_s020x_1601_Trent',duration=4.02,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.88 }
+}
+,
+{
+    45.46333333333333,
+    START_SOUND,
+    {
+        "DX_m07_reward_0040_trent"
+    },
+    {
+        duration=20
+    }
+}
+,
+{
+    48.78733333333333,
+    START_IK,
+    {
+        "Char_darcy",
+        "Char_trent"
+    },
+    {
+        duration=5,
+        end_effector="Body_Head", transition_duration=2,
+        target_part="Body_Head", target_type=PART,
+        count_to_root=1, damping=1, up=NEG_Y_AXIS, front=Z_AXIS, point_at=1, move_to=0, event_flags=128
+    }
+}
+,
+{
+    48.78733333333333,
+    START_IK,
+    {
+        "Char_darcy",
+        "Char_trent"
+    },
+    {
+        duration=5,
+        end_effector="Eye IK Left", transition_duration=1,
+        target_part="Body_Head", target_type=PART,
+        count_to_root=1, damping=1, up=NEG_Y_AXIS, front=Z_AXIS, point_at=1, move_to=0, event_flags=128
+    }
+}
+,
+{
+    48.78733333333333,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_darcy"
+    }
+}
+,
+{
+    48.78733333333333,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_AT-EASE_HSEC_RLEASE_000LV_XA_02",
+     duration=100, time_scale=0.8, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    48.78733333333333,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+}
+,
+{
+    52.48733333333333,
+    START_MOTION,
+    {"Char_darcy"},
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=1.36,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.34 }
+}
+,
+{
+    48.78733333333333,
+    START_SOUND,
+    {
+        "DX_m07_reward_0050_darcy"
+    },
+    {
+        duration=20
+    }
+}
+,
+{
+    53.14637499999999,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMHEAD_MOTION_WINK_000LV_XA_%",
+     duration=25, time_scale=0.5, start_time=0.8, weight=1, heading=-1
+       , trans_time=0.2 
+     
+     }
+}
+,
+{
+    54.14637499999999,
+    START_MOTION,
+    {"Char_darcy"},
+    {animation="Sc_FMBODY_STND_WALK_TRNS_090LV_XA_02",
+     duration=100, time_scale=1, start_time=0, weight=1, heading=-1
+       , trans_time=1 
+     
+     }
+}
+,
+{
+    55.14637499999999,
+    START_IK,
+    {
+        "Char_trent",
+        "Char_darcy"
+    },
+    {
+        duration=25,
+        end_effector="Body_Head", transition_duration=4,
+        target_part="Body_Head", target_type=PART,
+        count_to_root=1, damping=1, up=NEG_Y_AXIS, front=Z_AXIS, point_at=1, move_to=0, event_flags=128
+    }
+}
+,
+{
+    56.14637499999999,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_trent"
+    }
+}
+,
+{
+    56.14637499999999,
+    START_MOTION,
+    {"Char_trent"},
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.30,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.60 }
+}
+,
+{
+    56.14637499999999,
+    START_SOUND,
+    {
+        "DX_m07_reward_0060_trent"
+    },
+    {
+        duration=20
+    }
+}
+
+}

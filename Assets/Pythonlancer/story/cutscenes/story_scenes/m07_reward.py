@@ -101,9 +101,9 @@ class M07RewardScene(Scene):
     def action(self):
         main_group = self.get_group(MAIN)
 
-        # REVIEW M07: реплики 30 и 40 удалены из VOICE_LINES; пустые окна не оставлены.
-        # Камера удалённого ответа 40 убрана, его переход Трента в idle перенесён
-        # к сохранившемуся ответу 60. Реплика 50 использует текущий текст о бонусе.
+        # REVIEW M07, 03.12.2026: восстановлены реплики 30 и 40 — награда и ответ про артефакт.
+        # Камера ответа 40 и переход Трента в idle возвращены к исходным репликам.
+        # Все шесть реплик используют текущий текст; 50 снова отвечает на шутку Трента.
 
         # Персонажи, камеры, реквизит и звук.
         step1 = Sound(root=self, name='step1', sound='fs_fl_stone01', attenuation=-100, dmin=50, dmax=300,
@@ -401,7 +401,7 @@ class M07RewardScene(Scene):
         cam_darcy_official.move_focus(group=MAIN, index=2, duration=10, smooth=False)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_CROSS_ARMS_000LV_xa_03, duration=100, time_scale=0.9,
             trans_time=1, time_delay=2)
-        darcy.facial(group=MAIN, index=10, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=10, auto_lip=True)
         # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, duration=100, time_scale=0.8,
             trans_time=1, time_delay=-3)
@@ -414,16 +414,26 @@ class M07RewardScene(Scene):
         cam_darcy_top.move_focus(group=MAIN, index=2, duration=17, smooth=False)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, duration=100,
             time_scale=0.6, trans_time=1, time_delay=1)
-        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, duration=100,
-            time_scale=0.4, trans_time=1, time_delay=6)
-        darcy.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0)
+        # darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, duration=100,
+        #     time_scale=0.4, trans_time=1, time_delay=6)
+        darcy.facial(group=MAIN, index=20, auto_lip=True)
         # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_ATEASE_HSEC_RLEASE_000LV_XA_02, duration=100,
             time_scale=0.8, trans_time=1, time_delay=-0.5)
 
+        # m07_reward 30: Darcy.
+        # Кстати, вот вам официально от правительства Бретонии за помощь. Десять тысяч.
+        darcy.facial(group=MAIN, index=30, auto_lip=True)
+        # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
+        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=10, loop=True, time_delay=-0.8)
+
+        # m07_reward 40: Trent.
+        # Но артефакт я тебе все равно не продам.
+        cam_trent.set(group=MAIN)
+        trent.facial(group=MAIN, index=40, auto_lip=True)
+
         # m07_reward 50: Darcy.
-        # REVIEW: исходная 50 (Darcy) → текущая 50 (Darcy); текст из VOICE_LINES.
-        # Я выплачу бонус за твою работу. До скорого, Трент.
+        # Да-да. Очень смешно, Трент. До скорого.
         NeckIkEvent(root=self, group=MAIN, char_name=darcy.name, target_name=trent.name, target_type='PART',
             target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=2)
         EyeIkEvent(root=self, group=MAIN, char_name=darcy.name, target_name=trent.name, target_type='PART',
@@ -431,7 +441,7 @@ class M07RewardScene(Scene):
         cam_darcy.set(group=MAIN)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_STND_ATEASE_HSEC_RLEASE_000LV_XA_02, duration=100,
             time_scale=0.8, trans_time=1)
-        darcy.facial(group=MAIN, index=50, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=50, auto_lip=True)
         darcy.motion(group=MAIN, anim=Female.Sc_FMHEAD_MOTION_WINK_000LV_XA_, duration=25, time_scale=0.5,
             start_time=0.8, trans_time=0.2)
         main_group.append_time(1)
@@ -443,6 +453,7 @@ class M07RewardScene(Scene):
 
         # m07_reward 60: Trent.
         # Постарайтесь побыстрее, Дерси.
-        trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=10, loop=True)
         cam_trent.set(group=MAIN)
-        trent.facial(group=MAIN, index=60, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=60, auto_lip=True)
+
+        main_group.append_time(1)

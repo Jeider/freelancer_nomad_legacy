@@ -26,9 +26,9 @@ class M07BattleshipScene(Scene):
     def action(self):
         main_group = self.get_group(MAIN)
 
-        # REVIEW M07: реплика 60 удалена из VOICE_LINES. Её отдельная связка жестов
-        # Дерси (поднять руку / жестикулировать / опустить руку) убрана целиком;
-        # между текущими 50 и 70 нет пустого окна от удалённой реплики.
+        # REVIEW M07, 03.12.2026: реплика 60 восстановлена в VOICE_LINES.
+        # Её жесты Дерси (поднять руку / жестикулировать / опустить руку)
+        # возвращены в исходное окно; все 18 реплик используют текущий текст.
 
         # Персонажи, камеры, реквизит и звук.
         bartender_fixture = Character(root=self, actor=actors.BartenderFixture, name='Char_bartender_Fixture',
@@ -87,7 +87,7 @@ class M07BattleshipScene(Scene):
 
         # m07_battleship 10: Trent.
         # Мне нужна помощь! Дело государственной важности!
-        trent_runner.facial(group=MAIN, index=10, auto_lip=True, extra_delay=0)
+        trent_runner.facial(group=MAIN, index=10, auto_lip=True)
 
         # m07_battleship 20: WalesBarman.
         # Хе... Прям-таки государственной. Тогда вам к представителю государства.
@@ -102,7 +102,7 @@ class M07BattleshipScene(Scene):
             adjust_orient=True, time_delay=3)
         RotateAxisEvent(root=self, group=MAIN, object_name=bartender.name, angle=15, axis='Y_AXIS', duration=3,
             smooth=False, time_delay=5)
-        bartender.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0)
+        bartender.facial(group=MAIN, index=20, auto_lip=True)
         # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
         bartender.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_POINT_LHND_000LV_A_04, duration=15, time_scale=0.5,
             trans_time=1, time_delay=-2)
@@ -149,18 +149,18 @@ class M07BattleshipScene(Scene):
         trent.motion(group='approach_darcy', anim=Male.Sc_MLBODY_STND_FSTHIPB_HOLD_000LV_XA_02, duration=6, time_scale=0.65,
             trans_time=1)
         approach_darcy_group.append_time(4.8)
-        bartender.facial(group=MAIN, index=30, auto_lip=True, extra_delay=0)
+        bartender.facial(group=MAIN, index=30, auto_lip=True)
         main_group.append_time(5.5)
 
         # m07_battleship 40: Trent.
         # Меня зовут Трент. Я работаю на секретную организацию, связанную с Орденом и мне срочно нужно с ней
         # связаться.
         main_group.append_time(max(0, approach_darcy_start + 11.5 - main_group.get_time()))
-        trent.facial(group=MAIN, index=40, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=40, auto_lip=True)
 
         # m07_battleship 50: Darcy.
-        # REVIEW: исходная 50 (Darcy) → текущая 50 (Darcy); текст из VOICE_LINES.
-        # Еще один... Эй, мистер, ты у меня уже третий агент Ордена на неделе.
+        # Еще один... Мистер, а вы в курсе, что торговля артефактами инопланетного происхождения является
+        # незаконной?
         main_group.append_time(max(0, approach_darcy_start + 17.2 - main_group.get_time()))
         cam_darcy.set(group=MAIN)
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRF_HOLD_HEAD_RLEASE_000LV_XA_03, duration=7,
@@ -173,29 +173,40 @@ class M07BattleshipScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_eye_ik'),
             target_name=self.get_automarker_name('head_trent'), duration=1, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=1)
-        darcy.facial(group=MAIN, index=50, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=50, auto_lip=True)
+
+        # m07_battleship 60: Darcy.
+        # Мы недавно взяли парочку вот таких вот продавцов. Когда сажали их в камеру, они тоже уверяли что
+        # являются агентами Ордена.
+        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRF_CONV_RHNDUP_TRNS_000LV_XA_02, duration=2,
+            time_scale=0.5, trans_time=1)
+        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRF_CONV_RHND_CASL_000LV_XA_03, duration=3,
+            time_scale=0.4, trans_time=1, loop=True, time_delay=1)
+        darcy.motion(group=MAIN, anim=Female.Sc_FMHAND_HNEUT_GESTR_CASL_000LV_00, duration=10, time_scale=0.6, time_delay=1)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_head_ik'),
             target_name=self.get_automarker_name('darcy_notebook_view_top'), duration=2, smooth=True,
             adjust_pos=True, adjust_orient=True, time_delay=1)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_eye_ik'),
             target_name=self.get_automarker_name('darcy_notebook_view'), duration=1.25, smooth=True,
             adjust_pos=True, adjust_orient=True, time_delay=1)
+        darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRF_CONV_RHNDDN_TRNS_000LV_XA_02, duration=3,
+            time_scale=0.5, trans_time=1.5, time_delay=4)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_head_ik'),
             target_name=self.get_automarker_name('head_trent'), duration=3, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=9)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_eye_ik'),
             target_name=self.get_automarker_name('head_trent'), duration=2, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=9)
+        darcy.facial(group=MAIN, index=60, auto_lip=True)
 
         # m07_battleship 70: Darcy.
-        # REVIEW: исходная 70 (Darcy) → текущая 70 (Darcy); текст из VOICE_LINES.
-        # Сейчас сидят в камере и ждут своей участи. Хочешь составить им компанию?
-        darcy.facial(group=MAIN, index=70, auto_lip=True, extra_delay=0)
+        # Не хотите ли составить им компанию или, быть может, их другу герцогу Веллингтону в психушке?
+        darcy.facial(group=MAIN, index=70, auto_lip=True)
 
         # m07_battleship 80: Trent.
         # Я хочу доставить артефакт особой важности в штаб-квартиру нашей организации как можно быстрее.
         cam_trent.set(group=MAIN)
-        trent.facial(group=MAIN, index=80, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=80, auto_lip=True)
         # Поздние motion: отсчёт назад от конца facial; часы MAIN не сдвигаются.
         trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, duration=6, time_scale=0.5,
             trans_time=1, time_delay=-1)
@@ -237,7 +248,7 @@ class M07BattleshipScene(Scene):
         show_artifact_group.append_time(0.3)
         darcy.motion(group='show_artifact', anim=Female.Sc_FMHAND_HNEUT_HOLDD_RGHT_000LV_00, duration=0.1, start_time=0.8)
         show_artifact_group.append_time(1.4)
-        trent.facial(group=MAIN, index=90, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=90, auto_lip=True)
 
         # m07_battleship 100: Darcy.
         # О как... Впечатляет.
@@ -245,7 +256,7 @@ class M07BattleshipScene(Scene):
         cam_darcy_artifact.set(group=MAIN)
         cam_darcy_artifact.move_cam(group=MAIN, index=2, duration=11, smooth=True)
         cam_darcy_artifact.move_focus(group=MAIN, index=2, duration=11, smooth=True)
-        darcy.facial(group=MAIN, index=100, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=100, auto_lip=True)
 
         # m07_battleship 110: Darcy.
         # А откуда мне знать что эта штука не из какой-нибудь сувенирной лавки для туристов?
@@ -258,13 +269,13 @@ class M07BattleshipScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_eye_ik'),
             target_name=self.get_automarker_name('head_trent'), duration=1.25, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=2)
-        darcy.facial(group=MAIN, index=110, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=110, auto_lip=True)
 
         # m07_battleship 120: Trent.
         # Черт побери...
         cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=10, loop=True)
-        trent.facial(group=MAIN, index=120, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=120, auto_lip=True)
 
         # m07_battleship 130: Darcy.
         # REVIEW: исходная 130 (Darcy) → текущая 130 (Darcy); текст из VOICE_LINES.
@@ -272,27 +283,26 @@ class M07BattleshipScene(Scene):
         cam_darcy.set(group=MAIN)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_head_ik'),
             target_name=self.get_automarker_name('darcy_tome_view_top_upper'), duration=1.5, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=5.5)
+            adjust_pos=True, adjust_orient=True, time_delay=2.5)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_eye_ik'),
             target_name=self.get_automarker_name('darcy_tome_view'), duration=1, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=5.5)
-        darcy.facial(group=MAIN, index=130, auto_lip=True, extra_delay=0)
+            adjust_orient=True, time_delay=2.5)
+        darcy.facial(group=MAIN, index=130, auto_lip=True)
 
         # m07_battleship 140: Darcy.
-        # REVIEW: исходная 140 (Darcy) → текущая 140 (Darcy); текст из VOICE_LINES.
-        # Пусть он взглянет на эту штуку и если ты говоришь правду, то я постараюсь помочь чем смогу.
+        # Пусть он взглянет на эту штуку и если вы правы, то я обещаю вам всяческую поддержку.
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_head_ik'),
             target_name=self.get_automarker_name('head_trent'), duration=2, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=2.5)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_eye_ik'),
             target_name=self.get_automarker_name('head_trent'), duration=1.25, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=2.5)
-        darcy.facial(group=MAIN, index=140, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=140, auto_lip=True)
 
         # m07_battleship 150: Darcy.
-        # REVIEW: исходная 150 (Darcy) → текущая 150 (Darcy); текст из VOICE_LINES.
-        # Если же это все-таки сувенир, то отправишь в камеру к тем ребятам из Ордена!
-        darcy.facial(group=MAIN, index=150, auto_lip=True, extra_delay=0)
+        # Если же это все-таки сувенир, то у вас, мистер шутник, сегодня вечером будет назначено чаепитие с
+        # тем самым герцогом Веллингтоном в психушке!
+        darcy.facial(group=MAIN, index=150, auto_lip=True)
 
         # m07_battleship 160: Trent.
         # Есть проблема. У меня на корабле сгорела почти вся электроника, даже и не знаю как смог сюда
@@ -317,11 +327,10 @@ class M07BattleshipScene(Scene):
         reset_darcy_group.append_time(0.1)
         darcy.motion(group='reset_darcy', anim=Female.Sc_FMBODY_CHRB_IDLE_000LV_XA_06, duration=1)
         reset_darcy_group.append_time(0.8)
-        trent.facial(group=MAIN, index=160, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=160, auto_lip=True)
 
         # m07_battleship 170: Darcy.
-        # REVIEW: исходная 170 (Darcy) → текущая 170 (Darcy); текст из VOICE_LINES.
-        # (после долгого молчания и закатывания глаз) Хорошо, я дам вам один из наших кораблей
+        # Хорошо, я дам вам один из наших кораблей.
         main_group.append_time(max(0, reset_darcy_start + 7 - main_group.get_time()))
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_head_ik'),
             target_name=self.get_automarker_name('darcy_notebook_view_top'), duration=1.5, smooth=True,
@@ -336,14 +345,13 @@ class M07BattleshipScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('darcy_eye_ik'),
             target_name=self.get_automarker_name('head_trent'), duration=1.25, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=3)
-        darcy.facial(group=MAIN, index=170, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=170, auto_lip=True)
 
         # m07_battleship 180: Darcy.
-        # REVIEW: исходная 180 (Darcy) → текущая 180 (Darcy); текст из VOICE_LINES.
-        # (угрожающе) Но если захотите на нем смыться, имейте ввиду, что все наши корабли оборудованы маячками
-        # слежения, так что я вас найду где угодно.
+        # Но если захотите на нем смыться, имейте ввиду, что все наши корабли оборудованы маячками слежения,
+        # так что я вас найду где угодно.
         darcy.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRB_CHRF_TRNS_000LV_XA_02, duration=122, time_scale=0.6, time_delay=4.5)
-        darcy.facial(group=MAIN, index=180, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=180, auto_lip=True)
         cam_trent.set(group=MAIN)
         main_group.append_time(max(0, approach_darcy_group.get_time() - main_group.get_time()))
         main_group.append_time(max(0, show_artifact_group.get_time() - main_group.get_time()))

@@ -482,6 +482,7 @@ size = 300, 300
 DYNAST_BADLANDS = '''
 [DynamicAsteroids]
 asteroid = mod_dbadlands_large
+upright = 1
 count = 40
 placement_radius = 1200.000000
 placement_offset = 500.000000
@@ -491,6 +492,7 @@ color_shift = 1.000000, 1.000000, 1.000000
 
 [DynamicAsteroids]
 asteroid = mod_dbadlands_large
+upright = 1
 count = 40
 placement_radius = 1500.000000
 placement_offset = 800.000000
@@ -693,6 +695,8 @@ def _convert_server_field(content, models, population_scale=1):
                         max_angular_velocity=d.get('max_angular_velocity', '0.1'), seed=str(801+index))
         if 'band_thickness' in d:
             settings['band_thickness'] = d['band_thickness']
+        if 'upright' in d:
+            settings['upright'] = d['upright']
         additions.append('[ServerDynamicAsteroids]' + newline +
                          ''.join(f'{k} = {v}{newline}' for k, v in settings.items()))
     if not additions:

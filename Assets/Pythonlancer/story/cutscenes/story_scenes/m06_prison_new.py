@@ -1,8 +1,6 @@
 """m06_prison_new: полная постановка из master; точки в m06_prison_new.blend."""
 from story.cutscenes.scene import Scene
-from story.cutscenes.content import (
-    Alchemy, AttachEvent, Character, ConnectHardpointEvent, EyeIkEvent, LookAtCamera, LookAtEvent, MAIN, Male, MotionEvent, MoveEvent, NeckIkEvent, Prop, RotateAxisEvent, Sound, StaticCamera,
-)
+from story.cutscenes.content import *
 from story.cutscenes.anim import (
     Male, Trent,
 )
@@ -97,33 +95,57 @@ class M06PrisonNewScene(Scene):
     def action(self):
         main_group = self.get_group(MAIN)
 
+        LT = 55
+        DOOR_LT = 9
+
+        Light(root=self, name='lgt1', point_name='lgt1', light_group=LT, diffuse=[0.4, 0.4, 0.45],
+            ambient=[0, 0, 0], direction=[0, 0, -1], light_type=L_DIRECT, range=50)
+        lt_tunnel = Light(root=self, name='lgt2', point_name='lgt2', light_group=LT, diffuse=[0.22, 0.2, 0.1],
+            ambient=[0, 0, 0], direction=[0, 0, -1], light_type=L_POINT, range=15)
+        Light(root=self, name='lgt3', point_name='lgt3', light_group=LT, diffuse=[0.2, 0.2, 0.3],
+            ambient=[0, 0, 0], direction=[0, 0, 1], light_type=L_POINT, range=15)
+
+        ins_start = [0.6, 0.6, 0.66]
+        ins_end = [0.66, 0.6, 0.6]
+
+        lt_inside = Light(root=self, name='lgt4', point_name='lgt4', light_group=LT, diffuse=ins_end,
+            ambient=[0, 0, 0], direction=[0, 0, -1], light_type=L_POINT, range=10)
+        # Light(root=self, name='lgt2', point_name='lgt2', light_group=LT, diffuse=[0.7, 0.7, 0.7],
+        #     ambient=[0, 0, 0], direction=[0, 0, -1], light_type=L_POINT, range=50)
+
+        # light_anim_repeat = 400
+        #
+        #
+        # lt_inside.animate_diffuse(BG, 'lt_room1_anim1', start_diffuse=ins_end, end_diffuse=ins_start,
+        #                          duration=2, start_gap=0.1, end_gap=0.5, smooth=True, repeat=light_anim_repeat)
+
         # Персонажи, камеры, реквизит и звук.
-        doors = DoorsProp(root=self, name='doors', light_group=9, init_point='doors', rotate_from_quat=True)
-        prop_cigarette = PropCigaretteProp(root=self, name='prop_cigarette', light_group=9,
+        doors = DoorsProp(root=self, name='doors', light_group=DOOR_LT, init_point='doors', rotate_from_quat=True)
+        prop_cigarette = PropCigaretteProp(root=self, name='prop_cigarette', light_group=LT,
             init_point='prop_cigarette', rotate_from_quat=True)
         vfx_rtc_cigaretteglow_4 = Alchemy(root=self, name='vfx_rtc_cigaretteglow_4',
             particles='rtc_cigaretteglow', point_name='vfx_rtc_cigaretteglow_4', sparam=0, light_group=0,
             sort_group=0, hidden=False, use_ambient=True)
         vfx_rtc_sydsmoke_3 = Alchemy(root=self, name='vfx_rtc_sydsmoke_3', particles='rtc_sydsmoke',
             point_name='vfx_rtc_sydsmoke_3', sparam=0, light_group=0, sort_group=0, hidden=False, use_ambient=True)
-        case1 = Case1Prop(root=self, name='case1', light_group=9, init_point='case1', rotate_from_quat=True)
-        panel1 = Panel1Prop(root=self, name='panel1', light_group=9, init_point='panel1', rotate_from_quat=True)
-        case2 = Case2Prop(root=self, name='case2', light_group=9, init_point='case2', rotate_from_quat=True)
-        panel2 = Panel2Prop(root=self, name='panel2', light_group=9, init_point='panel2', rotate_from_quat=True)
-        body1 = Body1Prop(root=self, name='body1', light_group=9, init_point='body1', rotate_from_quat=True)
-        body2 = Body2Prop(root=self, name='body2', light_group=9, init_point='body2', rotate_from_quat=True)
-        body3 = Body3Prop(root=self, name='body3', light_group=9, init_point='body3', rotate_from_quat=True)
-        prop_mask_trent = PropMaskTrentProp(root=self, name='prop_mask_trent', light_group=9,
+        case1 = Case1Prop(root=self, name='case1', light_group=DOOR_LT, init_point='case1', rotate_from_quat=True)
+        panel1 = Panel1Prop(root=self, name='panel1', light_group=DOOR_LT, init_point='panel1', rotate_from_quat=True)
+        case2 = Case2Prop(root=self, name='case2', light_group=DOOR_LT, init_point='case2', rotate_from_quat=True)
+        panel2 = Panel2Prop(root=self, name='panel2', light_group=DOOR_LT, init_point='panel2', rotate_from_quat=True)
+        body1 = Body1Prop(root=self, name='body1', light_group=LT, init_point='body1', rotate_from_quat=True)
+        body2 = Body2Prop(root=self, name='body2', light_group=LT, init_point='body2', rotate_from_quat=True)
+        body3 = Body3Prop(root=self, name='body3', light_group=LT, init_point='body3', rotate_from_quat=True)
+        prop_mask_trent = PropMaskTrentProp(root=self, name='prop_mask_trent', light_group=LT,
             init_point='prop_mask_trent', rotate_from_quat=True)
-        prop_mask_pris1 = PropMaskPris1Prop(root=self, name='prop_mask_pris1', light_group=9,
+        prop_mask_pris1 = PropMaskPris1Prop(root=self, name='prop_mask_pris1', light_group=LT,
             init_point='prop_mask_pris1', rotate_from_quat=True)
-        prop_mask_pris2 = PropMaskPris2Prop(root=self, name='prop_mask_pris2', light_group=9,
+        prop_mask_pris2 = PropMaskPris2Prop(root=self, name='prop_mask_pris2', light_group=LT,
             init_point='prop_mask_pris2', rotate_from_quat=True)
-        prop_mask_pris3 = PropMaskPris3Prop(root=self, name='prop_mask_pris3', light_group=9,
+        prop_mask_pris3 = PropMaskPris3Prop(root=self, name='prop_mask_pris3', light_group=LT,
             init_point='prop_mask_pris3', rotate_from_quat=True)
-        prop_mask_pris4 = PropMaskPris4Prop(root=self, name='prop_mask_pris4', light_group=9,
+        prop_mask_pris4 = PropMaskPris4Prop(root=self, name='prop_mask_pris4', light_group=LT,
             init_point='prop_mask_pris4', rotate_from_quat=True)
-        prop_mask_pris5 = PropMaskPris5Prop(root=self, name='prop_mask_pris5', light_group=9,
+        prop_mask_pris5 = PropMaskPris5Prop(root=self, name='prop_mask_pris5', light_group=LT,
             init_point='prop_mask_pris5', rotate_from_quat=True)
         ambience_hall = Sound(root=self, name='ambience_hall', sound='ambience_deck_space_smaller', attenuation=0,
             dmin=50, dmax=300, priority='Story_Sound_1')
@@ -147,38 +169,38 @@ class M06PrisonNewScene(Scene):
             dmin=50, dmax=300, priority='Story_Sound_1')
         snd_close_door_clothesbox = Sound(root=self, name='snd_close_door_clothesbox', sound='depot_close_sound',
             attenuation=-5, dmin=50, dmax=300, priority='Story_Sound_1')
-        prisoner1 = Character(root=self, actor=CharPrisoner1Actor, name='Char_prisoner1', light_group=9,
+        prisoner1 = Character(root=self, actor=CharPrisoner1Actor, name='Char_prisoner1', light_group=LT,
             init_point='Char_prisoner1', rotate_from_quat=True, appearance='m06_asf_prisoner04',
             actor_name='Prisoner1')
-        prisoner2 = Character(root=self, actor=actors.DeltaThree, name='Char_prisoner2', light_group=9,
+        prisoner2 = Character(root=self, actor=actors.DeltaThree, name='Char_prisoner2', light_group=LT,
             init_point='Char_prisoner2', rotate_from_quat=True, appearance='m06_asf_prisoner02',
             actor_name='Prisoner2')
-        prisoner3 = Character(root=self, actor=CharPrisoner3Actor, name='Char_prisoner3', light_group=9,
+        prisoner3 = Character(root=self, actor=CharPrisoner3Actor, name='Char_prisoner3', light_group=LT,
             init_point='Char_prisoner3', rotate_from_quat=True, appearance='m06_asf_prisoner03',
             actor_name='Prisoner3')
-        prisoner4 = Character(root=self, actor=actors.DeltaOne, name='Char_prisoner4', light_group=9,
+        prisoner4 = Character(root=self, actor=actors.DeltaOne, name='Char_prisoner4', light_group=LT,
             init_point='Char_prisoner4', rotate_from_quat=True, appearance='m06_asf_prisoner01',
             actor_name='Prisoner4')
-        commander = Character(root=self, actor=actors.OrderGuard, name='Char_commander', light_group=9,
+        commander = Character(root=self, actor=actors.OrderGuard, name='Char_commander', light_group=LT,
             init_point='Char_commander', rotate_from_quat=True, appearance='m06_gunner_leader',
             actor_name='Gunner_commander')
-        syd = Character(root=self, actor=actors.Ceed, name='Char_syd', light_group=9, init_point='Char_syd',
+        syd = Character(root=self, actor=actors.Ceed, name='Char_syd', light_group=LT, init_point='Char_syd',
             rotate_from_quat=True, appearance='syd', actor_name='Syd')
-        trent = Character(root=self, actor=actors.Trent, name='Char_trent', light_group=9,
+        trent = Character(root=self, actor=actors.Trent, name='Char_trent', light_group=LT,
             init_point='Char_trent', rotate_from_quat=True, appearance='trent', actor_name='Player')
         trent_classic = Character(root=self, actor=CharTrentClassicActor, name='Char_trent_classic',
-            light_group=9, init_point='Char_trent_classic', rotate_from_quat=True, appearance='trent_original',
+            light_group=LT, init_point='Char_trent_classic', rotate_from_quat=True, appearance='trent_original',
             actor_name='TrentOriginal')
-        prisoner1b = Character(root=self, actor=CharPrisoner1bActor, name='Char_prisoner1b', light_group=9,
+        prisoner1b = Character(root=self, actor=CharPrisoner1bActor, name='Char_prisoner1b', light_group=LT,
             init_point='Char_prisoner1b', rotate_from_quat=True, appearance='m06_asf_prisoner01b',
             actor_name='Prisoner1b')
-        prisoner2b = Character(root=self, actor=CharPrisoner2bActor, name='Char_prisoner2b', light_group=9,
+        prisoner2b = Character(root=self, actor=CharPrisoner2bActor, name='Char_prisoner2b', light_group=LT,
             init_point='Char_prisoner2b', rotate_from_quat=True, appearance='m06_asf_prisoner02b',
             actor_name='Prisoner2b')
-        prisoner3b = Character(root=self, actor=CharPrisoner3bActor, name='Char_prisoner3b', light_group=9,
+        prisoner3b = Character(root=self, actor=CharPrisoner3bActor, name='Char_prisoner3b', light_group=LT,
             init_point='Char_prisoner3b', rotate_from_quat=True, appearance='m06_asf_prisoner03b',
             actor_name='Prisoner3b')
-        prisoner4b = Character(root=self, actor=CharPrisoner4bActor, name='Char_prisoner4b', light_group=9,
+        prisoner4b = Character(root=self, actor=CharPrisoner4bActor, name='Char_prisoner4b', light_group=LT,
             init_point='Char_prisoner4b', rotate_from_quat=True, appearance='m06_asf_prisoner04b',
             actor_name='Prisoner4b')
         cam_start_outside = LookAtCamera(root=self, name='cam_start_outside', fov=35, look_duration=70)
@@ -202,6 +224,7 @@ class M06PrisonNewScene(Scene):
         cam_trent_finalword = StaticCamera(root=self, name='cam_trent_finalword', fov=15)
         cam_exit = StaticCamera(root=self, name='cam_exit', fov=20)
 
+
         # Исходные точки взгляда.
 
         # Вход: таймеры движения идут независимо от первых реплик.
@@ -218,14 +241,17 @@ class M06PrisonNewScene(Scene):
             duration=1000, target_hardpoint='hp_neck_connect', parent_hardpoint='hp_head_top_conn')
         ambience_hall.start(group='entrance', duration=5000, loop=True, start_time=0)
         ambience_room.start(group='entrance', duration=5000, loop=True, start_time=0)
+        lt_inside.turn_off(group='entrance')
         cam_start_outside.set(group='entrance')
         cam_start_outside.move_cam(group='entrance', index=2, duration=10, smooth=True)
         cam_start_outside.move_focus(group='entrance', index=2, duration=10, smooth=True)
+
         commander.motion(group='entrance', anim=Male.Sc_MLBODY_STND_STRCH_YAWN_000LV_XA_06, duration=11, loop=True)
         entrance_group.append_time(9.9)
         ambience_hall.change_attenuation(group='entrance', duration=0.1, attenuation=-100)
         entrance_group.append_time(0.1)
         ambience_room.change_attenuation(group='entrance', duration=0.1, attenuation=0)
+        lt_inside.turn_on(group='entrance')
         cam_start_inside.set(group='entrance')
         cam_start_inside.move_cam(group='entrance', index=2, duration=10, smooth=True)
         cam_start_inside.move_focus(group='entrance', index=2, duration=10, smooth=True)
@@ -248,6 +274,7 @@ class M06PrisonNewScene(Scene):
         ambience_hall.change_attenuation(group='entrance', duration=0.1, attenuation=0)
         entrance_group.append_time(0.1)
         ambience_room.change_attenuation(group='entrance', duration=0.1, attenuation=-100)
+        lt_inside.turn_off(group='entrance')
         cam_syd_appear.set(group='entrance')
         cam_syd_appear.move_cam(group='entrance', index=2, duration=6, smooth=True)
         cam_syd_appear.move_focus(group='entrance', index=2, duration=6, smooth=True)
@@ -317,22 +344,22 @@ class M06PrisonNewScene(Scene):
         syd.motion(group='entrance', anim=Male.Sc_MLBODY_STND_ATEASE_HSEC_RLEASE_000LV_XA_03, duration=6,
             time_scale=0.54, trans_time=1)
         entrance_group.append_time(3.5)
-        commander.motion(group='entrance', anim=Male.Sc_MLBODY_STND_CONV_HNDS_CASL_000LV_xa_04, duration=3,
-            time_scale=0.8, trans_time=2)
         entrance_group.append_time(0.5)
         main_group.append_time(32)
 
         # m06_order_prison 10: Ceed.
         # Вольно, рядовой. Идите в диспетчерскую, пусть подготовят корабль для доставки пленных на нашу базу.
         # А я пока начну допрос.
-        syd.facial(group=MAIN, index=10, auto_lip=True, extra_delay=0)
+        syd.facial(group=MAIN, index=10, auto_lip=True)
 
         # m06_order_prison 20: OrderGuard.
         # Сэр, но если...
         # Дождаться конца входа, если первые реплики оказались короче.
         main_group.append_time(max(0, entrance_group.get_time() - main_group.get_time()))
         cam_salut.set(group=MAIN)
-        commander.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0)
+        commander.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_CONV_HNDS_CASL_000LV_xa_04, duration=3,
+            time_scale=0.8)
+        commander.facial(group=MAIN, index=20, auto_lip=True)
 
         # m06_order_prison 30: Ceed.
         # Никаких если. На них же шокеры, пусть только попробуют рыпнуться.
@@ -351,7 +378,7 @@ class M06PrisonNewScene(Scene):
         shot_group = self.clone_group('shots_136', original=MAIN)
         shot_group.append_time(5)
         cam_salut.set(group='shots_136')
-        syd.facial(group=MAIN, index=30, auto_lip=True, extra_delay=0)
+        syd.facial(group=MAIN, index=30, auto_lip=True)
 
         # m06_order_prison 40: OrderGuard.
         # Есть, сэр.
@@ -504,14 +531,18 @@ class M06PrisonNewScene(Scene):
             trans_time=0.25, time_delay=29.5)
         prisoner4.motion(group=MAIN, anim=Male.Sc_MLHEAD_NEUT_BLINK_EYES_000LV_A_00, duration=1, time_scale=0.3,
             trans_time=0.25, time_delay=29.6)
+
+        lt_tunnel.turn_off(group=MAIN)
+
         shot_group = self.clone_group('shots_144', original=MAIN)
         shot_group.append_time(11.5)
+        lt_inside.turn_on(group='shots_144')
         cam_syd_opendoor.set(group='shots_144')
         shot_group.append_time(12)
         cam_sydgreet_begin.set(group='shots_144')
         shot_group.append_time(5.5)
         cam_sydgreet_captapprove.set(group='shots_144')
-        commander.facial(group=MAIN, index=40, auto_lip=True, extra_delay=0)
+        commander.facial(group=MAIN, index=40, auto_lip=True)
         main_group.append_time(27.5)
         main_group.append_time(max(0, action_start + 31.5 - main_group.get_time()))
 
@@ -537,12 +568,12 @@ class M06PrisonNewScene(Scene):
             target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=10, transition_duration=2)
         NeckIkEvent(root=self, group=MAIN, char_name=prisoner3.name, target_name=syd.name, target_type='PART',
             target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=10, transition_duration=2)
-        NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
-            target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=11.8, transition_duration=1)
-        EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
-            target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=11.8,
-            transition_duration=1)
+        # NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
+        #     target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
+        #     up='NEG_Y_AXIS', front='Z_AXIS', duration=11.8, transition_duration=1)
+        # EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
+        #     target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=11.8,
+        #     transition_duration=1)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
             target_name=self.get_automarker_name('head_prisoner2'), duration=2, smooth=True, adjust_pos=True,
             adjust_orient=True)
@@ -583,7 +614,7 @@ class M06PrisonNewScene(Scene):
         shot_group = self.clone_group('shots_240', original=MAIN)
         shot_group.append_time(2)
         cam_syd_reveal.set(group='shots_240')
-        syd.facial(group=MAIN, index=50, auto_lip=True, extra_delay=0)
+        syd.facial(group=MAIN, index=50, auto_lip=True)
 
         # m06_order_prison 60: Ceed.
         # Забыл представиться. Хари Сид, капитан Ордена, лейтенант СБА, работаю тут под прикрытием.
@@ -611,7 +642,7 @@ class M06PrisonNewScene(Scene):
         syd.motion(group=MAIN, anim=Male.Sc_MLHEAD_NEUT_BLINK_EYES_000LV_A_00, duration=0.532, time_scale=0.1, time_delay=8.4)
         syd.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=4.444, time_scale=0.9,
             trans_time=0.5, time_delay=9.4)
-        syd.facial(group=MAIN, index=60, auto_lip=True, extra_delay=0)
+        syd.facial(group=MAIN, index=60, auto_lip=True)
         main_group.append_time(2.5)
         main_group.append_time(max(0, action_start + 11 - main_group.get_time()))
 
@@ -619,12 +650,22 @@ class M06PrisonNewScene(Scene):
         # Сейчас подождем некоторое время, а потом я помогу вам покинуть негостеприимный борт Навуходоносора
         syd.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01, duration=7, time_scale=0.7,
             trans_time=1)
-        NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
+
+
+        syd_ik_time = main_group.get_time() + 2
+        syd_neck_last = NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
             target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=1, time_delay=0.2)
-        EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
+            up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=1, time_delay=2)
+        syd_eye_last = EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
             target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=25,
-            transition_duration=1, time_delay=0.2)
+            transition_duration=1, time_delay=2)
+
+        # NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
+        #     target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
+        #     up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=1, time_delay=0.2)
+        # EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
+        #     target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=25,
+        #     transition_duration=1, time_delay=0.2)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
             target_name=self.get_automarker_name('head_prisoner2_around'), duration=3, smooth=True,
             adjust_pos=True, adjust_orient=True, time_delay=1)
@@ -659,7 +700,7 @@ class M06PrisonNewScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
             target_name=self.get_automarker_name('head_syd_front'), duration=1.5, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=6.5)
-        syd.facial(group=MAIN, index=65, auto_lip=True, extra_delay=0)
+        syd.facial(group=MAIN, index=65, auto_lip=True)
 
         # m06_order_prison 70: DeltaThree.
         # Сдается мне, ребята, что это очередная провокация Ордена, и выведет нас этот милый капитан на
@@ -699,14 +740,14 @@ class M06PrisonNewScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('prisoner4_head_ik'),
             target_name=self.get_automarker_name('head_prisoner2'), duration=0.01, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=10)
-        prisoner2.facial(group=MAIN, index=70, auto_lip=True, extra_delay=0)
+        prisoner2.facial(group=MAIN, index=70, auto_lip=True)
 
         # m06_order_prison 80: DeltaOne.
         # А у тебя что, есть предложения получше? В любом случае, лучше на шеренгу бойцов с винтовками, чем на
         # допрос к специалистам Ордена.
-        NeckIkEvent(root=self, group=MAIN, char_name=prisoner4.name,
-            target_name=self.get_automarker_name('prisoner4_head_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=4, transition_duration=1)
+        # NeckIkEvent(root=self, group=MAIN, char_name=prisoner4.name,
+        #     target_name=self.get_automarker_name('prisoner4_head_ik'), target_type='ROOT', target_part='',
+        #     up='NEG_Y_AXIS', front='Z_AXIS', duration=4, transition_duration=1)
         cam_delta1.set(group=MAIN)
         MoveEvent(root=self, group=MAIN, object_name=cam_delta1.name,
             target_name=self.get_automarker_name('cam_delta1_pos2'), duration=8, smooth=True, adjust_pos=True,
@@ -743,12 +784,12 @@ class M06PrisonNewScene(Scene):
             target_name=self.get_automarker_name('point_syd_inside'), duration=0.001, smooth=False,
             adjust_pos=True, adjust_orient=True, time_delay=7)
         syd.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=1, time_delay=7)
-        NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
-            target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=1, time_delay=7)
-        EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
-            target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=25,
-            transition_duration=1, time_delay=7)
+        # NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
+        #     target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
+        #     up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=1, time_delay=7)
+        # EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
+        #     target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=25,
+        #     transition_duration=1, time_delay=7)
         trent.motion(group=MAIN, anim=Male.Sc_MLBODY_CHRB_TWSTS_LOOK_270LV_XA_03, duration=5, time_delay=8)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('trent_head_ik'),
             target_name=self.get_automarker_name('head_syd'), duration=2.2, smooth=True, adjust_pos=True,
@@ -758,21 +799,15 @@ class M06PrisonNewScene(Scene):
             adjust_orient=True, time_delay=8)
         shot_group = self.clone_group('shots_276', original=MAIN)
         shot_group.append_time(8)
-        cam_trent.set(group='shots_276')
-        prisoner4.facial(group=MAIN, index=80, auto_lip=True, extra_delay=0)
+        prisoner4.facial(group=MAIN, index=80, auto_lip=True)
+
+
+        cam_trent.set(group=MAIN)
 
         # m06_order_prison 90: Trent.
         # А что там с артефактами, капитан?
-        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
-            target_name=self.get_automarker_name('head_trent_upper'), duration=1.75, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=2.5)
-        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
-            target_name=self.get_automarker_name('head_trent'), duration=1.25, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=2.5)
-        shot_group = self.clone_group('shots_291', original=MAIN)
-        shot_group.append_time(2.5)
-        cam_syd_trentside.set(group='shots_291')
-        trent.facial(group=MAIN, index=90, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=90, auto_lip=True)
+        cam_syd_trentside.set(group=MAIN)
 
         # m06_order_prison 100: Ceed.
         # Летят на базу Ордена.
@@ -782,7 +817,15 @@ class M06PrisonNewScene(Scene):
         NeckIkEvent(root=self, group=MAIN, char_name=prisoner4.name,
             target_name=self.get_automarker_name('prisoner4_head_ik'), target_type='ROOT', target_part='',
             up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=1, time_delay=0.5)
-        syd.facial(group=MAIN, index=100, auto_lip=True, extra_delay=0)
+
+        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
+            target_name=self.get_automarker_name('head_trent_upper'), duration=1.75, smooth=True, adjust_pos=True,
+            adjust_orient=True, time_delay=0)
+        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
+            target_name=self.get_automarker_name('head_trent'), duration=1.25, smooth=True, adjust_pos=True,
+            adjust_orient=True, time_delay=0)
+
+        syd.facial(group=MAIN, index=100, auto_lip=True)
 
         # m06_order_prison 110: DeltaOne.
         #  И вы позволили?
@@ -794,28 +837,27 @@ class M06PrisonNewScene(Scene):
         syd.motion(group=MAIN, anim=Male.Sc_MLHEAD_MOTION_BREATHE_HEAVY_000LV_XA_, duration=4.444, time_scale=0.9,
             start_time=0.5, trans_time=0.5, time_delay=1)
         syd.motion(group=MAIN, anim=Male.Sc_MLHEAD_NEUT_BLINK_EYES_000LV_A_00, duration=0.532, time_scale=0.1, time_delay=1)
-        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
-            target_name=self.get_automarker_name('head_asf_captain_upper'), duration=0.1, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=1)
-        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
-            target_name=self.get_automarker_name('head_asf_captain'), duration=0.1, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=1)
-        syd.motion(group=MAIN, anim=Male.Sc_MLHEAD_BASEPOSE_000LV_02_01, duration=4.444, time_scale=0.9,
-            trans_time=0.5, time_delay=2)
+
+        # syd.motion(group=MAIN, anim=Male.Sc_SPCBODY_s002x_syd_XE_STND_000LV_11, duration=6, start_time=6.5, time_delay=2)
+
+        prisoner4.facial(group=MAIN, index=110, auto_lip=True)
+        cam_syd_captside.set(group=MAIN)
         MoveEvent(root=self, group=MAIN, object_name=cam_syd_captside.name,
             target_name=self.get_automarker_name('cam_syd_captside_pos2'), duration=15, smooth=True,
-            adjust_pos=True, adjust_orient=True, time_delay=2)
-        syd.motion(group=MAIN, anim=Male.Sc_SPCBODY_s002x_syd_XE_STND_000LV_11, duration=6, start_time=6.5, time_delay=2)
-        shot_group = self.clone_group('shots_306', original=MAIN)
-        shot_group.append_time(2)
-        cam_syd_captside.set(group='shots_306')
-        prisoner4.facial(group=MAIN, index=110, auto_lip=True, extra_delay=0)
+            adjust_pos=True, adjust_orient=True)
+
+        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
+            target_name=self.get_automarker_name('head_asf_captain_upper'), duration=0.1, smooth=True,
+            adjust_pos=True, adjust_orient=True, time_delay=-1)
+        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
+            target_name=self.get_automarker_name('head_asf_captain'), duration=0.1, smooth=True, adjust_pos=True,
+            adjust_orient=True, time_delay=-1)
 
         # m06_order_prison 120: Ceed.
         # А что я, по-вашему, должен был сделать? Если бы я начал вставлять Ордену палки в колеса, то сидел бы
         # тут с вами, только не с сигаретой в руке, а с таким же милым ошейником на шее как у вас.
         syd.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_TALK_EMPH_000DN_A_20, duration=4, time_scale=0.5,
-            trans_time=2, loop=True, time_delay=1.5)
+            trans_time=2, loop=True)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
             target_name=self.get_automarker_name('head_trent_upper'), duration=2, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=3.5)
@@ -834,7 +876,7 @@ class M06PrisonNewScene(Scene):
             adjust_orient=True, time_delay=8.5)
         syd.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=4, time_scale=0.7,
             trans_time=1, loop=True, time_delay=12.5)
-        syd.facial(group=MAIN, index=120, auto_lip=True, extra_delay=0)
+        syd.facial(group=MAIN, index=120, auto_lip=True)
 
         # m06_order_prison 130: Trent.
         # А как вы собираетесь помочь нам бежать?
@@ -842,7 +884,7 @@ class M06PrisonNewScene(Scene):
             target_name=self.get_automarker_name('head_syd_front'), duration=1, smooth=True, adjust_pos=True,
             adjust_orient=True)
         cam_trent.set(group=MAIN)
-        trent.facial(group=MAIN, index=130, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=130, auto_lip=True)
 
         # m06_order_prison 140: Ceed.
         # Для начала вы примерите вот это...
@@ -860,24 +902,19 @@ class M06PrisonNewScene(Scene):
         RotateAxisEvent(root=self, group=MAIN, object_name=panel1.name, angle=-90, axis='Z_AXIS', duration=5,
             smooth=True, time_delay=2)
         snd_close_door_clothesbox.start(group=MAIN, duration=5, loop=False, start_time=500, time_delay=2)
-        syd.facial(group=MAIN, index=140, auto_lip=True, extra_delay=0)
+
+        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
+            target_name=self.get_automarker_name('head_trent_upper'), duration=1.5, smooth=True, adjust_pos=True,
+            adjust_orient=True, time_delay=0)
+        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
+            target_name=self.get_automarker_name('head_trent'), duration=1, smooth=True, adjust_pos=True,
+            adjust_orient=True, time_delay=0)
+        syd.facial(group=MAIN, index=140, auto_lip=True)
 
         # m06_order_prison 145: Ceed.
         # А потом спокойно и небрежно проследуете в ангар к кораблю мистера Трента.
         snd_close_door_clothesbox.change_attenuation(group=MAIN, duration=3, attenuation=-100)
-        NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
-            target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=1, time_delay=2)
-        EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
-            target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=25,
-            transition_duration=1, time_delay=2)
-        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
-            target_name=self.get_automarker_name('head_trent_upper'), duration=1, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=3)
-        MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
-            target_name=self.get_automarker_name('head_trent'), duration=1, smooth=True, adjust_pos=True,
-            adjust_orient=True, time_delay=3)
-        syd.facial(group=MAIN, index=145, auto_lip=True, extra_delay=0)
+        syd.facial(group=MAIN, index=145, auto_lip=True)
 
         # m06_order_prison 150: Ceed.
         # К сожалению, все остальные уже разбирают на запчасти. А вот корабль Трента пока еще в целости и
@@ -905,13 +942,13 @@ class M06PrisonNewScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
             target_name=self.get_automarker_name('head_asf_captain'), duration=1.6, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=8)
-        syd.facial(group=MAIN, index=150, auto_lip=True, extra_delay=0)
+        syd.facial(group=MAIN, index=150, auto_lip=True)
 
         # m06_order_prison 160: Trent.
         # А после нашего побега... Как это скажется на вас? Вы не будете сидеть здесь не с сигаретой в руке, а
         # с ошейником как у нас на шее?
         cam_trent.set(group=MAIN)
-        trent.facial(group=MAIN, index=160, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=160, auto_lip=True)
 
         # m06_order_prison 170: Ceed.
         # О, нет. Вы же меня вырубили, этому найдутся неоспоримые доказательства.
@@ -928,19 +965,19 @@ class M06PrisonNewScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
             target_name=self.get_automarker_name('head_syd_front'), duration=1.25, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=2)
-        syd.motion(group=MAIN, anim=Male.Sc_SPCBODY_s002x_syd_XE_STND_000LV_11, duration=6, time_scale=1.5,
-            start_time=1.3, trans_time=2.5, time_delay=2)
-        syd.facial(group=MAIN, index=170, auto_lip=True, extra_delay=0)
+        MoveOffscreenEvent(root=self, group=MAIN, object_name=vfx_rtc_cigaretteglow_4.name, time_delay=0)
+        MoveOffscreenEvent(root=self, group=MAIN, object_name=vfx_rtc_sydsmoke_3.name, time_delay=0)
+        syd.facial(group=MAIN, index=170, auto_lip=True)
 
         # m06_order_prison 180: Ceed.
         # К тому же, что такое побег пленников в сравнении с тем, что я передал в руки  Ордена артефакты, за
         # которыми охотится весь сектор Сириуса.
-        NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
-            target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
-            up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=1, time_delay=0.5)
-        EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
-            target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=25,
-            transition_duration=1, time_delay=0.5)
+        # NeckIkEvent(root=self, group=MAIN, char_name=syd.name,
+        #     target_name=self.get_automarker_name('syd_head_ik'), target_type='ROOT', target_part='',
+        #     up='NEG_Y_AXIS', front='Z_AXIS', duration=25, transition_duration=1, time_delay=0.5)
+        # EyeIkEvent(root=self, group=MAIN, char_name=syd.name, target_name=self.get_automarker_name('syd_eye_ik'),
+        #     target_type='ROOT', target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=25,
+        #     transition_duration=1, time_delay=0.5)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
             target_name=self.get_automarker_name('head_asf_captain_upper'), duration=1.75, smooth=True,
             adjust_pos=True, adjust_orient=True, time_delay=1)
@@ -960,12 +997,6 @@ class M06PrisonNewScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_eye_ik'),
             target_name=self.get_automarker_name('head_trent'), duration=1.5, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=3)
-        MoveEvent(root=self, group=MAIN, object_name=vfx_rtc_cigaretteglow_4.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=5)
-        MoveEvent(root=self, group=MAIN, object_name=vfx_rtc_sydsmoke_3.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=5)
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('syd_head_ik'),
             target_name=self.get_automarker_name('head_asf_captain_upper'), duration=2.5, smooth=True,
             adjust_pos=True, adjust_orient=True, time_delay=7)
@@ -978,7 +1009,7 @@ class M06PrisonNewScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=prisoner1.name,
             target_name=self.get_automarker_name('point_prisoner1_stand'), duration=0.001, smooth=False,
             adjust_pos=True, adjust_orient=True, time_delay=10)
-        syd.facial(group=MAIN, index=180, auto_lip=True, extra_delay=0)
+        syd.facial(group=MAIN, index=180, auto_lip=True)
 
         # m06_order_prison 190: Trent.
         # Толково, не поспоришь.
@@ -1030,39 +1061,24 @@ class M06PrisonNewScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=prisoner4b.name,
             target_name=self.get_automarker_name('point_prisoner4b'), duration=0.001, smooth=False,
             adjust_pos=True, adjust_orient=True, time_delay=8)
-        MoveEvent(root=self, group=MAIN, object_name=trent.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=9)
         MoveEvent(root=self, group=MAIN, object_name=syd.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
+            target_name=self.get_automarker_name('point_syd_dead'), duration=0.001, smooth=False,
             adjust_pos=True, adjust_orient=True, time_delay=9)
-        MoveEvent(root=self, group=MAIN, object_name=prisoner1.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=9)
-        MoveEvent(root=self, group=MAIN, object_name=prisoner2.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=9)
-        MoveEvent(root=self, group=MAIN, object_name=prisoner3.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=9)
-        MoveEvent(root=self, group=MAIN, object_name=prisoner4.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=9)
-        MoveEvent(root=self, group=MAIN, object_name=body1.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=9.1)
-        MoveEvent(root=self, group=MAIN, object_name=body2.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=9.1)
-        MoveEvent(root=self, group=MAIN, object_name=body3.name,
-            target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0.001, smooth=False,
-            adjust_pos=True, adjust_orient=True, time_delay=9.1)
         MoveEvent(root=self, group=MAIN, object_name=panel1.name,
             target_name=self.get_automarker_name('panel1_init_pos'), duration=0.001, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=9.2)
         MotionEvent(root=self, group=MAIN, object_name=doors.name, anim='Sc_cv_prison_cell', duration=3.332,
             trans_scale=1, time_delay=10)
+
+
+        syd_ik_end = main_group.get_time() - syd_ik_time
+        syd_neck_last.set_duration(syd_ik_end)
+        syd_eye_last.set_duration(syd_ik_end)
+
+
         snd_open_door.start(group=MAIN, duration=10, loop=False, start_time=0, time_delay=10)
+        MotionEvent(root=self, group=MAIN, object_name=syd.name,
+                    anim=Male.Sc_SPCBODY_s010x_Trent_XE_PRONE_000DN_08, duration=1, start_time=8, time_delay=10)
         MotionEvent(root=self, group=MAIN, object_name=prisoner1b.name, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01,
             duration=25, start_time=0.5, loop=True, time_delay=10)
         MotionEvent(root=self, group=MAIN, object_name=prisoner2b.name, anim=Male.Sc_MLBODY_WLKG_000LV_XB_01,
@@ -1098,8 +1114,16 @@ class M06PrisonNewScene(Scene):
             duration=10, loop=True, time_delay=29)
         shot_group = self.clone_group('shots_393', original=MAIN)
         shot_group.append_time(8)
+        MoveOffscreenEvent(root=self, group='shots_393', object_name=trent.name)
+        MoveOffscreenEvent(root=self, group='shots_393', object_name=prisoner1.name)
+        MoveOffscreenEvent(root=self, group='shots_393', object_name=prisoner2.name)
+        MoveOffscreenEvent(root=self, group='shots_393', object_name=prisoner3.name)
+        MoveOffscreenEvent(root=self, group='shots_393', object_name=prisoner4.name)
+        MoveOffscreenEvent(root=self, group='shots_393', object_name=body1.name)
+        MoveOffscreenEvent(root=self, group='shots_393', object_name=body2.name)
+        MoveOffscreenEvent(root=self, group='shots_393', object_name=body3.name)
         cam_exit.set(group='shots_393')
-        trent.facial(group=MAIN, index=190, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=190, auto_lip=True)
         main_group.append_time(17)
         main_group.append_time(max(0, action_start + 32 - main_group.get_time()))
         # Сохранить время финального движения при короткой последней реплике.

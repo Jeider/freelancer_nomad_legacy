@@ -2588,6 +2588,7 @@ class PirateMule(Mule):
 # ========== GENERIC ==========
 
 class PirateDromader(Dromader):
+    SHIPARCH_TEMPLATE = 'bw_pir_freighter'
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 4
 

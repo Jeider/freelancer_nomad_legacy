@@ -234,16 +234,16 @@ entities={
 		userprops={category="Audio"}
 	},
 	{
-		entity_name="DX_m07_cadiz_0040_enemy3",
-		template_name="DX_m07_cadiz_0040_enemy3",
+		entity_name="DX_m07_cadiz_0040_enemy1",
+		template_name="DX_m07_cadiz_0040_enemy1",
 		type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0,
 		spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}},
 		audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0},
 		userprops={category="Audio"}
 	},
 	{
-		entity_name="DX_m07_cadiz_0050_enemy4",
-		template_name="DX_m07_cadiz_0050_enemy4",
+		entity_name="DX_m07_cadiz_0050_enemy1",
+		template_name="DX_m07_cadiz_0050_enemy1",
 		type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0,
 		spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}},
 		audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0},
@@ -2147,7 +2147,7 @@ events = {
 		47,
 		START_SOUND,
 		{
-			"DX_m07_cadiz_0040_enemy3"
+			"DX_m07_cadiz_0040_enemy1"
 		},
 		{
 			duration=15
@@ -2176,7 +2176,7 @@ events = {
 		49,
 		START_SOUND,
 		{
-			"DX_m07_cadiz_0050_enemy4"
+			"DX_m07_cadiz_0050_enemy1"
 		},
 		{
 			duration=15

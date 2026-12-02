@@ -46,9 +46,9 @@ class Msn7Cadiz(Msn7, script.CutsceneProps):
         VoiceLine(20, Trent, ru="Понятия не имею.", en="I have no idea."),
         VoiceLine(30, CadizEnemyTwo, ru="Слыш, земеля, ты чо такой дерзкий? Тебя по-хорошему спросили, где Рокфорд?", en="Hey, countryman, why so cocky? You were asked nicely. Where's Rockford?", delivery_en=performance.THREATENING),
         VoiceLine(40, CadizEnemyOne, ru="Сейчас наладим диалог (достаёт пушку).", en="We'll get a dialogue going now (draws a gun).", delivery_en=performance.THREATENING),
-        VoiceLine(50, CadizEnemyOne, ru="Где Рокфорд, утырок?", en="Where's Rockford, you prick?!", delivery_en=performance.ANGRY),
+        VoiceLine(50, CadizEnemyOne, ru="Где Рокфорд, утырок?", en="Where's Rockford, you prick?!", delivery_en=performance.FURIOUS),
         VoiceLine(60, Rockford, comment='Поцыков выносят ударом в спину', ru="Я Рокфорд. ", en="I'm Rockford.", delivery_en=performance.DRY),
-        VoiceLine(65, Rockford, ru="За мной! Быстро!", en="Follow me! Fast!", delivery_en=performance.URGENT),
+        VoiceLine(65, Rockford, ru="За мной! Быстро!", en="Follow me! [pause] Fast!", delivery_en=performance.URGENT),
     ]
 
 
@@ -85,27 +85,25 @@ class Msn7Battleship(Msn7, script.CutsceneProps):
     TITLE = 'Линкор Принц Уэльский'
     DESCRIPTION = ''
     VOICE_LINES = [
-        VoiceLine(10, Trent, ru="Мне нужна помощь! Дело государственной важности!", en="I need help! It's a matter of state importance!", delivery_en=performance.URGENT),
-        VoiceLine(20, WalesBarman, ru="Хе... Прям-таки государственной. Тогда вам к представителю государства.", en="Heh... State importance, is it. Then you want a representative of the state.", delivery_en=performance.SARDONIC),
-        VoiceLine(30, WalesBarman, ru="Вон там у нас офицер Дерси сидит, единственная и неповторимая.", en="Officer Darcy is sitting right over there. The one and only."),
-        VoiceLine(40, Trent, ru="Меня зовут Трент. Я работаю на секретную организацию, связанную с Орденом и мне срочно нужно с ней связаться.", en="My name is Trent. I work for a secret organization connected to the Order, and I urgently need to contact it.", delivery_en=performance.URGENT),
-        VoiceLine(50, Darcy, ru="Еще один... Эй, мистер, ты у меня уже третий агент Ордена на неделе.", en="Another one... Hey, mister, you're already my third Order agent this week.", delivery_en=performance.SARDONIC),
-        VoiceLine(70, Darcy, ru="Сейчас сидят в камере и ждут своей участи. Хочешь составить им компанию?", en="They're sitting in a cell right now, waiting for their fate. Want to keep them company?", delivery_en=performance.THREATENING),
-        VoiceLine(80, Trent, ru="Я хочу доставить артефакт особой важности в штаб-квартиру нашей организации как можно быстрее. ", en="I want to deliver an artifact of special importance to our organization's headquarters as quickly as possible.", delivery_en=performance.URGENT),
-        VoiceLine(90, Trent, ru="Иначе с меня шкуру спустят, а потом, возможно, и с вас. Кстати, об артефактах.", en="Otherwise they'll skin me, and then maybe you too. Speaking of the artifacts.", delivery_en=performance.URGENT),
-        VoiceLine(100, Darcy, ru="О как... Впечатляет.", en="Oh my... Impressive.", delivery_en=performance.SHOCKED),
-        VoiceLine(110, Darcy, ru="А откуда мне знать что эта штука не из какой-нибудь сувенирной лавки для туристов?", en="And how am I supposed to know this thing isn't from some souvenir shop for tourists?", delivery_en=performance.SARDONIC),
-        VoiceLine(120, Trent, ru="Черт побери...", en="Damn it...", delivery_en=performance.ANGRY),
-        VoiceLine(130, Darcy, ru="Ладно, есть у меня знакомый специалист по разным редкостям.", en="All right, I know a specialist in various rarities."),
-        VoiceLine(140, Darcy, ru="Пусть он взглянет на эту штуку и если ты говоришь правду, то я постараюсь помочь чем смогу.", en="Let him take a look at this thing, and if you're telling the truth, I'll try to help however I can.", delivery_en=performance.REASSURING),
-        VoiceLine(150, Darcy, ru="Если же это все-таки сувенир, то отправишь в камеру к тем ребятам из Ордена!", en="But if it is a souvenir after all, you'll go to the cell with those guys from the Order!", delivery_en=performance.THREATENING),
+        VoiceLine(10, Trent, ru="Мне нужна помощь! Дело государственной важности!", en="I need help! It's a matter of national importance!"),
+        VoiceLine(20, WalesBarman, ru="Хе... Прям-таки государственной. Тогда вам к представителю государства.", en="Heh... National importance, is it? Then you'll want someone from the government."),
+        VoiceLine(30, WalesBarman, ru="Вон там у нас офицер Дерси сидит, единственная и неповторимая.", en="Officer Darcy's sitting over there. The one and only."),
+        VoiceLine(40, Trent, ru="Меня зовут Трент. Я работаю на секретную организацию, связанную с Орденом и мне срочно нужно с ней связаться.", en="My name's Trent. I work for a secret organization with ties to the Order. I need to get in touch with them right away."),
+        VoiceLine(50, Darcy, ru="Еще один... Мистер, а вы в курсе, что торговля артефактами инопланетного происхождения является незаконной?", en="Another one... Sir, you do realize that trading in alien artifacts is illegal?"),
+        VoiceLine(60, Darcy, ru="Мы недавно взяли парочку вот таких вот продавцов. Когда сажали их в камеру, они тоже уверяли что являются агентами Ордена.", en="We recently picked up a couple of dealers just like you. Even as we locked them up, they swore they were agents of the Order."),
+        VoiceLine(70, Darcy, ru="Не хотите ли составить им компанию или, быть может, их другу герцогу Веллингтону в психушке?", en="Care to join them? Or perhaps their friend, the Duke of Wellington, in the madhouse?"),
+        VoiceLine(80, Trent, ru="Я хочу доставить артефакт особой важности в штаб-квартиру нашей организации как можно быстрее. ", en="I need to get a vitally important artifact to our headquarters as quickly as possible."),
+        VoiceLine(90, Trent, ru="Иначе с меня шкуру спустят, а потом, возможно, и с вас. Кстати, об артефактах.", en="If I don't, they'll have my hide. Maybe yours, too. Speaking of artifacts..."),
+        VoiceLine(100, Darcy, ru="О как... Впечатляет.", en="Well, well... Impressive."),
+        VoiceLine(110, Darcy, ru="А откуда мне знать что эта штука не из какой-нибудь сувенирной лавки для туристов?", en="And how do I know you didn't pick that up in some tourist gift shop?"),
+        VoiceLine(120, Trent, ru="Черт побери...", en="Damn it..."),
+        VoiceLine(130, Darcy, ru="Ладно, есть у меня знакомый специалист по разным редкостям.", en="All right. I know someone who specializes in rare objects."),
+        VoiceLine(140, Darcy, ru="Пусть он взглянет на эту штуку и если вы правы, то я обещаю вам всяческую поддержку.", en="Let him take a look at it. If you're right, you'll have my full support."),
+        VoiceLine(150, Darcy, ru="Если же это все-таки сувенир, то у вас, мистер шутник, сегодня вечером будет назначено чаепитие с тем самым герцогом Веллингтоном в психушке!", en="But if it's just a souvenir, Mr. Comedian, you'll be having tea with the Duke of Wellington at the madhouse this evening!"),
 
-        VoiceLine(160, Trent, ru="Есть проблема. У меня на корабле сгорела почти вся электроника, даже и не знаю как смог сюда добраться живым.",
-                  en="There's a problem. Almost all the electronics on my ship are fried. I don't even know how I made it here alive.", delivery_en=performance.WEARY),
-        VoiceLine(170, Darcy, ru="(после долгого молчания и закатывания глаз) Хорошо, я дам вам один из наших кораблей",
-                  en="(after a long silence and an eye roll) All right, I'll give you one of our ships.", delivery_en=performance.WEARY),
-        VoiceLine(180, Darcy, ru="(угрожающе) Но если захотите на нем смыться, имейте ввиду, что все наши корабли оборудованы маячками слежения, так что я вас найду где угодно.",
-                  en="(threateningly) But if you're thinking of taking off with it, keep in mind that all our ships have tracking beacons. I'll find you wherever you go.", delivery_en=performance.THREATENING),
+        VoiceLine(160, Trent, ru="Есть проблема. У меня на корабле сгорела почти вся электроника, даже и не знаю как смог сюда добраться живым.", en="There's a problem. Nearly all my ship's electronics are fried. I'm not even sure how I made it here alive."),
+        VoiceLine(170, Darcy, ru="Хорошо, я дам вам один из наших кораблей.", en="All right. I'll give you one of our ships."),
+        VoiceLine(180, Darcy, ru="Но если захотите на нем смыться, имейте ввиду, что все наши корабли оборудованы маячками слежения, так что я вас найду где угодно. ", en="But if you're thinking of running off with it, remember: all our ships have tracking beacons. I'll find you wherever you go."),
     ]
 
 
@@ -133,10 +131,19 @@ class Msn7Reward(Msn7, script.CutsceneProps):
     TITLE = 'Вознаграждение'
     DESCRIPTION = ''
     VOICE_LINES = [
-        VoiceLine(10, Darcy, ru="Спасибо, Трент. Я понимаю что долг платежом красен, но чуть попозже, хорошо? Оказывается этот урод далеко не всегда «покупал» свои вещички.", en="Thank you, Trent. I know one good turn deserves another, but a little later, all right? Turns out this bastard didn't always \"buy\" his little things.", delivery_en=performance.WARM),
-        VoiceLine(20, Darcy, ru="С особо несговорчивыми покупателями ему помогали те самые ребятки, которых мы сожгли рядом со станцией. Нам надо с этим всем разобраться...", en="With the especially stubborn buyers, he had help from those same guys we burned near the station. We need to sort all this out...", delivery_en=performance.DISGUSTED),
-        VoiceLine(50, Darcy, ru="Я выплачу бонус за твою работу. До скорого, Трент.", en="I'll pay a bonus for your work. See you soon, Trent.", delivery_en=performance.WARM),
-        VoiceLine(60, Trent, ru="Постарайтесь побыстрее, Дерси.", en="Try to be quicker, Darcy.", delivery_en=performance.WEARY),
+        VoiceLine(10, Darcy,
+                  ru="Спасибо, Трент. Я понимаю что долг платежом красен, но чуть попозже, хорошо? Оказывается этот урод далеко не всегда «покупал» свои вещички.",
+                  en="Thank you, Trent. I know I owe you one, but it'll have to wait a little, all right? Turns out that bastard didn't always \"buy\" the things in his collection."),
+        VoiceLine(20, Darcy,
+                  ru="С особо несговорчивыми покупателями ему помогали те самые ребятки, которых мы сожгли рядом со станцией. Нам надо с этим всем разобраться...",
+                  en="When customers wouldn't cooperate, he brought in those thugs we took out near the station. We need to get to the bottom of this..."),
+        VoiceLine(30, Darcy, ru="Кстати, вот вам официально от правительства Бретонии за помощь. Десять тысяч.",
+                  en="By the way, here's your official reward from the Bretonian government for helping us. Ten thousand credits."),
+        VoiceLine(40, Trent, ru="Но артефакт я тебе все равно не продам.",
+                  en="I'm still not selling you the artifact."),
+        VoiceLine(50, Darcy, ru="Да-да. Очень смешно, Трент. До скорого.",
+                  en="Yes, yes. Very funny, Trent. See you soon."),
+        VoiceLine(60, Trent, ru="Постарайтесь побыстрее, Дерси.", en="The sooner, the better, Darcy."),
     ]
 
 

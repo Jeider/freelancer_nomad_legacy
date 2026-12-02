@@ -241,6 +241,7 @@ def plan(project, folder, registry, catalog):
     parts={one(r,'nickname').lower() for k,r in parse(read('CHARACTERS/bodyparts.ini'))}
     files={'MISSIONS/TrainCourier/catalog.ini':catalog}
     entries=[]; report=[]
+    route_trader = json.loads((project/'story/rpg/cargo_route_trader.json').read_text(encoding='utf-8'))
     for entry in registry['bases']:
         base,group=entry['base'],entry['group']
         source=RpgScript.load(project/'story/rpg'/f'{entry["voice_group"]}.json')
@@ -259,12 +260,18 @@ def plan(project, folder, registry, catalog):
         if not all(p.lower() in parts for p in entry['appearance'].values()):raise ValueError('Missing civilian costume: '+base)
         data=copy.deepcopy(source.data)
         data['binding']['vendor']=entry['actor'];data['vendor_posture']=entry['posture']
+        if base == route_trader['base']:
+            data['choice_sets']['wagons'] = ['choose_2']
+            data['choices']['choose_2'].update(route_trader['choice'])
+            for fragment in data['fragments']:
+                if fragment['pool'] in route_trader['pools']:
+                    fragment.update(route_trader['pools'][fragment['pool']])
         script=RpgScript(data)
         voiced=set()
         for lang in ('ru','en'):
             manifest=asset_path(project,folder,f'SCRIPTS/RPG/{source.name}/{lang}/manifest.json')
             if not manifest.exists():continue
-            current={r['id']:r for r in source.fragments}
+            current={r['id']:r for r in script.fragments}
             for row in json.loads(manifest.read_text(encoding='utf-8'))['fragments']:
                 if row['id'] not in current or row['text']!=current[row['id']][lang]:continue
                 if not asset_path(project,folder,row['audio']).exists():continue

@@ -439,8 +439,8 @@ def generate_cutscene_voices():
     # import pdb;pdb.set_trace()
 
     indexes = range(1, 14+1)
-    indexes = [6]
-    alias = 'briefing'
+    indexes = [7]
+    alias = 'reward'
     # alias = None
     russian = False
     default_actor = 'Default'
@@ -473,16 +473,16 @@ def meta():
 
 
 def scene():
-    russian = True
+    russian = False
     # mission_index = 99
     # scene_name = 'debug'
 
-    mission_index = 6
-    scene_name = 'order_prison'
-    #
-    tpl_manager = JinjaTemplateManager()
-    script_manager = ScriptManager()
+    mission_index = 7
+    scene_name = 'reward'
 
+    tpl_manager = JinjaTemplateManager()
+
+    script_manager = ScriptManager()
     msn = script_manager.get_mission_by_index(mission_index)
     cutscene = msn.get_cutscene_by_code(scene_name)
     cutscene.get_thorn(tpl_manager, russian).sync_content()

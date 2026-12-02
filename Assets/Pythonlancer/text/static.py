@@ -411,11 +411,54 @@ class Static:
 
 
 STATIC_NAMES = [
+    # Cargo route contracts
+    Static(238441, MS('Снабжение Омеги-15', 'Omega-15 supply run')),
+    Static(238442, MS('Четыре секции, восемь контейнеров.\n\nЗаберите припасы на терминале Бисмарка. Билефельду: ширпотреб, вода и снаряды — по одному контейнеру. Лейпцигу: три контейнера ширпотреба, один с водой и один с оружием.\n\nЗатем заберите восемь контейнеров ниобия у Матильды и доставьте на Мангейм. По 1000 единиц в контейнере.\n\nДля грузовых операций пришвартуйте состав и запросите разрешение через связь.', 'Four wagon sections, eight containers.\n\nCollect supplies at Bismarck terminal. Bielefeld: one container each of consumer goods, water and ammunition. Leipzig: three consumer goods, one water and one weapons container.\n\nThen collect eight niobium containers from Matilda and deliver them to Mannheim. Each container carries 1,000 units.\n\nMoor the train and hail the terminal to authorize cargo operations.')),
+    Static(238443, MS('Запросить швартовку', 'Request mooring')),
+    Static(238444, MS('Отшвартоваться', 'Release moorings')),
+    Static(238445, MS('Грузовые контракты', 'Cargo contracts')),
+    Static(238446, MS('Получить груз', 'Collect cargo')),
+    Static(238447, MS('Сдать груз', 'Deliver cargo')),
+    Static(238448, MS('Подведите состав к швартовочной отметке. Скорость до 5 м/с; выровняйте корабль по направлению отметки.', 'Bring the train to the mooring marker. Slow below 5 m/s and match its heading.')),
+    Static(238449, MS('Швартовка и проверка состава...', 'Mooring and inspecting the train...')),
+    Static(238450, MS('Состав пришвартован. Можно вылететь для грузовых операций.', 'Train moored. You may launch to handle cargo.')),
+    Static(238451, MS('Грузовая операция разрешена', 'Cargo operation authorized')),
+    Static(238452, MS('Сначала пришвартуйте состав и примите контракт', 'Moor the train and accept a contract first')),
+    Static(238453, MS('Контейнеров осталось: %u', 'Containers remaining: %u')),
+    Static(238454, MS('Принять контракт', 'Accept contract')),
+    Static(238455, MS('Закрыть', 'Close')),
+    Static(238456, MS('Следуйте к грузовому терминалу маршрута', 'Proceed to the next cargo terminal')),
+    Static(238457, MS('Грузовой маршрут завершён. Оплата получена.', 'Cargo route complete. Payment received.')),
+    Static(238458, MS('Грузовой контракт провален', 'Cargo contract failed')),
+    Static(238459, MS('Не удалось восстановить грузовой контракт. Проверьте конфигурацию маршрута и загрузите исходное сохранение.', 'Unable to restore the cargo contract. Check the route configuration and reload the original save.')),
+    Static(238460, MS('Грузовой терминал', 'Cargo terminal')),
+    Static(238461, MS('Вылет для грузовых работ', 'Launch for cargo handling')),
+    Static(238462, MS('Грузовой терминал Бисмарка', 'Bismarck cargo terminal')),
+    Static(238463, MS('Грузовой терминал Билефельда', 'Bielefeld cargo terminal')),
+    Static(238464, MS('Грузовой терминал Лейпцига', 'Leipzig cargo terminal')),
+    Static(238465, MS('Рудокоп Матильда', 'Matilda miner')),
+    Static(238466, MS('Грузовой терминал Мангейма', 'Mannheim cargo terminal')),
+    Static(238467, MS('Оплата: %u кредитов', 'Payment: %u credits')),
+    Static(238468, MS('Точка швартовки', 'Mooring position')),
+
+    Static(238440, MS('Свободный лимит этой операции исчерпан', 'No allowance remains for this operation')),  # CargoLoading
+    Static(238439, MS('Грузовые операции сейчас недоступны', 'Cargo operations are currently unavailable')),  # CargoLoading
+    Static(238438, MS('Подлетите ближе для запроса грузовых операций', 'Move closer to request cargo operations')),  # CargoLoading
+    Static(238437, MS('%ls: осталось %u, принимается %u', '%ls: remaining %u, receiving %u')),  # CargoLoading
+    Static(238436, MS('Можно снять контейнеров: %u', 'Containers available to remove: %u')),  # CargoLoading
+    Static(238435, MS('Разгрузка разрешена', 'Unloading authorized')),  # CargoLoading
+    Static(238434, MS('Погрузка разрешена', 'Loading authorized')),  # CargoLoading
+    Static(238433, MS('Запросить разгрузку', 'Request unloading')),  # CargoLoading
+    Static(238432, MS('Запросить погрузку', 'Request loading')),  # CargoLoading
+    Static(238431, MS('Выберите майнер и нажмите «Связь», чтобы запросить грузовые операции', 'Select the miner and press Hail to request cargo operations')),  # CargoLoading
+    Static(238430, MS('Этот контейнер не соответствует оставшейся заявке', 'This container does not match the remaining order')),  # CargoLoading
+    Static(238429, MS('Груз принят. Доставлено контейнеров: %u', 'Cargo received. Containers delivered: %u')),  # CargoLoading
+    Static(238428, MS('Контейнер принят. Перемещение внутрь майнера', 'Container captured. Moving inside the miner')),  # CargoLoading
     # Manual cargo loading and playable transports. MS(Russian, English).
     Static(238417, MS('Покинуть транспорт', 'Leave transport')),  # CargoLoadingLeave
     Static(238418, MS('Вернуться на личный корабль? Транспорт останется на месте вместе с контейнерами. Можно снова сесть в него.', 'Return to your own ship? The transport and its containers will remain here. You can board it again.')),  # CargoLoadingConfirmLeave
     Static(238419, MS('Удерживайте луч у контейнера: отцепление', 'Hold the beam at the container: releasing clamps')),  # CargoLoadingReleasing
-    Static(238420, MS('Контейнер отцеплён. Перенесите его к свободному креплению', 'Container released. Move it to a free cargo mount')),  # CargoLoadingReleased
+    Static(238420, MS('Контейнер отцеплён', 'Container released')),  # CargoLoading
     Static(238421, MS('Снизьте скорость груза', 'Slow down the container')),  # CargoLoadingSlowDown
     Static(238422, MS('Груз принят. Автоматическая установка', 'Container accepted. Automatic installation')),  # CargoLoadingAligning
     Static(238423, MS('Контейнер закреплён (%u/%u)', 'Container secured (%u/%u)')),  # CargoLoadingMounted

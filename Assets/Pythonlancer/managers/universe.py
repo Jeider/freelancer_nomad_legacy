@@ -284,6 +284,9 @@ class UniverseManager:
         data_folder.sync_initial_world(self.get_initial_world_content())
         data_folder.sync_new_player(self.get_new_player_content())
         data_folder.sync_empathy(self.get_empathy_content())
+
+        from universe.content.cargo_routes import RheinlandSupplyRoute
+        data_folder.sync_data_file('MISSIONS/CargoRoute/route.ini', RheinlandSupplyRoute().get_content())
         data_folder.sync_dacom(self.get_dacom_content())
 
         for the_system in self.universe_root.get_all_systems():

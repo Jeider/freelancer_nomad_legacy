@@ -284,7 +284,8 @@ class Rockford(Actor):
     STEOS_ID = 13
     STEOS_PITCH = 0.2
     STEOS_SPEED = 1.05
-    VOICE_DELIVERY = LOW_PITCH
+    # RU! VOICE_DELIVERY = LOW_PITCH_SLOW  # LOW_PITCH
+    VOICE_DELIVERY = HIGH_PITCH_NOT_FAST  # LOW_PITCH
 
 
 class RockfordStation(Actor):
@@ -624,7 +625,7 @@ class DeltaThree(Actor):
     STEOS_PITCH = -0.3
     # STEOS_SPEED = 1.1
     STEOS_SPEED = 0.9  # en
-    VOICE_DELIVERY = LOW_PITCH_FAST
+    VOICE_DELIVERY = LOW_PITCH_SLOW
 
 
 class Reitherman(Actor):

@@ -669,3 +669,10 @@ class BizmarkConnShipyard3(BizmarkMember, main_objects.TradeConnection):
     SIDE_FROM = LEFT
     SIDE_TO = RIGHT
     TRADELANE_LETTER = 'J'
+
+
+from universe.content import cargo_routes
+
+
+class BismarckCargoTerminal(BizmarkMember, main_objects.RawText):
+    SPACE_CONTENT = cargo_routes.BISMARCK.get_terminal_content()

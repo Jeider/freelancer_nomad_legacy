@@ -1,0 +1,26 @@
+{
+  "base": "rh_biz_01_base",
+  "choice": {
+    "ru": "Пустой состав: четыре секции, восемь контейнерных мест.",
+    "en": "Empty train: four sections, eight container slots.",
+    "first_wagons": 4
+  },
+  "pools": {
+    "licensed_offer": {
+      "ru": "Могу выдать локомотив с четырьмя пустыми секциями. Маршрут выберете у грузового терминала возле планеты. Подведите состав к отметке и запросите швартовку по связи.",
+      "en": "I can assign you a locomotive with four empty sections. Choose your route at the cargo terminal near the planet. Bring the train to the marker and hail the terminal to request mooring."
+    },
+    "choose_2": {
+      "ru": "Беру состав с четырьмя секциями.",
+      "en": "I will take the four-section train."
+    },
+    "issued": {
+      "ru": "Состав ждёт у терминала. Восемь контейнерных мест пусты. Сам контракт примете в космосе после швартовки.",
+      "en": "The train is waiting near the terminal with eight empty container slots. Accept the contract in space after mooring."
+    },
+    "delivery": {
+      "ru": "Пришвартуйте поезд у указанного терминала. По связи запросите сдачу груза, вылетите на своём корабле и перенесите контейнеры магнитом в зоны приёма справа.",
+      "en": "Moor the train at the indicated terminal. Hail it to authorize delivery, launch in your own ship, and move the containers into the receiving bays on the right using your magnet."
+    }
+  }
+}
