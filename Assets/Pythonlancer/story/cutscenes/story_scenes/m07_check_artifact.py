@@ -271,12 +271,12 @@ class M07CheckArtifactScene(Scene):
         NeckIkEvent(root=self, group='enter_room', char_name=jabba.name, target_name=darcy.name, target_type='PART',
             target_part='Body_Head', up='NEG_Y_AXIS', front='Z_AXIS', duration=5, transition_duration=1)
         enter_room_group.append_time(0.5)
-        trent.facial(group=MAIN, index=10, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=10, auto_lip=True)
 
         # m07_check_artifact 20: Jabba.
         # Я интересуюсь редкими вещами, которые можно выгодно купить и еще более выгодно продать.
         main_group.append_time(max(0, enter_room_start + 10.5 - main_group.get_time()))
-        jabba.facial(group=MAIN, index=20, auto_lip=True, extra_delay=0)
+        jabba.facial(group=MAIN, index=20, auto_lip=True)
 
         # m07_check_artifact 30: Jabba.
         # Привет, Дерси.
@@ -284,7 +284,7 @@ class M07CheckArtifactScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=worm.name,
             target_name=self.get_automarker_name(self.OFFSCREEN_POINT_NAME), duration=0, smooth=False,
             adjust_pos=True, adjust_orient=True, time_delay=1)
-        jabba.facial(group=MAIN, index=30, auto_lip=True, extra_delay=0)
+        jabba.facial(group=MAIN, index=30, auto_lip=True)
 
         # m07_check_artifact 40: Darcy.
         # Привет Джабба. Я хочу, чтобы ты взглянул на одну вещицу.
@@ -298,10 +298,9 @@ class M07CheckArtifactScene(Scene):
         NeckIkEvent(root=self, group=MAIN, char_name=jabba.name,
             target_name=self.get_automarker_name('point_trent_hold_artifact_virtual'), target_type='ROOT',
             target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=6, transition_duration=1, time_delay=4)
-        shot_group = self.clone_group('shots_52', original=MAIN)
-        shot_group.append_time(4)
-        cam_jabba_check_artifact.set(group='shots_52')
-        darcy.facial(group=MAIN, index=40, auto_lip=True, extra_delay=0)
+
+        darcy.facial(group=MAIN, index=40, auto_lip=True)
+        cam_jabba_check_artifact.set(group=MAIN)
 
         # m07_check_artifact 50: Jabba.
         # Ух ты! Весьма интересная вещица, явно инопланетного происхождения.
@@ -310,13 +309,13 @@ class M07CheckArtifactScene(Scene):
         NeckIkEvent(root=self, group=MAIN, char_name=jabba.name,
             target_name=self.get_automarker_name('point_darcy_head_near_jabba_virtual'), target_type='ROOT',
             target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=15, transition_duration=1, time_delay=6)
-        jabba.facial(group=MAIN, index=50, auto_lip=True, extra_delay=0)
+        jabba.facial(group=MAIN, index=50, auto_lip=True)
 
         # m07_check_artifact 60: Jabba.
         # Если вы, вдруг, на мели готов дать вам за нее десять тысяч прямо сейчас.
         jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06, duration=8, time_scale=0.58,
             trans_time=1, time_delay=1.8)
-        jabba.facial(group=MAIN, index=60, auto_lip=True, extra_delay=0)
+        jabba.facial(group=MAIN, index=60, auto_lip=True)
 
         # m07_check_artifact 70: Darcy.
         # Вот дерьмо... Попила пивка в баре, нечего сказать. Ладно, Трент, уходим.
@@ -348,13 +347,13 @@ class M07CheckArtifactScene(Scene):
             target_name=self.get_automarker_name('point_darcy_head_near_jabba_virtual'), target_type='ROOT',
             target_part='', up='NEG_Y_AXIS', front='Z_AXIS', duration=6, transition_duration=1)
         leave_room_group.append_time(1)
-        darcy.facial(group=MAIN, index=70, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=70)
         main_group.append_time(1.5)
 
         # m07_check_artifact 80: Darcy.
         # Джабба, ты же не дурак да? Ты же будешь держать язык за зубами?
         main_group.append_time(max(0, leave_room_start + 9 - main_group.get_time()))
-        darcy.facial(group=MAIN, index=80, auto_lip=True, extra_delay=0)
+        darcy.facial(group=MAIN, index=80)
 
         # m07_check_artifact 90: Jabba.
         # Само собой, Дерси, само собой.
@@ -376,7 +375,7 @@ class M07CheckArtifactScene(Scene):
             target_name=self.get_automarker_name('cam_jabba_affirmative_marker_pos2'), duration=8, smooth=True,
             adjust_pos=True, adjust_orient=True, time_delay=2)
         jabba.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_WALK_TRNS_180LV_XA_02, duration=10, trans_time=2, time_delay=5)
-        jabba.facial(group=MAIN, index=90, auto_lip=True, extra_delay=0)
+        jabba.facial(group=MAIN, index=90, auto_lip=True)
         # Сохранить время финального движения при короткой последней реплике.
         main_group.append_time(max(0, departure_start + 7 - main_group.get_time()))
         main_group.append_time(max(0, enter_room_group.get_time() - main_group.get_time()))

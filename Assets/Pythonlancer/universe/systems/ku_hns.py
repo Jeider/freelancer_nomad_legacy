@@ -440,7 +440,7 @@ class HonsDockring(HonsMember, main_objects.LargePlanetDockring):
     )
 
 
-class HonsMilitary(HonsMember, main_objects.Station):
+class HonsMilitary(HonsMember, main_objects.MilitaryStation):
     BASE_INDEX = 2
     REL = BOTTOM
     REL_DRIFT = 500

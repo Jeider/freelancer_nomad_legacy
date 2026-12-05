@@ -22,7 +22,6 @@ step = 1, mannheim
 
 LOT_TEMPLATE = '''[Lot]
 commodity = {commodity}
-shell = cargopod_rawmats
 source = {source}
 destination = {destination}
 boxes = {boxes}
@@ -61,7 +60,7 @@ ids_name = {name}
 ids_info = 238152
 pos = {position}
 rotate = 0, 0, 0
-archetype = docking_fixture
+archetype = depot_terminal
 reputation = tr_grp_rh
 behavior = NOTHING
 visit = 0

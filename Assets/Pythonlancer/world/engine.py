@@ -124,7 +124,7 @@ DA_archetype = Equipment\\models\\hardware\\rh_coaxial_nuclear_drive.3db
 material_library = Equipment\\models\\hardware.mat'''
 
     RH_MAIN_ENGINE_GENERICS = '''
-cruise_start_sound = engine_rh_cruise_start
+cruise_start_sound = engine_rh_cruise_start{cruise_second}
 cruise_loop_sound = engine_rh_cruise_loop
 cruise_stop_sound = engine_rh_cruise_stop
 flame_effect = gf_rh_smallengine02_fire
@@ -132,7 +132,7 @@ trail_effect = gf_rh_smallengine02_trail
 trail_effect_player = gf_rh_smallengine02_trail'''
 
     RH_CIV_ENGINE_GENERICS = '''
-cruise_start_sound = engine_ci_cruise_start
+cruise_start_sound = engine_ci_cruise_start{cruise_second}
 cruise_loop_sound = engine_ci_cruise_loop
 cruise_stop_sound = engine_ci_cruise_stop
 flame_effect = gf_rh_smallengine06_fire
@@ -140,7 +140,7 @@ trail_effect = gf_rh_smallengine06_trail
 trail_effect_player = gf_rh_smallengine06_trail'''
 
     RH_PIRATE_ENGINE_GENERICS = '''
-cruise_start_sound = engine_bw_cruise_start
+cruise_start_sound = engine_bw_cruise_start{cruise_second}
 cruise_loop_sound = engine_bw_cruise_loop
 cruise_stop_sound = engine_bw_cruise_stop
 flame_effect = gf_rh_smallengine05_fire
@@ -170,7 +170,7 @@ DA_archetype = Equipment\\models\\hardware\\li_free_flow_ion_drive.3db
 material_library = Equipment\\models\\hardware.mat'''
 
     LI_MAIN_ENGINE_GENERICS = '''
-cruise_start_sound = engine_li_cruise_start
+cruise_start_sound = engine_li_cruise_start{cruise_second}
 cruise_loop_sound = engine_li_cruise_loop
 cruise_stop_sound = engine_li_cruise_stop
 flame_effect = gf_li_smallengine02_fire
@@ -178,7 +178,7 @@ trail_effect = gf_li_smallengine02_trail
 trail_effect_player = gf_li_smallengine02_trail'''
 
     LI_CIV_ENGINE_GENERICS = '''
-cruise_start_sound = engine_ci_cruise_start
+cruise_start_sound = engine_ci_cruise_start{cruise_second}
 cruise_loop_sound = engine_ci_cruise_loop
 cruise_stop_sound = engine_ci_cruise_stop
 flame_effect = gf_ci_smallengine04_fire
@@ -186,7 +186,7 @@ trail_effect = gf_ci_smallengine04_trail
 trail_effect_player = gf_ci_smallengine04_trail'''
 
     LI_PIRATE_ENGINE_GENERICS = '''
-cruise_start_sound = engine_bw_cruise_start
+cruise_start_sound = engine_bw_cruise_start{cruise_second}
 cruise_loop_sound = engine_bw_cruise_loop
 cruise_stop_sound = engine_bw_cruise_stop
 flame_effect = gf_ci_smallengine02_fire
@@ -216,7 +216,7 @@ DA_archetype = Equipment\\models\\hardware\\br_xenon_ion_drive.3db
 material_library = Equipment\\models\\hardware.mat'''
 
     BR_MAIN_ENGINE_GENERICS = '''
-cruise_start_sound = engine_br_cruise_start
+cruise_start_sound = engine_br_cruise_start{cruise_second}
 cruise_loop_sound = engine_br_cruise_loop
 cruise_stop_sound = engine_br_cruise_stop
 flame_effect = gf_br_smallengine02_fire
@@ -224,7 +224,7 @@ trail_effect = gf_br_smallengine02_trail
 trail_effect_player = gf_br_smallengine02_trail'''
 
     BR_CIV_ENGINE_GENERICS = '''
-cruise_start_sound = engine_ci_cruise_start
+cruise_start_sound = engine_ci_cruise_start{cruise_second}
 cruise_loop_sound = engine_ci_cruise_loop
 cruise_stop_sound = engine_ci_cruise_stop
 flame_effect = gf_br_smallengine04_fire
@@ -232,7 +232,7 @@ trail_effect = gf_br_smallengine04_trail
 trail_effect_player = gf_br_smallengine04_trail'''
 
     BR_PIRATE_ENGINE_GENERICS = '''
-cruise_start_sound = engine_bw_cruise_start
+cruise_start_sound = engine_bw_cruise_start{cruise_second}
 cruise_loop_sound = engine_bw_cruise_loop
 cruise_stop_sound = engine_bw_cruise_stop
 flame_effect = gf_br_smallengine05_fire
@@ -263,7 +263,7 @@ DA_archetype = Equipment\\models\\hardware\\ku_cylindrical_nuclear_drive.3db
 material_library = Equipment\\models\\hardware.mat'''
 
     KU_MAIN_ENGINE_GENERICS = '''
-cruise_start_sound = engine_ku_cruise_start
+cruise_start_sound = engine_ku_cruise_start{cruise_second}
 cruise_loop_sound = engine_ku_cruise_loop
 cruise_stop_sound = engine_ku_cruise_stop
 flame_effect = gf_ku_smallengine02_fire
@@ -271,7 +271,7 @@ trail_effect = gf_ku_smallengine02_trail
 trail_effect_player = gf_ku_smallengine02_trail'''
 
     KU_CIV_ENGINE_GENERICS = '''
-cruise_start_sound = engine_ci_cruise_start
+cruise_start_sound = engine_ci_cruise_start{cruise_second}
 cruise_loop_sound = engine_ci_cruise_loop
 cruise_stop_sound = engine_ci_cruise_stop
 flame_effect = gf_ku_smallengine04_fire
@@ -279,7 +279,7 @@ trail_effect = gf_ku_smallengine04_trail
 trail_effect_player = gf_ku_smallengine04_trail'''
 
     KU_PIRATE_ENGINE_GENERICS = '''
-cruise_start_sound = engine_bw_cruise_start
+cruise_start_sound = engine_bw_cruise_start{cruise_second}
 cruise_loop_sound = engine_bw_cruise_loop
 cruise_stop_sound = engine_bw_cruise_stop
 flame_effect = gf_ku_smallengine05_fire
@@ -306,7 +306,7 @@ engine_kill_sound = engine_ku_freighter_kill'''
 
 
     CIV_ENGINE_GENERICS = '''
-cruise_start_sound = engine_ci_cruise_start
+cruise_start_sound = engine_ci_cruise_start{cruise_second}
 cruise_loop_sound = engine_ci_cruise_loop
 cruise_stop_sound = engine_ci_cruise_stop'''
 
@@ -330,7 +330,7 @@ engine_kill_sound = engine_ci_freighter_kill'''
 
 
     PIRATE_ENGINE_GENERICS = '''
-cruise_start_sound = engine_bw_cruise_start
+cruise_start_sound = engine_bw_cruise_start{cruise_second}
 cruise_loop_sound = engine_bw_cruise_loop
 cruise_stop_sound = engine_bw_cruise_stop'''
 
@@ -358,7 +358,7 @@ DA_archetype = Equipment\\models\\hardware\\co_compact_toroidal_nuclear_drive.3d
 material_library = Equipment\\models\\hardware.mat'''
 
     BW_ORDER_ENGINE_GENERICS = '''
-cruise_start_sound = engine_bw_cruise_start
+cruise_start_sound = engine_bw_cruise_start{cruise_second}
 cruise_loop_sound = engine_bw_cruise_loop
 cruise_stop_sound = engine_bw_cruise_stop
 flame_effect = gf_co_smallengine02_fire
@@ -366,7 +366,7 @@ trail_effect = gf_co_smallengine02_trail
 trail_effect_player = gf_co_smallengine02_trail'''
 
     BW_CORSAIR_ENGINE_GENERICS = '''
-cruise_start_sound = engine_bw_cruise_start
+cruise_start_sound = engine_bw_cruise_start{cruise_second}
 cruise_loop_sound = engine_bw_cruise_loop
 cruise_stop_sound = engine_bw_cruise_stop
 flame_effect = gf_co_smallengine04_fire
@@ -374,7 +374,7 @@ trail_effect = gf_co_smallengine04_trail
 trail_effect_player = gf_co_smallengine04_trail'''
 
     BW_OUTCAST_ENGINE_GENERICS = '''
-cruise_start_sound = engine_ci_cruise_start
+cruise_start_sound = engine_ci_cruise_start{cruise_second}
 cruise_loop_sound = engine_ci_cruise_loop
 cruise_stop_sound = engine_ci_cruise_stop
 flame_effect = gf_ci_smallengine03_fire
@@ -536,7 +536,7 @@ engine_kill_sound = engine_pi_freighter_kill'''
         raise Exception('unknown engine core')
 
     def get_engine_generics(self):
-        return self.GENERICS_PER_TYPE.get(self.equip_type)
+        return self.GENERICS_PER_TYPE.get(self.equip_type).format(cruise_second=f"_{self.get_cruise_charge_time()}s")
 
     def get_fighter_engine(self):
         return self.FIGHTER_ENGINE_PER_TYPE.get(self.equip_type)

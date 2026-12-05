@@ -478,7 +478,7 @@ def scene():
     # scene_name = 'debug'
 
     mission_index = 7
-    scene_name = 'reward'
+    scene_name = 'check_artifact'
 
     tpl_manager = JinjaTemplateManager()
 

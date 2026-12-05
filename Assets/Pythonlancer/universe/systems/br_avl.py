@@ -548,7 +548,7 @@ class AvalTrading(AvalMember, main_objects.TradingBase):
     DEALERS = dealers.BretoniaCivilianDealers
 
 
-class AvalMilitary(AvalMember, main_objects.Station):
+class AvalMilitary(AvalMember, main_objects.MilitaryStation):
     INDEX = 1
     BASE_INDEX = 5
     REL = TOP

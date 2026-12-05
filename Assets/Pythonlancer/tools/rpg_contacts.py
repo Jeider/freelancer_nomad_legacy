@@ -138,7 +138,7 @@ individual_name = 196847
     files["DATA/RPG/space.ini"] = """; One shared NPC, present while players are in this system.
 [RpgShip]
 nickname = rpg_biz_hassler
-enabled = true
+enabled = false
 ; Seconds after disappearance. Zero disables respawn until the world is reloaded.
 respawn_seconds = 60
 system = rh_biz

@@ -7,20 +7,20 @@
   },
   "pools": {
     "licensed_offer": {
-      "ru": "Могу выдать локомотив с четырьмя пустыми секциями. Маршрут выберете у грузового терминала возле планеты. Подведите состав к отметке и запросите швартовку по связи.",
-      "en": "I can assign you a locomotive with four empty sections. Choose your route at the cargo terminal near the planet. Bring the train to the marker and hail the terminal to request mooring."
+      "ru": "Могу выдать локомотив с четырьмя пустыми секциями. Маршрут выберете у грузового терминала возле планеты. Подлетите к нему на расстояние до 500 метров, выйдите на связь и откройте грузовые контракты.",
+      "en": "I can assign you a locomotive with four empty sections. Choose your route at the cargo terminal near the planet. Approach within 500 metres, hail it and open cargo contracts."
     },
     "choose_2": {
       "ru": "Беру состав с четырьмя секциями.",
       "en": "I will take the four-section train."
     },
     "issued": {
-      "ru": "Состав ждёт у терминала. Восемь контейнерных мест пусты. Сам контракт примете в космосе после швартовки.",
-      "en": "The train is waiting near the terminal with eight empty container slots. Accept the contract in space after mooring."
+      "ru": "Состав ждёт у терминала. Восемь контейнерных мест пусты. Сам контракт примете в космосе: подлетите к терминалу на расстояние до 500 метров и выйдите на связь.",
+      "en": "The train is waiting near the terminal with eight empty container slots. Accept the contract in space: approach within 500 metres of the terminal and hail it."
     },
     "delivery": {
-      "ru": "Пришвартуйте поезд у указанного терминала. По связи запросите сдачу груза, вылетите на своём корабле и перенесите контейнеры магнитом в зоны приёма справа.",
-      "en": "Moor the train at the indicated terminal. Hail it to authorize delivery, launch in your own ship, and move the containers into the receiving bays on the right using your magnet."
+      "ru": "Подлетите к указанному терминалу на расстояние до 500 метров. По связи запросите сдачу груза, вылетите на своём корабле и перенесите контейнеры магнитом в зоны приёма справа.",
+      "en": "Approach within 500 metres of the indicated terminal. Hail it to authorize delivery, launch in your own ship, and move the containers into the receiving bays on the right using your magnet."
     }
   }
 }

@@ -693,14 +693,3 @@ class Om15StoryCorsairDepot(Omega15Member, main_objects.VirtualDepot):
         Om15StoryNebula
     ]
     RU_NAME = MS('Аванпост Корсаров для миссии 2', "Corsair outpost for mission 2")
-
-
-from universe.content import cargo_routes
-
-
-class BielefeldCargoTerminal(Omega15Member, main_objects.RawText):
-    SPACE_CONTENT = cargo_routes.BIELEFELD.get_terminal_content()
-
-
-class LeipzigCargoTerminal(Omega15Member, main_objects.RawText):
-    SPACE_CONTENT = cargo_routes.LEIPZIG.get_terminal_content()

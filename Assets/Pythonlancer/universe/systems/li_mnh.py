@@ -330,7 +330,7 @@ class ManhShipyard(ManhMember, main_objects.Shipyard):
     )
 
 
-class ManhProduction(ManhMember, main_objects.Station):
+class ManhProduction(ManhMember, main_objects.ProductionStation):
     BASE_INDEX = 4
     REL = RIGHT
     SPACE_OBJECT_TEMPLATE = forbes_megafactory.ForbesManufactoring
@@ -339,7 +339,7 @@ class ManhProduction(ManhMember, main_objects.Station):
     RU_NAME = MS('Станция Финикс', "Phoenix Station")
 
 
-class ManhMilitary(ManhMember, main_objects.Station):
+class ManhMilitary(ManhMember, main_objects.MilitaryStation):
     ALIAS = 'military'
     BASE_INDEX = 5
     REL = LEFT

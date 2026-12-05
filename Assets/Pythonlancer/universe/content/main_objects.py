@@ -1368,6 +1368,12 @@ class DockableReference(NotDockableObject, NamedObject):
         }
 
 
+class TradePoint:
+    def __init__(self, archetype, nickname):
+        self.archetype = archetype
+        self.nickname = nickname
+
+
 class DockableObject(NamedObject):
     ARCHETYPE = 'depot'
     DOUBLE_INFO = True
@@ -1422,14 +1428,20 @@ BGCS_base_run_by = W02bF44'''
     DEFENCE_LEVEL = DEFENCE_MEDIUM
 
     TRADE_DEPOT_ARCHETYPES = []
-    TRADE_POINT_ARCHETYPE: diversion.TradingFixture = diversion.TradingFixture
+    TRADE_POINT_ARCHETYPE: diversion.TradingTerminal = diversion.TradingTerminal
 
     TRADE_POINTS_OFFSETS = []
     TRADE_POINT_Y = -500
     TRADE_POINT_Z = 1000
-    TRADE_POINT_ORIENTS = []
+    TRADE_POINT_ORIENTS = [45, 135, 225, 315]
+    TRADE_POINTS_ORIENT_COUNT = 0
+    TRADE_POINT_RANDOM = False
+    TRADE_POINT_SIDES = False
     TRADE_POINT_EMPTY_ARCHETYPE = None
     USE_PROD_COMMODITIES = True
+
+    TRADE_MISSION_BY_ITSELF = False
+    TRADE_MISSION_BY_TRADE_POINT = False
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
@@ -1450,6 +1462,8 @@ BGCS_base_run_by = W02bF44'''
                 raise Exception('Dockable locked base have no fx for key %s' % self.__class__.__name__)
 
             self.key = self.load_key()
+
+        self.trade_points = []
 
     def load_key(self):
         key_name = MS(
@@ -1691,6 +1705,27 @@ BGCS_base_run_by = W02bF44'''
     def get_main_rotate(self):
         raise NotImplementedError
 
+    def get_sattelites(self):
+        satts = super().get_sattelites()
+        if self.TRADE_POINTS_ORIENT_COUNT > 0:
+            return self.get_trade_points_orient()
+        return satts
+
+    def have_trade_missions(self):
+        return self.TRADE_MISSION_BY_ITSELF or self.TRADE_MISSION_BY_TRADE_POINT
+
+    def get_player_trade_point(self):
+        if not self.have_trade_missions():
+            return None
+
+        return self.trade_points[0]
+
+    def add_trade_point(self, point):
+        self.trade_points.append(point)
+
+    def get_trade_points(self):
+        return self.trade_points
+
     def get_trade_points_front(self):
         space_objects = []
         root_name = self.get_space_object_name()
@@ -1708,11 +1743,16 @@ BGCS_base_run_by = W02bF44'''
                 root_pos[2] + fixture_offset[2],
             ]
 
+            point_object_name = f'{root_name}_tr_point{i}'
+            point_arch = self.TRADE_POINT_ARCHETYPE.get_real_archetype(i)
+
+            self.add_trade_point(TradePoint(point_arch, point_object_name))
+
             space_objects.append(f'''[Object]
-nickname = {root_name}_tr_point{i}
+nickname = {point_object_name}
 pos = {fixture_pos[0]:0.7f}, {fixture_pos[1]:0.7f}, {fixture_pos[2]:0.7f} 
 rotate = 0, {main_rotate}, 0
-archetype = {self.TRADE_POINT_ARCHETYPE.ARCHETYPE}
+archetype = {point_arch}
 ids_name = {self.system.core.store.get_depot_fixture_name_id()}
 ids_info = {self.system.core.store.get_depot_fixture_info_id()}
 behavior = NOTHING
@@ -1724,6 +1764,7 @@ dock_with = {self.get_base_nickname()}
 
             j = 1
             for fixture_point in self.TRADE_POINT_ARCHETYPE.TRANSPORT_POINTS:
+                break  # ignore
                 depot_archetype: diversion.TradingTrain = (
                     self.TRADE_POINT_EMPTY_ARCHETYPE
                     if j == empty_point_index else
@@ -1776,12 +1817,30 @@ behavior = NOTHING
         return space_objects
 
     def get_trade_points_orient(self):
+        if len(self.TRADE_POINT_ORIENTS) == 0:
+            return []
+
         space_objects = []
         root_name = self.get_space_object_name()
         root_pos = self.get_position()
 
+        if self.TRADE_POINTS_ORIENT_COUNT > 1 and self.TRADE_POINT_RANDOM is True:
+            raise Exception(f'Point of {self} cannot be random')
+
+        if self.TRADE_POINT_SIDES is True and self.TRADE_POINTS_ORIENT_COUNT != 2:
+            raise Exception(f'Point of {self} cannot be used with sides')
+
+        orients = self.TRADE_POINT_ORIENTS.copy()
+        if self.TRADE_POINT_RANDOM:
+            random.shuffle(orients)
+        if self.TRADE_POINT_SIDES:
+            orients = [orients[0], orients[2]]
+
         i = 1
-        for fixture_orient in self.TRADE_POINT_ORIENTS:
+        for fixture_orient in orients:
+            if i > self.TRADE_POINTS_ORIENT_COUNT:
+                break
+
             fixture_offset = [
                 0, self.TRADE_POINT_Y, self.TRADE_POINT_Z
             ]
@@ -1809,6 +1868,7 @@ dock_with = {self.get_base_nickname()}
 
             j = 1
             for fixture_point in self.TRADE_POINT_ARCHETYPE.TRANSPORT_POINTS:
+                break  # ignore
                 depot_archetype: diversion.TradingTrain = (
                     self.TRADE_POINT_EMPTY_ARCHETYPE
                     if j == empty_point_index else
@@ -1925,7 +1985,7 @@ behavior = NOTHING
     def get_sattelites(self):
         position = self.get_position()
 
-        sattelites = []
+        sattelites = super().get_sattelites()
 
         # DOCKING FIXTURE
 
@@ -1970,10 +2030,10 @@ class LargePlanetDockring(Dockring):
     RU_TYPE = MS('Многонаселённая планета', 'High-populated planet')
 
     TRADE_POINTS_OFFSETS = [
-        [500, 200, 0],
-        [-500, 200, 0],
-        [500, -200, 0],
-        [-500, -200, 0],
+        [500, 200, -150],
+        [-500, 200, -150],
+        [500, -200, -150],
+        [-500, -200, -150],
     ]
     TRADE_DEPOT_ARCHETYPES = [diversion.TradingTrain,
                               diversion.TradingLargeTransport,
@@ -1989,10 +2049,10 @@ class MiningPlanetDockring(Dockring):
     RU_TYPE = MS('Добывающая планета', 'Mining planet')
 
     TRADE_POINTS_OFFSETS = [
-        [500, 200, 0],
-        [-500, 200, 0],
-        [500, -200, 0],
-        [-500, -200, 0],
+        [500, 200, -150],
+        [-500, 200, -150],
+        [500, -200, -150],
+        [-500, -200, -150],
     ]
     TRADE_DEPOT_ARCHETYPES = [diversion.TradingLargeTransport, diversion.TradingSmallTransport]
 
@@ -2004,8 +2064,8 @@ class ResortPlanetDockring(Dockring):
     RU_TYPE = MS('Курорт', 'Resort')
 
     TRADE_POINTS_OFFSETS = [
-        [-500, 200, 0],
-        [-500, -200, 0],
+        [500, -100, -150],
+        [-500, -100, -150],
     ]
     TRADE_DEPOT_ARCHETYPES = [diversion.TradingSmallTransport]
 
@@ -2017,8 +2077,8 @@ class WaterPlanetDockring(Dockring):
     RU_TYPE = MS('Планета с водяными платформами', 'Planet with water platforms')
 
     TRADE_POINTS_OFFSETS = [
-        [500, 200, 0],
-        [500, -200, 0],
+        [500, -100, -150],
+        [-500, -100, -150],
     ]
     TRADE_DEPOT_ARCHETYPES = [diversion.TradingSmallTransport]
 
@@ -2030,11 +2090,26 @@ class Station(DockableObject):
     MISC_EQUIP_GEN_TYPE = GEN_CIV
     RU_TYPE = MS('Станция', 'Station')
 
+    TRADE_POINT_Y = -700
+    TRADE_POINT_Z = 1000
+
+
+class MilitaryStation(Station):
+    TRADE_POINTS_ORIENT_COUNT = 2
+    TRADE_POINT_RANDOM = False
+
+
+class ProductionStation(Station):
+    TRADE_POINTS_ORIENT_COUNT = 4
+    TRADE_POINT_RANDOM = False
+
 
 class LargeStation(Station):
     EQUIP_SET = markets.LargeStationSet
     MISC_EQUIP_GEN_TYPE = GEN_MAIN
     RU_TYPE = MS('Большая станция', 'Large station')
+    TRADE_POINTS_ORIENT_COUNT = 4
+    TRADE_POINT_RANDOM = False
 
 
 class TradelaneSupportStation(Station):
@@ -2047,6 +2122,10 @@ class ResearchStation(Station):
     EQUIP_SET = markets.ResearchSet
     MISC_EQUIP_GEN_TYPE = GEN_CIV
     RU_TYPE = MS('Исследовательская станция', 'Research station')
+    TRADE_POINT_Y = -1000
+    TRADE_POINT_Z = 0
+    TRADE_POINT_RANDOM = True
+    TRADE_POINTS_ORIENT_COUNT = 1
 
 
 class GasMiningStation(Station):
@@ -2146,7 +2225,7 @@ visit = 128'''
 
 
     def get_sattelites(self):
-        return [self.get_asteroid()]
+        return super().get_sattelites() + [self.get_asteroid()]
 
     def get_rotate(self):
         return 0, 0, 0
@@ -2170,6 +2249,8 @@ class Outpost(DockableObject):
     EQUIP_SET = markets.PoliceOutpostSet
     MISC_EQUIP_GEN_TYPE = GEN_PIRATE
     RU_TYPE = MS('Аванпост', 'Outpost')
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_RANDOM = True
 
 
 class Prison(DockableObject):
@@ -2178,6 +2259,8 @@ class Prison(DockableObject):
     EQUIP_SET = markets.PrisonSet
     MISC_EQUIP_GEN_TYPE = GEN_PIRATE
     RU_TYPE = MS('Тюрьма', 'Prison')
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_RANDOM = True
 
 
 class Shipyard(DockableObject):
@@ -2186,12 +2269,17 @@ class Shipyard(DockableObject):
     EQUIP_SET = markets.ShipyardSet
     MISC_EQUIP_GEN_TYPE = GEN_PIRATE
     RU_TYPE = MS('Верфь', 'Shipyard')
+    TRADE_POINTS_ORIENT_COUNT = 2
+    TRADE_POINT_RANDOM = False
+    TRADE_POINT_SIDES = True
 
 
 class LargeShipyard(Shipyard):
     EQUIP_SET = markets.LargeStationSet
     MISC_EQUIP_GEN_TYPE = GEN_PIRATE
     RU_TYPE = MS('Большая верфь', 'Large shipyard')
+    TRADE_POINTS_ORIENT_COUNT = 4
+    TRADE_POINT_RANDOM = False
 
 
 class TradingBase(DockableObject):
@@ -2205,12 +2293,10 @@ class TradingBase(DockableObject):
     TRADE_POINT_Z = 1000
     TRADE_POINT_ORIENTS = [45, 135, 225, 315]
     TRADE_DEPOT_ARCHETYPES = [diversion.TradingTrain, diversion.TradingLargeTransport]
-    TRADE_POINT_ARCHETYPE = diversion.TradingFixture
+    TRADE_POINT_ARCHETYPE = diversion.TradingTerminal
+    TRADE_POINTS_ORIENT_COUNT = 4
 
     USE_LIFTER = True
-
-    def get_sattelites(self):
-        return self.get_trade_points_orient()
 
 
 class Battleship(DockableObject):
@@ -2256,6 +2342,9 @@ class Freeport(DockableObject):
     EQUIP_SET = markets.StationSet
     MISC_EQUIP_GEN_TYPE = GEN_PIRATE
     RU_TYPE = MS('Свободный порт', 'Freeport')
+    TRADE_POINTS_ORIENT_COUNT = 2
+    TRADE_POINT_RANDOM = False
+    TRADE_POINT_SIDES = True
 
 
 class JunkerBase(DockableObject):
@@ -2294,6 +2383,8 @@ class Refinery(DockableObject):
     EQUIP_SET = markets.StationSet
     MISC_EQUIP_GEN_TYPE = GEN_CIV
     RU_TYPE = MS('Мусороперерабатывающая станция', 'Refinery station')
+    TRADE_POINTS_ORIENT_COUNT = 2
+    TRADE_POINT_RANDOM = False
 
 
 class Hackable(DockableObject):
@@ -2358,7 +2449,7 @@ class Hackable(DockableObject):
         return DIVIDER.join([space_panel])
 
     def get_sattelites(self):
-        return [self.get_hacker_panel()]
+        return super().get_sattelites() + [self.get_hacker_panel()]
 
     def get_hacker_loadout(self):
         loadout = Loadout(loadout_nickname=self.get_hacker_name())
@@ -2604,7 +2695,6 @@ pilot = pilot_solar_hard
             return self.trade_connection.get_obj_from().get_position()[1]
 
         return self.TLR_Y_OFFSET
-
 
     def get_tradelane_pos(self):
         tlr_pos = self.tracks_raw_tradelane.lines[POS_KEY]

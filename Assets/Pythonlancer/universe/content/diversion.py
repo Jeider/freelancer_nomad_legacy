@@ -94,6 +94,28 @@ class TradingFixture:
         return random.sample(cls.TRANSPORT_POINTS, k=cls.POINTS_COUNT)
 
 
+class TradingTerminal:
+    ARCHETYPE = 'depot_terminal'
+    TRANSPORT_POINTS = [
+        -132, -45, 45, 132
+    ]
+    POINTS_COUNT = 3
+    ARCH_PER_INDEX = {
+        1: 'depot_terminal_A',
+        2: 'depot_terminal_B',
+        3: 'depot_terminal_C',
+        4: 'depot_terminal_D',
+    }
+
+    @classmethod
+    def get_points(cls):
+        return random.sample(cls.TRANSPORT_POINTS, k=cls.POINTS_COUNT)
+
+    @classmethod
+    def get_real_archetype(cls, index):
+        return cls.ARCH_PER_INDEX[index]
+
+
 class WeaponPlatform:
     ARCHETYPE = 'rmbase_smuggler'
     LOADOUT = 'rmbase_smuggler'

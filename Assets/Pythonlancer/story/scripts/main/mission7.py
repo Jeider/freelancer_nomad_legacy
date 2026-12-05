@@ -121,7 +121,7 @@ class Msn7CheckArtifact(Msn7, script.CutsceneProps):
         VoiceLine(60, Jabba, ru="Если вы, вдруг, на мели готов дать вам за нее десять тысяч прямо сейчас.", en="If you happen to be broke, I'm ready to give you ten thousand for it right now."),
         VoiceLine(70, Darcy, ru="Вот дерьмо... Попила пивка в баре, нечего сказать. Ладно, Трент, уходим.", en="Well, shit... Had a beer at the bar, what can you say. All right, Trent, we're leaving.", delivery=HIGH_PITCH_NOT_FAST, delivery_en=performance.SARDONIC),
         VoiceLine(80, Darcy, ru="Джабба, ты же не дурак да? Ты же будешь держать язык за зубами?", en="Jabba, you're not a fool, right? You'll keep your mouth shut?", delivery_en=performance.THREATENING),
-        VoiceLine(90, Jabba, ru="Само собой, Дерси, само собой.", en="Of course, Darcy, of course.", delivery_en=performance.UNCERTAIN),
+        VoiceLine(90, Jabba, ru="Конечно, Дерси, конечно.", en="Of course, Darcy, of course.", delivery_en=performance.UNCERTAIN),
     ]
 
 

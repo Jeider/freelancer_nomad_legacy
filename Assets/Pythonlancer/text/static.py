@@ -413,17 +413,17 @@ class Static:
 STATIC_NAMES = [
     # Cargo route contracts
     Static(238441, MS('Снабжение Омеги-15', 'Omega-15 supply run')),
-    Static(238442, MS('Четыре секции, восемь контейнеров.\n\nЗаберите припасы на терминале Бисмарка. Билефельду: ширпотреб, вода и снаряды — по одному контейнеру. Лейпцигу: три контейнера ширпотреба, один с водой и один с оружием.\n\nЗатем заберите восемь контейнеров ниобия у Матильды и доставьте на Мангейм. По 1000 единиц в контейнере.\n\nДля грузовых операций пришвартуйте состав и запросите разрешение через связь.', 'Four wagon sections, eight containers.\n\nCollect supplies at Bismarck terminal. Bielefeld: one container each of consumer goods, water and ammunition. Leipzig: three consumer goods, one water and one weapons container.\n\nThen collect eight niobium containers from Matilda and deliver them to Mannheim. Each container carries 1,000 units.\n\nMoor the train and hail the terminal to authorize cargo operations.')),
+    Static(238442, MS('Четыре секции, восемь контейнеров.\n\nЗаберите припасы на терминале Бисмарка. Билефельду: ширпотреб, вода и снаряды — по одному контейнеру. Лейпцигу: три контейнера ширпотреба, один с водой и один с оружием.\n\nЗатем заберите восемь контейнеров ниобия у Матильды и доставьте на Мангейм. По 1000 единиц в контейнере.\n\nДля грузовых операций подлетите к терминалу на расстояние до 500 м и запросите разрешение через связь.', 'Four wagon sections, eight containers.\n\nCollect supplies at Bismarck terminal. Bielefeld: one container each of consumer goods, water and ammunition. Leipzig: three consumer goods, one water and one weapons container.\n\nThen collect eight niobium containers from Matilda and deliver them to Mannheim. Each container carries 1,000 units.\n\nApproach within 500 m and hail the terminal to authorize cargo operations.')),
     Static(238443, MS('Запросить швартовку', 'Request mooring')),
     Static(238444, MS('Отшвартоваться', 'Release moorings')),
     Static(238445, MS('Грузовые контракты', 'Cargo contracts')),
     Static(238446, MS('Получить груз', 'Collect cargo')),
     Static(238447, MS('Сдать груз', 'Deliver cargo')),
-    Static(238448, MS('Подведите состав к швартовочной отметке. Скорость до 5 м/с; выровняйте корабль по направлению отметки.', 'Bring the train to the mooring marker. Slow below 5 m/s and match its heading.')),
+    Static(238448, MS('Подлетите к грузовому терминалу на расстояние до 500 м.', 'Approach within 500 m of the cargo terminal.')),
     Static(238449, MS('Швартовка и проверка состава...', 'Mooring and inspecting the train...')),
     Static(238450, MS('Состав пришвартован. Можно вылететь для грузовых операций.', 'Train moored. You may launch to handle cargo.')),
     Static(238451, MS('Грузовая операция разрешена', 'Cargo operation authorized')),
-    Static(238452, MS('Сначала пришвартуйте состав и примите контракт', 'Moor the train and accept a contract first')),
+    Static(238452, MS('Подлетите к терминалу и примите контракт', 'Approach the terminal and accept a contract first')),
     Static(238453, MS('Контейнеров осталось: %u', 'Containers remaining: %u')),
     Static(238454, MS('Принять контракт', 'Accept contract')),
     Static(238455, MS('Закрыть', 'Close')),
@@ -440,6 +440,9 @@ STATIC_NAMES = [
     Static(238466, MS('Грузовой терминал Мангейма', 'Mannheim cargo terminal')),
     Static(238467, MS('Оплата: %u кредитов', 'Payment: %u credits')),
     Static(238468, MS('Точка швартовки', 'Mooring position')),
+    Static(238469, MS('???????? ??????', 'Cargo wagons')),
+    Static(238470, MS('????????? ????? ? ?????????? ??? ???????.', 'Move closer to the transport to board.')),
+    Static(238471, MS('?????? ????????? ? ????????? ??????????.', 'Cannot board the transport right now.')),
 
     Static(238440, MS('Свободный лимит этой операции исчерпан', 'No allowance remains for this operation')),  # CargoLoading
     Static(238439, MS('Грузовые операции сейчас недоступны', 'Cargo operations are currently unavailable')),  # CargoLoading

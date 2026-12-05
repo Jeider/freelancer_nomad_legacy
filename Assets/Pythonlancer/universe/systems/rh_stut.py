@@ -424,7 +424,7 @@ class StutShipyard(StutMember, main_objects.Shipyard):
     RU_NAME = MS('Верфь Росток', 'Rostock Shipyard')
 
 
-class StutMegabase(StutMember, main_objects.Station):
+class StutMegabase(StutMember, main_objects.LargeStation):
     BASE_INDEX = 4
     REL = BOTTOM
     SPACE_OBJECT_TEMPLATE = stuttgart_megabase.StuttgartMegabase
@@ -607,10 +607,3 @@ class StutLuxuryConn1(StutMember, main_objects.TradeConnection):
     HUNTER_DEFENCE_REL = LEFT
 
     OBJ_FROM_TLR_FORCE_OFFSET = (25000, 0, -42000)
-
-
-from universe.content import cargo_routes
-
-
-class MannheimCargoTerminal(StutMember, main_objects.RawText):
-    SPACE_CONTENT = cargo_routes.MANNHEIM.get_terminal_content()

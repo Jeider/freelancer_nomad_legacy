@@ -387,7 +387,7 @@ class ForbesPolice(ForbesMember, main_objects.Outpost):
     RU_NAME = MS('Аванпост Милуоки', 'Outpost Milwaukee ')
 
 
-class ForbesLargeStation(ForbesMember, main_objects.Station):
+class ForbesLargeStation(ForbesMember, main_objects.LargeStation):
     BASE_INDEX = 5
     REL = BOTTOM
     REL_APPEND = 2500
