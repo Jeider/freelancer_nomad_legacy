@@ -1852,11 +1852,16 @@ behavior = NOTHING
                 root_pos[2] + fixture_offset[2],
             ]
 
+            point_object_name = f'{root_name}_tr_point{i}'
+            point_arch = self.TRADE_POINT_ARCHETYPE.get_real_archetype(i)
+
+            self.add_trade_point(TradePoint(point_arch, point_object_name))
+
             space_objects.append(f'''[Object]
-nickname = {root_name}_tr_point{i}
+nickname = {point_object_name}
 pos = {fixture_pos[0]:0.2f}, {fixture_pos[1]:0.2f}, {fixture_pos[2]:0.2f} 
 rotate = 0, {-fixture_orient}, 0
-archetype = {self.TRADE_POINT_ARCHETYPE.ARCHETYPE}
+archetype = {point_arch}
 ids_name = {self.system.core.store.get_depot_fixture_name_id()}
 ids_info = {self.system.core.store.get_depot_fixture_info_id()}
 behavior = NOTHING

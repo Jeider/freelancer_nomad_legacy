@@ -211,9 +211,9 @@ class LipSyncManager:
                 return sound
         raise Exception(f'index {index} not found in scene {scene}')
 
-    def edit_cutscene(self, script_mission, scene_name):
+    def edit_cutscene(self, script_mission, scene_name, skip_exist=True):
         scene = script_mission.get_cutscene_by_code(scene_name)
-        self.edit_cutscene_interactive(scene)
+        self.edit_cutscene_interactive(scene, skip_exist)
 
     def edit_sound_from_scene(self, script_mission, scene_name, sound_index):
         scene = script_mission.get_cutscene_by_code(scene_name)

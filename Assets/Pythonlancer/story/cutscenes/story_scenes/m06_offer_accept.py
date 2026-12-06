@@ -60,13 +60,13 @@ class M06OfferAcceptScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=self.get_automarker_name('trent_eye_ik'),
             target_name=self.get_automarker_name('head_hatcher'), duration=1.25, smooth=True, adjust_pos=True,
             adjust_orient=True, time_delay=5)
-        trent.facial(group=MAIN, index=150, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=150, auto_lip=True)
 
         # m06_offer 160: Hatcher.
         # Тогда встретимся на орбите и продолжим разговор там.
         departure_start = main_group.get_time()
         cam_hatcher.set(group=MAIN)
         hatcher.motion(group=MAIN, anim=Female.Sc_FMBODY_CHRB_WALK_TRNS_270LV_XA_02, duration=15, time_delay=2.5)
-        hatcher.facial(group=MAIN, index=160, auto_lip=True, extra_delay=0)
+        hatcher.facial(group=MAIN, index=160, auto_lip=True)
         # Сохранить время финального движения при короткой последней реплике.
         main_group.append_time(max(0, departure_start + 5.5 - main_group.get_time()))

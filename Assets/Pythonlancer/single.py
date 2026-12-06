@@ -423,7 +423,7 @@ def generate_story_voices():
     # import pdb;pdb.set_trace()
 
     indexes = range(1, 12+1)
-    indexes = [10]
+    indexes = [6]
     russian = True
     default_actor = 'Default'
 
@@ -439,8 +439,8 @@ def generate_cutscene_voices():
     # import pdb;pdb.set_trace()
 
     indexes = range(1, 14+1)
-    indexes = [7]
-    alias = 'reward'
+    indexes = [6]
+    alias = 'freeport'
     # alias = None
     russian = False
     default_actor = 'Default'
@@ -464,21 +464,21 @@ def meta():
     script_manager = ScriptManager()
     meta_manager = LipSyncManager(tpl_manager=tpl_manager)
 
-    msn = script_manager.get_mission_by_index(13)
+    msn = script_manager.get_mission_by_index(7)
 
-    meta_manager.edit_cutscene(msn, 'osiris')
-    # meta_manager.edit_sound_from_scene(msn, 'sprague', 160)
+    # meta_manager.edit_cutscene(msn, 'check_artifact')
+    meta_manager.edit_sound_from_scene(msn, 'check_artifact', 80)
 
     print('meta done')
 
 
 def scene():
-    russian = False
+    russian = True
     # mission_index = 99
     # scene_name = 'debug'
 
     mission_index = 7
-    scene_name = 'check_artifact'
+    scene_name = 'offer'
 
     tpl_manager = JinjaTemplateManager()
 

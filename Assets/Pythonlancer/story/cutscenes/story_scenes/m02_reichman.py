@@ -138,10 +138,10 @@ class M02ReichmanScene(Scene):
         reichman.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=5, time_scale=0.6,
             trans_time=2, loop=True, time_delay=t)
         t += 2
-        cam_trent_far.set(group=MAIN, time_delay=t)
         trent.motion(group=MAIN, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, duration=4, trans_time=2,
             time_delay=t)
         reichman.facial(group=MAIN, index=10, auto_lip=True)
+        cam_trent_far.set(group=MAIN, time_delay=0)
 
         # 20: trent.
         # И чем же я так знаменит, мистер, эмм...

@@ -1,3 +1,5 @@
+import json
+
 from templates.solar.hacker_panel import HackerPanelManager
 
 from universe.root import UniverseRoot
@@ -285,8 +287,6 @@ class UniverseManager:
         data_folder.sync_new_player(self.get_new_player_content())
         data_folder.sync_empathy(self.get_empathy_content())
 
-        from universe.content.cargo_routes import RheinlandSupplyRoute
-        data_folder.sync_data_file('MISSIONS/CargoRoute/route.ini', RheinlandSupplyRoute().get_content())
         data_folder.sync_dacom(self.get_dacom_content())
 
         for the_system in self.universe_root.get_all_systems():
@@ -294,6 +294,13 @@ class UniverseManager:
                 continue
 
             data_folder.sync_system(the_system.NAME, the_system.SYSTEMS_ROOT, the_system.SYSTEM_FOLDER, the_system.get_content())
+
+        # Satellite generation fills the root objects' trade_points lists.
+        from universe.content.trade_points import get_terminal_map
+        from universe.content.cargo_routes import RheinlandSupplyRoute
+        terminals = get_terminal_map(self)
+        data_folder.sync_data_file('MISSIONS/CargoRoute/terminals.json', json.dumps(terminals, indent=2))
+        data_folder.sync_data_file('MISSIONS/CargoRoute/route.ini', RheinlandSupplyRoute(terminals).get_content())
 
         data_folder.sync_solar_gen_loadouts(self.get_system_loadouts())
         data_folder.sync_custom_enc_ships_loadouts(self.get_custom_enc_loadouts())

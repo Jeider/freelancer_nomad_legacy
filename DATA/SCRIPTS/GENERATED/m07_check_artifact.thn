@@ -3467,14 +3467,7 @@ events={
     49.20664583333333,
     START_MOTION,
     {"Char_darcy"},
-    {animation="Sc_dx_s070x_0701_Jacobi", 		 duration=25, start_time=0.2, time_scale=0.7, trans_time=0.25, weight=1, heading=-1}
-}
-,
-{
-    55.20664583333333,
-    START_MOTION,
-    {"Char_darcy"},
-    {animation="Sc_dx_s072a_1601_jacobi", 		 duration=1.5, time_scale=0.8, trans_time=0.6, weight=1, heading=-1}
+    {animation="Sc_dx_s070x_0701_Jacobi", 		 duration=25, start_time=0.2, time_scale=0.6, trans_time=0.25, weight=1, heading=-1}
 }
 ,
 {
@@ -3492,7 +3485,7 @@ events={
     58.20664583333333,
     START_MOTION,
     {"Char_darcy"},
-    {animation="Sc_dx_s070x_0801_Jacobi", 		 duration=25, start_time=1, time_scale=0.7, trans_time=0.25, weight=1, heading=-1}
+    {animation="Sc_dx_s070x_0801_Jacobi", 		 duration=25, start_time=1, time_scale=0.9, trans_time=0.25, weight=1, heading=-1}
 }
 ,
 {

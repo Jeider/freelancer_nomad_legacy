@@ -6,5 +6,6 @@
 <test_voice name="0xA62FDE09" type="file" filename="echo_m02_female\dx_m02_7010_nn.wav"/>
 <test_voice name="0xBE2FDDC9" type="file" filename="echo_m02_female\dx_m02_7020_nn.wav"/>
 <test_voice name="0xB62FDC89" type="file" filename="echo_m02_female\dx_m02_7030_nn.wav"/>
+<test_voice name="0x8E2FDA49" type="file" filename="echo_m02_female\dx_m02_7040_nn.wav"/>
 </UTF_ROOT>
 </UTFXML>

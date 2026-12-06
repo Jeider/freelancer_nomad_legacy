@@ -408,6 +408,9 @@ file = Universe\\SYSTEMS_MOD\\KU_TAGAKI\\Room\\ku_tgk_01_palace.ini
     SHIP_SET = markets.ShipSet('ku_freighter')
     RU_NAME = MS('Станция Йокогама', "Station Yokohama")
 
+    TRADE_POINT_Y = 0
+    TRADE_POINT_Z = 1500
+
     REL_APPEND = 4000
 
     BASE_PROPS = meta.MegaTradingbase(

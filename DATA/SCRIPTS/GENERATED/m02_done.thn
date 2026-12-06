@@ -1,4 +1,4 @@
-duration=78.64597916666666
+duration=77.99827083333332
 
 entities={
 	{
@@ -200,6 +200,34 @@ entities={
     template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
     spatialprops={
         pos={ 12.48, 2.42, 9.05 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_lgt2",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 7.83, 2.42, 11.51 },
+        orient={ 
+            { 1.0000000,0.0000000,0.0000000 },
+            { 0.0000000,1.0000000,0.0000000 },
+            { 0.0000000,0.0000000,1.0000000 }
+         }
+    }
+}
+,
+{
+    entity_name="automarker_lgt3",
+    type=MARKER,
+    template_name="",lt_grp=0,srt_grp=0,usr_flg=0,
+    spatialprops={
+        pos={ 8.85, 2.39, 6.90 },
         orient={ 
             { 1.0000000,0.0000000,0.0000000 },
             { 0.0000000,1.0000000,0.0000000 },
@@ -1220,7 +1248,7 @@ entities={
     entity_name="Char_reichman",
     type=DEFORMABLE,
     template_name="reichman",
-    lt_grp=3,
+    lt_grp=99,
     srt_grp=0,
     usr_flg=0,
     flags=LIT_DYNAMIC + LIT_AMBIENT,
@@ -1229,7 +1257,7 @@ entities={
             10.00, 0.00, 10.00
         },
         orient={ 
-            { 0.0000000,0.0000001,1.0000000 },
+            { 0.0000000,0.0000001,1.0000000 }, 
             { 0.0000000,1.0000000,-0.0000001 },
             { -1.0000000,0.0000000,0.0000000 }
          }
@@ -1275,7 +1303,7 @@ entities={
     entity_name="Char_trent",
     type=DEFORMABLE,
     template_name="trent",
-    lt_grp=3,
+    lt_grp=99,
     srt_grp=0,
     usr_flg=0,
     flags=LIT_DYNAMIC + LIT_AMBIENT,
@@ -1284,7 +1312,7 @@ entities={
             2.50, 0.00, 10.00
         },
         orient={ 
-            { 0.0000000,0.0000001,1.0000000 },
+            { 0.0000000,0.0000001,1.0000000 }, 
             { 0.0000000,1.0000000,-0.0000001 },
             { -1.0000000,0.0000000,0.0000000 }
          }
@@ -1330,7 +1358,7 @@ entities={
     entity_name="Char_wilham",
     type=DEFORMABLE,
     template_name="wilham",
-    lt_grp=3,
+    lt_grp=99,
     srt_grp=0,
     usr_flg=0,
     flags=LIT_DYNAMIC + LIT_AMBIENT,
@@ -1339,7 +1367,7 @@ entities={
             2.30, 0.00, 9.10
         },
         orient={ 
-            { 0.0000000,0.0000001,1.0000000 },
+            { 0.0000000,0.0000001,1.0000000 }, 
             { 0.0000000,1.0000000,-0.0000001 },
             { -1.0000000,0.0000000,0.0000000 }
          }
@@ -1385,7 +1413,7 @@ entities={
     entity_name="Char_trooper1",
     type=DEFORMABLE,
     template_name="ms2_trooper1",
-    lt_grp=3,
+    lt_grp=99,
     srt_grp=0,
     usr_flg=0,
     flags=LIT_DYNAMIC + LIT_AMBIENT,
@@ -1394,7 +1422,7 @@ entities={
             9.00, 0.00, 9.00
         },
         orient={ 
-            { -1.0000000,0.0000000,0.0000000 },
+            { -1.0000000,0.0000000,0.0000000 }, 
             { -0.0000000,1.0000000,0.0000000 },
             { 0.0000000,-0.0000000,-1.0000000 }
          }
@@ -1440,7 +1468,7 @@ entities={
     entity_name="Char_trooper2",
     type=DEFORMABLE,
     template_name="ms2_trooper2",
-    lt_grp=3,
+    lt_grp=99,
     srt_grp=0,
     usr_flg=0,
     flags=LIT_DYNAMIC + LIT_AMBIENT,
@@ -1449,7 +1477,7 @@ entities={
             9.50, 0.00, 11.00
         },
         orient={ 
-            { 1.0000000,0.0000000,0.0000000 },
+            { 1.0000000,0.0000000,0.0000000 }, 
             { 0.0000000,1.0000000,0.0000000 },
             { 0.0000000,0.0000000,1.0000000 }
          }
@@ -1735,7 +1763,7 @@ entities={
             -12.74, 3.50, -17.39
         },
         orient={ 
-            { -0.4557619,0.0000000,0.8901017 },
+            { -0.4557619,0.0000000,0.8901017 }, 
             { -0.0000000,1.0000000,0.0000000 },
             { -0.8901017,-0.0000000,-0.4557619 }
          }
@@ -1745,6 +1773,7 @@ entities={
         
 			, loadout="level_rh_elite_loadout04"
 		
+        
         
     }
 }
@@ -1783,16 +1812,14 @@ entities={
     entity_name="LIGHT_lgt1",
     type=LIGHT,
     template_name="",
-    lt_grp=3,
+    lt_grp=99,
     srt_grp=0,
     usr_flg=0,
     
     spatialprops={
         pos={ 12.48, 2.42, 9.05 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
@@ -1801,12 +1828,10 @@ entities={
             255, 255, 255
         },
         diffuse={
-            0.65, 0.7, 0.65
+            0.65, 0.7, 0.7
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1814,7 +1839,48 @@ entities={
         direction={
             0, 0, -1
         },
-        range=15,
+        range=25,
+        cutoff=90,
+        type=L_POINT,
+        theta=90,
+        atten={
+            1, 0, 0.003
+        }
+    }
+}
+,
+{
+    entity_name="LIGHT_lgt2",
+    type=LIGHT,
+    template_name="",
+    lt_grp=99,
+    srt_grp=0,
+    usr_flg=0,
+    
+    spatialprops={
+        pos={ 7.83, 2.42, 11.51 },
+        orient={
+            {1,0,0},{0,1,0},{0,0,1}
+        }
+    },
+    lightprops={
+        on=Y,
+        color={
+            255, 255, 255
+        },
+        diffuse={
+            0.85, 0.8, 0.8
+        },
+        specular={
+            0, 0, 0
+        },
+        ambient={
+            0, 0, 0
+        },
+        direction={
+            0, 0, -1
+        },
+        range=25,
         cutoff=90,
         type=L_POINT,
         theta=90,
@@ -1982,7 +2048,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -2000,7 +2066,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -2018,7 +2084,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -2036,7 +2102,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -2054,7 +2120,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -2072,7 +2138,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -2097,6 +2163,7 @@ events={
     {animation="Sc_MLHEAD_BASEPOSE_TRENT_000LV_01_01",
      duration=1, time_scale=1, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -2121,7 +2188,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2143,7 +2210,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2205,6 +2272,7 @@ events={
     {animation="Sc_MLBODY_STND_000LV_E_20",
      duration=1555, time_scale=0.5, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -2215,6 +2283,7 @@ events={
     {animation="Sc_MLBODY_STND_000LV_E_20",
      duration=1555, time_scale=0.5, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -2225,6 +2294,7 @@ events={
     {animation="Sc_MLBODY_WLKG_000LV_XA_01",
      duration=3.6, time_scale=1, start_time=0.3, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -2235,6 +2305,7 @@ events={
     {animation="Sc_MLBODY_WLKG_000LV_XA_01",
      duration=3.8, time_scale=1, start_time=0.1, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -2245,6 +2316,7 @@ events={
     {animation="Sc_MLBODY_STND_HOLD_ARMS_CROSSED_000LV_XA_02",
      duration=5, time_scale=1, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -2270,6 +2342,7 @@ events={
     {animation="Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02",
      duration=4, time_scale=1, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -2280,6 +2353,7 @@ events={
     {animation="Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02",
      duration=4, time_scale=1, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -2290,6 +2364,7 @@ events={
     {animation="Sc_MLHEAD_NEUT_BLINK_EYES_000LV_A_00",
      duration=2, time_scale=0.2, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -2305,7 +2380,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2322,6 +2397,7 @@ events={
     {animation="Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02",
      duration=5, time_scale=1, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -2337,7 +2413,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2354,6 +2430,7 @@ events={
     {animation="Sc_MLBODY_STND_TURN_180LV_XA_04",
      duration=5, time_scale=0.75, start_time=0, weight=1, heading=-1
        , trans_time=0.5 
+     
      }
 }
 ,
@@ -2378,7 +2455,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2400,7 +2477,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2422,7 +2499,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2454,16 +2531,8 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=5, time_scale=0.6, start_time=0, weight=1, heading=-1
      , event_flags=2   , trans_time=2 
+     
      }
-}
-,
-{
-    13,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_trent_far"
-    }
 }
 ,
 {
@@ -2473,6 +2542,7 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=4, time_scale=1, start_time=0, weight=1, heading=-1
        , trans_time=2 
+     
      }
 }
 ,
@@ -2491,6 +2561,15 @@ events={
     },
     {
         duration=20
+    }
+}
+,
+{
+    12.004,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_trent_far"
     }
 }
 ,
@@ -2519,6 +2598,7 @@ events={
     {animation="Sc_MLHEAD_BASEPOSE_TRENT_000LV_01_01",
      duration=5, time_scale=1, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -2538,6 +2618,7 @@ events={
     {animation="Sc_MLBODY_STND_BOW_ASNSTYL_RSPCTFLY_000LV_xa_03",
      duration=3, time_scale=1, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -2548,6 +2629,7 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=7, time_scale=1, start_time=0, weight=1, heading=-1
        , trans_time=2 
+     
      }
 }
 ,
@@ -2558,6 +2640,7 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=5, time_scale=0.6, start_time=0, weight=1, heading=-1
        , trans_time=2 
+     
      }
 }
 ,
@@ -2600,7 +2683,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2622,7 +2705,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2692,7 +2775,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2723,7 +2806,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2745,7 +2828,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2762,6 +2845,7 @@ events={
     {animation="Sc_MLBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01",
      duration=3, time_scale=1, start_time=0, weight=1, heading=-1
        , trans_time=1.5 
+     
      }
 }
 ,
@@ -2777,7 +2861,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2799,7 +2883,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2821,7 +2905,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2838,6 +2922,7 @@ events={
     {animation="Sc_MLBODY_STND_CONV_RHND_CASL_000LV_xa_01",
      duration=2, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   , trans_time=1.5 
+     
      }
 }
 ,
@@ -2848,6 +2933,7 @@ events={
     {animation="Sc_MLHAND_HNEUT_GESTR_CASL_000LV_00",
      duration=4, time_scale=0.75, start_time=0, weight=1, heading=-1
        , trans_time=0.25 
+     
      }
 }
 ,
@@ -2858,6 +2944,7 @@ events={
     {animation="Sc_MLBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_02",
      duration=3, time_scale=1, start_time=0, weight=1, heading=-1
        , trans_time=1.5 
+     
      }
 }
 ,
@@ -2903,7 +2990,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2925,7 +3012,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2947,7 +3034,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -2970,7 +3057,7 @@ events={
     22.22,
     START_MOTION,
     {"Char_reichman"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=8.20,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
@@ -3003,7 +3090,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3025,7 +3112,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3047,7 +3134,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3069,7 +3156,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3104,6 +3191,7 @@ events={
     {animation="Sc_MLHEAD_BASEPOSE_TRENT_000LV_01_01",
      duration=1, time_scale=1, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -3119,7 +3207,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3141,7 +3229,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3167,6 +3255,7 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=1, time_scale=1, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -3177,6 +3266,7 @@ events={
     {animation="Sc_MLBODY_STND_GESTL_STOP_000LV_XA_03",
      duration=4.5, time_scale=0.6, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -3187,6 +3277,7 @@ events={
     {animation="Sc_MLBODY_STND_AT-EASE_HSEC_RLEASE_000LV_XA_03",
      duration=5, time_scale=0.6, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -3211,6 +3302,7 @@ events={
     {animation="Sc_MLBODY_STND_AT-EASE_HOLD_000LV_XA_01",
      duration=5, time_scale=0.6, start_time=0, weight=1, heading=-1
      , event_flags=2   , trans_time=1 
+     
      }
 }
 ,
@@ -3252,7 +3344,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3274,7 +3366,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3296,7 +3388,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -3314,7 +3406,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -3332,7 +3424,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -3350,7 +3442,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -3368,7 +3460,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -3390,6 +3482,7 @@ events={
     {animation="Sc_MLBODY_STND_WALK_TRNS_180LV_XA_02",
      duration=5, time_scale=0.6, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -3400,6 +3493,7 @@ events={
     {animation="Sc_MLBODY_STND_TURN_090LV_XA_02",
      duration=5, time_scale=0.5, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -3440,6 +3534,7 @@ events={
     {animation="Sc_MLBODY_WALK_STND_TRNS_000LV_XA_02",
      duration=5, time_scale=0.5, start_time=0.35, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -3447,7 +3542,7 @@ events={
     32.78,
     START_MOTION,
     {"Char_reichman"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=11.13,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
@@ -3480,7 +3575,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3502,7 +3597,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3524,7 +3619,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3546,7 +3641,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3598,7 +3693,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3620,7 +3715,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3642,7 +3737,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3664,7 +3759,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3686,7 +3781,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -3734,7 +3829,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3756,7 +3851,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3796,7 +3891,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3818,7 +3913,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3840,7 +3935,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3862,7 +3957,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3876,14 +3971,7 @@ events={
     53.763999999999996,
     START_MOTION,
     {"Char_wilham"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=7.27,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
-}
-,
-{
-    59.663999999999994,
-    START_MOTION,
-    {"Char_wilham"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=1.37,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.53 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=6.68,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=0.22 }
 }
 ,
 {
@@ -3898,7 +3986,7 @@ events={
 }
 ,
 {
-    60.686499999999995,
+    60.09620833333333,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -3909,7 +3997,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3920,7 +4008,7 @@ events={
 }
 ,
 {
-    60.686499999999995,
+    60.09620833333333,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -3931,7 +4019,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3942,7 +4030,7 @@ events={
 }
 ,
 {
-    60.686499999999995,
+    60.09620833333333,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_eye_ik",
@@ -3953,7 +4041,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3964,7 +4052,7 @@ events={
 }
 ,
 {
-    61.686499999999995,
+    61.09620833333333,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_head_ik",
@@ -3975,7 +4063,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -3986,14 +4074,14 @@ events={
 }
 ,
 {
-    60.686499999999995,
+    60.09620833333333,
     START_MOTION,
     {"Char_reichman"},
     { animation='Sc_dx_s070x_2801_Orillion',duration=2.37,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.53 }
 }
 ,
 {
-    60.686499999999995,
+    60.09620833333333,
     START_SOUND,
     {
         "DX_m02_done_0100_reichman"
@@ -4004,7 +4092,7 @@ events={
 }
 ,
 {
-    64.2545,
+    63.66420833333333,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -4013,14 +4101,14 @@ events={
 }
 ,
 {
-    62.354499999999994,
+    61.76420833333333,
     START_MOTION,
     {"Char_wilham"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=2.10,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.80 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=1.88,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.02 }
 }
 ,
 {
-    62.354499999999994,
+    61.76420833333333,
     START_SOUND,
     {
         "DX_m02_done_0110_wilham"
@@ -4031,7 +4119,7 @@ events={
 }
 ,
 {
-    65.7545,
+    64.94343749999999,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -4042,7 +4130,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4053,7 +4141,7 @@ events={
 }
 ,
 {
-    65.7545,
+    64.94343749999999,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -4064,7 +4152,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4075,24 +4163,25 @@ events={
 }
 ,
 {
-    68.2545,
+    67.44343749999999,
     START_MOTION,
     {"Char_reichman"},
     {animation="Sc_MLBODY_STND_AT-EASE_HSEC_RLEASE_000LV_XA_03",
      duration=15, time_scale=0.6, start_time=0, weight=1, heading=-1
-       
+       , trans_time=1 
+     
      }
 }
 ,
 {
-    63.75449999999999,
+    62.943437499999995,
     START_MOTION,
     {"Char_reichman"},
     { animation='Sc_dx_s070x_2801_Orillion',duration=5.22,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.68 }
 }
 ,
 {
-    63.75449999999999,
+    62.943437499999995,
     START_SOUND,
     {
         "DX_m02_done_0120_reichman"
@@ -4103,7 +4192,7 @@ events={
 }
 ,
 {
-    68.2785,
+    67.46743749999999,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -4112,17 +4201,18 @@ events={
 }
 ,
 {
-    68.2785,
+    67.46743749999999,
     START_MOTION,
     {"Char_wilham"},
     {animation="Sc_MLBODY_STND_SALUT_000LV_XA_03",
      duration=15, time_scale=0.8, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
 {
-    69.7785,
+    68.96743749999999,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -4133,7 +4223,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4144,7 +4234,7 @@ events={
 }
 ,
 {
-    69.7785,
+    68.96743749999999,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -4155,7 +4245,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4166,27 +4256,29 @@ events={
 }
 ,
 {
-    70.2785,
+    69.46743749999999,
     START_MOTION,
     {"Char_reichman"},
     {animation="Sc_MLBODY_STND_AT-EASE_HOLD_000LV_XA_01",
      duration=15, time_scale=0.6, start_time=0, weight=1, heading=-1
-     , event_flags=2   
+     , event_flags=2   , trans_time=1 
+     
      }
 }
 ,
 {
-    70.7785,
+    69.96743749999999,
     START_MOTION,
     {"Char_wilham"},
     {animation="Sc_MLHEAD_BASEPOSE_000LV_02_01",
      duration=5, time_scale=1, start_time=0, weight=1, heading=-1
        , trans_time=0.25 
+     
      }
 }
 ,
 {
-    70.7785,
+    69.96743749999999,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_final",
@@ -4197,7 +4289,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4208,7 +4300,7 @@ events={
 }
 ,
 {
-    70.7785,
+    69.96743749999999,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_cam_final_focus",
@@ -4219,7 +4311,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4230,14 +4322,14 @@ events={
 }
 ,
 {
-    68.2785,
+    67.46743749999999,
     START_MOTION,
     {"Char_wilham"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=2.99,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.91 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=3.15,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.75 }
 }
 ,
 {
-    68.2785,
+    67.46743749999999,
     START_SOUND,
     {
         "DX_m02_done_0130_wilham"
@@ -4248,7 +4340,7 @@ events={
 }
 ,
 {
-    71.06597916666666,
+    70.41827083333332,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -4259,7 +4351,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4270,7 +4362,7 @@ events={
 }
 ,
 {
-    71.06597916666666,
+    70.41827083333332,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -4281,7 +4373,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4292,7 +4384,7 @@ events={
 }
 ,
 {
-    73.06597916666666,
+    72.41827083333332,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_eye_ik",
@@ -4303,7 +4395,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4314,7 +4406,7 @@ events={
 }
 ,
 {
-    73.06597916666666,
+    72.41827083333332,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_head_ik",
@@ -4325,7 +4417,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -4336,24 +4428,25 @@ events={
 }
 ,
 {
-    74.06597916666666,
+    73.41827083333332,
     START_MOTION,
     {"Char_wilham"},
     {animation="Sc_MLBODY_STND_WALK_TRNS_090LV_XA_02",
      duration=15, time_scale=0.8, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
 {
-    70.56597916666666,
+    69.91827083333332,
     START_MOTION,
     {"Char_reichman"},
     { animation='Sc_dx_s070x_2801_Orillion',duration=3.28,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.62 }
 }
 ,
 {
-    70.56597916666666,
+    69.91827083333332,
     START_SOUND,
     {
         "DX_m02_done_0140_reichman"
@@ -4364,17 +4457,18 @@ events={
 }
 ,
 {
-    74.64597916666666,
+    73.99827083333332,
     START_MOTION,
     {"Char_reichman"},
     {animation="Sc_MLHEAD_NEUT_BLINK_EYES_000LV_A_00",
      duration=2, time_scale=0.2, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
 {
-    75.64597916666666,
+    74.99827083333332,
     START_AUDIO_PROP_ANIM,
     {
         "music_second"

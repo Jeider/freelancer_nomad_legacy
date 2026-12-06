@@ -70,4 +70,6 @@ class M07OfferAcceptScene(Scene):
         NeckIkEvent(root=self, group=MAIN, char_name=trent.name,
             target_name=self.get_automarker_name('head_barman_near'), target_type='ROOT', target_part='',
             up='NEG_Y_AXIS', front='Z_AXIS', duration=100, transition_duration=1, time_delay=t)
-        trent.facial(group=MAIN, index=110, auto_lip=True, extra_delay=0)
+        trent.facial(group=MAIN, index=110, auto_lip=True)
+
+        main_group.append_time(1)

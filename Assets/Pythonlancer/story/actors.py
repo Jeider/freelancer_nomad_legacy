@@ -613,7 +613,7 @@ class DeltaOne(Actor):
     STEOS_PITCH = -1
     # STEOS_SPEED = 1.45
     STEOS_SPEED = 1   # en
-    VOICE_DELIVERY = LOW_PITCH_SLOW
+    VOICE_DELIVERY = LOW_PITCH
 
 
 class DeltaThree(Actor):

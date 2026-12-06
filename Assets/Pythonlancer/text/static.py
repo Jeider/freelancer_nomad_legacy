@@ -440,9 +440,9 @@ STATIC_NAMES = [
     Static(238466, MS('Грузовой терминал Мангейма', 'Mannheim cargo terminal')),
     Static(238467, MS('Оплата: %u кредитов', 'Payment: %u credits')),
     Static(238468, MS('Точка швартовки', 'Mooring position')),
-    Static(238469, MS('???????? ??????', 'Cargo wagons')),
-    Static(238470, MS('????????? ????? ? ?????????? ??? ???????.', 'Move closer to the transport to board.')),
-    Static(238471, MS('?????? ????????? ? ????????? ??????????.', 'Cannot board the transport right now.')),
+    Static(238469, MS('Грузовые вагоны', 'Cargo wagons')),
+    Static(238470, MS('Подлетите ближе к транспорту для посадки.', 'Move closer to the transport to board.')),
+    Static(238471, MS('Сейчас невозможно сесть в выбранный транспорт.', 'Cannot board the transport right now.')),
 
     Static(238440, MS('Свободный лимит этой операции исчерпан', 'No allowance remains for this operation')),  # CargoLoading
     Static(238439, MS('Грузовые операции сейчас недоступны', 'Cargo operations are currently unavailable')),  # CargoLoading

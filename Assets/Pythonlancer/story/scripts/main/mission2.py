@@ -77,15 +77,15 @@ class Msn2Done(Msn2, script.CutsceneProps):
                   en="Oh, Mr. Trent, lately in certain circles you're all anyone talks about! I hope Herr Wilhelm pays you decently for your work?", delivery_en=performance.WARM),
         VoiceLine(60, Trent, ru="Не жалуюсь.", en="No complaints."),
         VoiceLine(70, Reichman, ru="Скромность - похвальная благодетель, герр Трент, но одной благодетелью сыт не будешь, ха-ха. Я распоряжусь, чтобы ваш гонорар за предыдущую миссию был удвоен. Всех благ, герр Трент!",
-                  en="Modesty is a commendable virtue, Herr Trent, but virtue alone won't feed you, ha-ha. I'll see to it that your fee for the previous mission is doubled. All the best, Herr Trent!", delivery_en=performance.AMUSED),
+                  en="Modesty is a commendable virtue, Herr Trent, but virtue alone won't feed you. I'll see to it that your fee for the previous mission is doubled. All the best, Herr Trent!", delivery_en=performance.AMUSED),
         VoiceLine(80, Reichman, ru="Так вы считаете, что он - тот кто нам нужен?", en="So you believe he's the one we need?"),
         VoiceLine(90, Wilham, ru="Безусловно, герр Адмирал. Он - тот, кто поможет нам выполнить все известные вам задачи.",
                   en="Undoubtedly, Herr Admiral. He's the one who will help us carry out all the tasks known to you.", delivery_en=performance.DETERMINED),
         VoiceLine(100, Reichman, ru="И вы это гарантируете?", en="And you guarantee that?", delivery_en=performance.STERN),
         VoiceLine(110, Wilham, ru="Абсолютно!", en="Absolutely!", delivery_en=performance.DETERMINED),
-        VoiceLine(120, Reichman, ru="Хорошо, мы принимаем в работу ваш сценарий.", en="Good. We'll put your scenario into action."),
+        VoiceLine(120, Reichman, ru="Хорошо, мы принимаем в работу ваш сценарий. Посмотрим что из этого получится.", en="Good. We'll put your scenario into action. We'll see what comes of this."),
         VoiceLine(130, Wilham, ru="Благодарю за оказанное доверие.", en="Thank you for the trust you've placed in me.", delivery_en=performance.PROUD),
-        VoiceLine(140, Reichman, ru="Посмотрим что из этого получится. Не смею задерживать, герр Вильгельм.", en="We'll see what comes of this. I won't keep you, Herr Wilhelm."),
+        VoiceLine(140, Reichman, ru="Не смею задерживать, герр Вильгельм.", en=" I won't keep you, Herr Wilhelm."),
     ]
 
 
@@ -329,7 +329,7 @@ class Msn2Space(Msn2, script.SpaceVoiceProps):
         VoiceLine(
             350,
             Punisher,
-            ru="Внимание, это каратель - 1! Нами обнаружен нелегальный склад оружия, находящийся в облаке Майсен.",
+            ru="Внимание, это каратель 1! Нами обнаружен нелегальный склад оружия, находящийся в облаке Майсен.",
             en="Attention, this is Punisher-1! We have located an illegal weapons depot in the Maisen cloud.",
         ),
         VoiceLine(

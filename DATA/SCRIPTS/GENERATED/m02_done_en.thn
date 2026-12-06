@@ -1,4 +1,4 @@
-duration=77.00391666666665
+duration=76.19202083333332
 
 entities={
 	{
@@ -1774,6 +1774,7 @@ entities={
 			, loadout="level_rh_elite_loadout04"
 		
         
+        
     }
 }
 ,
@@ -2536,15 +2537,6 @@ events={
 ,
 {
     13,
-    SET_CAMERA,
-    {
-        "Monitor_1",
-        "cam_trent_far"
-    }
-}
-,
-{
-    13,
     START_MOTION,
     {"Char_trent"},
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
@@ -2569,6 +2561,15 @@ events={
     },
     {
         duration=20
+    }
+}
+,
+{
+    12.6093125,
+    SET_CAMERA,
+    {
+        "Monitor_1",
+        "cam_trent_far"
     }
 }
 ,
@@ -3056,7 +3057,7 @@ events={
     21.85058333333333,
     START_MOTION,
     {"Char_reichman"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=8.25,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
@@ -3541,14 +3542,14 @@ events={
     32.43633333333333,
     START_MOTION,
     {"Char_reichman"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=11.65,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
     38.33633333333333,
     START_MOTION,
     {"Char_reichman"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=5.75,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.15 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=5.06,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.84 }
 }
 ,
 {
@@ -3563,7 +3564,7 @@ events={
 }
 ,
 {
-    44.1376875,
+    43.4493125,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -3585,7 +3586,7 @@ events={
 }
 ,
 {
-    44.1376875,
+    43.4493125,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -3607,7 +3608,7 @@ events={
 }
 ,
 {
-    46.1376875,
+    45.4493125,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_eye_ik",
@@ -3629,7 +3630,7 @@ events={
 }
 ,
 {
-    46.1376875,
+    45.4493125,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_head_ik",
@@ -3651,7 +3652,7 @@ events={
 }
 ,
 {
-    51.3876875,
+    50.6993125,
     START_IK,
     {
         "Char_wilham",
@@ -3666,7 +3667,7 @@ events={
 }
 ,
 {
-    51.3876875,
+    50.6993125,
     START_IK,
     {
         "Char_wilham",
@@ -3681,7 +3682,7 @@ events={
 }
 ,
 {
-    51.3876875,
+    50.6993125,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_eye_ik",
@@ -3703,7 +3704,7 @@ events={
 }
 ,
 {
-    51.3876875,
+    50.6993125,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_head_ik",
@@ -3725,7 +3726,7 @@ events={
 }
 ,
 {
-    53.3876875,
+    52.6993125,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_trent_away",
@@ -3747,7 +3748,7 @@ events={
 }
 ,
 {
-    53.3876875,
+    52.6993125,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_cam_trent_away_focus",
@@ -3769,7 +3770,7 @@ events={
 }
 ,
 {
-    53.3876875,
+    52.6993125,
     START_SPATIAL_PROP_ANIM,
     {
         "Char_trent",
@@ -3787,7 +3788,7 @@ events={
 }
 ,
 {
-    53.3876875,
+    52.6993125,
     START_IK,
     {
         "Char_reichman",
@@ -3802,7 +3803,7 @@ events={
 }
 ,
 {
-    53.3876875,
+    52.6993125,
     START_IK,
     {
         "Char_reichman",
@@ -3817,7 +3818,7 @@ events={
 }
 ,
 {
-    53.3876875,
+    52.6993125,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -3839,7 +3840,7 @@ events={
 }
 ,
 {
-    53.3876875,
+    52.6993125,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -3861,14 +3862,14 @@ events={
 }
 ,
 {
-    51.3876875,
+    50.6993125,
     START_MOTION,
     {"Char_reichman"},
     { animation='Sc_dx_s070x_2801_Orillion',duration=2.93,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.97 }
 }
 ,
 {
-    51.3876875,
+    50.6993125,
     START_SOUND,
     {
         "DX_m02_done_0080_reichman"
@@ -3879,7 +3880,7 @@ events={
 }
 ,
 {
-    55.615916666666664,
+    54.92754166666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_eye_ik",
@@ -3901,7 +3902,7 @@ events={
 }
 ,
 {
-    55.615916666666664,
+    54.92754166666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_head_ik",
@@ -3923,7 +3924,7 @@ events={
 }
 ,
 {
-    56.615916666666664,
+    55.92754166666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -3945,7 +3946,7 @@ events={
 }
 ,
 {
-    56.615916666666664,
+    55.92754166666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -3967,14 +3968,14 @@ events={
 }
 ,
 {
-    53.615916666666664,
+    52.92754166666666,
     START_MOTION,
     {"Char_wilham"},
     { animation='Sc_dx_s070x_2801_Orillion',duration=5.70,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.20 }
 }
 ,
 {
-    53.615916666666664,
+    52.92754166666666,
     START_SOUND,
     {
         "DX_m02_done_0090_wilham"
@@ -3985,7 +3986,7 @@ events={
 }
 ,
 {
-    58.96210416666666,
+    58.27372916666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -4007,7 +4008,7 @@ events={
 }
 ,
 {
-    58.96210416666666,
+    58.27372916666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -4029,7 +4030,7 @@ events={
 }
 ,
 {
-    58.96210416666666,
+    58.27372916666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_eye_ik",
@@ -4051,7 +4052,7 @@ events={
 }
 ,
 {
-    59.96210416666666,
+    59.27372916666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_head_ik",
@@ -4073,14 +4074,14 @@ events={
 }
 ,
 {
-    58.96210416666666,
+    58.27372916666666,
     START_MOTION,
     {"Char_reichman"},
     { animation='Sc_dx_s070x_2801_Orillion',duration=2.78,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.12 }
 }
 ,
 {
-    58.96210416666666,
+    58.27372916666666,
     START_SOUND,
     {
         "DX_m02_done_0100_reichman"
@@ -4091,7 +4092,7 @@ events={
 }
 ,
 {
-    62.939874999999994,
+    62.25149999999999,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -4100,14 +4101,14 @@ events={
 }
 ,
 {
-    61.039874999999995,
+    60.351499999999994,
     START_MOTION,
     {"Char_wilham"},
     { animation='Sc_dx_s070x_2801_Orillion',duration=2.06,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.84 }
 }
 ,
 {
-    61.039874999999995,
+    60.351499999999994,
     START_SOUND,
     {
         "DX_m02_done_0110_wilham"
@@ -4118,7 +4119,7 @@ events={
 }
 ,
 {
-    64.39585416666665,
+    63.70747916666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -4140,7 +4141,7 @@ events={
 }
 ,
 {
-    64.39585416666665,
+    63.70747916666666,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -4162,7 +4163,7 @@ events={
 }
 ,
 {
-    66.89585416666665,
+    66.20747916666666,
     START_MOTION,
     {"Char_reichman"},
     {animation="Sc_MLBODY_STND_AT-EASE_HSEC_RLEASE_000LV_XA_03",
@@ -4173,14 +4174,14 @@ events={
 }
 ,
 {
-    62.39585416666666,
+    61.70747916666666,
     START_MOTION,
     {"Char_reichman"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=3.70,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.20 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=5.49,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.41 }
 }
 ,
 {
-    62.39585416666666,
+    61.70747916666666,
     START_SOUND,
     {
         "DX_m02_done_0120_reichman"
@@ -4191,7 +4192,7 @@ events={
 }
 ,
 {
-    65.392,
+    66.49745833333333,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -4200,7 +4201,7 @@ events={
 }
 ,
 {
-    65.392,
+    66.49745833333333,
     START_MOTION,
     {"Char_wilham"},
     {animation="Sc_MLBODY_STND_SALUT_000LV_XA_03",
@@ -4211,7 +4212,7 @@ events={
 }
 ,
 {
-    66.892,
+    67.99745833333333,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -4233,7 +4234,7 @@ events={
 }
 ,
 {
-    66.892,
+    67.99745833333333,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -4255,7 +4256,7 @@ events={
 }
 ,
 {
-    67.392,
+    68.49745833333333,
     START_MOTION,
     {"Char_reichman"},
     {animation="Sc_MLBODY_STND_AT-EASE_HOLD_000LV_XA_01",
@@ -4266,7 +4267,7 @@ events={
 }
 ,
 {
-    67.892,
+    68.99745833333333,
     START_MOTION,
     {"Char_wilham"},
     {animation="Sc_MLHEAD_BASEPOSE_000LV_02_01",
@@ -4277,7 +4278,7 @@ events={
 }
 ,
 {
-    67.892,
+    68.99745833333333,
     START_SPATIAL_PROP_ANIM,
     {
         "cam_final",
@@ -4299,7 +4300,7 @@ events={
 }
 ,
 {
-    67.892,
+    68.99745833333333,
     START_SPATIAL_PROP_ANIM,
     {
         "automarker_cam_final_focus",
@@ -4321,14 +4322,14 @@ events={
 }
 ,
 {
-    65.392,
+    66.49745833333333,
     START_MOTION,
     {"Char_wilham"},
     { animation='Sc_dx_s070x_2801_Orillion',duration=3.15,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.75 }
 }
 ,
 {
-    65.392,
+    66.49745833333333,
     START_SOUND,
     {
         "DX_m02_done_0130_wilham"
@@ -4339,7 +4340,7 @@ events={
 }
 ,
 {
-    68.34502083333332,
+    69.45047916666665,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_eye_ik",
@@ -4361,7 +4362,7 @@ events={
 }
 ,
 {
-    68.34502083333332,
+    69.45047916666665,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_reichman_head_ik",
@@ -4383,7 +4384,7 @@ events={
 }
 ,
 {
-    70.34502083333332,
+    71.45047916666665,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_eye_ik",
@@ -4405,7 +4406,7 @@ events={
 }
 ,
 {
-    70.34502083333332,
+    71.45047916666665,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_wilham_head_ik",
@@ -4427,7 +4428,7 @@ events={
 }
 ,
 {
-    71.34502083333332,
+    72.45047916666665,
     START_MOTION,
     {"Char_wilham"},
     {animation="Sc_MLBODY_STND_WALK_TRNS_090LV_XA_02",
@@ -4438,14 +4439,14 @@ events={
 }
 ,
 {
-    67.84502083333332,
+    68.95047916666665,
     START_MOTION,
     {"Char_reichman"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=4.36,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.54 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=2.44,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.46 }
 }
 ,
 {
-    67.84502083333332,
+    68.95047916666665,
     START_SOUND,
     {
         "DX_m02_done_0140_reichman"
@@ -4456,7 +4457,7 @@ events={
 }
 ,
 {
-    73.00391666666665,
+    72.19202083333332,
     START_MOTION,
     {"Char_reichman"},
     {animation="Sc_MLHEAD_NEUT_BLINK_EYES_000LV_A_00",
@@ -4467,7 +4468,7 @@ events={
 }
 ,
 {
-    74.00391666666665,
+    73.19202083333332,
     START_AUDIO_PROP_ANIM,
     {
         "music_second"

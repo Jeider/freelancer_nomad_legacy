@@ -1,4 +1,4 @@
-duration=12.208
+duration=15.392000000000001
 
 entities={
 	{
@@ -982,7 +982,7 @@ events={
 }
 ,
 {
-    9.592,
+    9.892000000000001,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -991,7 +991,7 @@ events={
 }
 ,
 {
-    12.092,
+    12.392000000000001,
     START_MOTION,
     {"Char_hatcher"},
     {animation="Sc_FMBODY_CHRB_WALK_TRNS_270LV_XA_02",
@@ -1002,14 +1002,14 @@ events={
 }
 ,
 {
-    9.592,
+    9.892000000000001,
     START_MOTION,
     {"Char_hatcher"},
     { animation='Sc_dx_s070x_2701_Jacobi',duration=3.62,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.08 }
 }
 ,
 {
-    9.592,
+    9.892000000000001,
     START_SOUND,
     {
         "DX_m06_offer_0160_hatcher"
