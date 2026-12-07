@@ -79,7 +79,7 @@ class VoiceLine(object):
 
     def get_ru_ai_gen_text(self):
         return (self.get_ru_clean_ai_text()
-                .replace('СБА', 'эс-бэ-а')
+                # .replace('СБА', 'эс-бэ-а')
                 .replace('мистер', 'мистэр')
                 .replace('Трент', 'Трэ́нт')
                 .replace('Рокфорд', 'Ро́кфорд')

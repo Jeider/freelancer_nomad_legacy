@@ -1043,6 +1043,7 @@ events={
     {animation="Sc_MLBODY_STND_FSTHIPB_HOLD_000LV_XA_02",
      duration=12, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1053,6 +1054,7 @@ events={
     {animation="Sc_FMBODY_STND_HOLD_ARMS_CROSSED_000LV_XA_03",
      duration=12, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1063,6 +1065,7 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=12, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1073,6 +1076,7 @@ events={
     {animation="Sc_FMHAND_HNEUT_GESTL_FIST_000LV_00",
      duration=1, time_scale=3, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -1083,6 +1087,7 @@ events={
     {animation="Sc_FMHAND_HNEUT_GESTR_FIST_000LV_00",
      duration=1, time_scale=3, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,

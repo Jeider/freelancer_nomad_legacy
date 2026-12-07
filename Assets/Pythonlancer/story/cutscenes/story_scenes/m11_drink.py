@@ -183,17 +183,17 @@ class Msn11DrinkScene(Scene):
         trent.move_eye_ik(group=MAIN, target_name=mrk_kim_table2, duration=1.5, time_delay=5)
 
         main_group.append_time(1)
-        trent.facial(group=MAIN, index=10)
+        trent.facial(group=MAIN, index=10, auto_lip=True)
 
         trent.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLBODY_STND_CONV_HNDS_CASL_000LV_xa_04, time_scale=0.6, trans_time=2, time_delay=0)
         trent.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLHAND_HNEUT_GESTL_CASL_000LV_00, time_scale=0.6, trans_time=0.2, time_delay=0.5)
         trent.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLHAND_HNEUT_GESTR_CASL_000LV_00, time_scale=0.6, trans_time=0.2, time_delay=0.5)
 
-        trent.facial(group=MAIN, index=20)
+        trent.facial(group=MAIN, index=20, auto_lip=True)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, start_time=0, time_scale=0.9, trans_time=1, time_delay=-0.5)
         trent.motion(group=MAIN, duration=1, anim=Male.Sc_MLHAND_HNEUT_EDGE_LEFT_000LV_00, time_scale=0.6, trans_time=0.2, time_delay=-0.5)
         trent.motion(group=MAIN, duration=1, anim=Male.Sc_MLHAND_HNEUT_EDGE_RGHT_000LV_00, time_scale=0.6, trans_time=0.2, time_delay=-0.5)
-        trent.facial(group=MAIN, index=30)
+        trent.facial(group=MAIN, index=30, auto_lip=True)
 
 
 
@@ -234,11 +234,11 @@ class Msn11DrinkScene(Scene):
         kim.motion(group=MAIN, duration=5, anim=Male.Sc_MLBODY_STND_GESTR_NO_000LV_XA_02, time_scale=0.9, trans_time=0.5, time_delay=0)
 
 
-        kim.facial(group=MAIN, index=40)
+        kim.facial(group=MAIN, index=40, auto_lip=True)
 
         kim.motion(group=MAIN, duration=5, anim=Male.Sc_MLBODY_STND_GEST_HNDS_WAIT_000LV_XA_02, time_scale=0.8, trans_time=0.5, time_delay=0)
 
-        kim.facial(group=MAIN, index=50)
+        kim.facial(group=MAIN, index=50, auto_lip=True)
 
 
         kim.move_head_ik(group=MAIN, target_name=mrk_kim_leave, duration=1.5, time_delay=-0.5)
@@ -338,14 +338,14 @@ class Msn11DrinkScene(Scene):
 
         # trent.motion(group=MAIN, duration=5, anim=Male.BODYGRA, trans_time=0.3, time_delay=4.5)
 
-        trent.facial(group=MAIN, index=60)
+        trent.facial(group=MAIN, index=60, auto_lip=True)
 
 
         main_group.append_time(8)
 
-        edison.facial(group=MAIN, index=110)
+        edison.facial(group=MAIN, index=110, auto_lip=True)
         main_group.append_time(1)
-        trent.facial(group=MAIN, index=120)
+        trent.facial(group=MAIN, index=120, auto_lip=True)
         main_group.append_time(1)
 
 
@@ -407,7 +407,7 @@ class Msn11DrinkScene(Scene):
         trent.move_ik(group=BG, ik_marker='LHand', target_name=mrk_trent_drink_hand_drink, immediately=True)
 
 
-        edison.facial(group=MAIN, index=130)
+        edison.facial(group=MAIN, index=130, auto_lip=True)
         main_group.append_time(0.5)
 
 
@@ -478,8 +478,8 @@ class Msn11DrinkScene(Scene):
         trent.move_eye_ik(group=MAIN, target_name=mrk_trent_bottom2, duration=0.5, time_delay=13)
 
 
-        trent.facial(group=MAIN, index=140)
-        trent.facial(group=MAIN, index=150)
+        trent.facial(group=MAIN, index=140, auto_lip=True)
+        trent.facial(group=MAIN, index=150, auto_lip=True)
 
 
         MoveFastEvent(root=self, group=MAIN, object_name=edison.name, target_name=self.get_automarker_name('edison_bar'))
@@ -590,8 +590,8 @@ class Msn11DrinkScene(Scene):
         trent.move_head_ik(group=MAIN, target_name=mrk_trent_mid2, duration=1.5, time_delay=13)
         trent.move_eye_ik(group=MAIN, target_name=mrk_trent_bottom2, duration=0.5, time_delay=13)
 
-        trent.facial(group=MAIN, index=160)
-        trent.facial(group=MAIN, index=170)
+        trent.facial(group=MAIN, index=160, auto_lip=True)
+        trent.facial(group=MAIN, index=170, auto_lip=True)
 
         main_group.append_time(0.35)
         drinkins_time_mov1.set_duration(main_group.get_time() - drinkins_time)
@@ -617,7 +617,7 @@ class Msn11DrinkScene(Scene):
         edison.move_head_ik(group=MAIN, target_name=mrk_look_trent_front3, duration=1.5, time_delay=0)
         edison.move_eye_ik(group=MAIN, target_name=mrk_look_trent_front, duration=0.5, time_delay=0)
 
-        edison.facial(group=MAIN, index=180)
+        edison.facial(group=MAIN, index=180, auto_lip=True)
 
         edison.motion(group=MAIN, duration=1, anim=Male.Sc_MLHAND_NEUT_LEFT_000LV_A_00, time_scale=0.6, trans_time=0.2, time_delay=1)
         edison.motion(group=MAIN, duration=1, anim=Male.Sc_MLHAND_NEUT_RGHT_000LV_A_00, time_scale=0.6, trans_time=0.2, time_delay=1)
@@ -633,7 +633,7 @@ class Msn11DrinkScene(Scene):
         edison.move_head_ik(group=MAIN, target_name=mrk_look_trent_front2, duration=1.5, time_delay=6)
         edison.move_eye_ik(group=MAIN, target_name=mrk_look_trent_front, duration=0.5, time_delay=6)
 
-        edison.facial(group=MAIN, index=190)
+        edison.facial(group=MAIN, index=190, auto_lip=True)
 
         edison.move_head_ik(group=MAIN, target_name=mrk_look_trent_front3, duration=1.5, time_delay=-1)
         edison.move_eye_ik(group=MAIN, target_name=mrk_look_trent_front, duration=0.5, time_delay=-1)
@@ -642,7 +642,7 @@ class Msn11DrinkScene(Scene):
 
         edison.motion(group=MAIN, duration=12, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, time_scale=1, trans_time=0.5, time_delay=5)
 
-        edison.facial(group=MAIN, index=200)
+        edison.facial(group=MAIN, index=200, auto_lip=True)
 
         edison.move_head_ik(group=MAIN, target_name=mrk_edison_right, duration=2, time_delay=-1)
         edison.move_eye_ik(group=MAIN, target_name=mrk_edison_mid2, duration=0.8, time_delay=-1)
@@ -658,7 +658,7 @@ class Msn11DrinkScene(Scene):
 
 
 
-        edison.facial(group=MAIN, index=210)
+        edison.facial(group=MAIN, index=210, auto_lip=True)
 
         edison.move_head_ik(group=MAIN, target_name=mrk_look_trent_front3, duration=1.5, time_delay=-1)
         edison.move_eye_ik(group=MAIN, target_name=mrk_look_trent_front, duration=0.5, time_delay=-1)
@@ -679,7 +679,7 @@ class Msn11DrinkScene(Scene):
         edison.move_head_ik(group=MAIN, target_name=mrk_look_trent_front2, duration=1.5, time_delay=7)
         edison.move_eye_ik(group=MAIN, target_name=mrk_look_trent_front, duration=0.5, time_delay=7)
 
-        edison.facial(group=MAIN, index=220)
+        edison.facial(group=MAIN, index=220, auto_lip=True)
 
         edison.motion(group=MAIN, duration=1, anim=Male.Sc_MLHAND_NEUT_LEFT_000LV_A_00, time_scale=0.6, trans_time=0.2, time_delay=1)
         edison.motion(group=MAIN, duration=1, anim=Male.Sc_MLHAND_NEUT_RGHT_000LV_A_00, time_scale=0.6, trans_time=0.2, time_delay=1)
@@ -700,7 +700,7 @@ class Msn11DrinkScene(Scene):
         edison.move_eye_ik(group=MAIN, target_name=mrk_look_trent_front, duration=0.5, time_delay=7)
 
 
-        edison.facial(group=MAIN, index=230)
+        edison.facial(group=MAIN, index=230, auto_lip=True)
 
         edison.motion(group=MAIN, duration=12, anim=Male.Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02, time_scale=0.8, trans_time=1, time_delay=1)
 
@@ -711,7 +711,7 @@ class Msn11DrinkScene(Scene):
         edison.move_eye_ik(group=MAIN, target_name=mrk_drink, duration=0.5, time_delay=3)
 
 
-        edison.facial(group=MAIN, index=240)
+        edison.facial(group=MAIN, index=240, auto_lip=True)
 
         edison.move_head_ik(group=MAIN, target_name=mrk_look_trent_front2, duration=1.5, time_delay=1)
         edison.move_eye_ik(group=MAIN, target_name=mrk_look_trent_front, duration=0.5, time_delay=1)
@@ -744,7 +744,7 @@ class Msn11DrinkScene(Scene):
         main_group.append_time(1)
 
 
-        trent.facial(group=MAIN, index=250)
+        trent.facial(group=MAIN, index=250, auto_lip=True)
         main_group.append_time(0.5)
 
         cam_edison.set(group=MAIN)
@@ -752,7 +752,7 @@ class Msn11DrinkScene(Scene):
 
         edison.motion(group=MAIN, duration=12, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_scale=0.8)
         MoveOffscreenEvent(root=self, group=MAIN, object_name=glass_trent.name)
-        edison.facial(group=MAIN, index=260)
+        edison.facial(group=MAIN, index=260, auto_lip=True)
         main_group.append_time(0.25)
 
         cam_ready.set(group=MAIN)
@@ -763,7 +763,7 @@ class Msn11DrinkScene(Scene):
 
         MoveFastEvent(root=self, group=MAIN, object_name=trent.name, target_name=self.get_automarker_name('trent_drink'))
         trent.motion(group=MAIN, duration=5, anim=Male.Sc_MLBODY_STND_TURN_045LV_XA_04)
-        trent.facial(group=MAIN, index=270)
+        trent.facial(group=MAIN, index=270, auto_lip=True)
         main_group.append_time(1)
 
         cam_final.set(group=MAIN)
@@ -778,7 +778,7 @@ class Msn11DrinkScene(Scene):
 
         edison.motion(group=MAIN, duration=5, anim=Male.Sc_MLBODY_STND_TURN_270LV_XA_04, trans_time=0.5)
         trent.motion(group=MAIN, duration=5, anim=Male.Sc_MLBODY_STND_TURN_090LV_XA_02, time_delay=1.5)
-        edison.facial(group=MAIN, index=280)
+        edison.facial(group=MAIN, index=280, auto_lip=True)
         main_group.append_time(1)
 
 

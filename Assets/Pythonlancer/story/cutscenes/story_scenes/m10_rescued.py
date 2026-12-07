@@ -22,7 +22,7 @@ class Msn10RescuedCutsceneThorn(Scene):
 
         cam_alaric = LookAtCamera(root=self, name='cam_alaric', fov=18)
         cam_trent = LookAtCamera(root=self, name='cam_trent', fov=16)
-        cam_trent_top = LookAtCamera(root=self, name='cam_trent_top', fov=20)
+        cam_trent_top = LookAtCamera(root=self, name='cam_trent_top', fov=16)
         cam_trent_bottom = LookAtCamera(root=self, name='cam_trent_bottom', fov=20)
         cam_edison = LookAtCamera(root=self, name='cam_edison', fov=16)
         cam_hassler_arrive = LookAtCamera(root=self, name='cam_hassler_arrive', fov=25)
@@ -127,13 +127,13 @@ class Msn10RescuedCutsceneThorn(Scene):
 
         cam_alaric.set(group=MAIN)
 
-        alaric.facial(group=MAIN, index=10)
+        alaric.facial(group=MAIN, index=10, auto_lip=True)
 
 
         cam_trent.set(group=MAIN)
 
         trent.motion(group=MAIN, duration=12, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.4, time_delay=2, trans_time=0.3)
-        trent.facial(group=MAIN, index=20)
+        trent.facial(group=MAIN, index=20, auto_lip=True)
 
 
         cam_alaric.set(group=MAIN)
@@ -159,7 +159,7 @@ class Msn10RescuedCutsceneThorn(Scene):
         edison_ik2 = edison.start_eye_ik(group=MAIN, duration=100, time_delay=7)
         edison_ik_time = main_group.get_time() + 7
 
-        alaric.facial(group=MAIN, index=30)
+        alaric.facial(group=MAIN, index=30, auto_lip=True)
 
 
 
@@ -179,25 +179,25 @@ class Msn10RescuedCutsceneThorn(Scene):
         alaric.move_head_ik(group=MAIN, target_name=mrk_trent_front, duration=3, time_delay=3)
         alaric.move_eye_ik(group=MAIN, target_name=mrk_trent_talk, duration=2, time_delay=2)
 
-        trent.facial(group=MAIN, index=40)
+        trent.facial(group=MAIN, index=40, auto_lip=True)
 
         cam_edison.set(group=MAIN)
 
         edison.motion(group=MAIN, duration=12, anim=Male.Sc_MLBODY_STND_GESTR_SELF_000LV_XA_02, time_scale=1, time_delay=3)
 
-        edison.facial(group=MAIN, index=50)
+        edison.facial(group=MAIN, index=50, auto_lip=True)
 
         cam_trent.set(group=MAIN)
 
         trent.motion(group=MAIN, duration=12, anim=Male.Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06, time_scale=0.8)
 
-        trent.facial(group=MAIN, index=60)
+        trent.facial(group=MAIN, index=60, auto_lip=True)
         main_group.append_time(0.5)
 
         cam_edison.set(group=MAIN)
 
         edison.motion(group=MAIN, duration=12, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.8)
-        edison.facial(group=MAIN, index=70)
+        edison.facial(group=MAIN, index=70, auto_lip=True)
 
         main_group.append_time(0.5)
 
@@ -255,7 +255,7 @@ class Msn10RescuedCutsceneThorn(Scene):
         main_group.append_time(1)
 
 
-        hassler.facial(group=MAIN, index=80)
+        hassler.facial(group=MAIN, index=80, auto_lip=True)
 
 
         cam_edison.set(group=MAIN)
@@ -266,7 +266,7 @@ class Msn10RescuedCutsceneThorn(Scene):
 
         edison.motion(group=MAIN, duration=12, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_scale=0.8, time_delay=1)
 
-        edison.facial(group=MAIN, index=90)
+        edison.facial(group=MAIN, index=90, auto_lip=True)
 
         ik_end_time = main_group.get_time() - edison_ik_time
         edison_ik1.set_duration(ik_end_time)
@@ -310,7 +310,7 @@ class Msn10RescuedCutsceneThorn(Scene):
         MoveOffscreenEvent(root=self, group=MAIN, object_name=edison.name)
         MoveOffscreenEvent(root=self, group=MAIN, object_name=alaric.name)
 
-        hassler.facial(group=MAIN, index=100)
+        hassler.facial(group=MAIN, index=100, auto_lip=True)
 
 
 
@@ -335,7 +335,7 @@ class Msn10RescuedCutsceneThorn(Scene):
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_TURN_045LV_XA_04, time_scale=1)
 
-        trent.facial(group=MAIN, index=110)
+        trent.facial(group=MAIN, index=110, auto_lip=True)
 
         trent.move_head_ik(group=MAIN, target_name=mrk_darcy_front, duration=2.5)
         trent.move_eye_ik(group=MAIN, target_name=mrk_darcy_talk, duration=2)
@@ -343,7 +343,7 @@ class Msn10RescuedCutsceneThorn(Scene):
         darcy.motion(group=MAIN, duration=2, anim=Female.Sc_FMHAND_HNEUT_GESTL_FIST_000LV_00, time_scale=1)
         darcy.motion(group=MAIN, duration=2, anim=Female.Sc_FMHAND_HNEUT_GESTR_FIST_000LV_00, time_scale=1)
 
-        darcy.facial(group=MAIN, index=120)
+        darcy.facial(group=MAIN, index=120, auto_lip=True)
 
         trent.move_head_ik(group=MAIN, target_name=mrk_hassler_front2, duration=2.5)
         trent.move_eye_ik(group=MAIN, target_name=mrk_hassler_talk, duration=2)
@@ -354,7 +354,7 @@ class Msn10RescuedCutsceneThorn(Scene):
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.6, trans_time=0.5)
 
-        trent.facial(group=MAIN, index=130)
+        trent.facial(group=MAIN, index=130, auto_lip=True)
 
         main_group.append_time(1)
 
@@ -363,7 +363,7 @@ class Msn10RescuedCutsceneThorn(Scene):
         hassler.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.6, trans_time=0.5, time_delay=2)
         hassler.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_scale=0.6, trans_time=0.5, time_delay=7)
 
-        hassler.facial(group=MAIN, index=140)
+        hassler.facial(group=MAIN, index=140, auto_lip=True)
 
         ### KEEP ENDING AS BACKUP
 
@@ -372,11 +372,11 @@ class Msn10RescuedCutsceneThorn(Scene):
         # darcy.move_head_ik(group=MAIN, target_name=mrk_trent_front, duration=2.5)
         # darcy.move_eye_ik(group=MAIN, target_name=mrk_trent_talk, duration=2)
         #
-        # trent.facial(group=MAIN, index=150)
+        # trent.facial(group=MAIN, index=150, auto_lip=True)
         #
         # cam_hassler.set(group=MAIN)
         #
-        # hassler.facial(group=MAIN, index=160)
+        # hassler.facial(group=MAIN, index=160, auto_lip=True)
         #
         # cam_trent_bottom.set(group=MAIN)
         #
@@ -386,7 +386,7 @@ class Msn10RescuedCutsceneThorn(Scene):
         # trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_scale=0.6, trans_time=0.5)
         # darcy.motion(group=MAIN, duration=10, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, time_scale=0.7, trans_time=0.5)
         #
-        # trent.facial(group=MAIN, index=170)
+        # trent.facial(group=MAIN, index=170, auto_lip=True)
         #
         # main_group.append_time(1)
 
@@ -494,11 +494,11 @@ class Msn10RescuedAcceptThorn(Scene):
         darcy.move_head_ik(group=MAIN, target_name=mrk_trent_front, duration=2.5)
         darcy.move_eye_ik(group=MAIN, target_name=mrk_trent_talk, duration=2)
 
-        trent.facial(group=MAIN, index=150)
+        trent.facial(group=MAIN, index=150, auto_lip=True)
 
         cam_hassler.set(group=MAIN)
 
-        hassler.facial(group=MAIN, index=160)
+        hassler.facial(group=MAIN, index=160, auto_lip=True)
 
         cam_trent_bottom.set(group=MAIN)
 
@@ -508,6 +508,6 @@ class Msn10RescuedAcceptThorn(Scene):
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_scale=0.6, trans_time=0.5)
         darcy.motion(group=MAIN, duration=10, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, time_scale=0.7, trans_time=0.5)
 
-        trent.facial(group=MAIN, index=170)
+        trent.facial(group=MAIN, index=170, auto_lip=True)
 
         main_group.append_time(1)

@@ -439,10 +439,10 @@ def generate_cutscene_voices():
     # import pdb;pdb.set_trace()
 
     indexes = range(1, 14+1)
-    indexes = [6]
-    alias = 'freeport'
+    indexes = [10]
+    alias = 'final'
     # alias = None
-    russian = False
+    russian = True
     default_actor = 'Default'
 
     for i in indexes:
@@ -474,15 +474,18 @@ def meta():
 
 def scene():
     russian = True
+
+    tpl_manager = JinjaTemplateManager()
+    script_manager = ScriptManager()
+
     # mission_index = 99
     # scene_name = 'debug'
 
-    mission_index = 7
-    scene_name = 'offer'
+    mission_index = 10
+    scene_name = 'final'
 
-    tpl_manager = JinjaTemplateManager()
 
-    script_manager = ScriptManager()
+
     msn = script_manager.get_mission_by_index(mission_index)
     cutscene = msn.get_cutscene_by_code(scene_name)
     cutscene.get_thorn(tpl_manager, russian).sync_content()
@@ -495,6 +498,7 @@ def scene():
     return
 
     indexes = [6]
+    indexes = range(11, 14+1)
 
     for i in indexes:  # range(9, 12+1):
         msn = script_manager.get_mission_by_index(i)

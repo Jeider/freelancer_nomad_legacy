@@ -96,18 +96,18 @@ class Msn10FinalCutsceneThorn(Scene):
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.7, time_delay=2, trans_time=1)
 
         main_group.append_time(0.25)
-        trent.facial(group=MAIN, index=10)
+        trent.facial(group=MAIN, index=10, auto_lip=True)
 
         cam_alaric.set(group=MAIN)
 
         alaric.move_head_ik(group=MAIN, target_name=mrk_alaric_look_front, duration=2, time_delay=2)
         alaric.move_eye_ik(group=MAIN, target_name=mrk_alaric_look_side, duration=0.7, time_delay=2)
 
-        alaric.facial(group=MAIN, index=20)
+        alaric.facial(group=MAIN, index=20, auto_lip=True)
 
         cam_trent_walkin.set(group=MAIN)
 
-        trent.facial(group=MAIN, index=30)
+        trent.facial(group=MAIN, index=30, auto_lip=True)
 
         cam_alaric.set(group=MAIN)
 
@@ -124,23 +124,23 @@ class Msn10FinalCutsceneThorn(Scene):
         alaric.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLBODY_CHRB_CONV_RHND_CASL_000LV_xa_04, time_scale=0.6, trans_time=1, time_delay=5)
         alaric.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRB_CONV_RHNDDN_TRNS_000LV_XA_02, time_scale=0.6, trans_time=0.5, time_delay=9)
 
-        alaric.facial(group=MAIN, index=40)
-        alaric.facial(group=MAIN, index=50)
+        alaric.facial(group=MAIN, index=40, auto_lip=True)
+        alaric.facial(group=MAIN, index=50, auto_lip=True)
 
         cam_trent_walkin.set(group=MAIN)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_scale=0.7, trans_time=1, time_delay=2)
 
-        trent.facial(group=MAIN, index=60)
+        trent.facial(group=MAIN, index=60, auto_lip=True)
 
         cam_alaric.set(group=MAIN)
 
-        alaric.facial(group=MAIN, index=70)
+        alaric.facial(group=MAIN, index=70, auto_lip=True)
 
         cam_trent_walkin.set(group=MAIN)
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_GESTR_180LV_XA_02, time_scale=0.5, trans_time=1)
 
-        trent.facial(group=MAIN, index=80)
+        trent.facial(group=MAIN, index=80, auto_lip=True)
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06, time_scale=0.7, trans_time=1, time_delay=-1)
 
@@ -150,36 +150,36 @@ class Msn10FinalCutsceneThorn(Scene):
         trent.move_head_ik(group=MAIN, target_name=mrk_alaric_head_top, duration=2.5, time_delay=7)
         trent.move_eye_ik(group=MAIN, target_name=mrk_alaric_talk, duration=1.5, time_delay=7)
 
-        trent.facial(group=MAIN, index=90)
+        trent.facial(group=MAIN, index=90, auto_lip=True)
 
         cam_alaric.set(group=MAIN)
         alaric.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_GESTR_NO_000LV_XA_03, time_scale=0.5, trans_time=1)
 
-        alaric.facial(group=MAIN, index=100)
+        alaric.facial(group=MAIN, index=100, auto_lip=True)
 
         alaric.motion(group=MAIN, duration=40, loop=True, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, time_scale=0.5, trans_time=1, time_delay=-2)
         alaric.move_head_ik(group=MAIN, target_name=mrk_alaric_look_front, duration=2, time_delay=0)
         alaric.move_eye_ik(group=MAIN, target_name=mrk_alaric_look_side, duration=1.3, time_delay=0)
 
-        alaric.facial(group=MAIN, index=105)
+        alaric.facial(group=MAIN, index=105, auto_lip=True)
 
         cam_trent_walkin.set(group=MAIN)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02, time_scale=0.4, time_delay=1)
 
-        trent.facial(group=MAIN, index=110)
+        trent.facial(group=MAIN, index=110, auto_lip=True)
 
         cam_alaric.set(group=MAIN)
         alaric.move_head_ik(group=MAIN, target_name=mrk_trent_talk, duration=1.3, time_delay=0)
         alaric.move_eye_ik(group=MAIN, target_name=mrk_trent_talk, duration=0.5, time_delay=0)
 
-        alaric.facial(group=MAIN, index=120)
+        alaric.facial(group=MAIN, index=120, auto_lip=True)
 
         main_group.append_time(0.5)
 
         cam_trent_walkin.set(group=MAIN)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.7, trans_time=1)
 
-        trent.facial(group=MAIN, index=130)
+        trent.facial(group=MAIN, index=130, auto_lip=True)
 
         alaric.move_head_ik(group=MAIN, target_name=mrk_alaric_look_front, duration=2, time_delay=1)
         alaric.move_eye_ik(group=MAIN, target_name=mrk_alaric_look_side, duration=1.3, time_delay=1)
@@ -191,7 +191,7 @@ class Msn10FinalCutsceneThorn(Scene):
         trent.move_head_ik(group=MAIN, target_name=mrk_alaric_head_top, duration=2.5, time_delay=2)
         trent.move_eye_ik(group=MAIN, target_name=mrk_alaric_talk, duration=1.5, time_delay=2)
 
-        trent.facial(group=MAIN, index=140)
+        trent.facial(group=MAIN, index=140, auto_lip=True)
 
 
         # END TRENT-ALARIC SECTION
@@ -214,7 +214,7 @@ class Msn10FinalCutsceneThorn(Scene):
         lt_room.turn_off(group=MAIN)
         lt_room2.turn_off(group=MAIN)
 
-        cam_edison.set(group=MAIN)
+        # cam_edison.set(group=MAIN)
 
 
         cam_second.set(group=MAIN)
@@ -232,12 +232,12 @@ class Msn10FinalCutsceneThorn(Scene):
 
         edison.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_TWSTS_FROM_270LV_XA_02, time_scale=1, time_delay=0)
 
-        edison.facial(group=MAIN, index=200)
+        edison.facial(group=MAIN, index=200, auto_lip=True)
 
 
         cam_junko.set(group=MAIN)
 
-        junko.facial(group=MAIN, index=210)
+        junko.facial(group=MAIN, index=210, auto_lip=True)
 
 
         cam_edison.set(group=MAIN)
@@ -245,7 +245,7 @@ class Msn10FinalCutsceneThorn(Scene):
 
         edison.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=0.7, time_delay=2)
 
-        edison.facial(group=MAIN, index=220)
+        edison.facial(group=MAIN, index=220, auto_lip=True)
 
 
         cam_junko.set(group=MAIN)
@@ -254,7 +254,7 @@ class Msn10FinalCutsceneThorn(Scene):
         junko.motion(group=MAIN, duration=100, loop=True, anim=Female.Sc_FMBODY_CHRB_CONV_LHND_CASL_000LV_xa_03, time_scale=0.6, trans_time=1, time_delay=0)
         junko.motion(group=MAIN, duration=100, anim=Female.Sc_FMBODY_CHRB_CONV_LHNDDN_TRNS_000LV_XA_01, time_scale=0.6, trans_time=0.5, time_delay=2)
 
-        junko.facial(group=MAIN, index=230)
+        junko.facial(group=MAIN, index=230, auto_lip=True)
 
         main_group.append_time(0.25)
 
@@ -271,6 +271,6 @@ class Msn10FinalCutsceneThorn(Scene):
         edison.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRB_CHRF_TRNS_000LV_XA_02, time_scale=1, time_delay=1)
         # edison.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_TWSTS_LOOK_270LV_XA_02, trans_time=1, time_scale=0.8, time_delay=2)
 
-        edison.facial(group=MAIN, index=240)
+        edison.facial(group=MAIN, index=240, auto_lip=True)
 
         main_group.append_time(1)

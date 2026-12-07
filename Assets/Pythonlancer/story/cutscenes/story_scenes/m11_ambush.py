@@ -88,6 +88,8 @@ class Msn11AmbushScene(Scene):
                                          duration=1000, target_hardpoint="hprightconnect_cigarette2",
                                          parent_hardpoint="hprightconnect")
 
+        lip_root = {'auto_lip': True}
+
         # MARKERS
 
         mrk_trent_init = trent.get_stand_marker('trent_init')
@@ -150,7 +152,7 @@ class Msn11AmbushScene(Scene):
 
         main_group.append_time(1)
 
-        trent.facial(group=MAIN, index=10)
+        trent.facial(group=MAIN, index=10, **lip_root)
 
         main_group.append_time(0.25)
 
@@ -173,7 +175,7 @@ class Msn11AmbushScene(Scene):
 
         main_group.append_time(2)
 
-        rockford.facial(group=MAIN, index=30, extra_delay=0)
+        rockford.facial(group=MAIN, index=30, extra_delay=0, **lip_root)
 
         # self.set_start_time(main_group.get_time())
 
@@ -199,7 +201,7 @@ class Msn11AmbushScene(Scene):
 
         main_group.append_time(2.6)
 
-        trent.facial(group=MAIN, index=40)
+        trent.facial(group=MAIN, index=40, **lip_root)
 
         main_group.append_time(0.8)
 
@@ -208,15 +210,15 @@ class Msn11AmbushScene(Scene):
         MoveFastEvent(root=self, group=MAIN, object_name=trent.name, target_name=self.get_automarker_name('trent_talk'))
         trent.motion(group=MAIN, duration=20, loop=True, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, time_scale=1)
 
-        rockford.facial(group=MAIN, index=50)
+        rockford.facial(group=MAIN, index=50, **lip_root)
 
         cam_trent.set(group=MAIN)
         cam_trent.move_cam(group=MAIN, index=2, duration=14, smooth=True)
 
-        trent.facial(group=MAIN, index=60)
+        trent.facial(group=MAIN, index=60, **lip_root)
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRB_CHRF_TRNS_000LV_XA_02, time_scale=0.8, trans_time=0.5, time_delay=-0.25)
         trent.motion(group=MAIN, duration=20, loop=True, anim=Male.Sc_MLBODY_CHRF_IDLE_000LV_XA_06, time_delay=2)
-        trent.facial(group=MAIN, index=70)
+        trent.facial(group=MAIN, index=70, **lip_root)
 
 
 
@@ -228,8 +230,8 @@ class Msn11AmbushScene(Scene):
         rck_cam_mov1_time = main_group.get_time()
         rck_cam_mov1 = cam_rockford.move_cam(group=MAIN, index=2, duration=14, smooth=True)
 
-        rockford.facial(group=MAIN, index=80)
-        rockford.facial(group=MAIN, index=90)
+        rockford.facial(group=MAIN, index=80, **lip_root)
+        rockford.facial(group=MAIN, index=90, **lip_root)
 
         rockford.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_GRABR_CHIN_RLEASE_000LV_XA_02, time_scale=0.6, time_delay=-2)
         rockford.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_HOLD_CHIN_RLEASE_000LV_XA_03, trans_time=1, time_delay=2)
@@ -249,8 +251,8 @@ class Msn11AmbushScene(Scene):
 
         main_group.append_time(3)
 
-        rockford.facial(group=MAIN, index=100)
-        rockford.facial(group=MAIN, index=110)
+        rockford.facial(group=MAIN, index=100, **lip_root)
+        rockford.facial(group=MAIN, index=110, **lip_root)
 
 
         rockford.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CONV_RHNDUP_TRNS_000LV_XA_02, time_scale=0.6, trans_time=0.5, time_delay=-2)
@@ -260,14 +262,14 @@ class Msn11AmbushScene(Scene):
                         trans_time=0.5, time_delay=6)
 
 
-        rockford.facial(group=MAIN, index=120)
+        rockford.facial(group=MAIN, index=120, **lip_root)
 
         rck_cam_mov1.set_duration(main_group.get_time() - rck_cam_mov1_time)
 
         cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=0.8,
                      trans_time=0.5)
-        trent.facial(group=MAIN, index=130)
+        trent.facial(group=MAIN, index=130, **lip_root)
 
 
 
@@ -284,13 +286,13 @@ class Msn11AmbushScene(Scene):
 
         rockford.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_IDLE_000LV_XA_06, time_scale=1)
 
-        rockford.facial(group=MAIN, index=150)
+        rockford.facial(group=MAIN, index=150, **lip_root)
 
 
         rockford.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CONV_RHNDUP_TRNS_000LV_XA_02, time_scale=0.6, trans_time=0.5, time_delay=-4)
         rockford.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLBODY_CHRF_CONV_RHND_CASL_000LV_XA_04, time_scale=0.6, trans_time=1, time_delay=-2)
 
-        rockford.facial(group=MAIN, index=160)
+        rockford.facial(group=MAIN, index=160, **lip_root)
 
 
         rockford.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_GRABR_CHIN_RLEASE_000LV_XA_02, trans_time=1, start_time=0.5, time_scale=0.6, time_delay=-2)
@@ -314,13 +316,13 @@ class Msn11AmbushScene(Scene):
 
         main_group.append_time(3)
 
-        rockford.facial(group=MAIN, index=170)
-        rockford.facial(group=MAIN, index=180)
+        rockford.facial(group=MAIN, index=170, **lip_root)
+        rockford.facial(group=MAIN, index=180, **lip_root)
 
 
         rockford.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=0.6, trans_time=1, time_delay=0)
 
-        rockford.facial(group=MAIN, index=200)
+        rockford.facial(group=MAIN, index=200, **lip_root)
 
         rck_cam_mov2.set_duration(main_group.get_time() - rck_cam_mov2_time)
 
@@ -334,7 +336,7 @@ class Msn11AmbushScene(Scene):
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRB_SHRG_SHLDRS_BIG_000LV_XA_03, time_scale=0.8, trans_time=0.5, time_delay=0.5)
         trent.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, time_scale=1, trans_time=0.5, time_delay=4.2)
 
-        trent.facial(group=MAIN, index=205)
+        trent.facial(group=MAIN, index=205, **lip_root)
 
         cam_rockford_walkout.set(group=MAIN)
 
@@ -354,7 +356,7 @@ class Msn11AmbushScene(Scene):
         RotateAxisEvent(root=self, group=MAIN, object_name=rockford.name, angle=-60, duration=2, smooth=False, time_delay=5)
 
 
-        rockford.facial(group=MAIN, index=210)
+        rockford.facial(group=MAIN, index=210, **lip_root)
 
         main_group.append_time(2.5)
 
@@ -362,7 +364,7 @@ class Msn11AmbushScene(Scene):
         trent_head_ik.set_duration(main_group.get_time())
         trent_eye_ik.set_duration(main_group.get_time())
 
-        rockford.facial(group=MAIN, index=220, extra_delay=0)
+        rockford.facial(group=MAIN, index=220, extra_delay=0, **lip_root)
 
         rockford.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_STND_WALK_TRNS_000LV_XA_01, time_scale=0.85, trans_time=0.5, time_delay=0)
         rockford.motion(group=MAIN, duration=25, loop=True, anim=Male.Sc_MLBODY_WLKG_000LV_XA_01, time_scale=0.85, time_delay=1.27)
@@ -387,13 +389,13 @@ class Msn11AmbushScene(Scene):
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_GRABR_HEAD_RLEASE_000LV_XA_02, time_scale=0.85, time_delay=0)
 
         main_group.append_time(1.5)
-        trent.facial(group=MAIN, index=230)
+        trent.facial(group=MAIN, index=230, **lip_root)
         main_group.append_time(2)
 
 
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_HOLD_HEAD_RLEASE_000LV_XA_02, time_scale=1, time_delay=0)
 
-        trent.facial(group=MAIN, index=250)
+        trent.facial(group=MAIN, index=250, **lip_root)
 
         main_group.append_time(1.2)
 
@@ -408,14 +410,14 @@ class Msn11AmbushScene(Scene):
 
         main_group.append_time(2.5)
 
-        kim.facial(group=MAIN, index=260)
+        kim.facial(group=MAIN, index=260, **lip_root)
 
-        trent.facial(group=MAIN, index=270)
-        kim.facial(group=MAIN, index=280)
+        trent.facial(group=MAIN, index=270, **lip_root)
+        kim.facial(group=MAIN, index=280, **lip_root)
 
         trent.motion(group=MAIN, duration=6, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, trans_time=2, time_scale=1, time_delay=-1)
 
-        trent.facial(group=MAIN, index=290)
+        trent.facial(group=MAIN, index=290, **lip_root)
         trent.motion(group=MAIN, duration=6, anim=Male.Sc_MLBODY_STND_WALK_TRNS_000LV_XA_01, trans_time=1, time_scale=1, time_delay=0)
 
         main_group.append_time(1)

@@ -153,9 +153,9 @@ class Msn10OfferCutscene(Msn10, script.CutsceneProps):
         VoiceLine(
             220,
             HasslerOrder,
-            ru='Герр Трент, вы с фр+ойляйн Д+ерси возглавите диверсионное звено. '
+            ru='Герр Трент, вы с фрау Д+ерси возглавите диверсионное звено. '
                'Ваши корабли получат дополнительную мимикрирующую обработку, чтобы вы могли пробраться к тюрьме незаметно.',
-               en='Herr Trent, you and Fräulein Darcy will lead the sabotage wing. Your ships will receive additional mimetic treatment so you can get to the prison unnoticed.'
+               en='Herr Trent, you and Frau Darcy will lead the sabotage wing. Your ships will receive additional mimetic treatment so you can get to the prison unnoticed.'
         ),
         VoiceLine(
             230,
@@ -563,7 +563,7 @@ class Msn10FinalCutscene(Msn10, script.CutsceneProps):
         VoiceLine(
             230,
             Juni,
-            ru='Упёртый,, алчный и коварный. И Ор+илиона больше нет,, чтобы его остановить.',
+            ru='Упёртый,, алчный и коварный. И Ори́лиона больше нет,, чтобы его остановить.',
                en='Stubborn, greedy, and cunning. And Orillion is no longer around to stop him.',
             delivery_en=performance.SOMBRE,
         ),

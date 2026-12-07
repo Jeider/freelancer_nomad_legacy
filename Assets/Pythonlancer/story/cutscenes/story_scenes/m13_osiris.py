@@ -161,7 +161,7 @@ class Msn13OsirisScene(Scene):
         cam_start.move_focus(group=MAIN, index=2, duration=6, smooth=True)
 
         main_group.append_time(4)
-        darcy.facial(group=MAIN, index=10)
+        darcy.facial(group=MAIN, index=10, auto_lip=True)
 
         main_group.append_time(1)
 
@@ -342,9 +342,9 @@ class Msn13OsirisScene(Scene):
 
 
 
-        king.facial(group=MAIN, index=20)
+        king.facial(group=MAIN, index=20, auto_lip=True)
         king.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_ATEASE_RLEASE_000LV_XA_01, time_scale=0.5, time_delay=4)
-        king.facial(group=MAIN, index=30)
+        king.facial(group=MAIN, index=30, auto_lip=True)
 
         king.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLBODY_STND_CONV_HNDS_CASL_000LV_xa_04, start_time=2, trans_time=1, time_delay=2, time_scale=0.8)
         king.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLHAND_HNEUT_GESTR_CASL_000LV_00, start_time=0, time_delay=2.5, trans_time=0.2)
@@ -354,24 +354,24 @@ class Msn13OsirisScene(Scene):
         king.motion(group=MAIN, duration=10, anim=Male.Sc_MLHAND_HNEUT_EDGE_LEFT_000LV_00, start_time=0, time_delay=12, trans_time=0.2)
         king.motion(group=MAIN, duration=10, anim=Male.Sc_MLHAND_HNEUT_EDGE_RGHT_000LV_00, start_time=0, time_delay=12, trans_time=0.2)
 
-        king.facial(group=MAIN, index=50)
-        king.facial(group=MAIN, index=60)
+        king.facial(group=MAIN, index=50, auto_lip=True)
+        king.facial(group=MAIN, index=60, auto_lip=True)
 
         king.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLBODY_STND_CONV_RHND_CASL_000LV_xa_01, trans_time=1, time_delay=0, time_scale=0.8)
         king.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLHAND_HNEUT_GESTR_CASL_000LV_00, start_time=1, trans_time=0.2)
 
-        king.facial(group=MAIN, index=70)
+        king.facial(group=MAIN, index=70, auto_lip=True)
 
 
         king.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_02, trans_time=1, time_delay=0, time_scale=0.8)
         king.motion(group=MAIN, duration=10, anim=Male.Sc_MLHAND_HNEUT_EDGE_LEFT_000LV_00, start_time=0, time_delay=0, trans_time=0.2)
         king.motion(group=MAIN, duration=10, anim=Male.Sc_MLHAND_HNEUT_EDGE_RGHT_000LV_00, start_time=0, time_delay=0, trans_time=0.2)
 
-        king.facial(group=MAIN, index=80)
+        king.facial(group=MAIN, index=80, auto_lip=True)
 
         king.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_ATEASE_HSEC_RLEASE_000LV_XA_03, time_scale=0.5, time_delay=-2)
 
-        king.facial(group=MAIN, index=90)
+        king.facial(group=MAIN, index=90, auto_lip=True)
 
 
         cam_quest.set(group=MAIN)
@@ -381,7 +381,7 @@ class Msn13OsirisScene(Scene):
         male2.motion(group=MAIN, duration=5, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, trans_time=1, time_delay=2)
         female1.motion(group=MAIN, duration=5, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.5, trans_time=0.5, time_delay=0.5)
 
-        trent.facial(group=MAIN, index=100)
+        trent.facial(group=MAIN, index=100, auto_lip=True)
 
         cam_answer.set(group=MAIN)
         cam_answer.move_cam(group=MAIN, index=2, duration=15, smooth=True)
@@ -412,7 +412,7 @@ class Msn13OsirisScene(Scene):
         king.move_head_ik(group=MAIN, target_name=mrk_female1, duration=2.3, time_delay=6)
         king.move_eye_ik(group=MAIN, target_name=mrk_female1, duration=0.8, time_delay=6)
 
-        king.facial(group=MAIN, index=110)
+        king.facial(group=MAIN, index=110, auto_lip=True)
 
         king.move_head_ik(group=MAIN, target_name=mrk_female4, duration=1.3, time_delay=0)
         king.move_eye_ik(group=MAIN, target_name=mrk_female4, duration=0.8, time_delay=0)
@@ -420,7 +420,7 @@ class Msn13OsirisScene(Scene):
         king.move_head_ik(group=MAIN, target_name=mrk_female1, duration=1.3, time_delay=2)
         king.move_eye_ik(group=MAIN, target_name=mrk_female1, duration=0.8, time_delay=2)
 
-        king.facial(group=MAIN, index=120)
+        king.facial(group=MAIN, index=120, auto_lip=True)
 
         end_time = main_group.get_time() - bg_ik_time
         for ik in side_iks:
@@ -509,13 +509,13 @@ class Msn13OsirisScene(Scene):
 
         main_group.append_time(1.6)
 
-        trent.facial(group=MAIN, index=200)
+        trent.facial(group=MAIN, index=200, auto_lip=True)
 
 
 
 
         alaric.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06, trans_time=0.25, time_delay=0.15)
-        alaric.facial(group=MAIN, index=210)
+        alaric.facial(group=MAIN, index=210, auto_lip=True)
 
         trent.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLBODY_STND_CONV_RHND_CASL_000LV_xa_01, trans_time=1, time_delay=0, time_scale=0.8)
         trent.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLHAND_HNEUT_GESTR_CASL_000LV_00, start_time=1, trans_time=0.2)
@@ -525,7 +525,7 @@ class Msn13OsirisScene(Scene):
 
         darcy.motion(group=MAIN, duration=10, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, trans_time=0.5, time_delay=2)
 
-        trent.facial(group=MAIN, index=220)
+        trent.facial(group=MAIN, index=220, auto_lip=True)
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_02, trans_time=1, time_delay=-2, time_scale=0.8)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLHAND_HNEUT_EDGE_LEFT_000LV_00, start_time=0, time_delay=-2, trans_time=0.2)
@@ -539,7 +539,7 @@ class Msn13OsirisScene(Scene):
         alaric.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02, trans_time=0.25, time_delay=0.15)
         alaric.motion(group=MAIN, duration=30, loop=True, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, trans_time=0.25, time_delay=4)
 
-        alaric.facial(group=MAIN, index=230)
+        alaric.facial(group=MAIN, index=230, auto_lip=True)
 
         darcy.move_head_ik(group=MAIN, target_name=mrk_trent_front, duration=2.3, time_delay=-0.2)
         darcy.move_eye_ik(group=MAIN, target_name=mrk_trent_talk, duration=0.8, time_delay=-0.2)
@@ -568,7 +568,7 @@ class Msn13OsirisScene(Scene):
         alaric.move_head_ik(group=MAIN, target_name=mrk_trent_talk, duration=2.3, time_delay=5)
         alaric.move_eye_ik(group=MAIN, target_name=mrk_trent_talk, duration=0.8, time_delay=5)
 
-        darcy.facial(group=MAIN, index=240)
+        darcy.facial(group=MAIN, index=240, auto_lip=True)
 
         trent.move_head_ik(group=MAIN, target_name=mrk_alaric, duration=2.3, time_delay=1)
         trent.move_eye_ik(group=MAIN, target_name=mrk_alaric, duration=0.8, time_delay=1)
@@ -581,7 +581,7 @@ class Msn13OsirisScene(Scene):
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_SHRG_SHLDRS_SMALL_000LV_XA_01, time_scale=0.8, trans_time=0.5, time_delay=2)
 
-        trent.facial(group=MAIN, index=250)
+        trent.facial(group=MAIN, index=250, auto_lip=True)
 
         MoveOffscreenEvent(root=self, group=MAIN, object_name=female1.name)
         MoveOffscreenEvent(root=self, group=MAIN, object_name=male1.name)
@@ -603,7 +603,7 @@ class Msn13OsirisScene(Scene):
         alaric.motion(group=MAIN, duration=10, anim=Male.Sc_MLHAND_HNEUT_EDGE_LEFT_000LV_00, start_time=0, time_delay=4, trans_time=0.2)
         alaric.motion(group=MAIN, duration=10, anim=Male.Sc_MLHAND_HNEUT_EDGE_RGHT_000LV_00, start_time=0, time_delay=4, trans_time=0.2)
 
-        alaric.facial(group=MAIN, index=260)
+        alaric.facial(group=MAIN, index=260, auto_lip=True)
 
 
         cam_final.set(group=MAIN)
@@ -625,8 +625,8 @@ class Msn13OsirisScene(Scene):
         trent.move_head_ik(group=MAIN, target_name=mrk_alaric, duration=2.3, time_delay=4)
         trent.move_eye_ik(group=MAIN, target_name=mrk_alaric, duration=0.8, time_delay=4)
 
-        darcy.facial(group=MAIN, index=270)
+        darcy.facial(group=MAIN, index=270, auto_lip=True)
 
-        trent.facial(group=MAIN, index=280)
+        trent.facial(group=MAIN, index=280, auto_lip=True)
 
         main_group.append_time(1)

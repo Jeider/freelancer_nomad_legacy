@@ -78,26 +78,26 @@ class Msn9YokoDeckScene(Scene):
 
         main_group.append_time(2)
 
-        darcy.facial(group=MAIN, index=10)
+        darcy.facial(group=MAIN, index=10, auto_lip=True)
 
         cam_trent.set(group=MAIN)
 
-        trent.facial(group=MAIN, index=20)
+        trent.facial(group=MAIN, index=20, auto_lip=True)
 
         cam_darcy.set(group=MAIN)
 
         darcy.motion(group=MAIN, duration=10, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.7)
-        darcy.facial(group=MAIN, index=30)
+        darcy.facial(group=MAIN, index=30, auto_lip=True)
 
         cam_trent.set(group=MAIN)
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06, start_time=0, time_scale=0.7)
-        trent.facial(group=MAIN, index=40)
+        trent.facial(group=MAIN, index=40, auto_lip=True)
 
         cam_darcy.set(group=MAIN)
 
         darcy.motion(group=MAIN, duration=10, anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_scale=0.5)
-        darcy.facial(group=MAIN, index=50)
+        darcy.facial(group=MAIN, index=50, auto_lip=True)
 
         darcy.motion(group=MAIN, duration=10, anim=Female.Sc_FMBODY_STND_WALK_TRNS_270LV_XA_02, time_scale=1, time_delay=-2, trans_time=0.5)
         darcy_ik.set_duration(main_group.get_time() - 2)
@@ -107,6 +107,6 @@ class Msn9YokoDeckScene(Scene):
 
         trent.move_head_ik(group=MAIN, target_name=mrk_darcy_walkout, duration=4)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02, start_time=0, time_scale=0.7)
-        trent.facial(group=MAIN, index=60)
+        trent.facial(group=MAIN, index=60, auto_lip=True)
 
         main_group.append_time(1)

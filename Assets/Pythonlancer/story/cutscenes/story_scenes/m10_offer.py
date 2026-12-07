@@ -116,24 +116,24 @@ class Msn10OfferCutsceneThorn(Scene):
         hassler.move_head_ik(group=MAIN, target_name=mrk_darcy_front, duration=2.5)
         hassler.move_eye_ik(group=MAIN, target_name=mrk_darcy_talk, duration=2)
 
-        hassler.facial(group=MAIN, index=10)
+        hassler.facial(group=MAIN, index=10, auto_lip=True)
 
         cam_darcy.set(group=MAIN)
 
         main_group.append_time(0.4)
-
-        darcy.facial(group=MAIN, index=20)
-
-        cam_hassler_alone.set(group=MAIN)
-
-        hassler.facial(group=MAIN, index=30)
-
-        cam_darcy.set(group=MAIN)
-
         darcy.move_head_ik(group=MAIN, target_name=mrk_hassler_front, duration=1.2)
         darcy.move_eye_ik(group=MAIN, target_name=mrk_hassler_talk, duration=0.4)
 
-        darcy.facial(group=MAIN, index=40)
+        darcy.facial(group=MAIN, index=20, auto_lip=True)
+
+        cam_hassler_alone.set(group=MAIN)
+
+        hassler.facial(group=MAIN, index=30, auto_lip=True)
+
+        cam_darcy.set(group=MAIN)
+
+
+        darcy.facial(group=MAIN, index=40, auto_lip=True)
 
         # cam_trent.set(group=MAIN)
         darcy.move_head_ik(group=MAIN, target_name=mrk_trent_front, duration=3, time_delay=1)
@@ -144,7 +144,7 @@ class Msn10OfferCutsceneThorn(Scene):
         trent.move_head_ik(group=MAIN, target_name=mrk_hassler_front, duration=1.8, time_delay=3.5)
         trent.move_eye_ik(group=MAIN, target_name=mrk_hassler_front, duration=0.8, time_delay=3.5)
 
-        trent.facial(group=MAIN, index=50)
+        # trent.facial(group=MAIN, index=50, auto_lip=True)
         #
         # darcy.move_head_ik(group=MAIN, target_name=mrk_hassler_front, duration=2.5, time_delay=-1)
         # darcy.move_eye_ik(group=MAIN, target_name=mrk_hassler_talk, duration=1, time_delay=-1)
@@ -166,25 +166,25 @@ class Msn10OfferCutsceneThorn(Scene):
         hassler.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRB_CHRF_TRNS_000LV_XA_02, time_scale=1, trans_time=0.5, time_delay=2)
         hassler.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLBODY_CHRF_IDLE_000LV_XA_06, time_scale=1, trans_time=0.5, time_delay=5)
 
-        hassler.facial(group=MAIN, index=60)
+        hassler.facial(group=MAIN, index=60, auto_lip=True)
 
         cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRB_SHRG_SHLDRS_BIG_000LV_XA_03, time_scale=0.8, trans_time=0.5, time_delay=0)
         trent.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, time_scale=1, trans_time=0.5, time_delay=3.7)
 
-        trent.facial(group=MAIN, index=70)
+        trent.facial(group=MAIN, index=70, auto_lip=True)
 
         cam_hassler.set(group=MAIN)
 
         hassler.move_head_ik(group=MAIN, target_name=mrk_trent_talk, duration=1.5)
         hassler.move_eye_ik(group=MAIN, target_name=mrk_trent_talk, duration=0.5)
 
-        hassler.facial(group=MAIN, index=80)
+        hassler.facial(group=MAIN, index=80, auto_lip=True)
 
         cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRB_CHRF_TRNS_000LV_XA_02, time_scale=1, trans_time=0.5)
 
-        trent.facial(group=MAIN, index=90)
+        trent.facial(group=MAIN, index=90, auto_lip=True)
 
         cam_hassler.set(group=MAIN)
 
@@ -192,47 +192,47 @@ class Msn10OfferCutsceneThorn(Scene):
         hassler.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLBODY_CHRF_CONV_RHND_CASL_000LV_XA_04, time_scale=0.6, trans_time=1, time_delay=2)
         hassler.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CONV_RHNDDN_TRNS_000LV_XA_02, time_scale=0.6, trans_time=0.5, time_delay=6)
 
-        hassler.facial(group=MAIN, index=100)
+        hassler.facial(group=MAIN, index=100, auto_lip=True)
 
         cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLBODY_CHRF_IDLE_000LV_XA_06, time_scale=1, trans_time=0.5)
 
-        trent.facial(group=MAIN, index=110)
+        trent.facial(group=MAIN, index=110, auto_lip=True)
 
         cam_hassler.set(group=MAIN)
 
-        hassler.facial(group=MAIN, index=120)
+        hassler.facial(group=MAIN, index=120, auto_lip=True)
 
 
         cam_trent.set(group=MAIN)
 
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=1, trans_time=0.5)
-        trent.facial(group=MAIN, index=130)
+        trent.facial(group=MAIN, index=130, auto_lip=True)
 
 
         cam_hassler.set(group=MAIN)
         hassler.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=0.6, trans_time=0.5)
 
-        hassler.facial(group=MAIN, index=140)
+        hassler.facial(group=MAIN, index=140, auto_lip=True)
 
         cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, duration=4, anim=Male.Sc_MLBODY_CHRF_LSTN_000UP_B_15, time_scale=0.5, start_time=2, trans_time=2)
 
-        trent.facial(group=MAIN, index=150)
+        trent.facial(group=MAIN, index=150, auto_lip=True)
 
         cam_hassler.set(group=MAIN)
 
-        hassler.facial(group=MAIN, index=160)
+        hassler.facial(group=MAIN, index=160, auto_lip=True)
 
         cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, time_scale=1, trans_time=2)
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRB_CHRF_TRNS_000LV_XA_02, time_scale=0.6, trans_time=0.5, time_delay=4)
 
-        trent.facial(group=MAIN, index=170)
+        trent.facial(group=MAIN, index=170, auto_lip=True)
 
         cam_hassler.set(group=MAIN)
 
-        hassler.facial(group=MAIN, index=180)
+        hassler.facial(group=MAIN, index=180, auto_lip=True)
 
         cam_trent_two.set(group=MAIN)
         trent.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=0.8)
@@ -240,14 +240,14 @@ class Msn10OfferCutsceneThorn(Scene):
         trent.move_head_ik(group=MAIN, target_name=mrk_trent_look_side, duration=3, time_delay=2.5)
         trent.move_eye_ik(group=MAIN, target_name=mrk_trent_look_side, duration=0.5, time_delay=2.5)
 
-        trent.facial(group=MAIN, index=190)
+        trent.facial(group=MAIN, index=190, auto_lip=True)
 
         main_group.append_time(0.3)
 
         trent.move_head_ik(group=MAIN, target_name=mrk_hassler_talk, duration=1.6)
         trent.move_eye_ik(group=MAIN, target_name=mrk_hassler_talk, duration=0.5)
 
-        trent.facial(group=MAIN, index=200)
+        trent.facial(group=MAIN, index=200, auto_lip=True)
 
 
 
@@ -301,10 +301,10 @@ class Msn10OfferCutsceneThorn(Scene):
         hassler.motion(group=MAIN, duration=100, loop=True, anim=Male.Sc_MLBODY_CHRF_CONV_RHND_CASL_000LV_XA_04, time_scale=0.6, trans_time=1, time_delay=10)
         hassler.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CONV_RHNDDN_TRNS_000LV_XA_02, time_scale=0.6, trans_time=0.5, time_delay=20)
 
-        hassler.facial(group=MAIN, index=210)
-        hassler.facial(group=MAIN, index=220)
-        hassler.facial(group=MAIN, index=230)
-        hassler.facial(group=MAIN, index=240)
+        hassler.facial(group=MAIN, index=210, auto_lip=True)
+        hassler.facial(group=MAIN, index=220, auto_lip=True)
+        hassler.facial(group=MAIN, index=230, auto_lip=True)
+        hassler.facial(group=MAIN, index=240, auto_lip=True)
 
         main_group.append_time(1)
 
@@ -409,12 +409,12 @@ class Msn10OfferAcceptThorn(Scene):
         darcy.move_head_ik(group=MAIN, target_name=mrk_hassler_front, duration=1.2)
         darcy.move_eye_ik(group=MAIN, target_name=mrk_hassler_talk, duration=0.4)
 
-        trent.facial(group=MAIN, index=250)
+        trent.facial(group=MAIN, index=250, auto_lip=True)
 
         trent.move_head_ik(group=MAIN, target_name=mrk_darcy_front, duration=2.4)
         trent.move_eye_ik(group=MAIN, target_name=mrk_darcy_talk, duration=0.8)
 
-        darcy.facial(group=MAIN, index=260)
+        darcy.facial(group=MAIN, index=260, auto_lip=True)
 
         cam_hassler.set(group=MAIN)
         hassler.motion(group=MAIN, duration=100, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=1)
@@ -422,6 +422,6 @@ class Msn10OfferAcceptThorn(Scene):
         hassler.move_head_ik(group=MAIN, target_name=mrk_trent_talk, duration=2, time_delay=2)
         hassler.move_eye_ik(group=MAIN, target_name=mrk_trent_talk, duration=0.8, time_delay=2)
 
-        hassler.facial(group=MAIN, index=270)
+        hassler.facial(group=MAIN, index=270, auto_lip=True)
 
         main_group.append_time(1)

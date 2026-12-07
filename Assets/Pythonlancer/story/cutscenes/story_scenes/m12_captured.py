@@ -153,7 +153,7 @@ class Msn12CapturedScene(Scene):
 
         main_group.append_time(4)
 
-        king.facial(group=MAIN, index=10)
+        king.facial(group=MAIN, index=10, auto_lip=True)
 
         MoveOffscreenEvent(root=self, group=MAIN, object_name=guard.name)
 
@@ -161,7 +161,7 @@ class Msn12CapturedScene(Scene):
 
         hatcher.motion(group=MAIN, duration=10, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01)
 
-        hatcher.facial(group=MAIN, index=20, extra_delay=0)
+        hatcher.facial(group=MAIN, index=20, extra_delay=0, auto_lip=True)
         hatcher.motion(group=MAIN, duration=3, anim=Female.Sc_FMHEAD_BASEPOSE_000LV_02_01, time_scale=1, trans_time=1)
         main_group.append_time(0.3)
 
@@ -171,8 +171,8 @@ class Msn12CapturedScene(Scene):
 
         king.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06, time_scale=0.7)
 
-        king.facial(group=MAIN, index=30)
-        king.facial(group=MAIN, index=40)
+        king.facial(group=MAIN, index=30, auto_lip=True)
+        king.facial(group=MAIN, index=40, auto_lip=True)
 
 
 
@@ -196,18 +196,18 @@ class Msn12CapturedScene(Scene):
 
         trent.motion(group=MAIN, duration=5, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01)
 
-        trent.facial(group=MAIN, index=50)
+        trent.facial(group=MAIN, index=50, auto_lip=True)
 
         cam_king.set(group=MAIN)
 
         king.move_head_ik(group=MAIN, target_name=mrk_trent_front, duration=1.8, time_delay=0)
         king.move_eye_ik(group=MAIN, target_name=mrk_trent_front_eye, duration=0.8, time_delay=0)
 
-        king.facial(group=MAIN, index=60)
+        king.facial(group=MAIN, index=60, auto_lip=True)
 
         king.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02, time_delay=1, trans_time=0.5, time_scale=0.7)
 
-        king.facial(group=MAIN, index=70)
+        king.facial(group=MAIN, index=70, auto_lip=True)
 
         king.move_head_ik(group=MAIN, target_name=mrk_hatcher_talk, duration=2.3, time_delay=-1)
         king.move_eye_ik(group=MAIN, target_name=mrk_hatcher_talk, duration=0.8, time_delay=-1)
@@ -217,7 +217,7 @@ class Msn12CapturedScene(Scene):
 
         hatcher.motion(group=MAIN, duration=10, loop=True, anim=Female.Sc_FMBODY_STND_IDLE_000LV_xa_05)
 
-        hatcher.facial(group=MAIN, index=80)
+        hatcher.facial(group=MAIN, index=80, auto_lip=True)
 
 
 
@@ -255,7 +255,7 @@ class Msn12CapturedScene(Scene):
 
         bg_music.change_attenuation(group=MAIN, attenuation=-100, duration=3)
 
-        king.facial(group=MAIN, index=90)
+        king.facial(group=MAIN, index=90, auto_lip=True)
 
 
         MoveFastEvent(root=self, group=MAIN, object_name=hatcher.name, target_name=self.get_automarker_name('hatcher_comm'))
@@ -288,7 +288,7 @@ class Msn12CapturedScene(Scene):
 
         MoveOffscreenEvent(root=self, object_name=screen.name)
 
-        mandrake.facial(group=MAIN, index=100)
+        mandrake.facial(group=MAIN, index=100, auto_lip=True)
         mandrake.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLBODY_STND_CONV_HNDS_CASL_000LV_xa_04, start_time=2, trans_time=1, time_delay=0, time_scale=0.8)
         mandrake.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLHAND_HNEUT_GESTR_CASL_000LV_00, start_time=0, time_delay=0.5, trans_time=0.2)
         mandrake.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLHAND_HNEUT_GESTL_CASL_000LV_00, start_time=0, time_delay=0.5, trans_time=0.2)
@@ -298,11 +298,11 @@ class Msn12CapturedScene(Scene):
         mandrake.motion(group=MAIN, duration=10, anim=Male.Sc_MLHAND_HNEUT_EDGE_RGHT_000LV_00, start_time=0, time_delay=10, trans_time=0.2)
 
 
-        mandrake.facial(group=MAIN, index=110)
-        mandrake.facial(group=MAIN, index=120)
+        mandrake.facial(group=MAIN, index=110, auto_lip=True)
+        mandrake.facial(group=MAIN, index=120, auto_lip=True)
         mandrake.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLBODY_STND_CONV_RHND_CASL_000LV_xa_01, trans_time=1, time_delay=0, time_scale=0.8)
         mandrake.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLHAND_HNEUT_GESTR_CASL_000LV_00, start_time=1, trans_time=0.2)
-        mandrake.facial(group=MAIN, index=130)
+        mandrake.facial(group=MAIN, index=130, auto_lip=True)
 
 
         mandrake.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_02, trans_time=1, time_delay=0, time_scale=0.8)
@@ -311,21 +311,21 @@ class Msn12CapturedScene(Scene):
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_SHRG_SHLDRS_SMALL_000LV_XA_01, time_scale=0.8, trans_time=0.5)
 
-        trent.facial(group=MAIN, index=140)
+        trent.facial(group=MAIN, index=140, auto_lip=True)
 
         mandrake.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, trans_time=1)
         mandrake.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06, trans_time=0.5, time_delay=3)
 
         trent.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLBODY_STND_IDLE_000LV_xa_04, time_scale=0.8, trans_time=0.5, time_delay=2)
 
-        mandrake.facial(group=MAIN, index=150)
+        mandrake.facial(group=MAIN, index=150, auto_lip=True)
 
         cam_insane.set(group=MAIN)
 
 
         darcy.motion(group=MAIN, duration=10, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, time_scale=0.7)
 
-        darcy.facial(group=MAIN, index=160)
+        darcy.facial(group=MAIN, index=160, auto_lip=True)
         darcy.motion(group=MAIN, duration=3, anim=Female.Sc_FMHEAD_BASEPOSE_000LV_02_01, time_scale=1, trans_time=1)
 
         darcy.move_head_ik(group=MAIN, target_name=mrk_king, duration=2.3, time_delay=1)
@@ -338,7 +338,7 @@ class Msn12CapturedScene(Scene):
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_STND_TURN_315LV_XA_02, trans_time=0.5, time_scale=0.8)
 
 
-        trent.facial(group=MAIN, index=170)
+        trent.facial(group=MAIN, index=170, auto_lip=True)
 
         main_group.append_time(0)
 
@@ -346,7 +346,7 @@ class Msn12CapturedScene(Scene):
         # MoveFastEvent(root=self, group=MAIN, object_name=darcy.name, target_name=self.get_automarker_name('darcy_comm'))
         # darcy.motion(group=MAIN, duration=10, anim=Female.Sc_FMBODY_STND_IDLE_000LV_xa_05, trans_time=0.5)
         #
-        # darcy.facial(group=MAIN, index=190)
+        # darcy.facial(group=MAIN, index=190, auto_lip=True)
         #
         #
         # king.move_head_ik(group=MAIN, target_name=mrk_trent_talk, duration=2, time_delay=-1)
@@ -368,14 +368,14 @@ class Msn12CapturedScene(Scene):
         # trent.move_head_ik(group=MAIN, target_name=mrk_alaric_comm, duration=1.6, time_delay=0)
         # trent.move_eye_ik(group=MAIN, target_name=mrk_alaric_comm, duration=0.7, time_delay=0)
         #
-        # alaric.facial(group=MAIN, index=180)
+        # alaric.facial(group=MAIN, index=180, auto_lip=True)
         # trent.move_head_ik(group=MAIN, target_name=mrk_king, duration=1.6, time_delay=0)
         # trent.move_eye_ik(group=MAIN, target_name=mrk_king, duration=0.7, time_delay=0)
         #
-        # king.facial(group=MAIN, index=200)
+        # king.facial(group=MAIN, index=200, auto_lip=True)
         # trent.move_head_ik(group=MAIN, target_name=mrk_alaric_comm, duration=1.6, time_delay=0)
         # trent.move_eye_ik(group=MAIN, target_name=mrk_alaric_comm, duration=0.7, time_delay=0)
-        # hatcher.facial(group=MAIN, index=210)
+        # hatcher.facial(group=MAIN, index=210, auto_lip=True)
         #
         #
         # main_group.append_time(4)
@@ -526,7 +526,7 @@ class Msn12CapturedAcceptScene(Scene):
 
         trent.motion(group=MAIN, duration=10, anim=Trent.Sc_MLHEAD_BASEPOSE_TRENT_000LV_01_01, trans_time=0.25)
 
-        darcy.facial(group=MAIN, index=190)
+        darcy.facial(group=MAIN, index=190, auto_lip=True)
 
         cam_team.set(group=MAIN)
         cam_team.move_cam(group=MAIN, index=2, duration=8, smooth=True)
@@ -535,14 +535,14 @@ class Msn12CapturedAcceptScene(Scene):
         trent.move_head_ik(group=MAIN, target_name=mrk_alaric_comm, duration=1.6, time_delay=0)
         trent.move_eye_ik(group=MAIN, target_name=mrk_alaric_comm, duration=0.7, time_delay=0)
 
-        alaric.facial(group=MAIN, index=180)
+        alaric.facial(group=MAIN, index=180, auto_lip=True)
         trent.move_head_ik(group=MAIN, target_name=mrk_king, duration=1.6, time_delay=0)
         trent.move_eye_ik(group=MAIN, target_name=mrk_king, duration=0.7, time_delay=0)
 
-        king.facial(group=MAIN, index=200)
+        king.facial(group=MAIN, index=200, auto_lip=True)
         trent.move_head_ik(group=MAIN, target_name=mrk_alaric_comm, duration=1.6, time_delay=0)
         trent.move_eye_ik(group=MAIN, target_name=mrk_alaric_comm, duration=0.7, time_delay=0)
-        hatcher.facial(group=MAIN, index=210)
+        hatcher.facial(group=MAIN, index=210, auto_lip=True)
 
 
         hero_music.change_attenuation(group=MAIN, duration=2, attenuation=-25)

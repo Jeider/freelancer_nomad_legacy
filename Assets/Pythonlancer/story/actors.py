@@ -183,6 +183,7 @@ class Juni(Actor):
     STEOS_ID = 219
     STEOS_PITCH = -0.2
     STEOS_SPEED = 1.1
+    VOICE_DELIVERY = MIDDLE_AGED_SLOW
 
 
 class Hatcher(Actor):
@@ -284,8 +285,10 @@ class Rockford(Actor):
     STEOS_ID = 13
     STEOS_PITCH = 0.2
     STEOS_SPEED = 1.05
-    # RU! VOICE_DELIVERY = LOW_PITCH_SLOW  # LOW_PITCH
-    VOICE_DELIVERY = HIGH_PITCH_NOT_FAST  # LOW_PITCH
+    # RU!
+    VOICE_DELIVERY = MIDDLE_AGED_SLOW  # LOW_PITCH
+    # EN!
+    # VOICE_DELIVERY = HIGH_PITCH_NOT_FAST  # LOW_PITCH
 
 
 class RockfordStation(Actor):

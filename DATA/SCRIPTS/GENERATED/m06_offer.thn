@@ -1897,17 +1897,6 @@ events={
 }
 ,
 {
-    21.07725,
-    START_MOTION,
-    {"Char_hatcher"},
-    {animation="Sc_FMHEAD_MOTION_MOUTH_CLENCH_000LV_%",
-     duration=1, time_scale=1, start_time=0, weight=1, heading=-1
-       , trans_time=0.4 
-     
-     }
-}
-,
-{
     21.27725,
     START_SPATIAL_PROP_ANIM,
     {
@@ -3005,50 +2994,6 @@ events={
 }
 ,
 {
-    102.68525,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_trent_head_ik",
-        "automarker_head_alaric_near_far"
-    },
-    {
-        duration=0.01,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
-    102.68525,
-    START_SPATIAL_PROP_ANIM,
-    {
-        "automarker_trent_eye_ik",
-        "automarker_head_alaric_near"
-    },
-    {
-        duration=0.01,
-        target_part="",
-        target_type=ROOT,
-        spatialprops={
-            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
-        }
-        
-        ,
-        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
-        pcurve_period=-1000
-        
-    }
-}
-,
-{
     103.48525,
     START_SPATIAL_PROP_ANIM,
     {
@@ -3089,14 +3034,47 @@ events={
 }
 ,
 {
-    104.93325,
-    START_MOTION,
-    {"Char_alaric"},
-    {animation="Sc_MLHEAD_BASEPOSE_000LV_02_01",
-     duration=2, time_scale=1, start_time=0, weight=1, heading=-1
-       , trans_time=2 
-     
-     }
+    104.23325,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "automarker_trent_head_ik",
+        "automarker_head_alaric_near_far"
+    },
+    {
+        duration=0.01,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
+}
+,
+{
+    104.23325,
+    START_SPATIAL_PROP_ANIM,
+    {
+        "automarker_trent_eye_ik",
+        "automarker_head_alaric_near"
+    },
+    {
+        duration=0.01,
+        target_part="",
+        target_type=ROOT,
+        spatialprops={
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+        }
+        
+        ,
+        param_curve={CLSID="FreeFormPCurve",points={ {0,0,0,0},{1,1,0,0} } },
+        pcurve_period=-1000
+        
+    }
 }
 ,
 {

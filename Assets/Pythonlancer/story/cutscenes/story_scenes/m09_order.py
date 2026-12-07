@@ -378,7 +378,7 @@ class Msn9OrderCutsceneThorn(Scene):
 
         main_group.append_time(0.5)
 
-        hassler.facial(group=MAIN, index=10)
+        hassler.facial(group=MAIN, index=10, auto_lip=True)
 
 
         main_group.append_time(1)
@@ -453,7 +453,7 @@ class Msn9OrderCutsceneThorn(Scene):
                                       duration=6, target_hardpoint="hpleftconnect_prop_glass_green",
                                       parent_hardpoint="hpleftconnect", time_delay=6)
 
-        tenji.facial(group=MAIN, index=20)
+        tenji.facial(group=MAIN, index=20, auto_lip=True)
 
         tenji.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_DRINK_LHND_SIP_000LV_XA_04, time_scale=1, time_delay=-1, trans_time=1)
 
@@ -463,7 +463,7 @@ class Msn9OrderCutsceneThorn(Scene):
         tenji.motion(group=MAIN, duration=1, anim=Male.Sc_MLHAND_NEUT_LEFT_000LV_A_00, time_scale=0.01, trans_time=0.25, time_delay=3)
         tenji.motion(group=MAIN, duration=15, anim=Male.Sc_MLBODY_CHRB_PUTDNL_DRINK_TABL_000LV_XA_06, time_scale=0.8, trans_time=1)
 
-        tenji.facial(group=MAIN, index=30)
+        tenji.facial(group=MAIN, index=30, auto_lip=True)
 
 
         tenji.motion(group=MAIN, duration=15, anim=Male.Sc_MLBODY_CHRB_GRABR_PRDRNK_TABL_000LV_XA_08, time_scale=0.8, time_delay=-2, trans_time=1)
@@ -472,7 +472,7 @@ class Msn9OrderCutsceneThorn(Scene):
                               duration=6, target_hardpoint="HpRightConnect_prop_bottle_wine_1",
                               parent_hardpoint="HpRightConnect", time_delay=0)
 
-        tenji.facial(group=MAIN, index=40)
+        tenji.facial(group=MAIN, index=40, auto_lip=True)
 
         tenji.move_head_ik(group=MAIN, target_name=mrk_trent_sit, immediately=True)
         tenji.start_head_ik(group=MAIN, duration=20, time_delay=1)
@@ -482,11 +482,11 @@ class Msn9OrderCutsceneThorn(Scene):
 
         tenji.move_head_ik(group=MAIN, target_name=mrk_darcy_front, duration=4, time_delay=2)
 
-        tenji.facial(group=MAIN, index=50)
+        tenji.facial(group=MAIN, index=50, auto_lip=True)
 
         cam_friends.set(group=MAIN)
 
-        darcy.facial(group=MAIN, index=60)
+        darcy.facial(group=MAIN, index=60, auto_lip=True)
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_GRABL_DRINK_TABL_000LV_XA_02, time_scale=1, time_delay=0.5, trans_time=1)
         trent.motion(group=MAIN, duration=0.2, anim=Male.Sc_MLHAND_HNEUT_HOLDD_LEFT_000LV_00, time_scale=10, trans_time=0.25)
@@ -495,30 +495,30 @@ class Msn9OrderCutsceneThorn(Scene):
                               duration=666, target_hardpoint="hpleftconnect_prop_glass_green",
                               parent_hardpoint="hpleftconnect", time_delay=3.5)
 
-        trent.facial(group=MAIN, index=70)
+        trent.facial(group=MAIN, index=70, auto_lip=True)
 
         cam_tenji.set(group=MAIN)
 
         tenji.move_head_ik(group=MAIN, target_name=mrk_trent_sit, duration=3)
-        tenji.facial(group=MAIN, index=80)
+        tenji.facial(group=MAIN, index=80, auto_lip=True)
 
         cam_trent.set(group=MAIN)
 
-        trent.facial(group=MAIN, index=90)
+        trent.facial(group=MAIN, index=90, auto_lip=True)
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_DRINK_LHND_LARG_000LV_XA_06, time_scale=0.8, time_delay=-1, trans_time=1)
 
         main_group.append_time(2)
         cam_tenji_near.set(group=MAIN)
 
-        tenji.facial(group=MAIN, index=100)
+        tenji.facial(group=MAIN, index=100, auto_lip=True)
 
         main_group.append_time(0.2)
         cam_trent.set(group=MAIN)
         main_group.append_time(1)
 
 
-        trent.facial(group=MAIN, index=110)
+        trent.facial(group=MAIN, index=110, auto_lip=True)
 
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, time_scale=0.8, time_delay=-0.5, trans_time=2)
 
@@ -531,13 +531,13 @@ class Msn9OrderCutsceneThorn(Scene):
 
         cam_tenji_near.set(group=MAIN)
 
-        tenji.facial(group=MAIN, index=120)
+        tenji.facial(group=MAIN, index=120, auto_lip=True)
         tenji.motion(group=MAIN, duration=25, anim=Male.Sc_MLBODY_CHRB_GRABR_PRDRNK_TABL_000LV_XA_08, time_scale=0.8, time_delay=-3, trans_time=1)
         ConnectHardpointEvent(root=self, group=MAIN, target_name=tenji_bottle.name, parent_name=tenji.name,
                               duration=6, target_hardpoint="HpRightConnect_prop_bottle_wine_1",
                               parent_hardpoint="HpRightConnect", time_delay=-1)
 
-        tenji.facial(group=MAIN, index=130)
+        tenji.facial(group=MAIN, index=130, auto_lip=True)
 
 
         tenji.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_GRABL_DRINK_TABL_000LV_XA_02, time_scale=0.7, time_delay=-1, trans_time=1)
@@ -548,15 +548,15 @@ class Msn9OrderCutsceneThorn(Scene):
                                       duration=6, target_hardpoint="hpleftconnect_prop_glass_green",
                                       parent_hardpoint="hpleftconnect", time_delay=3)
 
-        tenji.facial(group=MAIN, index=140)
+        tenji.facial(group=MAIN, index=140, auto_lip=True)
 
-        tenji.facial(group=MAIN, index=150)
+        tenji.facial(group=MAIN, index=150, auto_lip=True)
 
         tenji.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_DRINK_LHND_SIP_000LV_XA_04, time_scale=0.7, time_delay=-2, trans_time=1)
 
 
         cam_trent.set(group=MAIN)
-        trent.facial(group=MAIN, index=160)
+        trent.facial(group=MAIN, index=160, auto_lip=True)
 
         cam_tenji.set(group=MAIN)
         main_group.append_time(1)
@@ -565,13 +565,13 @@ class Msn9OrderCutsceneThorn(Scene):
         tenji.motion(group=MAIN, duration=1, anim=Male.Sc_MLHAND_NEUT_LEFT_000LV_A_00, time_scale=0.01, trans_time=0.25, time_delay=3)
 
         tenji.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_PUTDNL_DRINK_TABL_000LV_XA_06, time_scale=0.7, trans_time=2)
-        tenji.facial(group=MAIN, index=170)
+        tenji.facial(group=MAIN, index=170, auto_lip=True)
 
 
         cam_trent.set(group=MAIN)
         trent.start_head_ik(group=MAIN, duration=5000)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_CHRF_TRNS_000LV_XA_02, time_scale=0.7, trans_time=1)
-        trent.facial(group=MAIN, index=180)
+        trent.facial(group=MAIN, index=180, auto_lip=True)
 
         cam_tenji_near.set(group=MAIN)
 
@@ -584,7 +584,7 @@ class Msn9OrderCutsceneThorn(Scene):
                                       duration=6, target_hardpoint="hpleftconnect_prop_glass_green",
                                       parent_hardpoint="hpleftconnect", time_delay=3)
 
-        tenji.facial(group=MAIN, index=190)
+        tenji.facial(group=MAIN, index=190, auto_lip=True)
         tenji.motion(group=MAIN, duration=15, anim=Male.Sc_MLBODY_CHRB_DRINK_LHND_SIP_000LV_XA_04, time_scale=1, time_delay=-1, trans_time=1)
         main_group.append_time(2.5)
 
@@ -593,25 +593,25 @@ class Msn9OrderCutsceneThorn(Scene):
         tenji.motion(group=MAIN, duration=1, anim=Male.Sc_MLHAND_NEUT_LEFT_000LV_A_00, time_scale=0.01, trans_time=0.25, time_delay=5)
 
         tenji.motion(group=MAIN, duration=15, anim=Male.Sc_MLBODY_CHRB_PUTDNL_DRINK_TABL_000LV_XA_06, time_scale=0.8, time_delay=2, trans_time=1)
-        tenji.facial(group=MAIN, index=200)
+        tenji.facial(group=MAIN, index=200, auto_lip=True)
 
         tenji.motion(group=MAIN, duration=30, loop=True, anim=Male.Sc_MLBODY_CHRB_IDLE_000LV_XA_05, time_scale=0.8, trans_time=1)
 
-        tenji.facial(group=MAIN, index=210)
+        tenji.facial(group=MAIN, index=210, auto_lip=True)
 
 
 
         cam_trent.set(group=MAIN)
         # trent.start_head_ik(group=MAIN, duration=5000)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=0.7)
-        trent.facial(group=MAIN, index=220)
+        trent.facial(group=MAIN, index=220, auto_lip=True)
 
 
         cam_tenji_near.set(group=MAIN)
-        tenji.facial(group=MAIN, index=230)
+        tenji.facial(group=MAIN, index=230, auto_lip=True)
 
         cam_trent.set(group=MAIN)
-        trent.facial(group=MAIN, index=240)
+        trent.facial(group=MAIN, index=240, auto_lip=True)
 
 
         MoveOffscreenEvent(root=self, group=MAIN, object_name=hassler.name)
@@ -623,37 +623,37 @@ class Msn9OrderCutsceneThorn(Scene):
         tenji.motion(group=MAIN, duration=10, loop=True, anim=Male.Sc_MLBODY_CHRB_CONV_LHND_CASL_000LV_xa_03, time_scale=0.6, time_delay=3, trans_time=1)
         tenji.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_CONV_LHNDDN_TRNS_000LV_XA_02, time_scale=0.6, time_delay=14, trans_time=0.8)
 
-        tenji.facial(group=MAIN, index=250)
-        tenji.facial(group=MAIN, index=260)
+        tenji.facial(group=MAIN, index=250, auto_lip=True)
+        tenji.facial(group=MAIN, index=260, auto_lip=True)
 
         cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_CHRF_TRNS_000LV_XA_02, time_scale=0.7)
-        trent.facial(group=MAIN, index=270)
+        trent.facial(group=MAIN, index=270, auto_lip=True)
 
         cam_tenji_near.set(group=MAIN)
-        tenji.facial(group=MAIN, index=280)
+        tenji.facial(group=MAIN, index=280, auto_lip=True)
         #
         # cam_trent.set(group=MAIN)
         # trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=0.6, time_delay=-1)
         # main_group.append_time(1)
-        # trent.facial(group=MAIN, index=290)
+        # trent.facial(group=MAIN, index=290, auto_lip=True)
         # main_group.append_time(0.5)
         #
         # cam_tenji.set(group=MAIN)
         # darcy.move_head_ik(group=MAIN, target_name=mrk_trent_front, duration=3.5, time_delay=3.5)
         # darcy.move_eye_ik(group=MAIN, target_name=mrk_trent_sit, duration=2.5, time_delay=3.5)
-        # tenji.facial(group=MAIN, index=320)
+        # tenji.facial(group=MAIN, index=320, auto_lip=True)
         # tenji.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_STNDCR_TRNS_090LV_XA_05, time_scale=0.8, time_delay=-3, trans_time=1)
         #
         # cam_darcy.set(group=MAIN)
-        # darcy.facial(group=MAIN, index=350)
+        # darcy.facial(group=MAIN, index=350, auto_lip=True)
         #
         # trent.start_eye_ik(group=MAIN, duration=5000)   # DBG!@
         #
         # cam_trent.set(group=MAIN)
         # trent.move_head_ik(group=MAIN, target_name=mrk_darcy_front, duration=3, time_delay=-1)
         # trent.move_eye_ik(group=MAIN, target_name=mrk_darcy_sit, duration=2, time_delay=-1)
-        # trent.facial(group=MAIN, index=360)
+        # trent.facial(group=MAIN, index=360, auto_lip=True)
         # trent.move_head_ik(group=MAIN, target_name=mrk_tenji_to_trent, duration=3, time_delay=-2)
         # trent.move_eye_ik(group=MAIN, target_name=mrk_tenji_sit, duration=2, time_delay=-2)
         #
@@ -1108,24 +1108,24 @@ class Msn9OrderAcceptThorn(Scene):
         cam_trent.set(group=MAIN)
         trent.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02, time_scale=0.6)
         main_group.append_time(1)
-        trent.facial(group=MAIN, index=290)
+        trent.facial(group=MAIN, index=290, auto_lip=True)
         main_group.append_time(0.5)
 
         cam_tenji.set(group=MAIN)
         darcy.move_head_ik(group=MAIN, target_name=mrk_trent_front, duration=3.5, time_delay=3.5)
         darcy.move_eye_ik(group=MAIN, target_name=mrk_trent_sit, duration=2.5, time_delay=3.5)
-        tenji.facial(group=MAIN, index=320)
+        tenji.facial(group=MAIN, index=320, auto_lip=True)
         tenji.motion(group=MAIN, duration=10, anim=Male.Sc_MLBODY_CHRB_STNDCR_TRNS_090LV_XA_05, time_scale=0.8, time_delay=-3, trans_time=1)
 
         cam_darcy.set(group=MAIN)
-        darcy.facial(group=MAIN, index=350)
+        darcy.facial(group=MAIN, index=350, auto_lip=True)
 
         trent.start_eye_ik(group=MAIN, duration=5000)   # DBG!@
 
         cam_trent.set(group=MAIN)
         trent.move_head_ik(group=MAIN, target_name=mrk_darcy_front, duration=3, time_delay=-1)
         trent.move_eye_ik(group=MAIN, target_name=mrk_darcy_sit, duration=2, time_delay=-1)
-        trent.facial(group=MAIN, index=360)
+        trent.facial(group=MAIN, index=360, auto_lip=True)
         trent.move_head_ik(group=MAIN, target_name=mrk_tenji_to_trent, duration=3, time_delay=-2)
         trent.move_eye_ik(group=MAIN, target_name=mrk_tenji_sit, duration=2, time_delay=-2)
 
