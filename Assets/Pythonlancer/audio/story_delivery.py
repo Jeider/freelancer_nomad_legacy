@@ -48,6 +48,7 @@ REFLECTIVE = _vector('reflective', melancholic=.4, calm=.6)
 DETERMINED = _vector('determined', angry=.25, calm=.6)
 DRY = _vector('dry', calm=.8)
 
+
 # Non-basic deliveries use IndexTTS text emotion (the backend caps alpha at .6).
 TEASING = Delivery('story_en_teasing', emo_text='playfully teasing, amused and friendly', emo_alpha=TEXT_ALPHA)
 SARDONIC = Delivery('story_en_sardonic', emo_text='dry sarcastic irritation, restrained mockery', emo_alpha=TEXT_ALPHA)

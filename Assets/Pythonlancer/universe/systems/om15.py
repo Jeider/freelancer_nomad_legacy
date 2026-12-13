@@ -209,18 +209,18 @@ class Om15StoryNebula(Omega15Member, Om15WalkerNebula):
 WALKER_EXCLUSION_PARAMS = {
     'zone_shell': exclusion.WALKER_EXCLUSION,
     'shell_scalar': 1.1,
-    'max_alpha': 0.5,
-    'exclusion_tint': '255, 255, 255',
-    'fog_far': 20000,
+    'max_alpha': 0.35,
+    'exclusion_tint': '150, 150, 150',
+    'fog_far': 10000,
 }
 
 
 WALKER_DARK_EXCLUSION_PARAMS = {
     'zone_shell': exclusion.WALKER_EXCLUSION,
     'shell_scalar': 1.1,
-    'max_alpha': 0.5,
+    'max_alpha': 0.35,
     'exclusion_tint': '200, 160, 70',
-    'fog_far': 20000,
+    'fog_far': 10000,
 }
 
 
@@ -473,6 +473,7 @@ class Om15StutJumpgate(Omega15Member, main_objects.Jumpgate):
 
 class Om15MiningStation(Omega15Member, main_objects.RoidMinerStation):
     BASE_INDEX = 1
+    TRADE_POINTS_ORIENT_COUNT = 1
     REL = BOTTOM
     SPACE_OBJECT_TEMPLATE = roid_mining.RheinlandRoidMining
     INTERIOR_CLASS = interior.OutpostShipdealerInterior

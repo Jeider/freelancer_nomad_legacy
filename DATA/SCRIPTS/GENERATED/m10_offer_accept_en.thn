@@ -1,4 +1,4 @@
-duration=11.491999999999999
+duration=9.924729166666667
 
 entities={
 	{
@@ -80,14 +80,6 @@ entities={
 {
     entity_name="DX_m10_offer_0040_darcy",
     template_name="DX_m10_offer_0040_darcy",
-    type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0, spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}}, audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0}, userprops={category="Audio"}
-}
-        
-,
-
-{
-    entity_name="DX_m10_offer_0050_trent",
-    template_name="DX_m10_offer_0050_trent",
     type=SOUND,lt_grp=0, srt_grp=0, usr_flg=0, spatialprops={pos={0,0,0},orient={{1,0,0},{0,1,0},{0,0,1}}}, audioprops={attenuation=0,pan=0,dmin=50,dmax=1000,ain=360,aout=360,atout=0,rmix=0}, userprops={category="Audio"}
 }
         
@@ -1361,6 +1353,7 @@ events={
     {animation="Sc_FMBODY_CHRB_IDLE_000LV_XA_06",
      duration=100, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1371,6 +1364,7 @@ events={
     {animation="Sc_MLBODY_CHRB_IDLE_000LV_XA_05",
      duration=100, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1381,6 +1375,7 @@ events={
     {animation="Sc_MLBODY_CHRF_IDLE_000LV_XA_06",
      duration=100, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1396,7 +1391,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -1414,7 +1409,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -1432,7 +1427,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -1450,7 +1445,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -1468,7 +1463,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -1486,7 +1481,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -1603,7 +1598,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -1625,7 +1620,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -1636,10 +1631,10 @@ events={
 }
 ,
 {
-    1.0,
+    1,
     START_MOTION,
     {"Char_trent"},
-    {animation="Sc_dx_s045b_1801_trent", duration=10, time_scale=1, trans_time=0.25,  weight=1, heading=-1}
+    { animation='Sc_dx_s020x_1601_Trent',duration=1.90,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.00 }
 }
 ,
 {
@@ -1654,7 +1649,7 @@ events={
 }
 ,
 {
-    2.1879999999999997,
+    2.198104166666667,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_trent_head_ik",
@@ -1665,7 +1660,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -1676,7 +1671,7 @@ events={
 }
 ,
 {
-    2.1879999999999997,
+    2.198104166666667,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_trent_eye_ik",
@@ -1687,7 +1682,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -1698,14 +1693,14 @@ events={
 }
 ,
 {
-    2.1879999999999997,
+    2.198104166666667,
     START_MOTION,
     {"Char_darcy"},
-    {animation="Sc_dx_s070x_0801_Jacobi", duration=10, start_time=2.3, time_scale=1, trans_time=0.25,  weight=1, heading=-1}
+    { animation='Sc_dx_s070x_2701_Jacobi',duration=2.78,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.92 }
 }
 ,
 {
-    2.1879999999999997,
+    2.198104166666667,
     START_SOUND,
     {
         "DX_m10_offer_0260_darcy"
@@ -1716,7 +1711,7 @@ events={
 }
 ,
 {
-    4.911999999999999,
+    4.275541666666667,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1725,17 +1720,18 @@ events={
 }
 ,
 {
-    4.911999999999999,
+    4.275541666666667,
     START_MOTION,
     {"Char_hassler"},
     {animation="Sc_MLBODY_CHRF_CHRB_TRNS_000LV_XA_02",
      duration=100, time_scale=1, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
 {
-    6.911999999999999,
+    6.275541666666667,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_hassler_head_ik",
@@ -1746,7 +1742,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -1757,7 +1753,7 @@ events={
 }
 ,
 {
-    6.911999999999999,
+    6.275541666666667,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_hassler_eye_ik",
@@ -1768,7 +1764,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -1779,14 +1775,14 @@ events={
 }
 ,
 {
-    4.911999999999999,
+    4.275541666666667,
     START_MOTION,
     {"Char_hassler"},
-    {animation="Sc_dx_s033x_0302_dexter", duration=10, start_time=1, time_scale=1, trans_time=0.25,  weight=1, heading=-1}
+    { animation='Sc_dx_s070x_2801_Orillion',duration=5.35,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.55 }
 }
 ,
 {
-    4.911999999999999,
+    4.275541666666667,
     START_SOUND,
     {
         "DX_m10_offer_0270_hassler"

@@ -9,6 +9,11 @@ file = solar\\nebula\\generic_shapes.ini
 [properties]
 flag = nebula
 
+[Volumetric]
+cloud_colour_a = 33.15, 30.6, 61.2
+cloud_colour_b = 102, 91.8, 140.25
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200

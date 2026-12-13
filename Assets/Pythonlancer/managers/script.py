@@ -65,6 +65,8 @@ class ScriptManager(object):
         cutscene_sounds_ini_en = []
         subtitles_ru = []
         subtitles_en = []
+        ru_voice_ini = []
+        en_voice_ini = []
         for mission in self.script_missions_list:
             for scene in mission.get_cutscenes():
                 for sound in scene.get_sounds():
@@ -83,29 +85,34 @@ class ScriptManager(object):
             if mission.SYNC_SUBS:
                 for voice in ru_space_voices:
                     for sound in voice.get_sounds():
-                        if sound.use_in_cinematic():
-                            subtitles_ru.append(sound.get_subtitle_content(
-                                russian=True,
-                                root=mission.get_voice_root_for_sound(sound, suffix='')
-                            ))
+                        # if sound.use_in_cinematic():
+                        subtitles_ru.append(sound.get_subtitle_content(
+                            russian=True,
+                            root=mission.get_voice_root_for_sound(sound, suffix='')
+                        ))
                 for voice in en_space_voices:
                     for sound in voice.get_sounds():
-                        if sound.use_in_cinematic():
-                            subtitles_en.append(sound.get_subtitle_content(
-                                russian=False,
-                                root=mission.get_voice_root_for_sound(sound, suffix='_en')
-                            ))
+                        #if sound.use_in_cinematic():
+                        subtitles_en.append(sound.get_subtitle_content(
+                            russian=False,
+                            root=mission.get_voice_root_for_sound(sound, suffix='')  # suffix obsolete
+                        ))
 
-            voices = ru_space_voices + en_space_voices
-            voice_ini = []
+            for voice in ru_space_voices:
+                ru_voice_ini.append(voice.get_ini())
 
-            for voice in voices:
-                voice_ini.append(voice.get_ini())
+            for voice in en_space_voices:
+                en_voice_ini.append(voice.get_ini())
 
-            data_folder.sync_audio_ini(
-                f'voices_mission{mission.MISSION_INDEX:02d}',
-                DIVIDER.join(voice_ini)
-            )
+        data_folder.sync_audio_ini(
+            f'voices_echo_ru',
+            DIVIDER.join(ru_voice_ini)
+        )
+
+        data_folder.sync_audio_ini(
+            f'voices_echo_en',
+            DIVIDER.join(en_voice_ini)
+        )
 
         data_folder.sync_audio_ini(
             'story_sounds_gen_ru',

@@ -5,6 +5,11 @@ class BerlinBlueNebulaTemplate(SimpleTemplate):
     TEMPLATE = '''[TexturePanels]
 file = solar\\nebula\\crow_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 50, 150, 255
+cloud_colour_b = 255, 255, 255
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200

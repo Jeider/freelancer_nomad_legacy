@@ -1010,25 +1010,19 @@ entities={
     spatialprops={
         pos={ -0.20, 2.35, -6.36 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0.8, 0.8, 0.9
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1041,9 +1035,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1059,25 +1051,19 @@ entities={
     spatialprops={
         pos={ 2.13, 2.76, -8.40 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0.7, 0.6, 0.4
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1090,9 +1076,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1108,25 +1092,19 @@ entities={
     spatialprops={
         pos={ -2.59, 1.93, -11.49 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0.2, 0.2, 0.25
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1139,9 +1117,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1204,7 +1180,7 @@ entities={
 {
     entity_name="Char_king",
     type=DEFORMABLE,
-    template_name="",
+    template_name="king",
     lt_grp=35,
     srt_grp=0,
     usr_flg=0,
@@ -1453,6 +1429,7 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1463,6 +1440,7 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1473,6 +1451,7 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1483,6 +1462,7 @@ events={
     {animation="Sc_FMBODY_STND_IDLE_000LV_xa_05",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1493,6 +1473,7 @@ events={
     {animation="Sc_FMBODY_STND_IDLE_000LV_xa_05",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -1503,6 +1484,7 @@ events={
     {animation="Sc_MLHEAD_BASEPOSE_TRENT_000LV_01_01",
      duration=10, time_scale=1, start_time=0, weight=1, heading=-1
        , trans_time=0.25 
+     
      }
 }
 

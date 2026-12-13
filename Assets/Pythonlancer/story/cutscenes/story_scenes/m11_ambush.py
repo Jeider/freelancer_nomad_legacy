@@ -39,7 +39,7 @@ class Msn11AmbushScene(Scene):
         cam_trent_sitting = LookAtCamera(root=self, name='cam_trent_sitting', fov=18)
         cam_trent = LookAtCamera(root=self, name='cam_trent', fov=18)
         cam_trent_damn = LookAtCamera(root=self, name='cam_trent_damn', fov=19)
-        cam_trent_pda = LookAtCamera(root=self, name='cam_trent_pda', fov=22)
+        cam_trent_pda = LookAtCamera(root=self, name='cam_trent_pda', fov=18)
 
         cam_rockford_first = LookAtCamera(root=self, name='cam_rockford_first', fov=20)
         cam_rockford = LookAtCamera(root=self, name='cam_rockford', fov=18)

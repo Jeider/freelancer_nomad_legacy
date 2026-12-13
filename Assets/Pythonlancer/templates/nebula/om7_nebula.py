@@ -2,15 +2,23 @@ from templates.simple_template import SimpleTemplate
 
 
 class Om7MainNebulaTemplate(SimpleTemplate):
+	EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '182, 194, 255'}
+
 	TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\walker_shapes.ini
+
+[Volumetric]
+cloud_colour_a = 211, 27, 15
+cloud_colour_b = 50, 6, 4
+saturation = 0.55
+exclusion_density = 0.25
 
 [Fog]
 fog_enabled = 1
 near = 200
 distance = 4000
-color = 100, 60, 10
+color = 130, 85, 50
 
 [properties]
 flag = nebula

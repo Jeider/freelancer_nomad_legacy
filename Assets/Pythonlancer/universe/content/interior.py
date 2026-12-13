@@ -433,37 +433,29 @@ class GenericInterior(Interior):
             if room_name == BAR and self.PIRATE_BAR:
                 room_subfolder = ROOM_FOLDER_CO
 
+            context = {}
             if self.NEW_BAR_MUSIC and (room_name == BAR or (room_name == DECK and self.BAR_IS_DECK)):
-                new_bar_room = f'{room_name}_{self.base_nickname}'
+                context['music'] = self.get_random_new_music()
+            if room_file == ROOM_BATTLESHIP_DECK:
+                context['ship_parking'] = self.base_instance.have_ship_parking()
 
+            if context:
                 room = InteriorRoom(
-                    name=new_bar_room,
+                    name=f'{room_name}_{self.base_nickname}',
                     subfolder=room_subfolder,
                     template=room_file,
-                    context={
-                        'music': self.get_random_new_music()
-                    }
+                    context=context,
                 )
                 self.create_extra_room(room)
-
-                items.append(
-                    ROOM_TEMPLATE.format(
-                        room_name=room_name,
-                        destination=GENERATED_DESTINATION_TEMLATE.format(
-                            room_file=new_bar_room
-                        )
-                    )
-                )
+                destination = GENERATED_DESTINATION_TEMLATE.format(room_file=room.get_name())
             else:
-                items.append(
-                    ROOM_TEMPLATE.format(
-                        room_name=room_name,
-                        destination=DEFAULT_DESTINATION_TEMLATE.format(
-                            room_subfolder=room_subfolder,
-                            room_file=room_file
-                        )
-                    )
+                destination = DEFAULT_DESTINATION_TEMLATE.format(
+                    room_subfolder=room_subfolder,
+                    room_file=room_file,
                 )
+
+            items.append(ROOM_TEMPLATE.format(room_name=room_name, destination=destination))
+
         items.extend(self.base_instance.INTERIOR_EXTRA_ROOMS)
 
         return DIVIDER.join(items)

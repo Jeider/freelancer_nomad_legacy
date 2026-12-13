@@ -2,19 +2,25 @@ from templates.simple_template import SimpleTemplate
 
 
 class Omega15LargeNebulaTemplate(SimpleTemplate):
-    # Matched to GPU-rendered walker midtones with Om15 lighting/exposure.
-    # The exclusion shell is unlit; keep max_alpha and the model unchanged.
-    EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '142, 88, 10'}
+    # The Walker texture is already brown. Its mean RGB of 135/77/27
+    # becomes 112/77/27 after multiplication by the shell tint.
+    EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '212, 255, 255'}
 
     TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\walker_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 211, 195, 232
+cloud_colour_b = 50, 47, 62
+saturation = 0.55
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200
 distance = 2500
-color = 150, 90, 20
+color = 130, 85, 50
 
 [properties]
 flag = nebula
@@ -72,19 +78,23 @@ color = 40, 20, 10
 
 
 class Omega15DangerNebulaTemplate(SimpleTemplate):
-    # Matched to GPU-rendered walker midtones with Om15 lighting/exposure.
-    # The exclusion shell is unlit; keep max_alpha and the model unchanged.
-    EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '110, 74, 3'}
+    EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '198, 255, 255'}
 
     TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\walker_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 211, 169, 138
+cloud_colour_b = 50, 40, 37
+saturation = 0.55
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200
 distance = 2500
-color = 100, 60, 10
+color = 130, 85, 50
 
 [properties]
 flag = nebula
@@ -147,19 +157,23 @@ intensity_increase = 1
 '''
 
 class Omega15SmallNebulaTemplate(SimpleTemplate):
-    # Matched to GPU-rendered walker midtones with Om15 lighting/exposure.
-    # The exclusion shell is unlit; keep max_alpha and the model unchanged.
-    EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '123, 71, 9'}
+    EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '212, 255, 255'}
 
     TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\walker_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 211, 195, 232
+cloud_colour_b = 50, 47, 62
+saturation = 0.55
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200
 distance = 2500
-color = 150, 90, 20
+color = 130, 85, 50
 
 [properties]
 flag = nebula
@@ -218,19 +232,23 @@ color = 40, 20, 10
 
 
 class Omega15NorthStoryNebulaTemplate(SimpleTemplate):
-    # Matched to GPU-rendered walker midtones with Om15 lighting/exposure.
-    # The exclusion shell is unlit; keep max_alpha and the model unchanged.
-    EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '123, 71, 9'}
+    EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '212, 255, 255'}
 
     TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\walker_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 211, 195, 232
+cloud_colour_b = 50, 47, 62
+saturation = 0.55
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200
 distance = 2500
-color = 150, 90, 20
+color = 130, 85, 50
 opacity = 0.5
 
 [properties]

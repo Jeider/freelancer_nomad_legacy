@@ -7,6 +7,11 @@ class ForbesGreenNebula(SimpleTemplate):
 file = solar\\nebula\\edge_shapes.ini
 file = solar\\nebula\\crow_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 0, 30, 30
+cloud_colour_b = 30, 80, 60
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200

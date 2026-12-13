@@ -422,16 +422,19 @@ def generate_story_voices():
     script_manager = ScriptManager()
     # import pdb;pdb.set_trace()
 
-    indexes = range(1, 12+1)
-    indexes = [6]
-    russian = True
-    default_actor = 'Default'
+    indexes = range(1, 13+1)
+    # indexes = [11]
+    russian = False
+    default_actor = None
+    skip_errors = False
 
     for i in indexes:
         msn = script_manager.get_mission_by_index(i)
         voices = msn.get_voices() if russian else msn.get_en_voices()
         for voice in voices:
-            audio_folder.AudioFolder.compile_story_voice_to_xml(voice, russian=russian, default_actor=default_actor)
+            audio_folder.AudioFolder.compile_story_voice_to_xml(voice, russian=russian, default_actor=default_actor,
+                                                                skip_errors=skip_errors)
+
 
 
 def generate_cutscene_voices():
@@ -439,10 +442,10 @@ def generate_cutscene_voices():
     # import pdb;pdb.set_trace()
 
     indexes = range(1, 14+1)
-    indexes = [10]
-    alias = 'final'
+    indexes = [1]
+    alias = 'offer'
     # alias = None
-    russian = True
+    russian = False
     default_actor = 'Default'
 
     for i in indexes:
@@ -481,24 +484,24 @@ def scene():
     # mission_index = 99
     # scene_name = 'debug'
 
-    mission_index = 10
-    scene_name = 'final'
+    mission_index = 1
+    scene_name = 'offer'
 
 
 
     msn = script_manager.get_mission_by_index(mission_index)
     cutscene = msn.get_cutscene_by_code(scene_name)
-    cutscene.get_thorn(tpl_manager, russian).sync_content()
+    # cutscene.get_thorn(tpl_manager, russian).sync_content()
     if decision := cutscene.get_decision_thorn(tpl_manager, russian, skip=True):
         decision.sync_content()
-
-    if accept := cutscene.get_accept_thorn(tpl_manager, russian, skip=True):
-        accept.sync_content()
+    #
+    # if accept := cutscene.get_accept_thorn(tpl_manager, russian, skip=True):
+    #     accept.sync_content()
 
     return
 
-    indexes = [6]
-    indexes = range(11, 14+1)
+    indexes = [9]
+    # indexes = range(9, 14+1)
 
     for i in indexes:  # range(9, 12+1):
         msn = script_manager.get_mission_by_index(i)

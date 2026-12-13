@@ -11,7 +11,7 @@ def get_terminal_map(universe):
             'system': base.system.NAME,
             'object': root.get_space_object_name(),
             'terminals': [
-                {'nickname': point.nickname, 'archetype': point.archetype}
+                {'nickname': point.nickname, 'archetype': point.archetype, 'position': point.position}
                 for point in root.get_trade_points()
             ],
         }

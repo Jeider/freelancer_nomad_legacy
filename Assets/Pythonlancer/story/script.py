@@ -330,22 +330,25 @@ class StoryMission:
             return self.get_player_voice_root(suffix)
         raise Exception('unknown voice root exception')
 
-    def get_male_space_voice(self, suffix=''):
+    def get_male_space_voice(self, suffix='', russian=True):
         return MaleVoice(
             voice_name=self.get_male_voice_root(suffix),
             sounds=[sound for sound in self.space.get_sounds() if sound.line.actor.is_male()],
+            russian=russian,
         )
 
-    def get_female_space_voice(self, suffix=''):
+    def get_female_space_voice(self, suffix='', russian=True):
         return FemaleVoice(
             voice_name=self.get_female_voice_root(suffix),
             sounds=[sound for sound in self.space.get_sounds() if sound.line.actor.is_female()],
+            russian=russian,
         )
 
-    def get_trent_space_voice(self, suffix=''):
+    def get_trent_space_voice(self, suffix='', russian=True):
         return TrentVoice(
             voice_name=self.get_player_voice_root(suffix),
             sounds=[sound for sound in self.space.get_sounds() if sound.line.actor.is_player()],
+            russian=russian,
         )
 
     def get_voices(self):
@@ -357,9 +360,9 @@ class StoryMission:
 
     def get_en_voices(self):
         return [
-            self.get_male_space_voice(suffix='_en'),
-            self.get_female_space_voice(suffix='_en'),
-            self.get_trent_space_voice(suffix='_en'),
+            self.get_male_space_voice(russian=False),
+            self.get_female_space_voice(russian=False),
+            self.get_trent_space_voice(russian=False),
         ]
 
     def get_cutscenes(self):

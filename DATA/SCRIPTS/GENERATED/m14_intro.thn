@@ -1,4 +1,4 @@
-duration=214.79600000000002
+duration=215.8415416666667
 
 entities={
 	{
@@ -702,7 +702,7 @@ entities={
             -2.09, 0.00, -2.31
         },
         orient={ 
-            { 0.1238265,0.0000035,0.9923039 },
+            { 0.1238265,0.0000035,0.9923039 }, 
             { 0.0000001,1.0000000,-0.0000035 },
             { -0.9923039,0.0000005,0.1238265 }
          }
@@ -757,7 +757,7 @@ entities={
             -0.41, 0.00, -2.36
         },
         orient={ 
-            { 0.0575629,-0.0000037,-0.9983419 },
+            { 0.0575629,-0.0000037,-0.9983419 }, 
             { -0.0000001,1.0000000,-0.0000037 },
             { 0.9983419,0.0000003,0.0575629 }
          }
@@ -812,7 +812,7 @@ entities={
             -1.69, 0.00, -3.43
         },
         orient={ 
-            { -0.9981588,-0.0000003,-0.0606541 },
+            { -0.9981588,-0.0000003,-0.0606541 }, 
             { -0.0000001,1.0000000,-0.0000036 },
             { 0.0606541,-0.0000036,-0.9981588 }
          }
@@ -885,7 +885,7 @@ entities={
 
 events={
 
-{
+    {
     0,
     SET_CAMERA,
     {
@@ -901,6 +901,7 @@ events={
     {animation="Sc_MLBODY_CHRB_IDLE_000LV_XA_05",
      duration=100, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -911,6 +912,7 @@ events={
     {animation="Sc_MLBODY_STND_IDLE_000LV_xa_04",
      duration=10, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -921,6 +923,7 @@ events={
     {animation="Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06",
      duration=10, time_scale=0.6, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -936,7 +939,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -954,7 +957,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -972,7 +975,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -990,7 +993,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
     }
@@ -1045,7 +1048,7 @@ events={
     1,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=1.98,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.92 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=2.27,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.63 }
 }
 ,
 {
@@ -1060,7 +1063,7 @@ events={
 }
 ,
 {
-    2.784,
+    3.06525,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_trent_head_ik",
@@ -1071,7 +1074,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -1082,7 +1085,7 @@ events={
 }
 ,
 {
-    2.784,
+    3.06525,
     START_SPATIAL_PROP_ANIM,
     {
         "char_ik_Char_trent_eye_ik",
@@ -1093,7 +1096,7 @@ events={
         target_part="",
         target_type=ROOT,
         spatialprops={
-            pos = {0, 0, 0}, q_orient = { 1.00, 0.00, 0.00, 0.00 }
+            pos = { 0, 0, 0 }, q_orient = { 1.00, 0.00, 0.00, 0.00 }
         }
         
         ,
@@ -1104,7 +1107,7 @@ events={
 }
 ,
 {
-    5.284,
+    5.56525,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1113,14 +1116,14 @@ events={
 }
 ,
 {
-    3.284,
+    3.56525,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=5.54,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.36 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=5.11,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.79 }
 }
 ,
 {
-    3.284,
+    3.56525,
     START_SOUND,
     {
         "DX_m14_intro_0020_edison"
@@ -1131,7 +1134,7 @@ events={
 }
 ,
 {
-    8.12,
+    7.976875,
     START_IK,
     {
         "Char_robot",
@@ -1146,7 +1149,7 @@ events={
 }
 ,
 {
-    8.12,
+    7.976875,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1155,14 +1158,14 @@ events={
 }
 ,
 {
-    8.12,
+    7.976875,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=5.25,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.65 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=4.46,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.44 }
 }
 ,
 {
-    8.12,
+    7.976875,
     START_SOUND,
     {
         "DX_m14_intro_0030_trent"
@@ -1173,7 +1176,7 @@ events={
 }
 ,
 {
-    12.668,
+    11.731916666666667,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1182,31 +1185,32 @@ events={
 }
 ,
 {
-    12.918,
+    11.981916666666667,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    12.668,
+    11.731916666666667,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=11.49,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    18.567999999999998,
+    17.63191666666667,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=5.59,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.31 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=5.69,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.21 }
 }
 ,
 {
-    12.668,
+    11.731916666666667,
     START_SOUND,
     {
         "DX_m14_intro_0040_edison"
@@ -1217,7 +1221,7 @@ events={
 }
 ,
 {
-    23.456,
+    22.625125,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1226,14 +1230,14 @@ events={
 }
 ,
 {
-    23.456,
+    22.625125,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=3.28,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.62 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.73,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.17 }
 }
 ,
 {
-    23.456,
+    22.625125,
     START_SOUND,
     {
         "DX_m14_intro_0050_trent"
@@ -1244,7 +1248,7 @@ events={
 }
 ,
 {
-    26.035999999999998,
+    25.650229166666666,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1253,31 +1257,32 @@ events={
 }
 ,
 {
-    26.285999999999998,
+    25.900229166666666,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    26.035999999999998,
+    25.650229166666666,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=11.78,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    31.936,
+    31.550229166666668,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=5.88,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.02 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.70,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=0.20 }
 }
 ,
 {
-    26.035999999999998,
+    25.650229166666666,
     START_SOUND,
     {
         "DX_m14_intro_0060_edison"
@@ -1288,7 +1293,7 @@ events={
 }
 ,
 {
-    37.111999999999995,
+    37.54572916666667,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1297,51 +1302,54 @@ events={
 }
 ,
 {
-    37.361999999999995,
+    37.79572916666667,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01",
      duration=10, time_scale=0.6, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
 {
-    39.361999999999995,
+    39.79572916666667,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHND_CASL_000LV_xa_01",
      duration=10, time_scale=0.6, start_time=0, weight=1, heading=-1
      , event_flags=2   , trans_time=1 
+     
      }
 }
 ,
 {
-    41.361999999999995,
+    41.79572916666667,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_02",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
 {
-    37.111999999999995,
+    37.54572916666667,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=9.06,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    43.01199999999999,
+    43.445729166666666,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=3.16,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.74 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.30,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.60 }
 }
 ,
 {
-    37.111999999999995,
+    37.54572916666667,
     START_SOUND,
     {
         "DX_m14_intro_0070_edison"
@@ -1352,7 +1360,7 @@ events={
 }
 ,
 {
-    45.476,
+    46.04222916666667,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1361,14 +1369,14 @@ events={
 }
 ,
 {
-    45.476,
+    46.04222916666667,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=3.18,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.72 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.25,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.65 }
 }
 ,
 {
-    45.476,
+    46.04222916666667,
     START_SOUND,
     {
         "DX_m14_intro_0080_trent"
@@ -1379,7 +1387,7 @@ events={
 }
 ,
 {
-    47.96,
+    48.5969375,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1388,31 +1396,32 @@ events={
 }
 ,
 {
-    47.96,
+    48.5969375,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    47.96,
+    48.5969375,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=9.26,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    53.86,
+    54.4969375,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=3.36,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.54 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=4.11,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.79 }
 }
 ,
 {
-    47.96,
+    48.5969375,
     START_SOUND,
     {
         "DX_m14_intro_0090_edison"
@@ -1423,7 +1432,7 @@ events={
 }
 ,
 {
-    56.516000000000005,
+    57.9091875,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1432,38 +1441,39 @@ events={
 }
 ,
 {
-    56.516000000000005,
+    57.9091875,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    56.516000000000005,
+    57.9091875,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=14.42,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    62.416000000000004,
+    63.8091875,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=8.52,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    68.316,
+    69.7091875,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=2.62,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.28 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=2.76,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.14 }
 }
 ,
 {
-    56.516000000000005,
+    57.9091875,
     START_SOUND,
     {
         "DX_m14_intro_0100_edison"
@@ -1474,7 +1484,7 @@ events={
 }
 ,
 {
-    70.232,
+    71.76639583333333,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1483,14 +1493,14 @@ events={
 }
 ,
 {
-    70.232,
+    71.76639583333333,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=4.70,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.20 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=4.42,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.48 }
 }
 ,
 {
-    70.232,
+    71.76639583333333,
     START_SOUND,
     {
         "DX_m14_intro_0110_trent"
@@ -1501,7 +1511,7 @@ events={
 }
 ,
 {
-    74.228,
+    75.489,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1510,24 +1520,32 @@ events={
 }
 ,
 {
-    74.478,
+    75.739,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    74.228,
+    75.489,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=6.62,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=0.28 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    74.228,
+    81.38900000000001,
+    START_MOTION,
+    {"Char_edison"},
+    { animation='Sc_dx_s020x_1601_Trent',duration=1.69,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.21 }
+}
+,
+{
+    75.489,
     START_SOUND,
     {
         "DX_m14_intro_0120_edison"
@@ -1538,7 +1556,7 @@ events={
 }
 ,
 {
-    80.14399999999999,
+    82.379875,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1547,38 +1565,39 @@ events={
 }
 ,
 {
-    80.39399999999999,
+    82.629875,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    80.14399999999999,
+    82.379875,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=16.24,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    86.044,
+    88.279875,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=10.34,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    91.94399999999999,
+    94.179875,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=4.44,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.46 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.99,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.91 }
 }
 ,
 {
-    80.14399999999999,
+    82.379875,
     START_SOUND,
     {
         "DX_m14_intro_0125_edison"
@@ -1589,7 +1608,7 @@ events={
 }
 ,
 {
-    95.684,
+    97.46720833333333,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1598,51 +1617,54 @@ events={
 }
 ,
 {
-    95.934,
+    97.71720833333333,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01",
      duration=10, time_scale=0.6, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
 {
-    97.934,
+    99.71720833333333,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHND_CASL_000LV_xa_01",
      duration=10, time_scale=0.6, start_time=0, weight=1, heading=-1
      , event_flags=2   , trans_time=1 
+     
      }
 }
 ,
 {
-    99.934,
+    101.71720833333333,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_02",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
 {
-    95.684,
+    97.46720833333333,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=10.22,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    101.584,
+    103.36720833333334,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=4.32,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.58 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.42,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.48 }
 }
 ,
 {
-    95.684,
+    97.46720833333333,
     START_SOUND,
     {
         "DX_m14_intro_0130_edison"
@@ -1653,7 +1675,7 @@ events={
 }
 ,
 {
-    105.2,
+    106.08416666666666,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1662,38 +1684,39 @@ events={
 }
 ,
 {
-    105.2,
+    106.08416666666666,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    105.2,
+    106.08416666666666,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=13.24,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    111.10000000000001,
+    111.98416666666667,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=7.34,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    117.0,
+    117.88416666666666,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=1.44,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.46 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=1.33,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.57 }
 }
 ,
 {
-    105.2,
+    106.08416666666666,
     START_SOUND,
     {
         "DX_m14_intro_0140_edison"
@@ -1704,7 +1727,7 @@ events={
 }
 ,
 {
-    117.74000000000001,
+    118.51702083333333,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1713,14 +1736,14 @@ events={
 }
 ,
 {
-    117.74000000000001,
+    118.51702083333333,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=5.58,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.32 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=4.91,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.99 }
 }
 ,
 {
-    117.74000000000001,
+    118.51702083333333,
     START_SOUND,
     {
         "DX_m14_intro_0150_trent"
@@ -1731,7 +1754,7 @@ events={
 }
 ,
 {
-    122.62400000000001,
+    122.72625,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1740,38 +1763,39 @@ events={
 }
 ,
 {
-    122.62400000000001,
+    122.72625,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    122.62400000000001,
+    122.72625,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=14.78,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    128.524,
+    128.62625,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=8.88,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    134.424,
+    134.52625,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=2.98,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.92 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.27,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.63 }
 }
 ,
 {
-    122.62400000000001,
+    122.72625,
     START_SOUND,
     {
         "DX_m14_intro_0160_edison"
@@ -1782,7 +1806,7 @@ events={
 }
 ,
 {
-    136.70000000000002,
+    137.09710416666667,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1791,31 +1815,32 @@ events={
 }
 ,
 {
-    136.95000000000002,
+    137.34710416666667,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    136.70000000000002,
+    137.09710416666667,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=11.44,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    142.60000000000002,
+    142.99710416666667,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=5.54,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.36 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=4.82,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.08 }
 }
 ,
 {
-    136.70000000000002,
+    137.09710416666667,
     START_SOUND,
     {
         "DX_m14_intro_0170_edison"
@@ -1826,7 +1851,7 @@ events={
 }
 ,
 {
-    147.44000000000003,
+    147.1190625,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1835,31 +1860,32 @@ events={
 }
 ,
 {
-    147.69000000000003,
+    147.3690625,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    147.44000000000003,
+    147.1190625,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=7.50,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    153.34000000000003,
+    153.01906250000002,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=1.60,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.30 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=2.16,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.74 }
 }
 ,
 {
-    147.44000000000003,
+    147.1190625,
     START_SOUND,
     {
         "DX_m14_intro_0180_edison"
@@ -1870,7 +1896,7 @@ events={
 }
 ,
 {
-    154.24400000000003,
+    154.480375,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1879,14 +1905,14 @@ events={
 }
 ,
 {
-    154.24400000000003,
+    154.480375,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=3.71,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.19 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.79,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.11 }
 }
 ,
 {
-    154.24400000000003,
+    154.480375,
     START_SOUND,
     {
         "DX_m14_intro_0190_trent"
@@ -1897,7 +1923,7 @@ events={
 }
 ,
 {
-    157.25600000000003,
+    157.57035416666668,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1906,44 +1932,47 @@ events={
 }
 ,
 {
-    157.50600000000003,
+    157.82035416666668,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01",
      duration=10, time_scale=0.6, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
 {
-    159.50600000000003,
+    159.82035416666668,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHND_CASL_000LV_xa_01",
      duration=10, time_scale=0.6, start_time=0, weight=1, heading=-1
      , event_flags=2   , trans_time=1 
+     
      }
 }
 ,
 {
-    161.50600000000003,
+    161.82035416666668,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_02",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
 {
-    157.25600000000003,
+    157.57035416666668,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=4.46,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.44 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=4.63,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.27 }
 }
 ,
 {
-    157.25600000000003,
+    157.57035416666668,
     START_SOUND,
     {
         "DX_m14_intro_0200_edison"
@@ -1954,7 +1983,7 @@ events={
 }
 ,
 {
-    161.01200000000003,
+    161.49597916666667,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1963,14 +1992,14 @@ events={
 }
 ,
 {
-    161.01200000000003,
+    161.49597916666667,
     START_MOTION,
     {"Char_robot"},
-    { animation='Sc_dx_s070x_2801_Orillion',duration=1.98,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.92 }
+    { animation='Sc_dx_s070x_2801_Orillion',duration=1.94,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.96 }
 }
 ,
 {
-    161.01200000000003,
+    161.49597916666667,
     START_SOUND,
     {
         "DX_m14_intro_0210_robot"
@@ -1981,7 +2010,7 @@ events={
 }
 ,
 {
-    162.29600000000002,
+    162.73639583333335,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -1990,31 +2019,32 @@ events={
 }
 ,
 {
-    162.29600000000002,
+    162.73639583333335,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    162.29600000000002,
+    162.73639583333335,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=10.94,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    168.19600000000003,
+    168.63639583333335,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=5.04,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.86 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=5.46,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.44 }
 }
 ,
 {
-    162.29600000000002,
+    162.73639583333335,
     START_SOUND,
     {
         "DX_m14_intro_0220_edison"
@@ -2025,7 +2055,7 @@ events={
 }
 ,
 {
-    172.532,
+    173.39529166666668,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2034,14 +2064,14 @@ events={
 }
 ,
 {
-    172.532,
+    173.39529166666668,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=3.78,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.12 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.46,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.44 }
 }
 ,
 {
-    172.532,
+    173.39529166666668,
     START_SOUND,
     {
         "DX_m14_intro_0230_trent"
@@ -2052,7 +2082,7 @@ events={
 }
 ,
 {
-    175.616,
+    176.1513541666667,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2061,31 +2091,32 @@ events={
 }
 ,
 {
-    175.616,
+    176.1513541666667,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    175.616,
+    176.1513541666667,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=9.33,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    181.51600000000002,
+    182.0513541666667,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=3.43,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.47 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.35,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.55 }
 }
 ,
 {
-    175.616,
+    176.1513541666667,
     START_SOUND,
     {
         "DX_m14_intro_0240_edison"
@@ -2096,7 +2127,7 @@ events={
 }
 ,
 {
-    184.24400000000003,
+    184.69972916666669,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2105,24 +2136,25 @@ events={
 }
 ,
 {
-    184.49400000000003,
+    184.94972916666669,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CROSS_ARMS_000LV_xa_06",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    184.24400000000003,
+    184.69972916666669,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=4.65,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.25 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=5.25,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.65 }
 }
 ,
 {
-    184.24400000000003,
+    184.69972916666669,
     START_SOUND,
     {
         "DX_m14_intro_0250_edison"
@@ -2133,7 +2165,7 @@ events={
 }
 ,
 {
-    188.19200000000004,
+    189.24508333333335,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2142,14 +2174,14 @@ events={
 }
 ,
 {
-    188.19200000000004,
+    189.24508333333335,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=1.84,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.06 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=1.65,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.25 }
 }
 ,
 {
-    188.19200000000004,
+    189.24508333333335,
     START_SOUND,
     {
         "DX_m14_intro_0260_trent"
@@ -2160,7 +2192,7 @@ events={
 }
 ,
 {
-    189.33200000000002,
+    190.19812500000003,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2169,24 +2201,25 @@ events={
 }
 ,
 {
-    189.58200000000002,
+    190.44812500000003,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_UNCRSS_ARMS_000LV_XA_02",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    189.33200000000002,
+    190.19812500000003,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=4.84,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.06 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=5.44,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=1.46 }
 }
 ,
 {
-    189.33200000000002,
+    190.19812500000003,
     START_SOUND,
     {
         "DX_m14_intro_0270_edison"
@@ -2197,7 +2230,7 @@ events={
 }
 ,
 {
-    193.472,
+    194.93520833333338,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2206,44 +2239,47 @@ events={
 }
 ,
 {
-    193.722,
+    195.18520833333338,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHNDUP_TRNS_000LV_XA_01",
      duration=10, time_scale=0.6, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
 {
-    195.722,
+    197.18520833333338,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHND_CASL_000LV_xa_01",
      duration=10, time_scale=0.6, start_time=0, weight=1, heading=-1
      , event_flags=2   , trans_time=1 
+     
      }
 }
 ,
 {
-    197.722,
+    199.18520833333338,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_CONV_RHNDDN_TRNS_000LV_XA_02",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
 {
-    193.472,
+    194.93520833333338,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=6.42,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=0.48 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.39,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=0.51 }
 }
 ,
 {
-    193.472,
+    194.93520833333338,
     START_SOUND,
     {
         "DX_m14_intro_0275_edison"
@@ -2254,7 +2290,7 @@ events={
 }
 ,
 {
-    199.196,
+    200.62183333333337,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2263,14 +2299,14 @@ events={
 }
 ,
 {
-    199.196,
+    200.62183333333337,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=3.88,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.02 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=3.82,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=3.08 }
 }
 ,
 {
-    199.196,
+    200.62183333333337,
     START_SOUND,
     {
         "DX_m14_intro_0280_trent"
@@ -2281,7 +2317,7 @@ events={
 }
 ,
 {
-    202.376,
+    203.74427083333336,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2290,24 +2326,25 @@ events={
 }
 ,
 {
-    202.376,
+    203.74427083333336,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    202.376,
+    203.74427083333336,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=4.62,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.28 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=4.38,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=2.52 }
 }
 ,
 {
-    202.376,
+    203.74427083333336,
     START_SOUND,
     {
         "DX_m14_intro_0290_edison"
@@ -2318,7 +2355,7 @@ events={
 }
 ,
 {
-    206.3,
+    207.42818750000004,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2327,14 +2364,14 @@ events={
 }
 ,
 {
-    206.3,
+    207.42818750000004,
     START_MOTION,
     {"Char_trent"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=2.10,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.80 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=2.46,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=4.44 }
 }
 ,
 {
-    206.3,
+    207.42818750000004,
     START_SOUND,
     {
         "DX_m14_intro_0300_trent"
@@ -2345,7 +2382,7 @@ events={
 }
 ,
 {
-    207.704,
+    209.18808333333337,
     SET_CAMERA,
     {
         "Monitor_1",
@@ -2354,31 +2391,32 @@ events={
 }
 ,
 {
-    207.704,
+    209.18808333333337,
     START_MOTION,
     {"Char_edison"},
     {animation="Sc_MLBODY_STND_FSTHIPB_RLEASE_000LV_XA_01",
      duration=10, time_scale=0.5, start_time=0, weight=1, heading=-1
        , trans_time=0.8 
+     
      }
 }
 ,
 {
-    207.704,
+    209.18808333333337,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=7.79,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=6.90,time_scale=1,trans_time=0.25,weight=1,heading=-1 }
 }
 ,
 {
-    213.604,
+    215.08808333333337,
     START_MOTION,
     {"Char_edison"},
-    { animation='Sc_dx_s020x_1601_Trent',duration=1.89,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.01 }
+    { animation='Sc_dx_s020x_1601_Trent',duration=1.45,time_scale=1,trans_time=0.25,weight=1,heading=-1,start_time=5.45 }
 }
 ,
 {
-    207.704,
+    209.18808333333337,
     START_SOUND,
     {
         "DX_m14_intro_0310_edison"

@@ -225,7 +225,7 @@ class Msn9OrderCutscene(Msn9, script.CutsceneProps):
             10,
             HasslerOrder,
             ru='Герр Ямамото. Знакомьтесь - это герр Трент и фрау Д+ерси.',
-            en="Herr Yamamoto. Meet Herr Trent and Frau Darcy."
+            en="Herr Yamamoto. [pause] Meet Herr Trent and Frau Darcy."
         ),
         VoiceLine(
             20,
@@ -262,8 +262,8 @@ class Msn9OrderCutscene(Msn9, script.CutsceneProps):
         VoiceLine(
             60,
             Darcy,
-            ru='(берет рюмку) Спасибо, Ямамото-с+ама.',
-            en="(takes the cup) Thank you, Yamamoto-sama.",
+            ru='(берет рюмку) Спасибо, Ямамото-сан.',
+            en="(takes the cup) Thank you, Yamamoto-san.",
             delivery_en=performance.WARM,
         ),
         VoiceLine(
@@ -345,9 +345,9 @@ class Msn9OrderCutscene(Msn9, script.CutsceneProps):
         VoiceLine(
             180,
             Trent,
-            ru='(Уверенный и непоколебимый) Плевать на Кинга, мистер Ямамото, или, как вас правильно, Ямамото-сама? '
+            ru='(Уверенный и непоколебимый) Плевать на Кинга, мистер Ямамото, или, как вас правильно, Ямамото-сан? '
                'Я должен прикончить этого ублюдка и вернуть себе то, что он у меня украл.',
-            en="(confident and unwavering) I don't give a damn about King, Mister Yamamoto, or, how should I address you, Yamamoto-sama? I have to finish this bastard and take back what he stole from me.",
+            en="(confident and unwavering) I don't give a damn about King, Mister Yamamoto, or, how should I address you, Yamamoto-san? I have to finish this bastard and take back what he stole from me.",
             delivery_en=performance.DETERMINED,
         ),
         VoiceLine(

@@ -161,6 +161,8 @@ class Msn10RescuedCutsceneThorn(Scene):
 
         alaric.facial(group=MAIN, index=30, auto_lip=True)
 
+        main_group.append_time(4)  # ONLY ENG!
+
 
 
         cam_trent_top.set(group=MAIN)

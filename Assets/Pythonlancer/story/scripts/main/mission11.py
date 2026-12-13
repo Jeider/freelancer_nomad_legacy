@@ -39,7 +39,7 @@ class Msn11AmbushCutscene(Msn11, script.CutsceneProps):
             50,
             Rockford,
             ru='(Кладёт КПК на стол) Зачем? Чтобы ты отдал его СБА? Или Ордену? Или на кого ты сейчас работаешь?',
-               en='Why? So you can hand it to the ASF? Or the Order? Or whoever you\'re working for now?',
+               en='Why? [pause]So you can hand it to the ASF? Or the Order? [pause] Or whoever you\'re working for now?',
             delivery_en=performance.SARDONIC,
         ),
 
@@ -65,14 +65,14 @@ class Msn11AmbushCutscene(Msn11, script.CutsceneProps):
             Rockford,
             comment='Гигантский философский мегадиалог, скорее ближе к "суперзлодей рассказывает суперплан"',
             ru='А что ты вообще знаешь про Орден и СБА? И от кого?',
-               en='And what do you even know about the Order and the ASF? And from whom?',
+               en='And what do you even know about the Order and the ASF? [pause]And from whom?',
             delivery_en=performance.DISGUSTED,
         ),
         VoiceLine(
             90,
             Rockford,
             ru='Торговля артефактами давно стала прибыльным бизнесом. И не самым опасным, надо сказать.',
-               en='Artifact trading became a profitable business a long time ago. And not the most dangerous one, I should add.'
+               en='Artifact trading became a profitable business a long time ago. [pause]And not the most dangerous one, I should add.'
         ),
         VoiceLine(
             100,
@@ -86,7 +86,7 @@ class Msn11AmbushCutscene(Msn11, script.CutsceneProps):
             Rockford,
             ru='За власть глобальную, позволяющую не считаться с правительствами. '
                'И ключ номадов, том Про́теуса и прочее в этой игре не более чем ко́зыри.',
-               en='For global power, the kind that lets them disregard governments. And the Nomad key, the Proteus Tome, and the rest are nothing more than trump cards in this game.',
+               en='For global power, [pause]the kind that lets them disregard governments. [pause]And the Nomad key, [pause]the Proteus Tome, [pause]and the rest are nothing more than trump cards in this game.',
             delivery_en=performance.DISGUSTED,
         ),
         VoiceLine(
@@ -94,7 +94,7 @@ class Msn11AmbushCutscene(Msn11, script.CutsceneProps):
             Rockford,
             ru='И если возникнет необходимость, ни СБА, ни Орден не остановится перед тем чтобы применить их '
                'и устроить, как ты выразился, локальный конец света.',
-               en='And if the need arises, neither the ASF nor the Order will hesitate to use them and bring about, as you put it, a local apocalypse.',
+               en='And if the need arises, [pause]neither the ASF nor the Order will hesitate to use them and bring about, as you put it, a local apocalypse.',
             delivery_en=performance.CONCERNED,
         ),
 
@@ -111,7 +111,7 @@ class Msn11AmbushCutscene(Msn11, script.CutsceneProps):
             150,
             Rockford,
             ru='Все эти рэ́йнландцы, СБА - не более, чем дети, играющие в песочнице найденной боевой гранатой.',
-               en='All these Rheinlanders, the ASF, are nothing more than children playing in a sandbox with a live grenade they found.',
+               en='All these Rheinlanders, [pause]the ASF, [pause]are nothing more than children playing in a sandbox with a live grenade they found.',
             delivery_en=performance.DISGUSTED,
         ),
         VoiceLine(
@@ -125,7 +125,7 @@ class Msn11AmbushCutscene(Msn11, script.CutsceneProps):
             170,
             Rockford,
             ru='А я знаю, как все это прекратить. Сейчас. Раз и навсегда.',
-               en='And I know how to stop all of this. Now. Once and for all.',
+               en='And I know how to stop all of this. [pause]Now. [pause]Once and for all.',
             delivery_en=performance.DETERMINED,
         ),
         VoiceLine(
@@ -133,7 +133,7 @@ class Msn11AmbushCutscene(Msn11, script.CutsceneProps):
             Rockford,
             ru='В моём будущем не будет ни кочевников, ни их наследия. Только человечество. '
                'В полной безопасности от всего этого мусора.',
-               en='In my future there will be no Nomads, and no legacy of theirs. Only humanity. Completely safe from all this dangerous junk.',
+               en='In my future there will be no Nomads, [pause]and no legacy of theirs. [pause]Only mankind.[pause] Completely safe from all this dangerous junk.',
             delivery_en=performance.DETERMINED,
         ),
 
@@ -158,14 +158,14 @@ class Msn11AmbushCutscene(Msn11, script.CutsceneProps):
             210,
             Rockford,
             ru='(Смеясь, сматывает удочки) Они даже тебе не сказали... Забавно.',
-               en='They didn\'t even tell you... Amusing.',
+               en='They didn\'t even tell you... [pause] Amusing...',
             delivery_en=performance.SARDONIC,
         ),
         VoiceLine(
             220,
             Rockford,
             ru='(Грозно) Хотя бы не мешайся у меня под ногами, Трент. Мое почтение.',
-               en='At least stay out of my way, Trent. My regards.',
+               en='At least stay out of my way, Trent.[pause] My regards.',
             delivery_en=performance.STERN,
         ),
 

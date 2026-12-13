@@ -206,3 +206,34 @@ class OfferAcceptScene(Scene):
         MoveEvent(root=self, group=MAIN, object_name=object_name,
                   target_name=self.get_automarker_name(point_name),
                   duration=duration, smooth=True, time_delay=delay)
+
+
+
+class OfferDecis(Scene):
+    DUMP_FILE = 'm01_s13_done'
+    SCENE_AMBIENT = [128, 128, 128]
+
+    def action(self):
+        main_group = self.get_group(MAIN)
+
+        cam_decis = StaticCamera(root=self, name='cam_decis', fov=20)
+
+        alaric = Character(root=self, actor=actors.Alaric, light_group=0, init_point='char_alaric', rotate_from_quat=True)
+        trent = Character(root=self, actor=actors.Trent, light_group=0, init_point='char_trent', rotate_from_quat=True)
+
+        head_trent = self.get_automarker_name('head_trent')
+        head_alaric = self.get_automarker_name('head_alaric')
+
+        self._m(alaric, 'Sc_MLBODY_CHRB_IDLE_000LV_XA_05', 0, 8, loop=True)
+        self._m(trent, 'Sc_MLBODY_CHRB_HOLD_CHIN_RLEASE_000LV_XA_04', 0, 0.01, scale=0.75)
+
+        main_group.append_time(100)
+
+    def _m(self, char, anim, delay, duration, scale=1, start=0, trans=None, loop=False):
+        char.motion(group=MAIN, anim=anim, duration=duration, time_delay=delay,
+                    time_scale=scale, start_time=start, trans_time=trans, loop=loop)
+
+    def _move(self, object_name, point_name, delay, duration):
+        MoveEvent(root=self, group=MAIN, object_name=object_name,
+                  target_name=self.get_automarker_name(point_name),
+                  duration=duration, smooth=True, time_delay=delay)

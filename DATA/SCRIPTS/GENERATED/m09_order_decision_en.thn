@@ -1472,25 +1472,19 @@ entities={
     spatialprops={
         pos={ -1.46, 5.80, -1.93 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0, 0, 0
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0.6, 0.8, 0.3
@@ -1503,9 +1497,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1521,25 +1513,19 @@ entities={
     spatialprops={
         pos={ -5.71, 2.27, -3.46 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0, 0, 0
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1552,9 +1538,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1570,25 +1554,19 @@ entities={
     spatialprops={
         pos={ 5.37, 1.53, -1.93 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0.7, 0.4, 0.1
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1601,9 +1579,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1619,25 +1595,19 @@ entities={
     spatialprops={
         pos={ -1.46, 1.50, 4.69 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0, 0, 0
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1650,9 +1620,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1668,25 +1636,19 @@ entities={
     spatialprops={
         pos={ -5.71, 2.27, -3.46 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0, 0, 0
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1699,9 +1661,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1717,25 +1677,19 @@ entities={
     spatialprops={
         pos={ 5.37, 1.53, -1.93 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0.15, 0.05, 0.05
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1748,9 +1702,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1766,25 +1718,19 @@ entities={
     spatialprops={
         pos={ -1.46, 1.50, 4.69 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0, 0, 0
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1797,9 +1743,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1815,25 +1759,19 @@ entities={
     spatialprops={
         pos={ -3.22, 3.89, 3.80 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0.7, 0.4, 0.1
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1846,9 +1784,7 @@ entities={
         type=L_POINT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1864,25 +1800,19 @@ entities={
     spatialprops={
         pos={ 0.00, 0.00, 0.00 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0.5, 0.4, 0.3
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0, 0, 0
@@ -1895,9 +1825,7 @@ entities={
         type=L_DIRECT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1913,25 +1841,19 @@ entities={
     spatialprops={
         pos={ 0.00, 0.00, 0.00 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0.7, 0.5, 0.4
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0.18, 0.1, 0.1
@@ -1944,9 +1866,7 @@ entities={
         type=L_DIRECT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -1962,25 +1882,19 @@ entities={
     spatialprops={
         pos={ 0.00, 0.00, 0.00 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=N,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             0.7, 0.6, 0.5
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0.18, 0.1, 0.1
@@ -1993,9 +1907,7 @@ entities={
         type=L_DIRECT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -2011,25 +1923,19 @@ entities={
     spatialprops={
         pos={ 0.00, 0.00, 0.00 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             1, 1, 1
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             1, 0.6, 0.6
@@ -2042,9 +1948,7 @@ entities={
         type=L_DIRECT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -2060,25 +1964,19 @@ entities={
     spatialprops={
         pos={ 0.00, 0.00, 0.00 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             1, 0.2, 0.2
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0.1, 0.1, 0.1
@@ -2091,9 +1989,7 @@ entities={
         type=L_DIRECT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -2109,25 +2005,19 @@ entities={
     spatialprops={
         pos={ 0.00, 0.00, 0.00 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             1, 0.2, 0.2
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0.1, 0.1, 0.1
@@ -2140,9 +2030,7 @@ entities={
         type=L_DIRECT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -2158,25 +2046,19 @@ entities={
     spatialprops={
         pos={ 0.00, 0.00, 0.00 },
         orient={
-            {1,0,0},
-            {0,1,0},
-            {0,0,1}
+            {1,0,0},{0,1,0},{0,0,1}
         }
     },
     lightprops={
         on=Y,
         color={
-            255,
-            255,
-            255
+            255, 255, 255
         },
         diffuse={
             1, 0.2, 0.2
         },
         specular={
-            0,
-            0,
-            0
+            0, 0, 0
         },
         ambient={
             0.1, 0.1, 0.1
@@ -2189,9 +2071,7 @@ entities={
         type=L_DIRECT,
         theta=90,
         atten={
-            1,
-            0,
-            0.003
+            1, 0, 0.003
         }
     }
 }
@@ -56619,6 +56499,7 @@ events={
     {animation="Sc_MLBODY_STND_WIPE_BAR_000LV_XA_14",
      duration=5000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -56629,6 +56510,7 @@ events={
     {animation="Sc_MLBODY_CHRB_IDLE_000LV_XA_05",
      duration=100, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -56639,6 +56521,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=1, time_scale=1, start_time=1.9, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -56649,6 +56532,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56659,6 +56543,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56669,6 +56554,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56679,6 +56565,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56689,6 +56576,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56699,6 +56587,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56709,6 +56598,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56719,6 +56609,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56729,6 +56620,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56739,6 +56631,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56749,6 +56642,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56759,6 +56653,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56769,6 +56664,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56779,6 +56675,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56789,6 +56686,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56799,6 +56697,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56809,6 +56708,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56819,6 +56719,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56829,6 +56730,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56839,6 +56741,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56849,6 +56752,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56859,6 +56763,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56869,6 +56774,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56879,6 +56785,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56889,6 +56796,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56899,6 +56807,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56909,6 +56818,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56919,6 +56829,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56929,6 +56840,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56939,6 +56851,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56949,6 +56862,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56959,6 +56873,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56969,6 +56884,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56979,6 +56895,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56989,6 +56906,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -56999,6 +56917,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57009,6 +56928,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57019,6 +56939,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57029,6 +56950,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57039,6 +56961,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57049,6 +56972,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57059,6 +56983,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57069,6 +56994,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57079,6 +57005,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57089,6 +57016,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57099,6 +57027,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57109,6 +57038,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57119,6 +57049,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57129,6 +57060,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57139,6 +57071,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57149,6 +57082,7 @@ events={
     {animation="Sc_MLBODY_STLF_000LV_A_27",
      duration=1000, time_scale=1, start_time=3, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57159,6 +57093,7 @@ events={
     {animation="Sc_MLBODY_STLB_LSTN_090LV_A_19",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57169,6 +57104,7 @@ events={
     {animation="Sc_MLBODY_STLF_000LV_A_27",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57224,6 +57160,7 @@ events={
     {animation="Sc_FMBODY_CHRF_IDLE_BIG_000LV_XA_05",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57234,6 +57171,7 @@ events={
     {animation="Sc_FMBODY_CHRB_IDLE_BIG_000LV_XA_05",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57244,6 +57182,7 @@ events={
     {animation="Sc_MLBODY_CHRF_IDLE_BIG_000LV_XA_06",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57254,6 +57193,7 @@ events={
     {animation="Sc_MLBODY_CHRB_IDLE_BIG_000LV_XA_05",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57264,6 +57204,7 @@ events={
     {animation="Sc_MLBODY_STLB_LSTN_090LV_A_19",
      duration=30, time_scale=1, start_time=3, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57274,6 +57215,7 @@ events={
     {animation="Sc_MLBODY_STLF_000LV_A_27",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57284,6 +57226,7 @@ events={
     {animation="Sc_FMBODY_STLB_000LV_A_21",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -57294,6 +57237,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=1, time_scale=1, start_time=1.9, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -57304,6 +57248,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57314,6 +57259,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57324,6 +57270,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57334,6 +57281,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57344,6 +57292,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57354,6 +57303,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57364,6 +57314,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57374,6 +57325,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57384,6 +57336,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57394,6 +57347,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57404,6 +57358,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57414,6 +57369,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57424,6 +57380,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57434,6 +57391,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57444,6 +57402,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57454,6 +57413,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57464,6 +57424,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57474,6 +57435,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57484,6 +57446,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57494,6 +57457,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57504,6 +57468,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57514,6 +57479,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57524,6 +57490,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57534,6 +57501,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57544,6 +57512,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57554,6 +57523,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57564,6 +57534,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57574,6 +57545,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57584,6 +57556,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57594,6 +57567,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57604,6 +57578,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57614,6 +57589,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57624,6 +57600,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57634,6 +57611,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57644,6 +57622,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57654,6 +57633,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57664,6 +57644,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57674,6 +57655,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57684,6 +57666,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57694,6 +57677,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57704,6 +57688,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57714,6 +57699,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57724,6 +57710,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57734,6 +57721,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57744,6 +57732,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57754,6 +57743,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57764,6 +57754,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57774,6 +57765,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57784,6 +57776,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57794,6 +57787,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57804,6 +57798,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=1, time_scale=1, start_time=1.9, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -57814,6 +57809,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57824,6 +57820,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57834,6 +57831,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57844,6 +57842,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57854,6 +57853,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57864,6 +57864,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57874,6 +57875,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57884,6 +57886,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57894,6 +57897,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57904,6 +57908,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57914,6 +57919,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57924,6 +57930,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57934,6 +57941,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57944,6 +57952,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57954,6 +57963,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57964,6 +57974,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57974,6 +57985,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57984,6 +57996,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -57994,6 +58007,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58004,6 +58018,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58014,6 +58029,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58024,6 +58040,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58034,6 +58051,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58044,6 +58062,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58054,6 +58073,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58064,6 +58084,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58074,6 +58095,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58084,6 +58106,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58094,6 +58117,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58104,6 +58128,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58114,6 +58139,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58124,6 +58150,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58134,6 +58161,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58144,6 +58172,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58154,6 +58183,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58164,6 +58194,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58174,6 +58205,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58184,6 +58216,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58194,6 +58227,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58204,6 +58238,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58214,6 +58249,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58224,6 +58260,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58234,6 +58271,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58244,6 +58282,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58254,6 +58293,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58264,6 +58304,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58274,6 +58315,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58284,6 +58326,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58294,6 +58337,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58304,6 +58348,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58314,6 +58359,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=1, time_scale=1, start_time=1.9, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -58324,6 +58370,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58334,6 +58381,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58344,6 +58392,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58354,6 +58403,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58364,6 +58414,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58374,6 +58425,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58384,6 +58436,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58394,6 +58447,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58404,6 +58458,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58414,6 +58469,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58424,6 +58480,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58434,6 +58491,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58444,6 +58502,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58454,6 +58513,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58464,6 +58524,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58474,6 +58535,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58484,6 +58546,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58494,6 +58557,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58504,6 +58568,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58514,6 +58579,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58524,6 +58590,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58534,6 +58601,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58544,6 +58612,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58554,6 +58623,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58564,6 +58634,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58574,6 +58645,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58584,6 +58656,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58594,6 +58667,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58604,6 +58678,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58614,6 +58689,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58624,6 +58700,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58634,6 +58711,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58644,6 +58722,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58654,6 +58733,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58664,6 +58744,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58674,6 +58755,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58684,6 +58766,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58694,6 +58777,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58704,6 +58788,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58714,6 +58799,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58724,6 +58810,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58734,6 +58821,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58744,6 +58832,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58754,6 +58843,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58764,6 +58854,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58774,6 +58865,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58784,6 +58876,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58794,6 +58887,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58804,6 +58898,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58814,6 +58909,7 @@ events={
     {animation="Sc_FMBODY_STND_DANC_000LV_A_20",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58824,6 +58920,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=1, time_scale=1, start_time=1.9, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -58834,6 +58931,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58844,6 +58942,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58854,6 +58953,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58864,6 +58964,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58874,6 +58975,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58884,6 +58986,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58894,6 +58997,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58904,6 +59008,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58914,6 +59019,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58924,6 +59030,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58934,6 +59041,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58944,6 +59052,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58954,6 +59063,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58964,6 +59074,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58974,6 +59085,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58984,6 +59096,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -58994,6 +59107,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59004,6 +59118,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59014,6 +59129,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59024,6 +59140,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59034,6 +59151,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59044,6 +59162,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59054,6 +59173,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59064,6 +59184,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59074,6 +59195,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59084,6 +59206,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59094,6 +59217,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59104,6 +59228,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59114,6 +59239,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59124,6 +59250,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59134,6 +59261,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59144,6 +59272,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59154,6 +59283,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59164,6 +59294,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59174,6 +59305,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59184,6 +59316,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59194,6 +59327,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59204,6 +59338,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59214,6 +59349,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59224,6 +59360,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59234,6 +59371,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59244,6 +59382,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59254,6 +59393,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59264,6 +59404,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59274,6 +59415,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59284,6 +59426,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59294,6 +59437,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59304,6 +59448,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59314,6 +59459,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59324,6 +59470,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59334,6 +59481,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=1, time_scale=1, start_time=1.9, weight=1, heading=-1
        
+     
      }
 }
 ,
@@ -59344,6 +59492,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59354,6 +59503,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59364,6 +59514,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59374,6 +59525,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59384,6 +59536,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59394,6 +59547,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59404,6 +59558,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59414,6 +59569,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59424,6 +59580,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59434,6 +59591,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59444,6 +59602,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59454,6 +59613,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59464,6 +59624,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59474,6 +59635,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59484,6 +59646,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59494,6 +59657,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59504,6 +59668,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59514,6 +59679,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59524,6 +59690,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59534,6 +59701,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59544,6 +59712,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59554,6 +59723,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59564,6 +59734,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59574,6 +59745,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59584,6 +59756,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59594,6 +59767,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59604,6 +59778,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59614,6 +59789,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59624,6 +59800,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59634,6 +59811,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59644,6 +59822,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59654,6 +59833,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59664,6 +59844,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59674,6 +59855,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59684,6 +59866,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59694,6 +59877,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59704,6 +59888,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59714,6 +59899,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59724,6 +59910,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59734,6 +59921,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59744,6 +59932,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59754,6 +59943,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59764,6 +59954,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59774,6 +59965,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59784,6 +59976,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59794,6 +59987,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59804,6 +59998,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59814,6 +60009,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59824,6 +60020,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59834,6 +60031,7 @@ events={
     {animation="Sc_MLBODY_STND_DANC_000LV_A_28",
      duration=20, time_scale=1, start_time=2, weight=1, heading=-1
        , trans_time=1 
+     
      }
 }
 ,
@@ -59844,6 +60042,7 @@ events={
     {animation="Sc_MLBODY_CHRB_IDLE_000LV_XA_05",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -59854,6 +60053,7 @@ events={
     {animation="Sc_MLBODY_CHRF_IDLE_000LV_XA_06",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
      , event_flags=2   
+     
      }
 }
 ,
@@ -59864,6 +60064,7 @@ events={
     {animation="Sc_FMBODY_CHRB_IDLE_000LV_XA_06",
      duration=1000, time_scale=1, start_time=0, weight=1, heading=-1
        
+     
      }
 }
 ,

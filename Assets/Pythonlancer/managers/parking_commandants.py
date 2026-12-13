@@ -11,10 +11,24 @@ import re
 
 from files.rpg_runtime import dialog_ini, SESSION_THN
 from story.rpg.script import RpgScript
-from files.rpg_reputation import parking_scenario, parking_rules
+from files.rpg_reputation import parking_scenario
 
-MISSING_INTERIORS = {'co_mad_04_base', 'arch_01_base', 'heavy_barrel2_01_base'}
-DONOR = 'co_och_01_base'
+PARKING_DEFAULTS = """[ParkingDefaults]
+max_slots = 3
+initial_slots = 0
+slot_price = 20000"""
+
+PARKING_BASE = """[ParkingBase]
+base = {base}
+seller = {seller}
+reputation_faction = {faction}"""
+
+PARKING_CONTACT = r"""[RpgContact]
+nickname = {seller}
+enabled = true
+base = {base}
+rtc = RPG\parking\{base}.ini"""
+
 AVALON = 'br_avl_01_base'
 GENERIC_HEADS = ['ge_male1_head', 'ge_male2_head', 'ge_male3_head', 'ge_male4_head',
                  'ge_male6_head', 'ge_male7_head', 'pl_male1_head', 'pl_male2_head',
@@ -57,7 +71,8 @@ def source_bases(universe):
     for system in universe.universe_root.get_all_systems():
         if not system.have_dynamic_content(): continue
         for base in system.get_dockable_objects():
-            if not base.IS_BASE or not base.have_shipdealer(): continue
+            if not base.have_ship_parking():
+                continue
             name = base.get_ru_name()
             result.append(dict(base=base.get_base_nickname().lower(), system=system.NAME,
                                faction=base.get_faction().CODE, name_ru=name.get_ru().replace('+',''),
@@ -106,7 +121,7 @@ def assign_registry(project, bases):
                          style=index % 4, appearance={'head':h,'body':b})
         used_costumes.add((entry['appearance']['head'],entry['appearance']['body']))
         result.append(entry)
-    return {'schema':1, 'bases':result}
+    return {'schema':2, 'bases':result}
 
 
 def scenario(template, entry):
@@ -158,6 +173,9 @@ def session(script):
 def plan(project, folder, registry, assets_root=None):
     """Validate every room/costume/marker before publishing any contact."""
     from tools.data_folder import DataFolder
+    from managers.parking_rooms import parking_rooms
+    if registry.get('schema') != 2:
+        raise ValueError('Use the ship dealer list from the Pythonlancer universe generator')
     assets = DataFolder(root=assets_root or project.parent.parent)
     files = {}
     def read(path):
@@ -187,21 +205,20 @@ def plan(project, folder, registry, assets_root=None):
         for k,r in contact:
             if k=='reserve': reserved.setdefault((base,room),set()).update(s.lower() for s in r.get('spot',[]))
     parts={one(r,'nickname').lower() for k,r in parse(read('CHARACTERS/bodyparts.ini'))}
-    config = read('RPG/ship_parking.ini').decode('utf-8-sig')
-    prices={one(r,'base').lower():r for k,r in parse(config) if k=='parkingbase'}
-    catalog = read('RPG/parking_contacts.ini').decode('utf-8-sig')
-    known={one(r,'base').lower():r for k,r in parse(catalog) if k=='rpgcontact'}
+    config = [PARKING_DEFAULTS]
+    catalog = []
     template=json.loads((project/'story/rpg/rm0002.json').read_text(encoding='utf-8'))
     scripts={}; report=[]
     for entry in registry['bases']:
-        base=entry['base']; path=definitions[base].replace('\\','/')
-        try: definition=read(path)
-        except FileNotFoundError:
-            if base not in MISSING_INTERIORS: raise
-            donor=read(definitions[DONOR]).decode('utf-8-sig')
-            definition=re.sub(r'(?im)^(nickname\s*=\s*)co_och_01_base\s*$',lambda m:m[1]+base,donor).encode('utf-8')
-            files[path]=definition
-        rooms=parse(definition)
+        base = entry['base']
+        rooms = parse(read(definitions[base]))
+        services = parking_rooms(rooms, read)
+        if not services:
+            # Some fixed interiors declare a market but have no room to buy ships.
+            if 'generated_interiors' in definitions[base].lower():
+                raise ValueError('Missing generated ship dealer: ' + base)
+            print('Parking skipped, no ShipDealer in fixed rooms:', base)
+            continue
         bar=next((r for k,r in rooms if k=='room' and one(r,'nickname').lower()=='bar'),None)
         if bar is None: raise ValueError('Shipdealer has no bar: '+base)
         barfile=one(bar,'file'); roomdata=parse(read(barfile))
@@ -214,13 +231,14 @@ def plan(project, folder, registry, assets_root=None):
             if all((prefix+s).encode() in layout for s in ('/P/Stand','/PCU/Camera','/ACU/Camera')): viable.append(spot)
         if not viable: raise ValueError('No safe bar marker with both cameras: '+base)
         target='RPG/parking/'+base+'.ini'; seller='park_'+base.removesuffix('_base')
-        if base in prices and one(prices[base],'seller')!=seller: raise ValueError('Custom seller needs explicit mapping: '+base)
+        config.append(PARKING_BASE.format(base=base, seller=seller, faction=entry['faction']))
+        catalog.append(PARKING_CONTACT.format(base=base, seller=seller))
         if entry.get('authored'):
             content=read(target)
             original=next(r for k,r in parse(content) if k=='char')
             spot=one(original,'spot')
             if spot not in viable: raise ValueError('Authored Avalon marker became unavailable')
-            report.append(dict(entry,spot=spot,posture='stand',contact=target))
+            report.append(dict(entry,spot=spot,posture='stand',contact=target,parking_rooms=services))
             continue
         # A stable base hash distributes new commandants among free placements.
         seed=int(hashlib.sha256(base.encode()).hexdigest()[:8],16)
@@ -247,23 +265,35 @@ def plan(project, folder, registry, assets_root=None):
         ini=dialog_ini(script,available).replace('scene_group = '+script.name+'\n','scene_group = '+script.name+'\nlocal_scene = 1\n',1)
         files[f'RPG/{script.name}_dialog.ini']=ini.encode('utf-8')
         files[f'SCRIPTS/RPG/{script.name}/conversation.thn']=session(script)
-        if base not in prices: config+=f'\n[ParkingBase]\nbase = {base}\nseller = {seller}\n'
-        if base not in known: catalog+=f'\n[RpgContact]\nnickname = {seller}\nenabled = true\nbase = {base}\nrtc = RPG\\parking\\{base}.ini\n'
-        report.append(dict(entry,contact=target,voiced=len(available)))
-    config=re.sub(r'\n\[ParkingBase\]\s*\nbase\s*=\s*the_intro_base\s*\n(?:.*\n){0,4}','\n',config,flags=re.I)
-    catalog=re.sub(r'\n\[RpgContact\]\s*\nnickname\s*=\s*park_the_intro\s*\n(?:.*\n){0,4}','\n',catalog,flags=re.I)
-    config=parking_rules(config,{r['base']:r['faction'] for r in registry['bases']})
-    files['RPG/ship_parking.ini']=config.encode('utf-8')
-    files['RPG/parking_contacts.ini']=catalog.encode('utf-8')
-    from managers.parking_rooms import plan_room_hotspots
-    room_files, room_coverage = plan_room_hotspots([r['base'] for r in registry['bases']], definitions, read)
-    files.update(room_files)
+        report.append(dict(entry, contact=target, voiced=len(available), parking_rooms=services))
+
+    files['RPG/ship_parking.ini'] = ('\n\n'.join(config) + '\n').encode()
+    files['RPG/parking_contacts.ini'] = ('\n\n'.join(catalog) + '\n').encode()
+    check_contacts(files, report, read)
     from managers.parking_ui import plan as plan_ui
     files.update(plan_ui(project, read))
-    by_base = {row['base']: row['rooms'] for row in room_coverage}
-    for row in report:
-        row['parking_rooms'] = by_base[row['base']]
     return files,scripts,report
+
+
+def check_contacts(files, report, read):
+    expected = {entry['base'] for entry in report}
+    contacts = [row for kind, row in parse(files['RPG/parking_contacts.ini']) if kind == 'rpgcontact']
+    sellers = [row for kind, row in parse(files['RPG/ship_parking.ini']) if kind == 'parkingbase']
+    if len(expected) != len(report):
+        raise ValueError('Duplicate parking base')
+    for rows in (contacts, sellers):
+        if len(rows) != len(expected) or {one(row, 'base') for row in rows} != expected:
+            raise ValueError('Parking sellers and contacts must match the eligible ship dealers')
+
+    seller_by_base = {one(row, 'base'): one(row, 'seller') for row in sellers}
+    for contact in contacts:
+        base = one(contact, 'base')
+        if one(contact, 'nickname') != seller_by_base[base] or one(contact, 'enabled') != 'true':
+            raise ValueError('Wrong parking seller: ' + base)
+        rtc = parse(read(one(contact, 'rtc')))
+        locations = [one(row, 'location') for kind, row in rtc if kind == 'characterencounter']
+        if len(locations) != 1 or [s.strip().lower() for s in locations[0].split(',')] != [base, 'bar']:
+            raise ValueError('Parking commandant must be in the local bar: ' + base)
 
 
 def sync_from_universe(universe, folder):
@@ -271,12 +301,13 @@ def sync_from_universe(universe, folder):
     project=Path(__file__).resolve().parents[1]
     registry=assign_registry(project,source_bases(universe))
     files,scripts,report=plan(project,folder,registry)
+    active = {row['base'] for row in report}
+    registry['bases'] = [row for row in registry['bases'] if row['base'] in active]
     output=project/'results/parking_commandants'
     output.mkdir(parents=True,exist_ok=True)
     for group,data in scripts.items():
         (project/'story/rpg'/f'{group}.json').write_text(json.dumps(data,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     (project/'story/rpg/parking_commandants.json').write_text(json.dumps(registry,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     folder.sync_parking_commandants(files,output/'backups'/datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f'))
-    folder.remove_data_file('RPG/parking/the_intro_base.ini')
     (output/'coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
     return report

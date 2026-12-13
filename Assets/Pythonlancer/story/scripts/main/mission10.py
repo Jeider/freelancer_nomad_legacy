@@ -21,7 +21,7 @@ class Msn10OfferCutscene(Msn10, script.CutsceneProps):
             10,
             HasslerOrder,
             ru='Герр Трент, фрау Дерси, вы готовы к следующей операции?',
-               en='Herr Trent, Frau Darcy, are you ready for the next operation?'
+               en='Herr Trent, Frau Darcy. [pause] Are you ready for the next operation?'
         ),
         VoiceLine(
             20,
@@ -48,7 +48,7 @@ class Msn10OfferCutscene(Msn10, script.CutsceneProps):
             HasslerOrder,
             ru='Хорошо! Итак, наши недавние... хмммм... манёвры, а так же резкая активизация вооруженных сил Р+ейнланда изменили '
                'общую ситуацию не лучшим образом.',
-               en='Good! So, our recent... hmmm... maneuvers, as well as the sharp increase in activity of Rheinland\'s armed forces, have changed the overall situation not for the better.',
+               en='Good! So, our recent... hmmm... maneuvers, as well as the sharp increase in activity of Rheinland\'s armed forces,  [pause]have changed the overall situation not for the better.',
             delivery_en=performance.CONCERNED,
         ),
         VoiceLine(
@@ -62,7 +62,7 @@ class Msn10OfferCutscene(Msn10, script.CutsceneProps):
             80,
             HasslerOrder,
             ru='Это было необходимо,, герр Трент... А сейчас мы должн+ы реагировать на изменившуюся ситуацию.',
-               en='It was necessary, Herr Trent... And now we must respond to the changed situation.'
+               en='It was necessary, Herr Trent... [pause] And now we must respond to the changed situation.'
         ),
         VoiceLine(
             90,
@@ -75,7 +75,7 @@ class Msn10OfferCutscene(Msn10, script.CutsceneProps):
             100,
             HasslerOrder,
             ru='Нет, герр Трент, совсем наоборот. Нужно будет вытащить из тюрьм+ы Кс+еносов одного хор+ошего человека, героя войн+ы с кочевниками.',
-               en='No, Herr Trent, quite the opposite. We\'ll need to pull one good man out of a Xeno prison, a hero of the war with the nomads.'
+               en='No, Herr Trent, quite the opposite. [pause]We\'ll need to pull one good man out of a Xeno prison, a hero of the war with the nomads.'
         ),
         VoiceLine(
             110,
@@ -99,7 +99,7 @@ class Msn10OfferCutscene(Msn10, script.CutsceneProps):
             140,
             HasslerOrder,
             ru='Вы не первый, кто пытался освободить интересующего нас человека. Первым был ваш друг Аларик.',
-               en='You\'re not the first who tried to free the man we\'re interested in. The first was your friend Alaric.'
+               en='You\'re not the first who tried to free the man we\'re interested in. [pause]The first was your friend Alaric.'
         ),
         VoiceLine(
             150,
@@ -112,7 +112,7 @@ class Msn10OfferCutscene(Msn10, script.CutsceneProps):
             160,
             HasslerOrder,
             ru='Весьма прискорбно, но так и есть. Теперь он содержится в той же тюрьме.',
-               en='Most regrettable, but so it is. Now he\'s being held in the same prison.',
+               en='Most regrettable, but so it is. [pause] Now he\'s being held in the same prison.',
             delivery_en=performance.SOMBRE,
         ),
         VoiceLine(
@@ -148,21 +148,21 @@ class Msn10OfferCutscene(Msn10, script.CutsceneProps):
             HasslerOrder,
             ru='Тюрьма находится в Омега-38. Система представляет собой по большей части пылевое облако. '
                 'Мус+аси переместится на окраину системы таким образом,, чтобы не привлечь внимание аборигенов.',
-               en='The prison is in Omega-38. The system is mostly a dust cloud. The Musashi will move to the edge of the system so as not to attract the natives\' attention.'
+               en='The prison is in Omega-38.  [pause]The system is mostly a dust cloud. [pause] The Musashi will move to the edge of the system so as not to attract the natives\' attention.'
         ),
         VoiceLine(
             220,
             HasslerOrder,
             ru='Герр Трент, вы с фрау Д+ерси возглавите диверсионное звено. '
                'Ваши корабли получат дополнительную мимикрирующую обработку, чтобы вы могли пробраться к тюрьме незаметно.',
-               en='Herr Trent, you and Frau Darcy will lead the sabotage wing. Your ships will receive additional mimetic treatment so you can get to the prison unnoticed.'
+               en='Herr Trent, you and Frau Darcy will lead the sabotage wing.  [pause]Your ships will receive additional mimetic treatment so you can get to the prison unnoticed.'
         ),
         VoiceLine(
             230,
             HasslerOrder,
             ru='Вы должн+ы б+удете подавить защитные системы тюрьм+ы. '
                'Следом в дело вступает наш транспорт с десантниками и звено прикрытия.',
-               en='You will have to suppress the prison\'s defense systems. Then our transport with the assault troops and a cover wing come into play.'
+               en='You will have to suppress the prison\'s defense systems. [pause] Then our transport with the assault troops and a cover wing come into play.'
         ),
         VoiceLine(
             240,
@@ -189,7 +189,7 @@ class Msn10OfferCutscene(Msn10, script.CutsceneProps):
             270,
             HasslerOrder,
             ru='Тогда можете готовиться к вылету. Я буду координировать операцию с мостика Мусаси.',
-               en='Then you may prepare for launch. I\'ll be coordinating the operation from the Musashi\'s bridge.'
+               en='Then you may prepare for launch. [pause] I\'ll be coordinating the operation from the Musashi\'s bridge.'
         ),
     ]
 
@@ -361,7 +361,7 @@ class Msn10RescuedCutscene(Msn10, script.CutsceneProps):
             80,
             HasslerOrder,
             ru='Герр Трент, фрау Зейн передаёт, что лорду Ямамото срочно нужна ваша помощь!',
-               en='Herr Trent, Frau Zane sends word that Lord Yamamoto urgently needs your help!',
+               en='Herr Trent,  [pause]Frau Zane sends word that Lord Yamamoto urgently needs your help!',
             delivery_en=performance.URGENT,
         ),
         VoiceLine(
@@ -376,7 +376,7 @@ class Msn10RescuedCutscene(Msn10, script.CutsceneProps):
             HasslerOrder,
             comment='Старый Трент уходит',
             ru='Герр Трент, лейтенант Ким обнаружил Р+окфорда.',
-               en='Herr Trent, Lieutenant Kim has found Rockford.'
+               en='Herr Trent,  [pause]Lieutenant Kim has found Rockford.'
         ),
         VoiceLine(
             110,
@@ -401,7 +401,7 @@ class Msn10RescuedCutscene(Msn10, script.CutsceneProps):
             140,
             HasslerOrder,
             ru='На станции Харадзюку, система Омега-7. Мы планируем подорвать корабль герра Р+окфорда, но для осуществления миссии нам необходимо чтобы вы отвлекли Р+окфорда на себя.',
-               en='At Harajuku Station, Omega-7 system. We plan to blow up Herr Rockford\'s ship, but to carry out the mission we need you to draw Rockford onto yourself.'
+               en='At Harajuku Station, Omega-7 system. [pause] We plan to blow up Herr Rockford\'s ship, [pause] but to carry out the mission we need you to draw Rockford onto yourself.'
         ),
         VoiceLine(
             150,
@@ -414,7 +414,7 @@ class Msn10RescuedCutscene(Msn10, script.CutsceneProps):
             160,
             HasslerOrder,
             ru='К сожалению... Чертово воспитание дает о себе знать.',
-               en='Unfortunately... Damn upbringing makes itself known.',
+               en='Unfortunately...  [pause] Damn upbringing makes itself known.',
             delivery_en=performance.TEASING,
         ),
         VoiceLine(
@@ -493,7 +493,7 @@ class Msn10FinalCutscene(Msn10, script.CutsceneProps):
             Trent,
             ru='А там - рванем в приграничье, будем выполнять обычные заказы за толику малую. А то меня от этой политики уже тошнит. '
                'Я уже запутался кто против кого, и за кого сейчас я!',
-               en='And from there we\'ll run for the borderlands, take ordinary jobs for a pittance. Because this politics already makes me sick. I\'ve lost track of who\'s against whom, and who I\'m for right now!',
+               en='And from there we\'ll run for the Border Worlds, take ordinary jobs for a pittance. Because this politics already makes me sick. I\'ve lost track of who\'s against whom, and who I\'m for right now!',
             delivery_en=performance.DISGUSTED,
         ),
         VoiceLine(
@@ -501,7 +501,7 @@ class Msn10FinalCutscene(Msn10, script.CutsceneProps):
             Alaric,
             ru='Да поздно уже когти рвать-то. Улетишь ты в приграничье, '
                'а за тобой через недельку какой-нибудь Хасслер вылетит, и вежливо так прикончит. ',
-               en='It\'s too late to cut and run. You\'ll fly off to the borderlands, and a week later some Hassler will fly out after you and ever so politely finish you off.',
+               en='It\'s too late to cut and run. You\'ll fly off to the Border Worlds, and a week later some Hassler will fly out after you and ever so politely finish you off.',
             delivery_en=performance.CONCERNED,
         ),
         VoiceLine(

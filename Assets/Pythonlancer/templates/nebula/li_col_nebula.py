@@ -6,6 +6,11 @@ class ColumbiaMainNebulaTemplate(SimpleTemplate):
 [TexturePanels]
 file = solar\\nebula\\crow_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 220, 90, 180
+cloud_colour_b = 255, 120, 200
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200
@@ -70,6 +75,11 @@ class ColumbiaSmallNebulaTemplate(SimpleTemplate):
 	TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\crow_shapes.ini
+
+[Volumetric]
+cloud_colour_a = 220, 90, 180
+cloud_colour_b = 255, 120, 200
+exclusion_density = 0.25
 
 [Fog]
 fog_enabled = 1

@@ -6,10 +6,7 @@ NAVBAR = 'Interface/Baseside/navbar.ini'
 
 
 def plan(project, read):
-    original = read(NAVBAR)
-    pattern = rb'(?im)^IDS_HOTSPOT_SHIPPARK\s*=[^\r\n]*'
-    replacement = b'IDS_HOTSPOT_SHIPPARK = Interface\\Baseside\\parking_p.3db'
-    if len(re.findall(pattern, original)) != 1:
+    mapping = rb'(?im)^IDS_HOTSPOT_SHIPPARK\s*=\s*Interface\\Baseside\\parking_p\.3db\s*$'
+    if len(re.findall(mapping, read(NAVBAR))) != 1:
         raise ValueError('Expected exactly one parking NavBar mapping')
-    navbar = re.sub(pattern, lambda _: replacement, original)
-    return {NAVBAR: navbar, ICON: (project/'assets/parking/parking_p.3db').read_bytes()}
+    return {ICON: (project/'assets/parking/parking_p.3db').read_bytes()}

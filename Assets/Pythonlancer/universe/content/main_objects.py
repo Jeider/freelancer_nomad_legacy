@@ -1369,9 +1369,10 @@ class DockableReference(NotDockableObject, NamedObject):
 
 
 class TradePoint:
-    def __init__(self, archetype, nickname):
+    def __init__(self, archetype, nickname, position):
         self.archetype = archetype
         self.nickname = nickname
+        self.position = position
 
 
 class DockableObject(NamedObject):
@@ -1693,6 +1694,12 @@ BGCS_base_run_by = W02bF44'''
 
         return True
 
+    def have_ship_parking(self):
+        if not self.IS_BASE or self.is_story() or self.system.IS_STORY:
+            return False
+
+        return self.have_bar() and self.have_shipdealer()
+
     def have_shipdealer(self):
         if not self.interior.have_shipdealer():
             return False
@@ -1746,7 +1753,7 @@ BGCS_base_run_by = W02bF44'''
             point_object_name = f'{root_name}_tr_point{i}'
             point_arch = self.TRADE_POINT_ARCHETYPE.get_real_archetype(i)
 
-            self.add_trade_point(TradePoint(point_arch, point_object_name))
+            self.add_trade_point(TradePoint(point_arch, point_object_name, fixture_pos))
 
             space_objects.append(f'''[Object]
 nickname = {point_object_name}
@@ -1855,7 +1862,7 @@ behavior = NOTHING
             point_object_name = f'{root_name}_tr_point{i}'
             point_arch = self.TRADE_POINT_ARCHETYPE.get_real_archetype(i)
 
-            self.add_trade_point(TradePoint(point_arch, point_object_name))
+            self.add_trade_point(TradePoint(point_arch, point_object_name, fixture_pos))
 
             space_objects.append(f'''[Object]
 nickname = {point_object_name}

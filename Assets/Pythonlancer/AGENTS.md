@@ -1,5 +1,19 @@
 # Pythonlancer agent instructions
 
+## Pythonlancer readability comes first
+
+Readability for the developer is the highest priority in all Pythonlancer
+work, including reviews and refactoring. Before editing, find a comparable
+example written by the developer and follow its names, layout, control flow
+and level of abstraction. Do not infer the developer's style from earlier
+agent edits.
+
+Prefer code the developer can read from top to bottom and change directly.
+A few extra lines or repeated steps are fine when they make the logic clearer.
+Do not sacrifice clarity for brevity, speculative optimizations or reuse.
+For INI files, dialogue and voice assets, trace a working example through
+the project's existing pipeline and extend that same path.
+
 ## Standing authorization: rh_pir_freighter
 
 On 2026-11-18 the user declared rh_pir_freighter ready and transferred its
@@ -32,3 +46,12 @@ Action cutscenes (flyby, launch, cityscape) use absolute seconds from the source
 Do not build or sync final cutscene `.thn` files. The user runs `single.py` for that. Prepare the Python scene only.
 
 When analysing an old cutscene, the lipsync is the facial clips written next to the sound in the thn, such as `Sc_dx_s038x_4202_kress`. That window is the time allocated to the line. Replace those clips with `facial()`; do not keep the old clip. Build the following scene against that allocated window, not against the wav and not against the generic facial Pythonlancer substitutes later. A pause past that window is intentional and is there for a body animation. Do not drop it.
+
+
+## Private Pythonlancer settings
+
+Never read or inspect `D:\Games\FL_MOD\Assets\Pythonlancer\settings.py` or a copy of it.
+Exclude it from searches and do not load it indirectly through imports,
+tests, IDE runs or diagnostic output. Use isolated synthetic settings for tests.
+Only the user's own runs may load the real module. Do not write to this file
+without explicit permission from the user.

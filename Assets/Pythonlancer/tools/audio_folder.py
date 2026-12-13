@@ -138,35 +138,43 @@ class AudioFolder:
         )
 
     @classmethod
-    def compile_story_voice_to_xml(cls, voice, skip=True, russian=True, default_actor=None):
+    def compile_story_voice_to_xml(cls, voice, skip_errors=False, russian=True, default_actor=None):
         # voice.validate_ai_compatibility()
 
         root_path = cls.get_initial_xml_audio_path() if russian else cls.get_initial_xml_audio_path_en()
-        voice_path = root_path / f'{voice.voice_name}.xml'
+        voice_path = root_path / f'{voice.voice_name}'
         voice_path.mkdir(parents=True, exist_ok=True)
 
-        sounds_path = voice_path / voice.voice_name
-        sounds_path.mkdir(parents=True, exist_ok=True)
-
-        xml_path = voice_path / f'{voice.voice_name}.utf.xml'
-        if xml_path.exists():
-            if not skip:
-                raise Exception(f'Voice {voice.voice_name} is already exist. Remove it if you want to create it again')
-
-        xml_path.write_text(voice.get_xml(), encoding='utf-8')
+        # sounds_path = voice_path / voice.voice_name
+        # sounds_path.mkdir(parents=True, exist_ok=True)
+        #
+        # xml_path = voice_path / f'{voice.voice_name}.utf.xml'
+        # if xml_path.exists():
+        #     if not skip:
+        #         raise Exception(f'Voice {voice.voice_name} is already exist. Remove it if you want to create it again')
+        #
+        # xml_path.write_text(voice.get_xml(), encoding='utf-8')
 
         for sound in voice.get_sounds():
-            file_destination = output_path(sounds_path / f"{sound.name}.mp3")
+            file_destination = output_path(voice_path / f"{sound.name}.mp3")
             alt_file_destination = file_destination.with_suffix('.mp3' if file_destination.suffix == '.wav' else '.wav')
             if file_destination.exists() or alt_file_destination.exists():
                 continue
 
             print(sound.line.get_info())
 
-            if russian:
-                VoiceApi.generate_ru_voice(file_destination=file_destination, sound=sound, default_actor=default_actor)
-            else:
-                VoiceApi.generate_en_voice(file_destination=file_destination, sound=sound, default_actor=default_actor)
+            try:
+
+                if russian:
+                    VoiceApi.generate_ru_voice(file_destination=file_destination, sound=sound, default_actor=default_actor)
+                else:
+                    VoiceApi.generate_en_voice(file_destination=file_destination, sound=sound, default_actor=default_actor)
+            except Exception:
+                if not skip_errors:
+                    raise
+                else:
+                    pass
+
 
     @classmethod
     def generate_cutscene_sounds(cls, cutscene, russian=True, default_actor=None):

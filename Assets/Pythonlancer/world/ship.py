@@ -83,6 +83,7 @@ class Ship(MarketShip):
     ARCHETYPE = None
     TEMPLATE_CODE = None
     SHIPARCH_TEMPLATE = None
+    STANDALONE_VARIANT = False
     MISSILE_MOUNT_POINT = None
     EQUIP_TEMPLATE= '''
 equip = {nickname}, {hardpoint}'''
@@ -2649,3 +2650,23 @@ class PirateStarblazer(Starblazer):
     HP_TORPEDO = 'HpWeapon04'
     MAIN_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpWeapon05', 'HpWeapon06']
     MAX_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03']
+
+
+class PirateBountyFreighter(LibertyShip, ShipFreighter, Ship):
+    ARCHETYPE = 'bh_freighter'
+    VISUAL = VIS_PIRATE
+    STANDALONE_VARIANT = True
+    SHIPARCH_TEMPLATE = 'bh_pir_freighter'
+    TEMPLATE_CODE = 'bhfr'
+    RU_NAME = MS('Скат', 'Stingray')
+    RU_NAME_FULL = MS('Грузовик охотников за головами', 'Bounty Hunter freighter')
+    RU_INFO = MS(RU.BH_FR, EN.BH_FR)
+    SHIP_CLASS = 5
+    SHIELD_LINK = 'l_freighter_shield01'
+    ENGINE_TYPE = ENGINE_DOUBLE_SAME
+    LIGHTS = 7
+    CONTRAILS_COUNT = 6
+
+    ICON = 'li_freighter.3db'
+    MAIN_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpTurret01', 'HpTurret02', 'HpTurret03']
+    MAX_WEAPONS = ['HpWeapon02', 'HpWeapon03', 'HpTurret01', 'HpTurret02']

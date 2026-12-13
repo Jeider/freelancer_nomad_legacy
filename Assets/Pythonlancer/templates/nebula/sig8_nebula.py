@@ -8,6 +8,11 @@ class Sig8BrownNebulaTemplate(SimpleTemplate):
 [TexturePanels]
 file = solar\\nebula\\generic_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 20, 60, 20
+cloud_colour_b = 50, 100, 50
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 600
@@ -74,6 +79,11 @@ class Sig8LargeEdgeNebulaTemplate(SimpleTemplate):
 [TexturePanels]
 file = solar\\nebula\\generic_shapes.ini
 file = solar\\nebula\\edge_shapes.ini
+
+[Volumetric]
+cloud_colour_a = 0, 50, 50
+cloud_colour_b = 60, 150, 100
+exclusion_density = 0.25
 
 [Fog]
 fog_enabled = 1

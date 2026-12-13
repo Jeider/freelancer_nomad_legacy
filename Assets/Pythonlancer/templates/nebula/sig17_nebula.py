@@ -7,6 +7,11 @@ class Sig17EdgeNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\generic_shapes.ini
 file = solar\\nebula\\edge_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 0, 50, 50
+cloud_colour_b = 60, 150, 100
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200
@@ -99,6 +104,11 @@ color = 20, 20, 20
 class Sig17CrowNebulaTemplate(SimpleTemplate):
 	TEMPLATE = '''[TexturePanels]
 file = solar\\nebula\\crow_shapes.ini
+
+[Volumetric]
+cloud_colour_a = 50, 150, 255
+cloud_colour_b = 255, 255, 255
+exclusion_density = 0.25
 
 [Fog]
 fog_enabled = 1

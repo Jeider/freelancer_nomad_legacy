@@ -75,7 +75,7 @@ def main(argv=None):
         audio = RpgAudioManager(root, manager.script, args.game_root)
         if args.command == 'build':
             # Fail on a wrong target before starting potentially long generation.
-            for name in ('freelancer.ini', 'freelan_en_port.ini'):
+            for name in ('freelancer.ini', 'freelan_en.ini'):
                 if not audio.folder.rpg_bin_path(name).is_file():
                     parser.error(f'Missing working game configuration: {name}')
             manager.voices(output, languages, args.vendor_actor, args.dry_run)

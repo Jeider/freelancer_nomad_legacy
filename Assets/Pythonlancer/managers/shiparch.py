@@ -17,6 +17,7 @@ CAPSHIPS_TEMPLATE_FORMAT = 'hardcoded_inis/shiparch/capships/{archetype}.ini'
 
 class ShiparchManager:
     def __init__(self, lancer_core):
+        print('Warning! Shiparch v1 still used, but obsolete')
         self.core = lancer_core
         self.misc_equip = self.core.misc_equip
         self.ids = self.core.ids.ship_dbg
@@ -31,18 +32,17 @@ class ShiparchManager:
         self.shiparch_loaded = False
 
         for ship in Ship.subclasses:
+            if ship.STANDALONE_VARIANT:
+                continue
             if ship.VISUAL != VIS_DEFAULT:
-                print(f"{ship} skipped in shiparch v1")
+                # print(f"{ship} skipped in shiparch v1")
                 continue
 
-            instance = ship(self.ids)
-            self.shiparch_context[ship.TEMPLATE_CODE] = instance
-            self.ships.append(instance)
-            self.ships_db[instance.get_archetype()] = instance
+            self.ships.append(ship(self.ids))
 
         for capital in Capital.subclasses:
             if capital.is_skip_v1():
-                print(f"{capital} skipped in shiparch v1")
+                # print(f"{capital} skipped in shiparch v1")
                 continue
 
             instance = capital(self.ids)
@@ -50,9 +50,17 @@ class ShiparchManager:
             self.capitals.append(instance)
             self.capitals_db[instance.ARCHETYPE] = instance
 
+        # Register standalone variants after capitals to preserve existing resource IDs.
+        self.ships.extend(ship(self.ids) for ship in Ship.subclasses if ship.STANDALONE_VARIANT)
+        for instance in self.ships:
+            self.shiparch_context[instance.TEMPLATE_CODE] = instance
+            self.ships_db[instance.get_archetype()] = instance
+
         self.sync_data()
 
     def get_ship_by_class(self, ship_class):
+        if ship_class.STANDALONE_VARIANT:
+            return self.ships_db[ship_class.get_archetype()]
         return self.ships_db[ship_class.ARCHETYPE]
 
     def get_ship_by_archetype(self, archetype):
@@ -161,16 +169,16 @@ class ShiparchManagerV2:
         self.ids = self.core.ids.ship
 
         self.params = {}
-        self.ships = []
+        # Allocate standalone variants last to keep existing ship and capital resource IDs stable.
+        self.ships = [ship(self.ids) for ship in Ship.subclasses if not ship.STANDALONE_VARIANT]
+        self.capitals = [capital(self.ids) for capital in Capital.subclasses]
+        self.ships.extend(ship(self.ids) for ship in Ship.subclasses if ship.STANDALONE_VARIANT)
         self.ships_db = {}
-        self.capitals = []
         self.capitals_db = {}
         self.shiparch_loaded = False
 
         playerships_content = []
-        for ship in Ship.subclasses:
-            instance = ship(self.ids)
-            self.ships.append(instance)
+        for instance in self.ships:
             self.ships_db[instance.get_archetype()] = instance
 
             template = PLAYERSHIPS_TEMPLATE_FORMAT.format(
@@ -184,9 +192,7 @@ class ShiparchManagerV2:
 
 
         capships_content = []
-        for capital in Capital.subclasses:
-            instance = capital(self.ids)
-            self.capitals.append(instance)
+        for instance in self.capitals:
             self.capitals_db[instance.get_archetype()] = instance
 
             template = CAPSHIPS_TEMPLATE_FORMAT.format(archetype=instance.get_clean_archetype())
@@ -208,6 +214,8 @@ class ShiparchManagerV2:
         self.sync_data()
 
     def get_ship_by_class(self, ship_class):
+        if ship_class.STANDALONE_VARIANT:
+            return self.ships_db[ship_class.get_archetype()]
         return self.ships_db[ship_class.ARCHETYPE]
 
     def get_ship_by_archetype(self, archetype):

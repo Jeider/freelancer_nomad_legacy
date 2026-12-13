@@ -6,6 +6,11 @@ class LiCalLargeNebulaTemplate(SimpleTemplate):
 [TexturePanels]
 file = solar\\nebula\\crow_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 80, 200, 255
+cloud_colour_b = 255, 255, 255
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200
@@ -71,6 +76,11 @@ class LiCalSmallNebulaTemplate(SimpleTemplate):
 [TexturePanels]
 file = solar\\nebula\\crow_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 80, 200, 255
+cloud_colour_b = 255, 255, 255
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200
@@ -135,6 +145,11 @@ class LiCalDangerNebulaTemplate(SimpleTemplate):
 	TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\crow_shapes.ini
+
+[Volumetric]
+cloud_colour_a = 80, 200, 255
+cloud_colour_b = 255, 255, 255
+exclusion_density = 0.25
 
 [Fog]
 fog_enabled = 1

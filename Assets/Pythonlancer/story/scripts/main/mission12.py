@@ -88,7 +88,7 @@ class Msn12CapturedCutscene(Msn12, script.CutsceneProps):
                   en='General King, we urgently need to stop Rockford!', delivery_en=performance.URGENT),
         VoiceLine(60, King, ru='Дался вам этот Рокфорд... Если он где-нибудь набедокурит, наши силы всё подчистят.',
                   en='You and this Rockford... If he makes a mess somewhere, our forces will clean it all up.', delivery_en=performance.DRY),
-        VoiceLine(70, King, ru='А его загонят,, как зайца,, далеко в приграничье. Сам сдаваться придет, вот увидите.', en='And they\'ll run him down like a hare, far out into the borderlands. He\'ll come and surrender on his own, you\'ll see.', delivery_en=performance.DRY),
+        VoiceLine(70, King, ru='А его загонят,, как зайца,, далеко в приграничье. Сам сдаваться придет, вот увидите.', en='And they\'ll run him down like a hare, far out into the Border Worlds. He\'ll come and surrender on his own, you\'ll see.', delivery_en=performance.DRY),
         VoiceLine(80, Hatcher, ru='Генерал Кинг, вызов от профессора Мандрейка.', en='General King, a call from Professor Mandrake.'),
         VoiceLine(90, King, ru='Выведите на главный экран.', en='Put it on the main screen.'),
 
@@ -149,7 +149,7 @@ class Msn12Space(Msn12, script.SpaceVoiceProps):
         VoiceLine(630, King, ru='Всем силам приказ вернуться внутрь защитного периметра. Код один один три восемь. Штаб под угрозой', en='All forces, order to return inside the defensive perimeter. Code one one three eight. Headquarters is under threat.', delivery_en=performance.URGENT),
 
         VoiceLine(700, FortBush, comment='Этап 4. бывш. форт Буш', ru='Внимание! Всеобщая эвакуация! Всем...хрррхррр', en='Attention! General evacuation! Everyone...krrrkrrr', delivery_en=performance.ALARMED),
-        VoiceLine(710, Trent, comment='Форт Буш взрывается нафиг', ru='Остались от Буша только ножки...', en='Nothing left of Bush but the legs...', delivery_en=performance.SARDONIC),
+        VoiceLine(710, Trent, comment='Форт Буш взрывается нафиг', ru='Остались от Буша только ножки...', en="Well… they sure didn't beat around the Bush.", delivery_en=performance.SARDONIC),
         VoiceLine(720, Hatcher, ru='Ничего хорошего, форт был последним рубежом обороны на этом фланге', en='Nothing good about it. The fort was the last line of defense on this flank.', delivery_en=performance.SOMBRE),
         VoiceLine(730, Hatcher, ru='Трент, нужно не дать линкорам добраться до Энтерпрайза. Сбей им двигатели! Затормози их!', en='Trent, we can\'t let the battleships reach the Enterprise. Shoot out their engines! Slow them down!', delivery_en=performance.URGENT),
         VoiceLine(740, Darcy, ru='Линкоры будут терять скорость при потере каждого из двигателей. Трент, атакуй двигатели стратегически!', en='The battleships will lose speed with each engine they lose. Trent, attack the engines strategically!', delivery_en=performance.URGENT),

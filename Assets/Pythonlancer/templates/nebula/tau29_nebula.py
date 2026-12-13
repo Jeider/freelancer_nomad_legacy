@@ -5,6 +5,11 @@ class Tau29MainNebulaTemplate(SimpleTemplate):
 	TEMPLATE = '''[TexturePanels]
 file = solar\\nebula\\white_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 100, 200, 255
+cloud_colour_b = 50, 100, 200
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200

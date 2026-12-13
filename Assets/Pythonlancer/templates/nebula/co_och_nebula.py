@@ -7,6 +7,11 @@ class OchEdgeNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\generic_shapes.ini
 file = solar\\nebula\\edge_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 0, 50, 50
+cloud_colour_b = 60, 150, 100
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 200
@@ -97,15 +102,23 @@ color = 20, 20, 20
 
 
 class OchWalkerNebulaTemplate(SimpleTemplate):
+	EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '211, 192, 170'}
+
 	TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\walker_shapes.ini
+
+[Volumetric]
+cloud_colour_a = 211, 87, 45
+cloud_colour_b = 50, 21, 12
+saturation = 0.55
+exclusion_density = 0.25
 
 [Fog]
 fog_enabled = 1
 near = 200
 distance = 4000
-color = 150, 90, 20
+color = 130, 85, 50
 
 [properties]
 flag = nebula

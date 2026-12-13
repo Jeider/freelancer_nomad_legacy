@@ -297,7 +297,7 @@ class Msn5Space(Msn5, script.SpaceVoiceProps):
             150,
             ForbesSmugglerTwo,
             ru="Сначала займемся эти пионэром.",
-            en="First we'll deal with this pioneer.",
+            en="Let's take care of our little Boy Scout first.",
             cinematic=True,
             delivery_en=performance.THREATENING,
         ),

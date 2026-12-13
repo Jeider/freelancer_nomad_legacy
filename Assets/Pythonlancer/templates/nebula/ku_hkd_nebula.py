@@ -2,15 +2,23 @@ from templates.simple_template import SimpleTemplate
 
 
 class KuHkdOrangeNebulaTemplate(SimpleTemplate):
+    EXCLUSION_TINT_BY_SHELL = {'solar\\nebula_mod\\exclusion_walker_new.3db': '211, 192, 170'}
+
     TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\walker_shapes.ini
+
+[Volumetric]
+cloud_colour_a = 211, 120, 68
+cloud_colour_b = 50, 29, 18
+saturation = 0.55
+exclusion_density = 0.25
 
 [Fog]
 fog_enabled = 1
 near = 200
 distance = 4000
-color = 150, 100, 20 ;120, 60, 0
+color = 130, 85, 50
 
 [properties]
 flag = nebula
@@ -66,6 +74,11 @@ color = 0, 0, 0
 class HokkaidoBarrierNebulaTemplate(SimpleTemplate):
     TEMPLATE = '''[TexturePanels]
 file = solar\\nebula\\generic_shapes.ini
+
+[Volumetric]
+cloud_colour_a = 200, 40, 150
+cloud_colour_b = 140, 40, 80
+exclusion_density = 0.25
 
 [Fog]
 fog_enabled = 1

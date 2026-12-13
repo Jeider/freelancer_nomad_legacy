@@ -6,6 +6,11 @@ class SiriusInvisibleNebula(SimpleTemplate):
 [TexturePanels]
 file = solar\\nebula\\generic_shapes.ini
 
+[Volumetric]
+cloud_colour_a = 31, 143, 44
+cloud_colour_b = 59, 219, 137
+exclusion_density = 0.25
+
 [Fog]
 fog_enabled = 1
 near = 0

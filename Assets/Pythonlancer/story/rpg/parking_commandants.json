@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "bases": [
     {
       "base": "arch_01_base",
@@ -28,24 +28,6 @@
       "locked": false,
       "group": "rm0002",
       "authored": true
-    },
-    {
-      "base": "br_avl_99_base",
-      "system": "br_avl",
-      "faction": "br_grp",
-      "name_ru": "Линкор Принц Уэльский",
-      "name_en": "Battleship Prince of Wales",
-      "locked": false,
-      "group": "rm0101",
-      "region": "br",
-      "surname": "Whitmore",
-      "style": 0,
-      "appearance": {
-        "head": "ge_male6_head",
-        "body": "br_male_elite_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
     },
     {
       "base": "br_cam_01_base",
@@ -97,24 +79,6 @@
       "appearance": {
         "head": "ge_male1_head",
         "body": "br_male_guard_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
-      "base": "co_cad_01_base",
-      "system": "co_cad",
-      "faction": "co_grp",
-      "name_ru": "Планета Кадиз",
-      "name_en": "Planet Malta",
-      "locked": false,
-      "group": "rm0105",
-      "region": "free",
-      "surname": "Ramos",
-      "style": 1,
-      "appearance": {
-        "head": "pi_pirate1_head",
-        "body": "pi_pirate2_body"
       },
       "spot": "Zg/NPC/mFloor2/01/A/Stand",
       "posture": "stand"
@@ -462,60 +426,6 @@
       "posture": "stand"
     },
     {
-      "base": "m8_tau44_99_base",
-      "system": "m8_tau44",
-      "faction": "br_grp",
-      "name_ru": "Линкор Принц Уэльский",
-      "name_en": "Battleship Prince of Wales",
-      "locked": false,
-      "group": "rm0125",
-      "region": "br",
-      "surname": "Sinclair",
-      "style": 0,
-      "appearance": {
-        "head": "ge_male2_head",
-        "body": "br_male_elite_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
-      "base": "om11_01_base",
-      "system": "om11",
-      "faction": "co_grp",
-      "name_ru": "База Кадиз",
-      "name_en": "Cadiz Base",
-      "locked": false,
-      "group": "rm0126",
-      "region": "free",
-      "surname": "Rojas",
-      "style": 0,
-      "appearance": {
-        "head": "ge_male1_head",
-        "body": "pi_pirate1_body"
-      },
-      "spot": "Zg/NPC/mTable5/01/A/SitLow",
-      "posture": "sit"
-    },
-    {
-      "base": "om13_alt_99_base",
-      "system": "om13_alt",
-      "faction": "li_grp",
-      "name_ru": "Линкор Осирис",
-      "name_en": "Battleship Osiris",
-      "locked": false,
-      "group": "rm0127",
-      "region": "li",
-      "surname": "Turner",
-      "style": 0,
-      "appearance": {
-        "head": "ge_male4_head",
-        "body": "li_male_elite_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
       "base": "om15_01_base",
       "system": "om15",
       "faction": "rh_grp",
@@ -547,42 +457,6 @@
       "appearance": {
         "head": "rh_captain_head",
         "body": "rh_male_guard_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
-      "base": "om7_99_base",
-      "system": "om7",
-      "faction": "ku_grp",
-      "name_ru": "Линкор Мусаси",
-      "name_en": "Battleship Musashi",
-      "locked": false,
-      "group": "rm0130",
-      "region": "ku",
-      "surname": "Hayashi",
-      "style": 1,
-      "appearance": {
-        "head": "ge_male2_head",
-        "body": "ku_male_guard_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
-      "base": "or_hq_99_base",
-      "system": "or_hq",
-      "faction": "ku_grp",
-      "name_ru": "Линкор Мусаси",
-      "name_en": "Battleship Musashi",
-      "locked": false,
-      "group": "rm0131",
-      "region": "ku",
-      "surname": "Kondo",
-      "style": 2,
-      "appearance": {
-        "head": "ge_male3_head",
-        "body": "ku_male_elite_body"
       },
       "spot": "Zg/NPC/mFloor2/01/A/Stand",
       "posture": "stand"
@@ -714,24 +588,6 @@
       "posture": "stand"
     },
     {
-      "base": "rh_vien_99_base",
-      "system": "rh_vien",
-      "faction": "ku_grp",
-      "name_ru": "Линкор Мусаси",
-      "name_en": "Battleship Musashi",
-      "locked": false,
-      "group": "rm0139",
-      "region": "ku",
-      "surname": "Shimizu",
-      "style": 3,
-      "appearance": {
-        "head": "ge_male3_head",
-        "body": "ku_male_guard_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
       "base": "sig13_04_base",
       "system": "sig13",
       "faction": "rh_grp",
@@ -799,78 +655,6 @@
       "appearance": {
         "head": "ge_male6_head",
         "body": "li_male_elite_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
-      "base": "sig42_01_base",
-      "system": "sig42",
-      "faction": "br_grp",
-      "name_ru": "Планета Спрага",
-      "name_en": "Planet Sprague",
-      "locked": false,
-      "group": "rm0144",
-      "region": "br",
-      "surname": "Hughes",
-      "style": 2,
-      "appearance": {
-        "head": "ge_male3_head",
-        "body": "br_male_elite_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
-      "base": "sphere2_99_base",
-      "system": "sphere2",
-      "faction": "li_grp",
-      "name_ru": "Линкор Осирис",
-      "name_en": "Battleship Osiris",
-      "locked": false,
-      "group": "rm0145",
-      "region": "li",
-      "surname": "Shaw",
-      "style": 3,
-      "appearance": {
-        "head": "ge_male6_head",
-        "body": "li_male_guard_body"
-      },
-      "spot": "Zg/NPC/mFloor2/02/A/Stand",
-      "posture": "stand"
-    },
-    {
-      "base": "sphere_01_base",
-      "system": "sphere",
-      "faction": "li_grp",
-      "name_ru": "Линкор Миссури",
-      "name_en": "Battleship Missouri",
-      "locked": false,
-      "group": "rm0146",
-      "region": "li",
-      "surname": "Parker",
-      "style": 0,
-      "appearance": {
-        "head": "ge_male7_head",
-        "body": "li_male_elite_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
-      "base": "sphere_02_base",
-      "system": "sphere",
-      "faction": "li_grp",
-      "name_ru": "Линкор Миссури",
-      "name_en": "Battleship Missouri",
-      "locked": false,
-      "group": "rm0147",
-      "region": "li",
-      "surname": "Wells",
-      "style": 1,
-      "appearance": {
-        "head": "ge_male7_head",
-        "body": "li_male_guard_body"
       },
       "spot": "Zg/NPC/mFloor2/01/A/Stand",
       "posture": "stand"
@@ -961,24 +745,6 @@
       "appearance": {
         "head": "ge_male4_head",
         "body": "ku_male_guard_body"
-      },
-      "spot": "Zg/NPC/mFloor2/01/A/Stand",
-      "posture": "stand"
-    },
-    {
-      "base": "xen_99_base",
-      "system": "xen",
-      "faction": "ku_grp",
-      "name_ru": "Линкор Мусаси",
-      "name_en": "Battleship Musashi",
-      "locked": false,
-      "group": "rm0153",
-      "region": "ku",
-      "surname": "Okada",
-      "style": 2,
-      "appearance": {
-        "head": "ge_male6_head",
-        "body": "ku_male_elite_body"
       },
       "spot": "Zg/NPC/mFloor2/01/A/Stand",
       "posture": "stand"

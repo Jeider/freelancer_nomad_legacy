@@ -18,6 +18,7 @@ class PopulationManager:
         self.misc_equip = self.core.misc_equip
         self.weapons = self.core.weapons
         self.shiparch = self.core.shiparch
+        print('Warning! Population still use shiparch v1')
         self.npc_armor = self.core.npc_armor
 
         self.npc_db = {}

@@ -1283,7 +1283,7 @@ class Script:
             sound.line.index
         )
         return ETHER_COMM_TEMPLATE.format(
-            voice_root=self.msn_script.get_voice_root_for_sound(sound, suffix='' if self.mission.russian else '_en'),
+            voice_root=self.msn_script.get_voice_root_for_sound(sound, suffix=''),
             string_id=sound.line.get_sub_id(),
             line=sound.get_nickname(),
             comm_appearance=sound.line.actor.get_comm_appearance(),

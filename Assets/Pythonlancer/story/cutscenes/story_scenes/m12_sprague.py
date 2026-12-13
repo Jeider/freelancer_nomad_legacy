@@ -207,8 +207,8 @@ class Msn12SpragueScene(Scene):
         cam_welcome.set(group=MAIN)
 
         hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, trans_time=0.25)
-        hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_CROSS_ARMS_000LV_XB_03, start_time=1, trans_time=1, time_delay=2)
-        hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, trans_time=1, time_scale=0.5, time_delay=4)
+        hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, start_time=1, trans_time=1, time_delay=2)
+        # hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, trans_time=1, time_scale=0.5, time_delay=4)
         hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.9, trans_time=1, time_delay=6)
         hatcher.facial(group=MAIN, index=30, auto_lip=True)
         hatcher.motion(group=MAIN, duration=3, anim=Female.Sc_FMHEAD_MAD_COLD_000LV_XA_, time_scale=1, trans_time=0.2)
@@ -253,6 +253,8 @@ class Msn12SpragueScene(Scene):
         alaric.facial(group=MAIN, index=40, auto_lip=True)
 
         trent.motion(group=MAIN, duration=150, anim=Male.Sc_MLBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.8)
+        trent.motion(group=MAIN, duration=4, anim=Male.Sc_MLHAND_HNEUT_GESTL_FIST_000LV_00, trans_time=1)
+        trent.motion(group=MAIN, duration=4, anim=Male.Sc_MLHAND_HNEUT_GESTR_FIST_000LV_00, trans_time=1)
         darcy.motion(group=MAIN, duration=15, anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_delay=2)
 
         trent.move_head_ik(group=MAIN, target_name=mrk_hatcher_front, duration=2.8, time_delay=3)
@@ -279,7 +281,7 @@ class Msn12SpragueScene(Scene):
         hatcher.motion(group=MAIN, duration=7, loop=True, anim=Female.Sc_FMBODY_STND_CONV_HNDS_CASL_000LV_xa_03, trans_time=1, time_delay=2)
         hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, trans_time=1, time_delay=4.4)
 
-        hatcher.facial(group=MAIN, index=60, auto_lip=True)
+        hatcher.facial(group=MAIN, index=60)
 
         cam_trent_two.set(group=MAIN)
 
@@ -301,7 +303,7 @@ class Msn12SpragueScene(Scene):
         cam_impossible.move_cam(group=MAIN, index=2, duration=12, smooth=True, time_delay=5)
         cam_impossible.move_focus(group=MAIN, index=2, duration=4, smooth=True, time_delay=3)
 
-        hatcher.facial(group=MAIN, index=80, extra_delay=0, auto_lip=True)
+        hatcher.facial(group=MAIN, index=80, extra_delay=0)
         hatcher.motion(group=MAIN, duration=3, anim=Female.Sc_FMHEAD_MAD_COLD_000LV_XA_, time_scale=1, trans_time=0.5)
 
 
@@ -311,7 +313,7 @@ class Msn12SpragueScene(Scene):
         mandrake.facial(group=MAIN, index=90, auto_lip=True)
         main_group.append_time(0)
 
-        hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, trans_time=1, time_delay=1)
+        # hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_UNCRSS_ARMS_000LV_XA_03, trans_time=1, time_delay=1)
 
         hatcher.move_head_ik(group=MAIN, target_name=mrk_mandrake_front, duration=2.3, time_delay=-0.7)
         hatcher.move_eye_ik(group=MAIN, target_name=mrk_mandrake_init, duration=0.7, time_delay=-0.7)
@@ -336,11 +338,13 @@ class Msn12SpragueScene(Scene):
 
         cam_impossible.move_focus(group=MAIN, index=3, duration=7, smooth=True)
 
-        hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_IDLE_BIG_000LV_xa_05, trans_time=1, time_delay=-1)
-        hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.6, trans_time=1, time_delay=3)
-        hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_scale=0.4, trans_time=1, time_delay=8)
+        # hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_IDLE_BIG_000LV_xa_05, trans_time=1, time_delay=-1)
+        # hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_FSTHIPB_HSEC_RLEASE_000LV_XA_01, time_scale=0.6, trans_time=1, time_delay=3)
+
 
         mandrake.facial(group=MAIN, index=110, auto_lip=True)
+        hatcher.motion(group=MAIN, duration=7, anim=Female.Sc_FMBODY_STND_FSTHIPB_RLEASE_000LV_XA_01, time_scale=0.4,
+                       trans_time=1, time_delay=-3)
 
         hatcher.move_head_ik(group=MAIN, target_name=mrk_trent_front, duration=2.3, time_delay=1)
         hatcher.move_eye_ik(group=MAIN, target_name=mrk_trent_talk, duration=0.7, time_delay=1)
@@ -443,6 +447,9 @@ class Msn12SpragueScene(Scene):
 
         alaric.motion(group=MAIN, duration=15, anim=Female.Sc_FMHEAD_SURPRSE_IMPRESSED_000LV_XA_, trans_time=0.25,
                       time_delay=1)
+
+        trent.motion(group=MAIN, duration=4, anim=Male.Sc_MLHAND_NEUT_LEFT_000LV_A_00, trans_time=1)
+        trent.motion(group=MAIN, duration=4, anim=Male.Sc_MLHAND_NEUT_RGHT_000LV_A_00, trans_time=1)
 
         trent.facial(group=MAIN, index=170, auto_lip=True)
         darcy.facial(group=MAIN, index=180, auto_lip=True)

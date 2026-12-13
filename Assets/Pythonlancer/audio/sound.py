@@ -1,4 +1,6 @@
 import re
+
+from story.actors import Actor
 from text.dividers import SINGLE_DIVIDER
 from tools.create_id import CreateId
 from tools.audio_watcher import AudioWatcher
@@ -31,6 +33,7 @@ class VoiceLine(object):
         if language != 'en':
             return self.delivery
         override = self.delivery_en
+        override = None  # break!
         if override is None:
             getter = getattr(self.actor, 'get_delivery_en', None)
             override = getter() if getter else getattr(self.actor, 'DELIVERY_EN', None)
@@ -72,10 +75,10 @@ class VoiceLine(object):
         return re.sub(r'\(.*?\)', '', t1).replace(',,', ',')
 
     def get_ru_clean_ai_text(self):
-        return re.sub(r'\(.*?\)', '', self.ru).replace(',,', '')
+        return re.sub(r'\(.*?\)', '', self.ru).replace(',,', ',').replace('+', '')
 
     def get_en_clean_ai_text(self):
-        return re.sub(r'\(.*?\)', '', self.en).replace(',,', '')
+        return re.sub(r'\(.*?\)', '', self.en).replace(',,', ',').replace('+', '')
 
     def get_ru_ai_gen_text(self):
         return (self.get_ru_clean_ai_text()
@@ -120,10 +123,12 @@ class VoiceLine(object):
         return text
 
     def get_ru_subtitle(self):
-        return MS(
-            f'{self.actor.RU_NAME.get_ru()}:\\n{self.get_ru_sub_text()}',
-            f'{self.actor.RU_NAME.get_en()}:\\n{self.get_en_sub_text()}'
-        )
+        return self.actor.RU_NAME
+        #
+        # return MS(
+        #     f'{self.actor.RU_NAME.get_ru()}:\\n{self.get_ru_sub_text()}',
+        #     f'{self.actor.RU_NAME.get_en()}:\\n{self.get_en_sub_text()}'
+        # )
 
     def set_ids_sub(self, ids_sub):
         self.ids_sub = ids_sub
@@ -145,7 +150,7 @@ class Sound:
     def get_nickname(self):
         raise NotImplementedError
 
-    def get_ini(self):
+    def get_ini(self, sound_root=None):
         raise NotImplementedError
 
     def get_nickname_hash(self):
@@ -168,16 +173,23 @@ class SpaceSound(Sound):
     def get_nickname(self):
         return self.name
 
-    def get_ini(self):
+    def get_text_area(self):
+        return "Cinematic" if self.use_in_cinematic() else "Ingame"
+
+    def get_ini(self, sound_root=None):
         attenuation = self.get_attenuation()
-        return SINGLE_DIVIDER.join([
+        params = [
             SOUND_ARCH,
             f'msg = {self.get_nickname()}',
             f'attenuation = {attenuation if attenuation is not None else SPACE_ATTENUATION}'
-        ])
+        ]
+        if sound_root:
+            params.append(f'file = {sound_root}\\{self.get_nickname()}.wav')
+        return SINGLE_DIVIDER.join(params)
 
     def get_subtitle_content(self, russian=True, root=''):
-        return f'<Static AudioFile="{root}.utf|{self.get_nickname_hash()}" TextArea="Cinematic">{self.line.get_subtitle_text(russian)}</Static>'
+        return f'<Static TextArea="{self.get_text_area()}" Voice="{root}" Msg="{self.get_nickname()}">{self.line.get_subtitle_text(russian)}</Static>'
+        # return f'<Static AudioFile="{root}.utf|{self.get_nickname_hash()}" TextArea="Cinematic">{self.line.get_subtitle_text(russian)}</Static>'
 
 
 class CutsceneSound(Sound):

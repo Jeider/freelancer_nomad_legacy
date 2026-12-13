@@ -443,6 +443,15 @@ STATIC_NAMES = [
     Static(238469, MS('Грузовые вагоны', 'Cargo wagons')),
     Static(238470, MS('Подлетите ближе к транспорту для посадки.', 'Move closer to the transport to board.')),
     Static(238471, MS('Сейчас невозможно сесть в выбранный транспорт.', 'Cannot board the transport right now.')),
+    Static(238472, MS('Бисмарк — Бремен', 'Bismarck to Bremen')),
+    Static(238473, MS('На терминале A Бисмарка запросите груз. Перенесите магнитом воду и ширпотреб в два крепления под транспортом.\n\nДоставьте оба контейнера на станцию Бремен. Подлетите к терминалу A на расстояние до 500 м и запросите сдачу груза. Вылетите на личном корабле и подведите каждый контейнер к свободному пазу.', 'Request cargo at Bismarck terminal A. Use your magnet to load the water and consumer goods into the two mounts underneath the transport.\n\nFly to Bremen Station. Hail terminal A within 500 m and request delivery. Launch in your personal ship and guide each container into a free bay.')),
+    Static(238474, MS('Грузовой терминал Бремена', 'Bremen cargo terminal')),
+    Static(238475, MS('Ниобий с Матильды', 'Niobium from Matilda')),
+    Static(238476, MS('На терминале А Бисмарка выберите «Получить груз». Магнитом погрузите на поезд один контейнер ширпотреба.\n\nВ Омеге-15 подлетите к Матильде на 500 м и по связи выберите «Сдать груз». С личного корабля направьте контейнер магнитом в один из двух кормовых пазов.\n\nПосле приёма снова вызовите Матильду и выберите «Получить груз». Перенесите на поезд два отмеченных контейнера ниобия по 1000 единиц и сдайте их на терминале А Билефельда.', 'Hail Bismarck terminal A and select Collect cargo. Use the magnet to load one container of consumer goods onto the train.\n\nFly within 500 m of Matilda in Omega-15 and hail the miner to request delivery. From your personal ship, guide the container into either rear bay with the magnet.\n\nOnce the delivery is complete, hail Matilda again and request cargo. Load the two marked containers of niobium onto the train, 1,000 units each. Deliver both to Bielefeld terminal A.')),
+    Static(238477, MS('Газ с Эбербаха', 'Gas from Eberbach')),
+    Static(238478, MS('На терминале А Бисмарка выберите «Получить груз». Магнитом закрепите один контейнер ширпотреба под транспортом.\n\nЧерез Сигму-8 и Берлин летите в Сигму-13. В пределах 500 м от газодобытчика «Эбербах» запросите сдачу груза. Заведите контейнер в тоннель и поднимите его магнитом под потолок. Дальше станция втянет его сама.\n\nЗапросите груз у Эбербаха. Снимите с нижних креплений в тоннеле два отмеченных контейнера сжиженного газа по 1000 единиц и доставьте их на терминал А Фрипорта 3.', 'Select Collect cargo at Bismarck terminal A. Use the magnet to attach one container of consumer goods beneath the transport.\n\nFly through Sigma-8 and Berlin to Sigma-13. Hail the Eberbach gas miner within 500 m and request delivery. Guide the container into the tunnel and lift it to the ceiling with the magnet. The station will pull it in.\n\nRequest cargo from Eberbach. Take the two marked containers of liquefied gas from the mounts along the tunnel floor, 1,000 units each. Deliver both to Freeport 3 terminal A.')),
+    Static(238479, MS('Газодобытчик Эбербах', 'Gas Miner Eberbach')),
+    Static(238480, MS('Фрипорт 3', 'Freeport 3')),
 
     Static(238440, MS('Свободный лимит этой операции исчерпан', 'No allowance remains for this operation')),  # CargoLoading
     Static(238439, MS('Грузовые операции сейчас недоступны', 'Cargo operations are currently unavailable')),  # CargoLoading
@@ -506,6 +515,10 @@ STATIC_NAMES = [
     # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
     Static(238414, MS('Качество торговых путей', 'Trade lane quality')),  # GraphicsTradeLane
     Static(238415, MS('Качество гиперпрыжка', 'Hyperspace quality')),  # GraphicsHyperspace
+    Static(238490, MS('Субтитры в катсценах', 'Cutscene subtitles')),  # CutsceneSubtitles
+    Static(238491, MS('Субтитры в космосе', 'Space subtitles')),  # SpaceSubtitles
+    Static(238492, MS('Под портретом', 'Below portrait')),  # SubtitlesBelowPortrait
+    Static(238493, MS('Над радаром', 'Above radar')),  # SubtitlesAboveRadar
 
     # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
     Static(238413, MS('Выкл всё', 'All off')),  # GraphicsAllOff

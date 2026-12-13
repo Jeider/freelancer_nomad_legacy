@@ -297,13 +297,20 @@ class UniverseManager:
 
         # Satellite generation fills the root objects' trade_points lists.
         from universe.content.trade_points import get_terminal_map
-        from universe.content.cargo_routes import RheinlandSupplyRoute
+        from universe.content.cargo_routes import BremenDelivery, EberbachDelivery, MatildaDelivery, RheinlandSupplyRoute
         terminals = get_terminal_map(self)
         data_folder.sync_data_file('MISSIONS/CargoRoute/terminals.json', json.dumps(terminals, indent=2))
-        data_folder.sync_data_file('MISSIONS/CargoRoute/route.ini', RheinlandSupplyRoute(terminals).get_content())
+        data_folder.sync_data_file('MISSIONS/CargoRoute/route.ini', BremenDelivery(terminals).get_content())
+        data_folder.sync_data_file('MISSIONS/CargoRoute/legacy.ini', RheinlandSupplyRoute(terminals).get_content())
+        data_folder.sync_data_file('MISSIONS/CargoRoute/matilda.ini', MatildaDelivery(terminals).get_content())
+        data_folder.sync_data_file('MISSIONS/CargoRoute/eberbach.ini', EberbachDelivery(terminals).get_content())
 
         data_folder.sync_solar_gen_loadouts(self.get_system_loadouts())
         data_folder.sync_custom_enc_ships_loadouts(self.get_custom_enc_loadouts())
+
+        from universe.content import debris
+        if any(definition.NAME == 'debris' for definition in self.asteroid_definitions):
+            debris.sync(data_folder)
 
         for definition in self.asteroid_definitions:
             data_folder.sync_asteroid_definition(definition.get_file_name(), definition.zone.SUBFOLDER, definition.get_file_content())

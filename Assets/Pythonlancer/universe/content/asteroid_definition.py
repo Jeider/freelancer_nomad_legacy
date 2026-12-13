@@ -1,6 +1,7 @@
 from world.names import *
 
 from text.dividers import SINGLE_DIVIDER
+from universe.content import debris as debris_models
 
 SHAPES_ROCK = 'file = solar\\asteroids\\rock_shapes.ini'
 SHAPES_MINES = 'file = solar\\asteroids\\mine_shapes.ini'
@@ -644,6 +645,9 @@ def _ordinary_world_mesh_band(field, params):
         model.lower().startswith('din_debris_') for model in models)
     params['far_rocks'] = (ORDINARY_WORLD_DEBRIS_FAR_ROCKS if debris
                            else ORDINARY_WORLD_MESH_FAR_ROCKS)
+    if isinstance(field, DebrisDefinition) and name in debris_models.SYSTEMS:
+        params['dynasteroids'] = debris_models.get_field_content(name, field.zone.INDEX)
+        params['far_rocks'] += '\nprocedural_debris = 1'
     if debris and field.FIELD_DUST:
         params['field_dust'] = ORDINARY_WORLD_DEBRIS_FIELD_DUST
 # END ordinary-world mesh Band profiles v1
@@ -723,7 +727,10 @@ def _server_world_field(field, content):
     if re.search(r'(?im)^\s*asteroid\s*=\s*ast_tau29_ring_', content):
         return content
     scale = 2 if str(system.NAME).lower() in ('sig8', 'om15') else 1
-    return _convert_server_field(content, _SERVER_ASTEROID_MODELS, scale)
+    models = _SERVER_ASTEROID_MODELS
+    if isinstance(field, DebrisDefinition):
+        models += debris_models.MODELS
+    return _convert_server_field(content, models, scale)
 # END server asteroid ordinary world v1
 
 

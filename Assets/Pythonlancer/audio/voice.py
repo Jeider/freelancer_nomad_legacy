@@ -10,9 +10,10 @@ VOICE_ARCH = '[Voice]'
 class Voice:
     COMM_ANIMATIONS = []
 
-    def __init__(self, voice_name, sounds):
+    def __init__(self, voice_name, sounds, russian):
         self.voice_name = voice_name
         self.sounds = sounds
+        self.russian = russian
 
     def get_sounds(self):
         return self.sounds
@@ -47,8 +48,10 @@ class Voice:
     def get_ini(self):
         items = [self.get_root_ini()]
 
+        folder = 'MOD' if self.russian else 'MOD_ENG'
+
         for sound in self.sounds:
-            items.append(sound.get_ini())
+            items.append(sound.get_ini(sound_root=f'Audio\\{folder}\\{self.voice_name}'))
 
         return DIVIDER.join(items)
 

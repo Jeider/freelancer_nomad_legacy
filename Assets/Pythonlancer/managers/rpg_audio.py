@@ -80,7 +80,7 @@ class RpgAudioManager:
         files[f'AUDIO/RPG/{group}_sounds.ini'] = sound_bank(records).encode('utf-8')
         files[manifest_path] = audio_manifest(group, records).encode('utf-8')
         configs = {}
-        for name in ('freelancer.ini', 'freelan_en_port.ini'):
+        for name in ('freelancer.ini', 'freelan_en.ini'):
             path = self.folder.rpg_bin_path(name)
             configs[name] = register_bank(path.read_bytes(), group)
         return files, configs, records

@@ -1326,7 +1326,7 @@ entities={
          }
     },
     cameraprops={
-        fovh=22,
+        fovh=18,
         hvaspect=1.85,
         nearplane=0.2,
         farplane=5000

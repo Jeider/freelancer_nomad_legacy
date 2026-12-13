@@ -1,7 +1,4 @@
-"""Generate local parking managers from installed base rooms, without changing the game.
-
-Standalone: can also run from Pythonlancer/tools/ship_parking.py.
-"""
+"""Export parking contacts selected by Pythonlancer to an offline folder."""
 from pathlib import Path
 import argparse
 import json
@@ -92,130 +89,20 @@ def generate(game, output, *, folder=None):
         folder = data_folder_type(game)(root=output)
     if folder.get_root().resolve() != output:
         raise ValueError('DataFolder destination must match the output root')
-    reserved, factions = {}, {}
-    base = room = ''
-    for kind, row in sections(game / 'DATA/MISSIONS/mbases.ini'):
-        if kind == 'mbase':
-            base, room = one(row, 'nickname').lower(), ''
-            factions[base] = one(row, 'local_faction', 'fc_uk_grp')
-        elif kind == 'mroom':
-            room = one(row, 'nickname').lower()
-            for fixture in row.get('fixture', []):
-                reserved.setdefault((base, room), set()).add(fixture.split(',')[1].strip().lower())
-    catalog = game / 'DATA/RPG/contacts.ini'
-    if catalog.exists():
-        for kind, row in sections(catalog):
-            if kind != 'rpgcontact' or one(row, 'enabled').lower() not in ('true', '1'):
-                continue
-            rtc = sections(datafile(game, one(row, 'rtc')))
-            encounter = next(r for k, r in rtc if k == 'characterencounter')
-            base, room = [s.strip().lower() for s in one(encounter, 'location').split(',')]
-            for k, r in rtc:
-                if k == 'reserve':
-                    reserved.setdefault((base, room), set()).update(s.lower() for s in r.get('spot', []))
+    if output == game:
+        raise ValueError('Parking is published by the Pythonlancer universe generator')
 
-    files = {}
-    config_path = game / 'DATA/RPG/ship_parking.ini'
-    config = config_path.read_text(encoding='utf-8-sig') if config_path.exists() else (
-        '; Permanent parking rights per character and base. Restart after editing.\n'
-        '[ParkingDefaults]\nmax_slots = 3\ninitial_slots = 0\nslot_price = 20000\n')
-    overrides = {one(r, 'base').lower(): r for k, r in sections(config_path) if k == 'parkingbase'} if config_path.exists() else {}
-    entries, skipped = [], []
-    seen = {}
-    catalog_text = '; Generated parking managers; independent of story contacts.\n'
-    for kind, row in sections(game / 'DATA/UNIVERSE/universe.ini'):
-        if kind != 'base':
-            continue
-        base = one(row, 'nickname').lower()
-        if base == 'the_intro_base':
-            skipped.append(dict(base=base, reason='Intro base has no parking commandant'))
-            continue
-        definition_path = one(row, 'file').lower()
-        if base in seen:
-            # Universe::GBases.insert keeps the first record for a duplicate nickname.
-            continue
-        seen[base] = definition_path
-        base_file = datafile(game, one(row, 'file'))
-        if not base_file.is_file():
-            skipped.append(dict(base=base, reason='Missing base definition: ' + one(row, 'file')))
-            continue
-        rooms = [r for k, r in sections(base_file) if k == 'room' and one(r, 'nickname').lower() == 'bar']
-        if not rooms:
-            skipped.append(dict(base=base, reason='No bar'))
-            continue
-        room = one(rooms[0], 'nickname')
-        definition = sections(datafile(game, one(rooms[0], 'file')))
-        layouts = [datafile(game, p) for k, r in definition if k == 'room_info' for p in r.get('set_script', [])]
-        layout = b'\n'.join(p.read_bytes() for p in layouts)
-        candidates = sorted(set(re.findall(rb'Zg/NPC/m[A-Za-z0-9_/]+/A/(?:Stand|SitLow)', layout)),
-                            key=lambda p: (not p.endswith(b'/Stand'), p))
-        spot = None
-        for candidate in candidates:
-            prefix = candidate.decode().rsplit('/A/', 1)[0].replace('Zg/', 'Zs/', 1)
-            if (candidate.decode().lower() not in reserved.get((base, room.lower()), set()) and
-                (prefix + '/P/Stand').encode() in layout and (prefix + '/PCU/Camera').encode() in layout):
-                spot = candidate.decode()
-                break
-        if spot is None:
-            skipped.append(dict(base=base, reason='No free NPC marker with player/camera markers'))
-            continue
-        seller = 'park_' + base.removesuffix('_base')
-        assert len(seller) < 32
-        if base in overrides and one(overrides[base], 'seller') != seller:
-            skipped.append(dict(base=base, reason='Custom seller configured; preserve authored contact'))
-            continue
-        path = f'RPG/parking/{base}.ini'
-        fidget = 'fidget_stand_male_01.thn' if spot.endswith('/Stand') else 'fidget_sit_male_01.thn'
-        catalog_text += f'\n[RpgContact]\nnickname = {seller}\nenabled = true\nbase = {base}\nrtc = {path.replace("/", chr(92))}\n'
-        if base not in overrides:
-            config += f'\n[ParkingBase]\nbase = {base}\nseller = {seller}\n'
-        files['DATA/' + path] = f'''[CharacterEncounter]
-Location = {base}, {room}
-choices = true
+    project = game / 'Assets/Pythonlancer'
+    registry = json.loads((project / 'story/rpg/parking_commandants.json').read_text(encoding='utf-8'))
 
-[Reserve]
-spot = {spot}
-
-[Char]
-npc = {seller}
-actor = {seller}
-spot = {spot}
-fidget = scripts\\extras\\{fidget}
-
-[NPC]
-nickname = {seller}
-body = pl_male1_journeyman_body
-head = br_brighton_head
-lefthand = benchmark_male_hand_left
-righthand = benchmark_male_hand_right
-affiliation = {factions.get(base, 'fc_uk_grp')}
-voice = rvp101
-individual_name = {NAME_ID}
-
-''' + dialogue(base, seller)
-        # Authored voiced parking contacts own their costume and external graph.
-        # A world/parking regeneration must retain them and their reserved marker.
-        existing = datafile(game, path)
-        if existing.is_file() and any(k == 'characterencounter' and one(r, 'dialog')
-                                      for k, r in sections(existing)):
-            authored = sections(existing)
-            actor = next((r for k, r in authored if k == 'char' and one(r, 'npc') == seller), None)
-            if actor is None:
-                raise ValueError('Authored parking contact has no matching seller: ' + path)
-            spot = one(actor, 'spot')
-            files['DATA/' + path] = existing.read_bytes()
-        entries.append(dict(base=base, seller=seller, room=room, spot=spot))
-    from files.rpg_reputation import parking_rules
-    config = re.sub(r'\n\[ParkingBase\]\s*\nbase\s*=\s*the_intro_base\s*\n(?:.*\n){0,4}', '\n', config, flags=re.I)
-    files['DATA/RPG/ship_parking.ini'] = parking_rules(config, factions)
-    files['DATA/RPG/parking_contacts.ini'] = catalog_text
-    assert (game / 'DATA/RPG/dialogue_choice.thn').is_file(), 'Install RPG dialog scene first'
-    folder.sync_ship_parking({relative.removeprefix('DATA/'): text for relative, text in files.items()})
-    folder.remove_data_file('RPG/parking/the_intro_base.ini')
-    report = dict(managers=entries, skipped=skipped)
+    from managers.parking_commandants import plan
+    files, _, managers = plan(project, folder, registry)
+    contacts = {name: content for name, content in files.items()
+                if name in ('RPG/ship_parking.ini', 'RPG/parking_contacts.ini') or name.startswith('RPG/parking/')}
+    folder.sync_ship_parking(contacts)
+    report = dict(managers=managers)
     (output / 'parking_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding='utf-8')
-    print(f'Generated {len(entries)} parking managers; {len(skipped)} bases skipped. Report: {output / "parking_report.json"}')
-    return files, report
+    return {'DATA/' + path: content for path, content in contacts.items()}, report
 
 
 if __name__ == '__main__':

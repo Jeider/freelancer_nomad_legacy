@@ -155,6 +155,7 @@ class EdisonTrent(Actor):
     STEOS_ID = 10092
     # STEOS_PITCH = 0
     # STEOS_SPEED = 1.13
+    VOICE_DELIVERY = HIGH_PITCH_NOT_FAST
 
 
 class EdisonTrentHolo(Actor):
@@ -252,8 +253,8 @@ class King(Actor):
     STEOS_ID = 218
     STEOS_PITCH = 0.2
     STEOS_SPEED = 1
-    VOICE_DELIVERY = LOW_PITCH
-    DELIVERY_EN = performance.DETERMINED
+    VOICE_DELIVERY = VERY_LOW_PITCH_FAST
+    DELIVERY_EN = performance.ANGRY
 
 
 class Tilton(Actor):
@@ -264,6 +265,7 @@ class Tilton(Actor):
     STEOS_ID = 266
     STEOS_PITCH = -0.5
     STEOS_SPEED = 0.9
+    VOICE_DELIVERY = LOW_PITCH_FAST
 
 
 class Washington(Actor):
@@ -286,9 +288,11 @@ class Rockford(Actor):
     STEOS_PITCH = 0.2
     STEOS_SPEED = 1.05
     # RU!
-    VOICE_DELIVERY = MIDDLE_AGED_SLOW  # LOW_PITCH
+    # VOICE_DELIVERY = MIDDLE_AGED_SLOW  # LOW_PITCH
     # EN!
-    # VOICE_DELIVERY = HIGH_PITCH_NOT_FAST  # LOW_PITCH
+    VOICE_DELIVERY = HIGH_PITCH_NOT_FAST  # LOW_PITCH
+    DELIVERY_EN = performance.DETERMINED
+
 
 
 class RockfordStation(Actor):
@@ -318,6 +322,7 @@ class DetroitDispatcher(Actor):
     NAME = 'dispatcher'
     COMM_APPEARANCE = 'br_kaitlyn_head, br_kaitlyn_body, prop_neuralnet_e'
     STEOS_ID = 13103
+    VOICE_DELIVERY = HIGH_PITCH_FAST
 
 
 class ClarkResearch(Actor):
@@ -328,6 +333,7 @@ class ClarkResearch(Actor):
     STEOS_ID = 287
     STEOS_SPEED = 1
     STEOS_PITCH = 0.15
+    VOICE_DELIVERY = HIGH_PITCH_FAST
 
 
 class Sigma17Trader(Actor):
@@ -344,6 +350,7 @@ class Sigma17Police(Actor):
     NAME = 'police'
     COMM_APPEARANCE = 'li_captain_head, li_male_elite_body, comm_li_elite'
     STEOS_ID = 13092
+    VOICE_DELIVERY = HIGH_PITCH_FAST
 
 
 class Sigma17Assassin(Actor):
@@ -377,6 +384,7 @@ class Punisher(Actor):
     NAME = 'punisher'
     COMM_APPEARANCE = 'rh_sales_head, rh_male_elite_body, comm_rh_elite'
     STEOS_ID = 248
+    VOICE_DELIVERY = LOW_PITCH
 
 
 class PunisherCatcher(Actor):
@@ -386,6 +394,7 @@ class PunisherCatcher(Actor):
     COMM_APPEARANCE = 'rh_sales_head, rh_male_elite_body, comm_rh_elite'
     STEOS_ID = 687
     STEOS_PITCH = 0
+    VOICE_DELIVERY = HIGH_PITCH_FAST
 
 
 class Informer(King):
@@ -393,6 +402,7 @@ class Informer(King):
     TYPE = ACTOR_MALE
     NAME = 'informer'
     COMM_APPEARANCE = 'null, robot_body_E'
+    VOICE_DELIVERY = HIGH_PITCH_SLOW
 
 
 class LogosRobot(King):
@@ -412,6 +422,7 @@ class Neuralnet(Actor):
     COMM_APPEARANCE = 'null, robot_body_E'
     STEOS_ID = 219
     ATTENUATION = 0
+    VOICE_DELIVERY = HIGH_PITCH_FAST
 
 
 class Adelmar(Actor):
@@ -553,6 +564,7 @@ class KusariCaptain(Actor):
     NAME = 'captain'
     COMM_APPEARANCE = 'ku_bartender_head, ku_male_guard_body'
     STEOS_ID = 10090
+    VOICE_DELIVERY = MODERATE_PITCH_FAST
 
 
 class Missouri(Actor):
@@ -573,6 +585,7 @@ class SphereMissouri(Actor):
     STEOS_ID = 218
     STEOS_PITCH = 1
     STEOS_SPEED = 1.2
+    VOICE_DELIVERY = LOW_PITCH_FAST
 
 
 class Sigma8Outpost(Actor):
@@ -686,6 +699,7 @@ class Kruger(Actor):
     NAME = 'kruger'
     COMM_APPEARANCE = 'li_captain_head, li_male_elite_body'
     STEOS_ID = 248
+    VOICE_DELIVERY = HIGH_PITCH_FAST
 
 
 class Omaha(Actor):
@@ -697,6 +711,7 @@ class Omaha(Actor):
     STEOS_PITCH = 0.2
     # STEOS_SPEED = 1.1
     STEOS_SPEED = 1
+    VOICE_DELIVERY = VERY_LOW_PITCH
 
 
 
@@ -708,6 +723,7 @@ class PromDread1(Actor):
     STEOS_ID = 13092
     # STEOS_PITCH = 0.2
     # STEOS_SPEED = 1.1
+    VOICE_DELIVERY = LOW_PITCH_NOT_FAST
 
 
 class PromDread2(Actor):
@@ -718,6 +734,7 @@ class PromDread2(Actor):
     STEOS_ID = 220
     STEOS_PITCH = 0.2
     STEOS_SPEED = 1.1
+    VOICE_DELIVERY = LOW_PITCH
 
 
 class FortBush(Actor):
@@ -744,6 +761,7 @@ class CruiserCaptain(Actor):
     NAME = 'captain'
     COMM_APPEARANCE = 'li_captain_head, li_male_elite_body, comm_li_elite'
     STEOS_ID = 13092
+    VOICE_DELIVERY = LOW_PITCH_SLOW
 
 
 class JabbaBandit(Actor):
@@ -847,7 +865,8 @@ class Yamamoto(Actor):
     COMM_APPEARANCE = 'ku_tenji_head, pi_pirate4_body'
     CUTSCENE_APPEARANCE = 'tenji'
     STEOS_ID = 10029
-    VOICE_DELIVERY = VERY_LOW_PITCH_SLOW
+    VOICE_DELIVERY = VERY_LOW_PITCH_FAST
+
 
 
 class Hassler(Actor):
@@ -857,7 +876,7 @@ class Hassler(Actor):
     COMM_APPEARANCE = 'rh_hassler_head, rh_hassler_body, comm_rh_reichman'
     CUTSCENE_APPEARANCE = 'hassler'
     STEOS_ID = 10071
-    VOICE_DELIVERY = MIDDLE_AGED_SLOW
+    VOICE_DELIVERY = MIDDLE_AGED_VERY_SLOW
 
 
 class Jameson(Actor):
@@ -1011,6 +1030,7 @@ class Matome(Actor):
     NAME = 'matome'
     COMM_APPEARANCE = 'ge_male2_head, ku_male_guard_body, prop_neuralnet_e'
     STEOS_ID = 119  # 10090
+    VOICE_DELIVERY = VERY_LOW_PITCH_XFAST
 
 
 class SakuraOne(Actor):
@@ -1019,6 +1039,7 @@ class SakuraOne(Actor):
     NAME = 'sakura'
     COMM_APPEARANCE = 'ku_sales_head, ku_male_guard_body, comm_ku_guard'
     STEOS_ID = 193  # 10090
+    VOICE_DELIVERY = LOW_PITCH
 
 
 class Chrysanthemum(Actor):
@@ -1027,7 +1048,8 @@ class Chrysanthemum(Actor):
     NAME = 'chrys'
     COMM_APPEARANCE = 'ku_kym_head, ku_kym_body, prop_neuralnet_d'
     STEOS_ID = 10061
-    VOICE_DELIVERY = MODERATE_PITCH
+    # VOICE_DELIVERY = MODERATE_PITCH  # RU!
+    VOICE_DELIVERY = HIGH_PITCH_FAST
 
 
 class ChrysanthemumTrain(Actor):
@@ -1215,6 +1237,7 @@ class BartenderFixture(Actor):
     RU_NAME = MS('Стандартный бармен', 'Bartender')
     TYPE = ACTOR_MALE
     NAME = 'bartender'
+    CUTSCENE_APPEARANCE = 'musashi_bartender'
 
 
 class MusashiBartender(Actor):
