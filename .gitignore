@@ -173,3 +173,27 @@ Assets/UTF_XML/MASS_DUST
 Assets/TRACKS/FILES
 Assets/TRACKS/FILES/tmp-fl.ini
 Assets/TRACKS/FILES/tmp.ini
+
+# External x64 runtime for optional DLSS 5 Neural Rendering
+nvngx_dlssnr.dll
+
+# Game binaries are supplied in the starter ZIP. Keep INI and other source files in Git.
+/bin/**/*.exe
+/bin/**/*.dll
+/bin/**/*.addon32
+/bin/**/*.addon64
+/bin/**/*.pdb
+/bin/**/*.ilk
+/bin/**/*.obj
+/bin/**/*.lib
+/bin/**/*.exp
+/bin/**/*.dmp
+/bin/**/*.exe.before_*
+/bin/**/*.dll.before_*
+/bin/**/*.ini.before_*
+/bin/**/*.log
+/bin/**/*.log[0-9]*
+
+# Keep the frozen base manifest in Git. Local publisher cache and ZIPs stay here.
+/BUILDS/NomadRelease/*
+!/BUILDS/NomadRelease/release.json
