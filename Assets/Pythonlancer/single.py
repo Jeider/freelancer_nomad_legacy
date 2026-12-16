@@ -31,7 +31,7 @@ from managers.jinja_manager import JinjaTemplateManager
 from story.cutscenes.meta import LipSyncManager
 from story import math
 
-from universe.audio.infocard import INFO_RU
+from universe.audio import infocard
 
 from universe.audio.manager import PilotManager
 from universe.audio import pilot, pilot_en
@@ -243,31 +243,31 @@ def test_steos():
 
     core = get_core()
 
-    the_pilot = dispatcher_en.EngMaleDispatcher(core=core)
+    # the_pilot = dispatcher_en.EngMaleDispatcher(core=core)
     # the_pilot = pilot.PirateThree(core=core)
     # the_pilot = pilot_en.EngLegalOne(core=core)
     #
-    TempPilot.prepare_temp_folders(the_pilot)
-    TempPilot.fill_audio(the_pilot, skip=True)
-
-    TempPilot.fill_files_for_xml(the_pilot, russian=False)
+    # TempPilot.prepare_temp_folders(the_pilot)
+    # TempPilot.fill_audio(the_pilot, skip=True)
+    #
+    # TempPilot.fill_files_for_xml(the_pilot, russian=False)
     # TempPilot.build_voice_xml(the_pilot)
     #
 
-    return
+    # return
 
 
 
     ### PILOTS
 
 
+    #
+    # PilotManager().prepare_pilots_audio()
+    #
+    # return
 
-    PilotManager().prepare_pilots_audio()
-
-    return
-
-    # the_pilot = nnvoice_eng.NNVoiceEng()
-    the_pilot = nnvoice.NNVoice()
+    the_pilot = nnvoice_eng.NNVoiceEng(core)
+    # the_pilot = nnvoice.NNVoice(core)
 
     TempPilot.prepare_temp_folders(the_pilot)
     TempPilot.fill_audio(the_pilot, skip=True)
@@ -560,14 +560,16 @@ class KingHigh(actors.King):
 def sound_direct():
     # items = HELP_LINES.items()
 
-    items = INFO_RU.items()
+    source = infocard.INFO_2_RU
+    actor = actors.Neuralnet
+
     output_folder = FileWriter.get_subfolder('help')
-    for key, line in items:
+    for key, line in source.items():
         # file_name = f"{index:03d}.mp3"
         file_name = output_path(f"{key}.mp3").name
         line = line.replace(',,', ',')
         if not (output_folder / file_name).exists():
-            audio_folder.AudioFolder.generate_simple_sound(output_folder / file_name, actors.Neuralnet, line)
+            audio_folder.AudioFolder.generate_simple_sound(output_folder / file_name, actor, line)
             print(file_name)
 
     # text = 'Проклятие!'

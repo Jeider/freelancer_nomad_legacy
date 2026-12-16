@@ -9530,6 +9530,1104 @@
       "sha256": "6352453703ad59a06ee2dbc836aa463f0c205636d63a507ec5a1da50a9c81348",
       "duration": 1.0994583333333334,
       "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_water_extra.wav"
+    },
+    "cr_collect_01+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_01+.wav",
+      "sha256": "e66b593df4343e36b8644913fb0574f810cf53aeb1c07330e20c8566ef48e9f2",
+      "duration": 1.7668333333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_01+.wav"
+    },
+    "cr_collect_02+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_02+.wav",
+      "sha256": "2fa1f239d3f7f54e1c7498d213333d7537ad961e871f22ec0bb143af10ab5feb",
+      "duration": 2.0795833333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_02+.wav"
+    },
+    "cr_collect_03+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_03+.wav",
+      "sha256": "b5963caea1fc10b766e709572d203344007a95c04beb8b35fde1b88464a75ada",
+      "duration": 1.409,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_03+.wav"
+    },
+    "cr_collect_04+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_04+.wav",
+      "sha256": "f721f68d4ab3c1699c958d8ab2c66f249041964e735b46cfa3a396e4551f03d2",
+      "duration": 2.364,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_04+.wav"
+    },
+    "cr_collect_05+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_05+.wav",
+      "sha256": "ef45164fc74137b6c41554f67881b7834b7686693de1c00f4c3904b96d05dc40",
+      "duration": 1.9849166666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_05+.wav"
+    },
+    "cr_collect_06+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_06+.wav",
+      "sha256": "be15b37b6ce3883731ef4c8d1889547a48a3aa0ab2a7b47fe85d116f58ed3e20",
+      "duration": 1.841125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_06+.wav"
+    },
+    "cr_collect_07+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_07+.wav",
+      "sha256": "62237ad4978fab125442e546001139feeb30b4ce3b97642bbe68ffe951b71c92",
+      "duration": 1.6792916666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_07+.wav"
+    },
+    "cr_collect_08+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_08+.wav",
+      "sha256": "998b851d52dfd9c183f5f226353a514af7d4a72a7a86b719f5522dad6585ad7b",
+      "duration": 1.8760833333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_08+.wav"
+    },
+    "cr_collect_09+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_09+.wav",
+      "sha256": "83bb54e7a6b836304609c41390823152434a16210c980bc95f193532a19ec2ec",
+      "duration": 1.6725833333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_09+.wav"
+    },
+    "cr_collect_10+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_collect_10+.wav",
+      "sha256": "61c6a562e3c1cd58383251f93c9cc1dbed3a1183082beef6539e4bad86753b79",
+      "duration": 1.678,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_collect_10+.wav"
+    },
+    "cr_deliver_01+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_01+.wav",
+      "sha256": "e2742a8281b8e9cbcaab86a97887b2121371291a752520e59793cc7d62f4c8c8",
+      "duration": 2.638333333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_01+.wav"
+    },
+    "cr_deliver_02+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_02+.wav",
+      "sha256": "5aaaf439add8617f4195d749339de9518e3c3e61e584278a76cc9c888f537bdc",
+      "duration": 1.5902083333333332,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_02+.wav"
+    },
+    "cr_deliver_03+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_03+.wav",
+      "sha256": "c71fe558676d7c8d67d611ae389477c81bb7dacc303b31e3d7189d8fc35f2cc0",
+      "duration": 1.6322916666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_03+.wav"
+    },
+    "cr_deliver_04+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_04+.wav",
+      "sha256": "f0aadff5ba772c2fec7ea14d615a0dfff12e5892b2a761f51d7d0f6905abd1aa",
+      "duration": 1.4430833333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_04+.wav"
+    },
+    "cr_deliver_05+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_05+.wav",
+      "sha256": "a179165b278fc0ca61cb88e55dc9d06e3fd8d0c761aac04746beb52c8a23126a",
+      "duration": 2.5841666666666665,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_05+.wav"
+    },
+    "cr_deliver_06+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_06+.wav",
+      "sha256": "1837b182605e81d524a70bbe07b2116dcaba2da605746db7b9ac2afa447d4a6b",
+      "duration": 1.6304583333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_06+.wav"
+    },
+    "cr_deliver_07+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_07+.wav",
+      "sha256": "0e02d73d8110abcdf3568b414dcd3a172e520580c8efa7e6b61bd657a1a8131f",
+      "duration": 1.9554166666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_07+.wav"
+    },
+    "cr_deliver_08+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_08+.wav",
+      "sha256": "5384b5d42b343ca64fa6360be939656d68db5c415f568e6193e35e7212dae5f1",
+      "duration": 1.1404583333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_08+.wav"
+    },
+    "cr_deliver_09+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_09+.wav",
+      "sha256": "a31eac7b21f13a4fc010b918024537df38a66980470aeea639c0b658148f4b93",
+      "duration": 1.4617083333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_09+.wav"
+    },
+    "cr_deliver_10+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_deliver_10+.wav",
+      "sha256": "ed0e1c43e92688bfd002ed279444023a4f724cacda4aefe332b00b8c9c1af304",
+      "duration": 2.124,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_deliver_10+.wav"
+    },
+    "cr_license_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_01-.wav",
+      "sha256": "c9cba62ef4549f5e3ef27c20d07efd0e1e29b4237768e641e675ef8437d7dcef",
+      "duration": 7.153041666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_01-.wav"
+    },
+    "cr_license_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_02-.wav",
+      "sha256": "fb8e184e5470e15f45cd52541d99f66475eb61ff68cbc76b046a4f4b58283422",
+      "duration": 5.398041666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_02-.wav"
+    },
+    "cr_license_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_03-.wav",
+      "sha256": "b0a12400ba5bc4fa85705d2393a3a70752e78fed17eb17ca6d67d0e0a3100f53",
+      "duration": 5.529625,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_03-.wav"
+    },
+    "cr_license_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_04-.wav",
+      "sha256": "98a7e9f793abdee90d8cda1edd88df81b2c804809c7ed3b4d934b3e5b1e2be85",
+      "duration": 5.387166666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_04-.wav"
+    },
+    "cr_license_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_05-.wav",
+      "sha256": "128c6be1118a6d251a105699b9ce48a789b97f20f8700b6bde057fd33e52818e",
+      "duration": 4.435416666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_05-.wav"
+    },
+    "cr_license_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_06-.wav",
+      "sha256": "a02a64ac0e1c76cb9b2a5a33ab9aaa1f882a3c799b4aa8f64cd6622f484c61ad",
+      "duration": 5.384916666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_06-.wav"
+    },
+    "cr_license_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_07-.wav",
+      "sha256": "6294fbd1a051e25c348650c56dfa47fd6a26582939f34382176ae3e4b7f79088",
+      "duration": 5.656875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_07-.wav"
+    },
+    "cr_license_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_08-.wav",
+      "sha256": "b3c517a8e6c2a1ba15b81b12f2938ddc0ac4aa3aeb84ba919b3c7f268fe28b64",
+      "duration": 5.576625,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_08-.wav"
+    },
+    "cr_license_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_09-.wav",
+      "sha256": "812c7299a60568fe718d82b346333dd5767fbe4d0e7292a96a5a7677dad0e4cc",
+      "duration": 5.236958333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_09-.wav"
+    },
+    "cr_license_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_license_10-.wav",
+      "sha256": "670bd29a11accec8213c0e644e39fe349685cc4da2e63711acbfc4ecd19431d6",
+      "duration": 4.99275,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_license_10-.wav"
+    },
+    "cr_request_pickup_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_01-.wav",
+      "sha256": "9a823803d16519d72c4b6620dd86058ee002c31632e981f186c398290ce6154b",
+      "duration": 3.320125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_01-.wav"
+    },
+    "cr_request_pickup_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_02-.wav",
+      "sha256": "cb4526f787f55995d037af904b4052924079adf43df6be5556dc5199ce0a2f2c",
+      "duration": 3.3484166666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_02-.wav"
+    },
+    "cr_request_pickup_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_03-.wav",
+      "sha256": "703d0d24d05939351e511f84e3500b6c6c6ba5ab99ad6f9767ec16981c7bf4bf",
+      "duration": 3.8517916666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_03-.wav"
+    },
+    "cr_request_pickup_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_04-.wav",
+      "sha256": "e5e5e0d98251d99dc0645305eb2e38841eee8624e2be94a45193b3648b8f7c85",
+      "duration": 3.5080416666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_04-.wav"
+    },
+    "cr_request_pickup_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_05-.wav",
+      "sha256": "f94f0642a95ccee1b25202ab18abb127f3a0c5523bfe1d842d5c6758695ac59b",
+      "duration": 4.172833333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_05-.wav"
+    },
+    "cr_request_pickup_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_06-.wav",
+      "sha256": "362a6ae7c495556e1cd1b68870b7a180f8f02fb8dfa99b90d70d05b5d2acac3d",
+      "duration": 3.1938333333333335,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_06-.wav"
+    },
+    "cr_request_pickup_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_07-.wav",
+      "sha256": "5bc9f28587c9df967a781a33836b1e1d5eaf6846a9884feaae52fcaeb6c87898",
+      "duration": 3.7732083333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_07-.wav"
+    },
+    "cr_request_pickup_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_08-.wav",
+      "sha256": "5cf1e7c0bf4cad531389449e65c299e2123bcdb4f0308d42da19a655568908d6",
+      "duration": 4.337166666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_08-.wav"
+    },
+    "cr_request_pickup_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_09-.wav",
+      "sha256": "8b4060f39db994abbb529b9621b4cd6f1aba67ec41f0f48e13fc88893f450a76",
+      "duration": 3.972875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_09-.wav"
+    },
+    "cr_request_pickup_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_pickup_10-.wav",
+      "sha256": "c7316dd7f61ac7a0a10c88ebd15323fd829a3a5f87461f82549df32a72abd330",
+      "duration": 3.932375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_pickup_10-.wav"
+    },
+    "cr_request_delivery_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_01-.wav",
+      "sha256": "36f5faf61087c1928d0cb4913f1be5a2fa365dd3865835cf67c94703da4f75cf",
+      "duration": 3.087,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_01-.wav"
+    },
+    "cr_request_delivery_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_02-.wav",
+      "sha256": "1d8b09fede3cb7b03cb7eca152774faf0f1caa3d42f3e29ff495a2a03181f297",
+      "duration": 3.448958333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_02-.wav"
+    },
+    "cr_request_delivery_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_03-.wav",
+      "sha256": "55914e8cb5fc044709d933e346aa1ea9400c4edc211520efa81915eef2e04992",
+      "duration": 3.8039583333333336,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_03-.wav"
+    },
+    "cr_request_delivery_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_04-.wav",
+      "sha256": "ffae801a62c7b0e15aa866e0ce7bbb8c953da55acb3c521cfb25ded75637dcc2",
+      "duration": 2.6126666666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_04-.wav"
+    },
+    "cr_request_delivery_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_05-.wav",
+      "sha256": "e46c762b68f3d8cf545ab6c38f4584c023f28ed14bb7c295033e0924e9c0dbe1",
+      "duration": 2.959375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_05-.wav"
+    },
+    "cr_request_delivery_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_06-.wav",
+      "sha256": "827169d3b6c6922e3714482305006190faa3f3f80a24bfceab615d4219cb3b92",
+      "duration": 4.044625,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_06-.wav"
+    },
+    "cr_request_delivery_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_07-.wav",
+      "sha256": "df54cfb71d9d84fe1f7ba95fb8320afb486831267f8aa6a0d6ff7ff8dd2afeb9",
+      "duration": 2.9742083333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_07-.wav"
+    },
+    "cr_request_delivery_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_08-.wav",
+      "sha256": "5bedb5fca45513cd96850b10734b2c11c68b7bb4decb8af8103d7315c76a0f2c",
+      "duration": 4.031625,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_08-.wav"
+    },
+    "cr_request_delivery_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_09-.wav",
+      "sha256": "60058a25d9d0e235283c0468203662e9fee82f335f949de8b5383c6181aed9df",
+      "duration": 3.819875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_09-.wav"
+    },
+    "cr_request_delivery_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_request_delivery_10-.wav",
+      "sha256": "a084609f4186a8bc85c633083f4c1bc8c312102c45a5d24a4551649f2ea13494",
+      "duration": 4.1513333333333335,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_request_delivery_10-.wav"
+    },
+    "cr_leave_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_01-.wav",
+      "sha256": "1e854da78aa000d4c4a97ca130e8aa1d58922dc99793660d2b632f75af2e7808",
+      "duration": 2.7924166666666665,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_01-.wav"
+    },
+    "cr_leave_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_02-.wav",
+      "sha256": "a8848fd76b729bc8ab457c534b275c88bba5f129fa4ab1a54f352a9c9611c0c4",
+      "duration": 2.363375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_02-.wav"
+    },
+    "cr_leave_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_03-.wav",
+      "sha256": "14186b8dd438fba9843461c547e47314203ac677aa08d5a81b6a947d98c3359d",
+      "duration": 2.7255,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_03-.wav"
+    },
+    "cr_leave_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_04-.wav",
+      "sha256": "02d2d07107bd04468d08258dc432914b7ec1475df74f928761382ac99af74f33",
+      "duration": 3.731333333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_04-.wav"
+    },
+    "cr_leave_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_05-.wav",
+      "sha256": "7f3698a26640ecda3c1ec1426a9cdbf1a2beda726cbb411bf1cd7d7222b8454d",
+      "duration": 1.9888333333333332,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_05-.wav"
+    },
+    "cr_leave_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_06-.wav",
+      "sha256": "fc4385a680fd38c18c1bb3566cd500f9263a7900918022e495816723afd79727",
+      "duration": 2.616041666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_06-.wav"
+    },
+    "cr_leave_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_07-.wav",
+      "sha256": "6a7f3aba845cd1f21fd55032d014b19d57378a81fd69f98a364e919675d36a8e",
+      "duration": 4.015,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_07-.wav"
+    },
+    "cr_leave_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_08-.wav",
+      "sha256": "3859e74bee35a6384dd672e235dbfa81f92dd0cde1ef153b8ca56cd8d742f19d",
+      "duration": 3.0658333333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_08-.wav"
+    },
+    "cr_leave_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_09-.wav",
+      "sha256": "d6cf1bad9bc412e331e4947ec2ab49648754516a045a3f4f4f3061dfdeb096c1",
+      "duration": 1.896,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_09-.wav"
+    },
+    "cr_leave_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_leave_10-.wav",
+      "sha256": "c02ae21320901f80a8657e63be5b19778d61307865691be74733340204aae39f",
+      "duration": 2.1325416666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_leave_10-.wav"
+    },
+    "cr_board_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_01-.wav",
+      "sha256": "71e8206af8b8e8713c2ab1e7cff239cceb9db1d46776d5934123b12b7a5895f2",
+      "duration": 2.5585833333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_01-.wav"
+    },
+    "cr_board_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_02-.wav",
+      "sha256": "578419810c40a7628ee0abae0cf1146697ac40dd937f1b3e4d4e798280ddbec4",
+      "duration": 2.5712916666666668,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_02-.wav"
+    },
+    "cr_board_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_03-.wav",
+      "sha256": "a64e0d08979d875e3a8a2e23dd91cd98a102bbceba838c728fa293b656aec1c5",
+      "duration": 2.4385833333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_03-.wav"
+    },
+    "cr_board_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_04-.wav",
+      "sha256": "5057198dfd7b039dfd565210bd20b151128b213b7436989faee9fc4c5ecf4d9f",
+      "duration": 2.744375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_04-.wav"
+    },
+    "cr_board_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_05-.wav",
+      "sha256": "e1a025256f39abc290428dc81ecd1071cd48683b1d16466f5277ca279d8fd96e",
+      "duration": 1.5737083333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_05-.wav"
+    },
+    "cr_board_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_06-.wav",
+      "sha256": "e09cc99be400a8ecf7bfe24b9d6ac104ae98e1a9f92b27d1fc32ae1724bb9899",
+      "duration": 1.950625,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_06-.wav"
+    },
+    "cr_board_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_07-.wav",
+      "sha256": "dd10b6228855c02a6ed61e1b26887af20c47ae22465720b3a8ec10b143c49025",
+      "duration": 2.243875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_07-.wav"
+    },
+    "cr_board_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_08-.wav",
+      "sha256": "57ed756da5f2baa3d1a62c33a20f63b41bb1a989b9e3c08f091502e406a58ddb",
+      "duration": 1.876625,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_08-.wav"
+    },
+    "cr_board_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_09-.wav",
+      "sha256": "78f27fe40f9d3be29395b0fd2f2e70301e8dc2865e0d92461e4440e043be0327",
+      "duration": 2.2801666666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_09-.wav"
+    },
+    "cr_board_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_board_10-.wav",
+      "sha256": "531eb4cff940d7302b2f500a49349a170cc3c57ababe122f8a320990c0f0307a",
+      "duration": 2.48425,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_board_10-.wav"
+    },
+    "cr_wrong_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_01-.wav",
+      "sha256": "3f6a502d24bf6f26a7e6921e25895fc9a6c9a2a67bc1f72eeb5797155b32f3d9",
+      "duration": 5.137291666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_01-.wav"
+    },
+    "cr_wrong_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_02-.wav",
+      "sha256": "7ae015a500a22b0864650829e3970022c501392158837f14e5ea8827bcbd7589",
+      "duration": 3.804666666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_02-.wav"
+    },
+    "cr_wrong_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_03-.wav",
+      "sha256": "8ce96e417a38fd86fff4fc10d213dffe67b167f025a9ffe1973921b049207fd4",
+      "duration": 4.481416666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_03-.wav"
+    },
+    "cr_wrong_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_04-.wav",
+      "sha256": "c4329b3ed6b1001939618791338c393273c32dfcf9c5edbeeb3241878ec2fd82",
+      "duration": 4.148291666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_04-.wav"
+    },
+    "cr_wrong_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_05-.wav",
+      "sha256": "5704e5ed40e25ba2865e09e08483c3c01fcbd24db52ca45cf52262ed4b1029e9",
+      "duration": 4.1939166666666665,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_05-.wav"
+    },
+    "cr_wrong_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_06-.wav",
+      "sha256": "e2d952e6382ba3dd05258ee3feccdcc6334374008970d06cb2999c526cdc8470",
+      "duration": 2.96925,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_06-.wav"
+    },
+    "cr_wrong_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_07-.wav",
+      "sha256": "30c868866b386e3d6471fd4751fd99a88d0c90a305e3eb1ffd6b5ecbff830ffb",
+      "duration": 4.127791666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_07-.wav"
+    },
+    "cr_wrong_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_08-.wav",
+      "sha256": "783bd77e251307e725a1957f1717b62702046beb2c2db9d26712d3d871a6d331",
+      "duration": 4.41275,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_08-.wav"
+    },
+    "cr_wrong_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_09-.wav",
+      "sha256": "3cd8cdb8d750d3d285ab018162c7349cefe14f95083d3aeebb73636ce80dc536",
+      "duration": 3.821375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_09-.wav"
+    },
+    "cr_wrong_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_wrong_10-.wav",
+      "sha256": "3d48bb23d77c8aa1e988f245268a3c14ead4ed679db35d824a4218407a39b50c",
+      "duration": 4.018,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_wrong_10-.wav"
+    },
+    "cr_paid_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_01-.wav",
+      "sha256": "3839b3e25bf8dfdca6fd077cf979eab11f7f69d227fb96b9bd45f1055933431d",
+      "duration": 4.209791666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_01-.wav"
+    },
+    "cr_paid_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_02-.wav",
+      "sha256": "191a865c9a6705ed37f1c37cbc0741acc09369336a1f421a52ebcbb222ff7fbd",
+      "duration": 2.3084583333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_02-.wav"
+    },
+    "cr_paid_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_03-.wav",
+      "sha256": "06123b43a53b12b3ea5462d2f47bbe619afc9eb0c972e331c2c3e5cc7c20c059",
+      "duration": 2.218958333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_03-.wav"
+    },
+    "cr_paid_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_04-.wav",
+      "sha256": "faf094dd686261e4016f94fe27d69bc035f07fbb9fb6072c01a77c2431a77c9b",
+      "duration": 3.287166666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_04-.wav"
+    },
+    "cr_paid_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_05-.wav",
+      "sha256": "32938d473d67f2bc7fbe915c5571269609f126d0a88fa81ef421b89675d6a952",
+      "duration": 2.4497916666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_05-.wav"
+    },
+    "cr_paid_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_06-.wav",
+      "sha256": "1a2639f449708653bb7737bd21e8d4c69f96dccca83a632fce0e0f76243ef595",
+      "duration": 2.7435416666666668,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_06-.wav"
+    },
+    "cr_paid_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_07-.wav",
+      "sha256": "9151dbd637e0d5414ec4e4150f2af6c1c294c4646b69406938eba2fd4e11807c",
+      "duration": 2.665125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_07-.wav"
+    },
+    "cr_paid_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_08-.wav",
+      "sha256": "8d4f8bd7faf37e74cef4451709474db993303315069f34d5ff0464189918051f",
+      "duration": 3.150916666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_08-.wav"
+    },
+    "cr_paid_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_09-.wav",
+      "sha256": "df869aaeca401fcb73b3755bc18ed2ad0ad46904251b402723ee1d8c914c8296",
+      "duration": 2.05475,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_09-.wav"
+    },
+    "cr_paid_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_paid_10-.wav",
+      "sha256": "2a86f0d058ee4f983930a5553eada7cb878c633739d045e818e85a95cd7499fe",
+      "duration": 3.262,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_paid_10-.wav"
+    },
+    "cr_failed_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_01-.wav",
+      "sha256": "a0d2cd4349e26c1a530827731d6334fbd20cef7f4c2c83c7cb7bca2e3f016af5",
+      "duration": 2.887583333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_01-.wav"
+    },
+    "cr_failed_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_02-.wav",
+      "sha256": "93f12d5109fb98b11ab80e2289804cc26d7ff53ed14779c620c30d40394532bd",
+      "duration": 1.812125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_02-.wav"
+    },
+    "cr_failed_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_03-.wav",
+      "sha256": "6faf1405d175eefc64c23a49ef27530dda3e6392a6af6ea892f09350b3d039be",
+      "duration": 2.7311666666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_03-.wav"
+    },
+    "cr_failed_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_04-.wav",
+      "sha256": "64d0b76cb8bb6382ac92c536c4129b0ce83c75ac203cff63a73a4f3a82923b64",
+      "duration": 3.600875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_04-.wav"
+    },
+    "cr_failed_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_05-.wav",
+      "sha256": "55c5ff18301bc6cf4349138bad7a7e85fddcdd9fec554e3f31c363324d72a437",
+      "duration": 2.138125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_05-.wav"
+    },
+    "cr_failed_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_06-.wav",
+      "sha256": "d823b3c4aff32f5e5b06cde3ce3d9fec179ab3dd3c802b37af63ad6573c60522",
+      "duration": 3.5029166666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_06-.wav"
+    },
+    "cr_failed_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_07-.wav",
+      "sha256": "f72e0d19415ebada82daba4f8170275dffe55ff78edf5f6182d3a981eca79d82",
+      "duration": 3.089916666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_07-.wav"
+    },
+    "cr_failed_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_08-.wav",
+      "sha256": "a1cb123fba061d05513b39acf2ac00dae57d4f712d9170dcdea09aff3f728888",
+      "duration": 2.1325416666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_08-.wav"
+    },
+    "cr_failed_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_09-.wav",
+      "sha256": "770f36f58a32172bb02cee2caab1d06a41a20853b8de146df0070fc46fb32fe6",
+      "duration": 2.7535833333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_09-.wav"
+    },
+    "cr_failed_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_failed_10-.wav",
+      "sha256": "7da0d2ecc9995adc9f51d2ccf4789d04a6a04677594d2188f4fd5bdd078fecd7",
+      "duration": 2.853125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_failed_10-.wav"
+    },
+    "cr_magnet_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_01-.wav",
+      "sha256": "cc984c9337fed40060d095a2ea1955a6469975c87c2e01d2c99130b5c30005c2",
+      "duration": 1.9652916666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_01-.wav"
+    },
+    "cr_magnet_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_02-.wav",
+      "sha256": "5d8ab5a014c4b1374916e88bfbf958726210b7c99348f8ae9ffde4b8a490142d",
+      "duration": 1.98425,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_02-.wav"
+    },
+    "cr_magnet_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_03-.wav",
+      "sha256": "9e18d51b955a092b4d66c73551a5739d308417f20b5150745271ff34313ff284",
+      "duration": 2.9819583333333335,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_03-.wav"
+    },
+    "cr_magnet_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_04-.wav",
+      "sha256": "87973104953333245cf4a7a444686c7227eacae153c5702d1c42c28d2451639a",
+      "duration": 2.251,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_04-.wav"
+    },
+    "cr_magnet_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_05-.wav",
+      "sha256": "cf9a5d7d72c25a44f13b6f5fce10eccec5496210b98dd4c5d4e4db29e51d42b6",
+      "duration": 3.4452083333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_05-.wav"
+    },
+    "cr_magnet_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_06-.wav",
+      "sha256": "0831fe3ccf8289b3d4b8e0cd4b2ef89efeaf50d8884c3b0b1dc99781d2e6f0b3",
+      "duration": 2.8039583333333336,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_06-.wav"
+    },
+    "cr_magnet_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_07-.wav",
+      "sha256": "5f094ebc9e5694b6bcc1e1e733c4c8ed458a43decefa6c585835a67355834780",
+      "duration": 2.1357916666666665,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_07-.wav"
+    },
+    "cr_magnet_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_08-.wav",
+      "sha256": "db9e23c4c311ec0d34dd1de691fa92e7e8ad5e23bb74804c2a89aca4397cce84",
+      "duration": 3.0103333333333335,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_08-.wav"
+    },
+    "cr_magnet_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_09-.wav",
+      "sha256": "7ddcc4f2ce9010632ae9184ce8eecda811cdbda9169b8dbb44c9aef18824aa3e",
+      "duration": 1.6504583333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_09-.wav"
+    },
+    "cr_magnet_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_10-.wav",
+      "sha256": "44b1d6ebba62e0fed449faf93abff6d979c44d90bca9d859df73d1531624d21f",
+      "duration": 2.430875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_10-.wav"
+    },
+    "cr_unload_01-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_01-.wav",
+      "sha256": "5ecc82bf80a3c41b65d089e89b8cf848f4e0c3815e97addc2f29a88e51a9c0bc",
+      "duration": 1.968875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_01-.wav"
+    },
+    "cr_unload_02-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_02-.wav",
+      "sha256": "5b9c97e8396f4afdf8006e4afd251484b2d6185552c4bb4ec9ec981c1058faa0",
+      "duration": 2.8525,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_02-.wav"
+    },
+    "cr_unload_03-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_03-.wav",
+      "sha256": "08f4dcc1588af72eb17a39d946410bf9813679be5caf7283f4c908afe9104085",
+      "duration": 1.640125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_03-.wav"
+    },
+    "cr_unload_04-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_04-.wav",
+      "sha256": "684eebd007905803d0df5c8919a784c8af523073340500efdc2d091b07d5dc9e",
+      "duration": 1.78475,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_04-.wav"
+    },
+    "cr_unload_05-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_05-.wav",
+      "sha256": "d28fa808690ef1ee8b8cbf5f81131019a6481623f826f6aa3134de19e1546448",
+      "duration": 3.435375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_05-.wav"
+    },
+    "cr_unload_06-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_06-.wav",
+      "sha256": "387c1b1b26261a9cc3d0ccad45cac9ac260b6e0128b7af1545bc50fa3b7dd5e7",
+      "duration": 1.6839583333333332,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_06-.wav"
+    },
+    "cr_unload_07-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_07-.wav",
+      "sha256": "7708b82ffc9a59b573a86a0f1f78c0267b07e2fd84d177dd21bc3c3d1f6d088c",
+      "duration": 2.9570416666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_07-.wav"
+    },
+    "cr_unload_08-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_08-.wav",
+      "sha256": "743e737286a201b7db422f7a5f86ca308abcee40e6dd90a3d23189c7ce4cde3e",
+      "duration": 2.7959583333333335,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_08-.wav"
+    },
+    "cr_unload_09-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_09-.wav",
+      "sha256": "e830782bc6ab415c6d849bdce399ddef6b3122705ae372160f75bc3b75f8526f",
+      "duration": 1.936375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_09-.wav"
+    },
+    "cr_unload_10-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_unload_10-.wav",
+      "sha256": "41bf447d4f0c8d42032dfd73803c7433933275763359bdd5d286f11a05974080",
+      "duration": 1.9924166666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_unload_10-.wav"
+    },
+    "cr_destination_01+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_01+.wav",
+      "sha256": "f7cd27af76dfa73f068aef2c89aa7c5cd16a7b8b575582cc23c74393f08a40b2",
+      "duration": 1.481,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_01+.wav"
+    },
+    "cr_destination_02+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_02+.wav",
+      "sha256": "9a48fae4c5abb25fd73c87c43f50eebf85ea25f5e17389470ee8304b45be36c5",
+      "duration": 1.6640833333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_02+.wav"
+    },
+    "cr_destination_03+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_03+.wav",
+      "sha256": "e84f271293a74c40bcc5af505416b8351e42a3d0bb32505360ff27c43fd3862b",
+      "duration": 1.705875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_03+.wav"
+    },
+    "cr_destination_04+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_04+.wav",
+      "sha256": "ddfd55d07c2bb9d91a4da0b0cd71fac77d50790969a51d0c611d72f1c7fbf2cc",
+      "duration": 1.4419583333333332,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_04+.wav"
+    },
+    "cr_destination_05+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_05+.wav",
+      "sha256": "097010f5fb0697262340dd8dd4264a60a38a0e18b9843379312bf36e0007993e",
+      "duration": 1.457125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_05+.wav"
+    },
+    "cr_destination_06+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_06+.wav",
+      "sha256": "26969dddc9a0e17475bc7099982f9156db6edce22a6b80b78a3737a386bd3be7",
+      "duration": 1.7242916666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_06+.wav"
+    },
+    "cr_destination_07+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_07+.wav",
+      "sha256": "3a00f68e4855caf6885c9f5483794c7b7ce42bd2ace7dc66b7e394c99cb6cbe0",
+      "duration": 2.1915416666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_07+.wav"
+    },
+    "cr_destination_08+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_08+.wav",
+      "sha256": "3e2aec975811b812160f35b3f8b5762a66ff6442f8cfd388c8da59f6b090834e",
+      "duration": 2.57525,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_08+.wav"
+    },
+    "cr_destination_09+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_09+.wav",
+      "sha256": "ca1a3fb7daa195a19905548dd256e7756a3933eab856179a0daca44639293f89",
+      "duration": 1.8037083333333332,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_09+.wav"
+    },
+    "cr_destination_10+": {
+      "file": "AUDIO/MOD/dispatcher01/cr_destination_10+.wav",
+      "sha256": "bb7bf04ac3ad9b9d64d07b2001df2a0f74a4671db22a9b11a28deba41cf35bd3",
+      "duration": 2.128458333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_destination_10+.wav"
+    },
+    "cr_magnet_hint-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_magnet_hint-.wav",
+      "sha256": "8193a72bf6ad720cd659cc8f3730bab7e1e3db61cdfb93c81ba23066287ce606",
+      "duration": 2.6224166666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_magnet_hint-.wav"
+    },
+    "cr_intake_239450-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_intake_239450-.wav",
+      "sha256": "a40e21314f850fd55c1a89ef74916fbca4be72631eef9467f849e2ad947ae39c",
+      "duration": 3.070708333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_intake_239450-.wav"
+    },
+    "cr_intake_239451-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_intake_239451-.wav",
+      "sha256": "4c84d0bff13d0d07d6d3d1b781d8e523baeb034eba771c4ee2d8fd6d5ceaeac8",
+      "duration": 2.707375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_intake_239451-.wav"
+    },
+    "cr_intake_239452-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_intake_239452-.wav",
+      "sha256": "617d5a7ee5f92c0fa9d8bd75975eca667d667072a71da4698f46ad6cac3ccb56",
+      "duration": 3.8335,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_intake_239452-.wav"
+    },
+    "cr_intake_239453-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_intake_239453-.wav",
+      "sha256": "c37dd3df8949ce5a7de39c407a657f7d31971c3c0e1175ede0da85c1f81de298",
+      "duration": 2.9833333333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_intake_239453-.wav"
+    },
+    "cr_intake_239468-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_intake_239468-.wav",
+      "sha256": "9dce46fd03712910611d36c19e771dbbd0ba1b3fb74b6f2e6f9bb787460c2293",
+      "duration": 3.1667083333333332,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_intake_239468-.wav"
+    },
+    "cr_site_238465-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_site_238465-.wav",
+      "sha256": "205c6240efbf606dae9a0612bbdbd96db03d0455f4f8902327ea1f1d9dc16ece",
+      "duration": 1.5520833333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_site_238465-.wav"
+    },
+    "cr_site_238479-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_site_238479-.wav",
+      "sha256": "5a797be65272860de6dcfbaea880c5ecb2ddaa68fc8f389298e84d4c81e8d198",
+      "duration": 1.4270833333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_site_238479-.wav"
+    },
+    "cr_site_238483-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_site_238483-.wav",
+      "sha256": "e4d9be28ca22a0d0a3ab8a3c989faf7caf5f52a9df382b886b539052f34e64e8",
+      "duration": 0.95175,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_site_238483-.wav"
+    },
+    "cr_site_238486-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_site_238486-.wav",
+      "sha256": "2101cd637ee28a1876640be4d75a48a98d857fcc0838cd9ee23b86702bcbd12f",
+      "duration": 1.500625,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_site_238486-.wav"
+    },
+    "cr_site_239466-": {
+      "file": "AUDIO/MOD/dispatcher01/cr_site_239466-.wav",
+      "sha256": "2c383a7b65257779db74af96c5f5eb7ee88fee91649b8a95017aceb452046051",
+      "duration": 1.6571666666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\cr_site_239466-.wav"
+    },
+    "gcs_gen_commodity_comm_terraform_minerals": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_terraform_minerals.wav",
+      "sha256": "98ddee346bacdb44286aa3eeeee9fa3e6f1e164bc9e121d57bb57e01de2365d9",
+      "duration": 1.21175,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_terraform_minerals.wav"
+    },
+    "gcs_gen_commodity_comm_gas_balloons": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_gas_balloons.wav",
+      "sha256": "21f324b9b573a42888a24d73bc038b3b04c9f2aa074e5f61dfd8579d7f318deb",
+      "duration": 1.1457083333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_gas_balloons.wav"
+    },
+    "gcs_gen_commodity_comm_roid_niobium": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_roid_niobium.wav",
+      "sha256": "4853f10c5afd5e83e87045fcffca1b166f42c4517ed9208076c157a145ebff47",
+      "duration": 1.1114583333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_roid_niobium.wav"
+    },
+    "gcs_gen_commodity_comm_prod_machines": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_prod_machines.wav",
+      "sha256": "214c3785cb9a3d3e345ef2b7e5cd6e8ec95a190c52420ef1a0c129438e622005",
+      "duration": 1.3032916666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_prod_machines.wav"
+    },
+    "gcs_gen_commodity_comm_roidminer_parts": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_roidminer_parts.wav",
+      "sha256": "20d207802b2e6e6f8e2d9728a21c5fc294f8cecbe310bc90500ef5010855a846",
+      "duration": 1.5068333333333332,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_roidminer_parts.wav"
+    },
+    "gcs_gen_commodity_comm_roid_berilium": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_roid_berilium.wav",
+      "sha256": "5d763f13983bae757338498217ac85493541dd42f6f966752f102849ef18c029",
+      "duration": 0.88525,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_roid_berilium.wav"
+    },
+    "gcs_gen_commodity_comm_mining_equip": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_mining_equip.wav",
+      "sha256": "71498e0f466aac77b88ddee73228a1f02d0bb000cfde2913a3b88d16854b5007",
+      "duration": 1.393375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_mining_equip.wav"
+    },
+    "gcs_gen_commodity_comm_polymers": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_polymers.wav",
+      "sha256": "c0fdc9163784e5e1c55c15ad2cb8772d62d414852201722412ec0a59d191b9eb",
+      "duration": 0.751375,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_polymers.wav"
+    },
+    "gcs_gen_commodity_comm_luxury_gold": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_luxury_gold.wav",
+      "sha256": "44d8712a62b662652ff99ea43ce87485c6c8af93286dc1fc7cde259e34e96cd3",
+      "duration": 0.966875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_luxury_gold.wav"
+    },
+    "gcs_gen_commodity_comm_research_equip": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_research_equip.wav",
+      "sha256": "c3dda318a6fbd762dfe74d03a4de4cf06f0c1f5f265a0c697b4ccbe6c11483bc",
+      "duration": 1.3871666666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_research_equip.wav"
+    },
+    "gcs_gen_commodity_comm_med_kits": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_med_kits.wav",
+      "sha256": "3780b00994f33df6556925c6c12339da5f58e8ee7d404517a08e6a98de612ef9",
+      "duration": 1.390125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_med_kits.wav"
+    },
+    "gcs_gen_commodity_comm_textiles": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_textiles.wav",
+      "sha256": "775b920417d44e4b8fe9fcb80c0f541e466a35e3399b7f4229ad3e4d2965a1e4",
+      "duration": 1.212,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_textiles.wav"
+    },
+    "gcs_gen_commodity_comm_dead_cells": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_dead_cells.wav",
+      "sha256": "2a0761fd4f0be89c9dbde93ab080494350f39fdf8df5f6672f169a8ac0da0166",
+      "duration": 1.3740416666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_dead_cells.wav"
+    },
+    "gcs_gen_commodity_comm_mech_return": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_mech_return.wav",
+      "sha256": "5c1782a43ad9883d4005e5285eae83821f69facd227d3d4bda9e25e4319f63e2",
+      "duration": 1.33,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_mech_return.wav"
+    },
+    "gcs_gen_commodity_comm_organics": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_organics.wav",
+      "sha256": "72620c18e6a2508f40dd7f1d4bdab9ac223a7203799506ed35cb3ba807c8167c",
+      "duration": 1.4037916666666668,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_organics.wav"
+    },
+    "gcs_gen_commodity_comm_hot_parts": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_hot_parts.wav",
+      "sha256": "fb2c23a643eefbfa4237e4981dc7690a580e1b7156e8ff1bb440b0957a01314a",
+      "duration": 1.9043333333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_hot_parts.wav"
+    },
+    "gcs_gen_commodity_comm_e_scrap": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_e_scrap.wav",
+      "sha256": "6b05e1af9ddef016557ec10ab5825b37e7b17ee90c3e61f89535a83e05fba50c",
+      "duration": 1.3687916666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_e_scrap.wav"
+    },
+    "gcs_gen_commodity_comm_inert": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_inert.wav",
+      "sha256": "2a6d13b03a09cc73a3c4f26a408b4110e346b2d6f8c6cf8d253c9c410774a17f",
+      "duration": 1.341125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_inert.wav"
+    },
+    "gcs_gen_commodity_comm_filters": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_filters.wav",
+      "sha256": "809f6102dd9437218c28db9dee61f163722530773fb5a53fdfcbf5fcff573945",
+      "duration": 1.513,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_filters.wav"
+    },
+    "gcs_gen_commodity_comm_samples": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_samples.wav",
+      "sha256": "c7d7ed4d1eb79b9ff818b5f42818808d86f10b2c23ed827828747249f0326c41",
+      "duration": 1.3437083333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_samples.wav"
+    },
+    "gcs_gen_commodity_comm_pumps": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_pumps.wav",
+      "sha256": "a116252fdc719d266e1322f46d1162e799994df3d2c20c53d92d2f4067554496",
+      "duration": 1.2490416666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_pumps.wav"
+    },
+    "gcs_gen_commodity_comm_drives": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_drives.wav",
+      "sha256": "7ab1e1b865829868987e85cc5a070cac1b6af64f976b24144b09f6d5b345fa4d",
+      "duration": 1.2323333333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_drives.wav"
+    },
+    "gcs_gen_commodity_comm_light_alloy": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_light_alloy.wav",
+      "sha256": "1e6e96fb47fa8286c1e9e1558822aa5e0ee2b5c22cbcc3fd07ba6595d6981b18",
+      "duration": 1.0211666666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_light_alloy.wav"
+    },
+    "gcs_gen_commodity_comm_bauxite": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_bauxite.wav",
+      "sha256": "36a05c625473f1c625aca9b1d9dd9e0a3c4244ab7ca47b1a35fb7733aec57d5a",
+      "duration": 0.6597083333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_bauxite.wav"
+    },
+    "gcs_gen_commodity_comm_iron": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_iron.wav",
+      "sha256": "e9848e3d2c5b6b2eed9e8f85ddbfc0c88c3318ff4069d33531b275f70763190b",
+      "duration": 1.378125,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_iron.wav"
+    },
+    "gcs_gen_commodity_comm_quartz": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_quartz.wav",
+      "sha256": "e67f29bb8ec991ce43f8fc2c252a239aedd6e1eb5328ca89c921d8d0dd821186",
+      "duration": 1.0585,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_quartz.wav"
+    },
+    "gcs_gen_commodity_comm_copper": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_copper.wav",
+      "sha256": "968604671c0b34a51ebe244245bbf708a2cc1e76d3df51d28287e7f4fe1c95c9",
+      "duration": 1.0539583333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_copper.wav"
+    },
+    "gcs_gen_commodity_comm_platinum": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_platinum.wav",
+      "sha256": "b678f5d77f39cdab1edb40e19a9e1b6a4f2e9098a1fae30afcb6a6287a6b13cf",
+      "duration": 1.2907916666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_platinum.wav"
+    },
+    "gcs_gen_commodity_comm_rare_earth": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_rare_earth.wav",
+      "sha256": "a5a15e855fc70fc23680c3e9b0220e5fcaad8bc6992c23c46d0a658b9272e548",
+      "duration": 1.4602083333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_rare_earth.wav"
+    },
+    "gcs_gen_commodity_comm_titanium": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_titanium.wav",
+      "sha256": "f5f8863927aa0fd6b84a96c10ce3e36f98c5417597fae50019e74b704a8289e0",
+      "duration": 1.369875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_titanium.wav"
+    },
+    "gcs_gen_commodity_comm_phosphates": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_phosphates.wav",
+      "sha256": "ba418a8cb44b0eb10dd1699d1f52e3007d913a34dd5cbec50f33cd183280c457",
+      "duration": 0.6302083333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_phosphates.wav"
+    },
+    "gcs_gen_commodity_comm_cabins": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_cabins.wav",
+      "sha256": "1dc35412aa2d32fa1ba2679db0caf01b7fc6f3cd73b6931ebce4d2d40f3b5c40",
+      "duration": 0.905,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_cabins.wav"
+    },
+    "gcs_gen_commodity_comm_wire": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_wire.wav",
+      "sha256": "ffa4695cfe1391594dc4efa33dd14cc539080f4477f4189fe45980f39fac0bcd",
+      "duration": 1.4964166666666667,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_wire.wav"
+    },
+    "gcs_gen_commodity_comm_ceramics": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_ceramics.wav",
+      "sha256": "ba0b78a9f52ffeb736d0df21e87ca13e84871c32d020f81b6977a276d7121fc2",
+      "duration": 1.4750416666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_ceramics.wav"
+    },
+    "gcs_gen_commodity_comm_catalysts": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_catalysts.wav",
+      "sha256": "6ddccacad7ddec303ce635d40b8566870d24829117a6f1a5e1632a092375f95d",
+      "duration": 1.1941666666666666,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_catalysts.wav"
+    },
+    "gcs_gen_commodity_comm_reagents": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_reagents.wav",
+      "sha256": "e64dcd8db82679c11f90c2163b576cbe1ea1fc8839e2d25d94d1cb48af6a58ed",
+      "duration": 1.3843333333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_reagents.wav"
+    },
+    "gcs_gen_commodity_comm_lubricants": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_lubricants.wav",
+      "sha256": "dbfb8edc1408a006cd407b7d69ca9f10772949a46a2720d8dc55a6e4183c814f",
+      "duration": 1.369875,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_lubricants.wav"
+    },
+    "gcs_gen_commodity_comm_coolant": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_coolant.wav",
+      "sha256": "b484a7716ee026ab180445c7db3eaed4e51ba4fa7aaeef89e6a8ff49ad9742d4",
+      "duration": 1.4295,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_coolant.wav"
+    },
+    "gcs_gen_commodity_comm_carbon": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_carbon.wav",
+      "sha256": "beee4da8cf71459ebd42db8ddface2188d02e4161a819b1025a7fda28e96a1b5",
+      "duration": 1.57325,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_carbon.wav"
+    },
+    "gcs_gen_commodity_comm_sensors": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_sensors.wav",
+      "sha256": "2649b475cbdf52661445db2ac3ec511360d52b95e6e785751a5405c3f9d6b325",
+      "duration": 1.38225,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_sensors.wav"
+    },
+    "gcs_gen_commodity_comm_wafers": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_wafers.wav",
+      "sha256": "24744f8e1a3da90144f3c5b30ec6ce19087e6aa60b6a5c399217799f367fb2fe",
+      "duration": 1.5979583333333334,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_wafers.wav"
+    },
+    "gcs_gen_commodity_comm_glass": {
+      "file": "AUDIO/MOD/dispatcher01/gcs_gen_commodity_comm_glass.wav",
+      "sha256": "857d8180eb200b2120b809f92c76a646325d33deef4262726ffa7a554376108d",
+      "duration": 1.1749583333333333,
+      "source": "D:\\games\\FL_MOD\\Assets\\PILOTS\\dispatcher01\\default\\gcs_gen_commodity_comm_glass.wav"
     }
   },
   "unrecorded_ids": [

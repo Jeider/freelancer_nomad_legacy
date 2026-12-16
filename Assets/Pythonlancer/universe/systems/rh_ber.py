@@ -159,8 +159,9 @@ class BerlinDebrisZone5(BerlinMember, zones.DebrisZone):
 class BerlinBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_rh_debris'
+    CARGO_MARKET = 'rh_ber_07_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -175,6 +176,8 @@ class BerlinBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class BerlinDebrisFactory1(BerlinMember, BerlinBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 51
+    CARGO_EXPORTS = [WIRE, ALLOY_CONDUCTOR]
+    CARGO_IMPORTS = [COPPER, E_SCRAP]
     ASTEROID_ZONES = [
         BerlinDebrisZone2,
     ]
@@ -190,6 +193,8 @@ class BerlinDebrisFactory1(BerlinMember, BerlinBaseDebrisManufactoring):
 class BerlinDebrisFactory2(BerlinMember, BerlinBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 52
+    CARGO_EXPORTS = [ALLOY_HEAVY, SHIP_HULL_PANELS]
+    CARGO_IMPORTS = [IRON, METAL]
     ASTEROID_ZONES = [
         BerlinDebrisZone3,
     ]
@@ -205,6 +210,8 @@ class BerlinDebrisFactory2(BerlinMember, BerlinBaseDebrisManufactoring):
 class BerlinDebrisFactory3(BerlinMember, BerlinBaseDebrisManufactoring):
     INDEX = 4
     BASE_INDEX = 53
+    CARGO_EXPORTS = [ALLOY_TEMPERATURE, ALLOY_RADIATION]
+    CARGO_IMPORTS = [TITANIUM, PLUMBUM]
     ASTEROID_ZONES = [
         BerlinDebrisZone4,
     ]
@@ -293,6 +300,8 @@ class BerlinDockring(BerlinMember, main_objects.LargePlanetDockring):
             meta.ProduceNormal(ENGINE_PARTS),
             meta.ProduceBad(GAS_MINER_PARTS),
             meta.ProduceBad(ELECTRONICS),
+            meta.ProduceCheap(QUARTZ),
+            meta.Consume(CERAMICS),
         ]
     )
 
@@ -314,6 +323,9 @@ class BerlinMegaStation(BerlinMember, main_objects.Station):
     DEALERS = dealers.RheinlandCivilianDealers
     RU_NAME = MS('Станция Потсдам', 'Potsdam Station')
 
+    TRADE_POINTS_ORIENT_COUNT = 4
+    TRADE_POINT_Y = -1000
+
     BASE_PROPS = meta.Megabase(
         objectives=[
             meta.ProduceBest(PROD_MACHINES),
@@ -323,6 +335,9 @@ class BerlinMegaStation(BerlinMember, main_objects.Station):
             meta.HaveGreenhouse(),
             meta.HaveSolarPanels(),
             meta.SupportBattleships(),
+            meta.ProduceCheap(DEAD_CELLS),
+            meta.ProduceBest(PUMPS),
+            meta.ProduceBest(DRIVES),
         ]
     )
 
@@ -343,6 +358,12 @@ class BerlinShipyard(BerlinMember, main_objects.Shipyard):
     INTERIOR_CLASS = interior.OutpostInterior
     DEALERS = dealers.RheinlandMilitaryDealers
     RU_NAME = MS('Верфь Гамбург', 'Hamburg Shipyard')
+
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceCheap(MECH_RETURN),
+        ]
+    )
 
 
 class BerlinTrading(BerlinMember, main_objects.TradingBase):
@@ -368,6 +389,10 @@ class BerlinRefinery(BerlinMember, main_objects.Refinery):
         objectives=[
             meta.ProduceBad(ALLOY_HEAVY),
             meta.ProduceBad(ALLOY_TEMPERATURE),
+            meta.ProduceNormal(WIRE),
+            meta.Consume(E_SCRAP),
+            meta.Consume(IRON),
+            meta.Consume(TITANIUM),
         ]
     )
 

@@ -6,7 +6,7 @@ from text.strings import MultiString as MS
 
 
 GEN_CLASS_TO_MARK = {
-    1: MS('Тип A', 'Type A'),
+    1: MS('Тип А', 'Type A'),
     3: MS('Тип Б', 'Type B'),
     5: MS('Тип В', 'Type C'),
     7: MS('Тип Г', 'Type D'),
@@ -14,7 +14,7 @@ GEN_CLASS_TO_MARK = {
 }
 
 HEAVY_CLASS_TO_MARK = {
-    2: MS('Тип A', 'Type A'),
+    2: MS('Тип А', 'Type A'),
     4: MS('Тип Б', 'Type B'),
     6: MS('Тип В', 'Type C'),
     8: MS('Тип Г', 'Type D'),
@@ -62,23 +62,24 @@ MINE2_EXPLOSION_PER_FACTION = {
 }
 
 RU_FEATURES_PER_FACTION = {
-    Equipment.FACTION_RH: 'Бонус фракции: все рейнландские пусковые установки имеют на треть больший боезапас',
-    Equipment.FACTION_LI: 'Бонус фракции: все пусковые установки Либерти имеют на 20% больший радуис взрыва снаряда',
-    Equipment.FACTION_BR: 'Бонус фракции: бретонских пусковые установки наносят больше повреждений',
-    Equipment.FACTION_KU: 'Бонус фракции: все пусковые установки Кусари перезаряжаются на треть быстрее',
-    Equipment.FACTION_CO: 'Бонус фракции: все пусковые установки пограничных миров с 25% вероятностью наносят 40% критических повреждений',
+    Equipment.FACTION_RH: 'Бонус фракции: у всех рейнландских пусковых установок боезапас на треть больше.',
+    Equipment.FACTION_LI: 'Бонус фракции: радиус взрыва снарядов всех пусковых установок Либерти увеличен на 20%.',
+    Equipment.FACTION_BR: 'Бонус фракции: бретонские пусковые установки наносят больше урона.',
+    Equipment.FACTION_KU: 'Бонус фракции: все пусковые установки Кусари перезаряжаются на треть быстрее.',
+    Equipment.FACTION_CO: 'Бонус фракции: все пусковые установки Пограничных миров с вероятностью 25% наносят на 40% больше урона.',
 }
 
 RU_SUPER_FEATURES_PER_FACTION = {
     Equipment.FACTION_RH: 'Легендарный бонус фракции: двойной боекомплект',
-    Equipment.FACTION_LI: 'Легендарный бонус фракции: на 50% больший радуис взрыва снаряда.',
+    Equipment.FACTION_LI: 'Легендарный бонус фракции: радиус взрыва снаряда увеличен на 50%.',
     Equipment.FACTION_BR: 'Легендарный бонус фракции: значительный бонус к повреждениям',
-    Equipment.FACTION_KU: 'Легендарный бонус фракции: моментальная скорость перезарядки',
-    Equipment.FACTION_CO: 'Легендарный бонус фракции: 25% вероятность нанесения 100% критических повреждений',
+    Equipment.FACTION_KU: 'Легендарный бонус фракции: мгновенная перезарядка',
+    Equipment.FACTION_CO: 'Легендарный бонус фракции: с вероятностью 25% урон удваивается',
 }
 
-RU_EXPLOSION_RESISTANCE = ('Все ракеты, мины и торпеды особенно максимально эффективны при майнинге астероидов и мусора, а так же наносят дополнительные повреждения '
-                           'по уявзимым точкам крупных кораблей и уязвимых компонентов станций. При этом они менее эффективны против компонентов вражеских истребителей и прочих мелких кораблей.')
+RU_EXPLOSION_RESISTANCE = ('Ракеты, мины и торпеды особенно эффективны при добыче ресурсов из астероидов и космического мусора. '
+                           'Они наносят дополнительный урон уязвимым участкам крупных кораблей и уязвимым компонентам станций. '
+                           'Против компонентов истребителей и других малых кораблей они менее эффективны.')
 
 EN_EXPLOSION_RESISTANCE = ('All missiles, mines and torpedos are efficient in process of mining of asteroids and debris. They also affect extra damage '
                            'on vulnerable points of capital ships and vulnerable components of stations. But they also less efficient against components of fighters and other small ships.')
@@ -346,7 +347,7 @@ class Launcher(Equipment, MainEquipPrice, LauncherGood):
         return self.RU_NAME_DESC_PER_FACTION[self.faction]
 
     def get_ru_ammo_fullname(self):
-        return 'Снаряд для установки {name}'.format(
+        return 'Снаряд для установки «{name}»'.format(
             name=self.get_ru_name()
         )
 
@@ -370,7 +371,7 @@ class Launcher(Equipment, MainEquipPrice, LauncherGood):
         content.append(f'Боекомплект: {self.get_ammo_limit()}')
 
         content.append(
-            f'*Требуются снаряды типа {self.get_ru_name()}'
+            f'*Требуются снаряды типа «{self.get_ru_name()}».'
         )
 
         return content
@@ -383,7 +384,7 @@ class Launcher(Equipment, MainEquipPrice, LauncherGood):
         content.append(f'Боекомплект: {self.get_ammo_limit()}')
 
         content.append(
-            f'Требуется для стрельбы установкой {self.get_ru_name()}'
+            f'Снаряд для стрельбы из установки «{self.get_ru_name()}».'
         )
 
         return content
@@ -665,7 +666,7 @@ LODranges = 0, 200, 300, 500
 class MainMissile(Missile):
     WEAPON_CODE = MAIN_MISSILE
     RU_KIND = MS('Ракета', 'Missile')
-    RU_BASE_INFO = MS('Сбалансированная ракета с умеренной скоростью и мощностью',
+    RU_BASE_INFO = MS('Сбалансированная ракета с умеренной скоростью и мощностью.',
                       'A balanced missile with moderate speed and power')
     MAX_PRICE = 120000
     MAX_AMMO_PRICE = 6000
@@ -737,7 +738,7 @@ class MainMissile(Missile):
 class FastMissile(Missile):
     WEAPON_CODE = FAST_MISSILE
     RU_KIND = MS('Ракета', 'Missile')
-    RU_BASE_INFO = MS('Быстрая ракета для скоростной нейтрализации противника, но с меньшими наносимыми повреждениями',
+    RU_BASE_INFO = MS('Эта ракета летит быстрее, но наносит меньше урона.',
                       'A fast missile for quickly neutralizing an enemy, but with less damage inflicted.')
     MAX_PRICE = 150000
     MAX_AMMO_PRICE = 8000
@@ -806,7 +807,7 @@ class FastMissile(Missile):
 class MainSuperMissile(MainMissile):
     WEAPON_CODE = MAIN_SUPER_MISSILE
     RU_KIND = MS('Ракета', 'Missile')
-    RU_BASE_INFO = MS('Легендарная ракета с усиленными бонусами фракции',
+    RU_BASE_INFO = MS('Легендарная ракета с усиленными бонусами фракции.',
                       'Legendary missile with improved faction bonuses')
     MAX_PRICE = 250000
     MAX_AMMO_PRICE = 8000
@@ -866,7 +867,7 @@ class MainSuperMissile(MainMissile):
 class ShieldMissile(Missile):
     WEAPON_CODE = SHIELD_MISSILE
     RU_KIND = MS('Ракета', 'Missile')
-    RU_BASE_INFO = MS('Легкая ракета, предназначенная для выведения вражеских щитов из строя',
+    RU_BASE_INFO = MS('Лёгкая ракета, предназначенная для выведения из строя вражеских щитов.',
                       'A lightweight missile designed to disable enemy shields')
     MAX_PRICE = 130000
     MAX_AMMO_PRICE = 7500
@@ -935,8 +936,8 @@ class ShieldMissile(Missile):
 class CruiseDisruptor(Missile):
     WEAPON_CODE = CD_MISSILE
     RU_KIND = MS('Блокир.', 'CD')
-    RU_BASE_INFO = MS('Легкая ракета, способная перехватывать вражеские ракеты и нейтрализовывать круизные двигатели вражеских кораблей. '
-                      'Блокиратор может быть установлен только на истребитель',
+    RU_BASE_INFO = MS('Лёгкая ракета, способная перехватывать ракеты противника и отключать круизные двигатели его кораблей. '
+                      'Блокиратор можно установить только на истребитель.',
                       'A lightweight missile capable of intercepting enemy missiles and neutralizing the cruise engines of enemy ships. '
                       'Cruise disruptor can be mounted only on fighters')
     MAX_PRICE = 80000
@@ -996,7 +997,7 @@ class CruiseDisruptor(Missile):
     RU_NAME_DESC_PER_FACTION = {
         Equipment.FACTION_RH: 'Рейнландский блокиратор круиза',
         Equipment.FACTION_LI: 'Блокиратор круиза Либерти',
-        Equipment.FACTION_BR: 'Бретонский блокиратор круиза ',
+        Equipment.FACTION_BR: 'Бретонский блокиратор круиза',
         Equipment.FACTION_KU: 'Блокиратор круиза Кусари',
         Equipment.FACTION_CO: 'Блокиратор круиза из внешних миров',
     }
@@ -1045,9 +1046,9 @@ class CruiseDisruptor(Missile):
 class Torpedo(Missile):
     WEAPON_CODE = TORPEDO_MISSILE
     RU_KIND = MS('Торпеда', 'Torpedo')
-    RU_BASE_INFO = MS('Торпеда предназначена для нанесения внушительных повреждений по корпусу противника, '
-                      'но при этом имеет минимальную маневренность. '
-                      'Торпеды можно устанавливать только на тяжелые истребители',
+    RU_BASE_INFO = MS('Торпеда наносит значительный урон корпусу противника, '
+                      'но обладает минимальной манёвренностью. '
+                      'Торпеды можно устанавливать только на тяжёлые истребители.',
 
                       "The torpedo is designed to inflict significant damage to the "
                       "enemy's hull, but has minimal maneuverability. "
@@ -1081,12 +1082,12 @@ class Torpedo(Missile):
         Equipment.FACTION_LI: 'Старкиллер',
         Equipment.FACTION_BR: 'Василиск',
         Equipment.FACTION_KU: 'Онагр',
-        Equipment.FACTION_CO: 'Катер убийца звёзд',
+        Equipment.FACTION_CO: 'Катер — убийца звёзд',
     }
 
     RU_NAME_DESC_PER_FACTION = {
         Equipment.FACTION_RH: 'Рейнландская торпедная установка',
-        Equipment.FACTION_LI: 'торпедная установка Либерти',
+        Equipment.FACTION_LI: 'Торпедная установка Либерти',
         Equipment.FACTION_BR: 'Бретонская торпедная установка',
         Equipment.FACTION_KU: 'Торпедная установка Кусари',
         Equipment.FACTION_CO: 'Торпедная установка внешних миров',
@@ -1259,7 +1260,7 @@ class CivMine(Mine):
     CLASSES_KEYS = CLASSES.keys()
 
     RU_KIND = MS('Мина', 'Mine')
-    RU_BASE_INFO = MS('Гражданская мина для защиты от пиратских атак',
+    RU_BASE_INFO = MS('Гражданская мина для защиты от пиратских атак.',
                       'Civilian mines for defence against pirate attacks')
 
     RU_NAME_PER_FACTION = {
@@ -1303,7 +1304,7 @@ class ProfMine(Mine):
     CLASSES_KEYS = CLASSES.keys()
 
     RU_KIND = MS('Мина', 'Mine')
-    RU_BASE_INFO = MS('Профессиональная боевая мина для эффективных заграждений от надвигающегося противника',
+    RU_BASE_INFO = MS('Профессиональная боевая мина для создания заграждений на пути противника.',
                       'A professional combat mine for effective barriers against an advancing enemy')
 
     RU_NAME_PER_FACTION = {
@@ -1347,7 +1348,7 @@ class MilMine(Mine):
     CLASSES_KEYS = CLASSES.keys()
 
     RU_KIND = MS('Мина', 'Mine')
-    RU_BASE_INFO = MS('Тяжелая военная мина для использования в регулярных воинских частях и подразделениях',
+    RU_BASE_INFO = MS('Тяжёлая мина для регулярных войск.',
                       'A heavy military mine for use in regular military units and subdivisions')
 
     RU_NAME_PER_FACTION = {
@@ -1382,7 +1383,7 @@ class CM(Equipment, MainEquipPrice, LauncherGood):
     CLASSES = GEN_CLASS_TO_MARK
     CLASSES_KEYS = CLASSES.keys()
 
-    RU_BASE_INFO = MS('Установка, предназначенная для отвлечения вражеских ракет. Используйте в случае ракетной опасности',
+    RU_BASE_INFO = MS('Установка отвлекает вражеские ракеты. Используйте её при угрозе ракетной атаки.',
                       'A device designed to divert enemy missiles. Use in the event of a missile threat.')
 
     CM_FX_PER_MARK = [
@@ -1504,7 +1505,7 @@ class CM(Equipment, MainEquipPrice, LauncherGood):
         return f'Снаряд: {self.get_ru_name()}'
 
     def get_ru_ammo_fullname(self):
-        return 'Снаряд для установки {name}'.format(
+        return 'Снаряд для установки «{name}»'.format(
             name=self.get_ru_name()
         )
 
@@ -1519,7 +1520,7 @@ class CM(Equipment, MainEquipPrice, LauncherGood):
         content.append(f'Боекомплект: {self.get_ammo_limit()}')
 
         content.append(
-            f'*Требуются снаряды типа {self.get_ru_name()}'
+            f'*Требуются снаряды типа «{self.get_ru_name()}».'
         )
 
         return content
@@ -1532,7 +1533,7 @@ class CM(Equipment, MainEquipPrice, LauncherGood):
         content.append(f'Боекомплект: {self.get_ammo_limit()}')
 
         content.append(
-            f'Требуется для использования установки {self.get_ru_name()}'
+            f'Снаряд необходим для работы установки «{self.get_ru_name()}».'
         )
 
         return content

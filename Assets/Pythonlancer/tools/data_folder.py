@@ -462,6 +462,20 @@ class DataFolder:
         equip_file = self.get_exe() / 'dacom.ini'
         equip_file.write_text(content, encoding='utf-8')
 
+    def sync_equipment_localization(self, language, content):
+        self.sync_localization(language, 'equipment', content)
+
+    def sync_localization(self, language, section, content):
+        if not language.isascii() or not language.replace('-', '').isalpha():
+            raise ValueError('Unexpected language: ' + language)
+        if section not in ('equipment', 'story', 'content', 'subtitles'):
+            raise ValueError('Unexpected localization section: ' + section)
+
+        directory = 'SUBTITLES' if section == 'subtitles' else 'LOCALIZATION'
+        folder = self.get_root() / 'DATA_EXTRA' / directory
+        folder.mkdir(parents=True, exist_ok=True)
+        (folder / f'{section}_{language}.xml').write_bytes(content)
+
     def sync_subtitles(self, content, name='subtitles.xml'):
         if name not in ('subtitles.xml', 'subtitles_ru.xml', 'subtitles_en.xml'):
             raise ValueError('Unexpected subtitle file: ' + name)
@@ -865,8 +879,10 @@ class DataFolder:
             raise ValueError('Unexpected dispatcher migration')
         fixed={'AUDIO/voices_space_male.ini','AUDIO/voices_space_female.ini','MISSIONS/voice_properties.ini'}
         pattern=r'AUDIO/MOD/(?:'+ '|'.join(voices) + r')/(?:[a-zA-Z0-9_+\-]+\.wav|manifest\.json|archive/0x[0-9a-f]+_[0-9a-f]{12}\.wav)'
+        cargo = r'AUDIO/MOD_ENG/dispatcher_en01/(?:cr_[a-z0-9_+\-]+|gcs_gen_commodity_comm_[a-z0-9_]+)\.wav'
         for name in files:
-            if name not in fixed and not re.fullmatch(pattern,name):raise ValueError('Unexpected dispatcher target: '+name)
+            if name not in fixed and not re.fullmatch(pattern, name) and not re.fullmatch(cargo, name):
+                raise ValueError('Unexpected dispatcher target: ' + name)
             self.data_path(name)
         if not {'AUDIO/voices_space_male.ini','AUDIO/voices_space_female.ini'} <= files.keys():
             raise ValueError('Both voice registries are required')

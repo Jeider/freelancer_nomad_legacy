@@ -323,11 +323,13 @@ class EnglishBaseIdentifiedVoice(PilotVoice):
 
 
 class EnglishCommodityVoice(EnglishBaseIdentifiedVoice):
+    COMMODITY_LINE = L
+
     def get_system_lines(self):
         lines = []
         for comm in self.core.store.get_commodities():
             lines.append(
-                L(
+                self.COMMODITY_LINE(
                     code=comm.get_msg_id_prefix(),
                     ru_text=comm.get_name_rel1().get_en(),
                     parse_rule=R.RuleCommodityNoProcess

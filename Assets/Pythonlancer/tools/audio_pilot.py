@@ -34,10 +34,11 @@ class TempPilot:
             subfolder_path.mkdir(exist_ok=True)
 
     @classmethod
-    def fill_audio(cls, pilot: PilotVoice, skip=True):
+    def fill_audio(cls, pilot: PilotVoice, skip=True, lines=None):
         pilot_folder = cls.get_root_pilot_path() / pilot.FOLDER
 
-        lines = pilot.get_lines()
+        if lines is None:
+            lines = pilot.get_lines()
         for line in lines:
             code = line.get_code()
             file_destination = output_path(pilot_folder / line.get_subfolder() / f'{code}.mp3')
@@ -64,7 +65,7 @@ class TempPilot:
             sleep(0.2)
 
     @classmethod
-    def fill_files_for_xml(cls, pilot: PilotVoice, russian=True):
+    def fill_files_for_xml(cls, pilot: PilotVoice, russian=True, lines=None):
         pilots_folder = cls.get_root_pilot_path() / pilot.FOLDER
         voice_root = (
             AudioFolder.get_apply_xml_audio_path()
@@ -76,7 +77,8 @@ class TempPilot:
         audios_root.mkdir(exist_ok=True)
         audios_folder.mkdir(exist_ok=True)
 
-        lines = pilot.get_lines()
+        if lines is None:
+            lines = pilot.get_lines()
         for line in lines:
             code = line.get_code()
 

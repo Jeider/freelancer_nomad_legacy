@@ -224,7 +224,7 @@ BROWN_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '150, 80, 40',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -256,6 +256,9 @@ class BizmarkDockRing(BizmarkMember, main_objects.LargePlanetDockring):
             meta.ProduceCheap(RESEARCH_EQUIP),
             meta.ProduceNormal(SOLAR_PLANT_PARTS),
             meta.ProduceBad(DEFENCE_SYSTEMS),
+            meta.Consume(DEAD_CELLS),
+            meta.Consume(GLASS),
+            meta.Consume(WAFERS),
         ]
     )
 
@@ -273,6 +276,10 @@ class BizmarkTrading(BizmarkMember, main_objects.TradingBase):
     BASE_PROPS = meta.LargeTradingBase(
         objectives=[
             meta.HaveGreenhouse(),
+            meta.ProduceCheap(FILTERS),
+            meta.Consume(ORGANICS),
+            meta.Consume(PUMPS),
+            meta.Consume(TEXTILES),
         ]
     )
 
@@ -292,6 +299,12 @@ file = Universe\\SYSTEMS_MOD\\RH_BIZMARK\\Room\\rh_biz_03_deck2.ini
     SHIP_SET = markets.ShipSet('bw_fighter')
     RU_NAME = MS('Линкор Шарнхорст', "Battleship Scharnhorst")
 
+    BASE_PROPS = meta.Battleship(
+        objectives=[
+            meta.ProduceNormal(HOT_PARTS),
+        ]
+    )
+
 
 class BizmarkResearch(BizmarkMember, main_objects.ResearchStation):
     ALIAS = 'research'
@@ -304,7 +317,13 @@ class BizmarkResearch(BizmarkMember, main_objects.ResearchStation):
     INTERIOR_CLASS = interior.StationBshbarInterior
     DEALERS = dealers.RheinlandCivilianDealers
 
-    BASE_PROPS = meta.Research()
+    BASE_PROPS = meta.Research(
+        objectives=[
+            meta.ProduceNormal(MED_KITS),
+            meta.ProduceNormal(SENSORS),
+            meta.ProduceCheap(E_SCRAP),
+        ]
+    )
 
 
 class BizmarkMilitary(BizmarkMember, main_objects.Station):
@@ -340,6 +359,12 @@ class BizmarkShipyard(BizmarkMember, main_objects.Shipyard):
     INTERIOR_CLASS = interior.StationInterior
     DEALERS = dealers.RheinlandCivilianDealers
 
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceCheap(MECH_RETURN),
+        ]
+    )
+
 
 class BizmarkRefinery(BizmarkMember, main_objects.Refinery):
     BASE_INDEX = 7
@@ -353,6 +378,15 @@ class BizmarkRefinery(BizmarkMember, main_objects.Refinery):
     ASTEROID_ZONES = [
         BizmarkDebrisZone4,
     ]
+
+    BASE_PROPS = meta.Refinery(
+        objectives=[
+            meta.ProduceNormal(GLASS),
+            meta.ProduceBest(CERAMICS),
+            meta.Consume(CARBON),
+            meta.Consume(IRON),
+        ]
+    )
 
 
 class BizmarkTopPirate(BizmarkMember, main_objects.PirateStation):
@@ -387,8 +421,9 @@ class BizmarkRightPirate(BizmarkMember, main_objects.PirateAsteroid):
 class BizmarkBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_rh_debris'
+    CARGO_MARKET = 'rh_biz_07_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -433,6 +468,8 @@ class BizmarkAbandonedAstBase1(BizmarkMember, main_objects.AbandonedAsteroid):
 class BizmarkDebrisFactory1(BizmarkMember, BizmarkBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [METAL]
+    CARGO_IMPORTS = [BASIC_WATER]
     ASTEROID_ZONES = [
         BizmarkDebrisZone1,
     ]
@@ -448,6 +485,8 @@ class BizmarkDebrisFactory1(BizmarkMember, BizmarkBaseDebrisManufactoring):
 class BizmarkDebrisFactory2(BizmarkMember, BizmarkBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [GLASS, ALLOY_BASIC]
+    CARGO_IMPORTS = [SMELTER_PARTS, BASIC_CONSUMER, QUARTZ, METAL]
     ASTEROID_ZONES = [
         BizmarkDebrisZone2,
     ]
@@ -463,6 +502,8 @@ class BizmarkDebrisFactory2(BizmarkMember, BizmarkBaseDebrisManufactoring):
 class BizmarkDebrisFactory3(BizmarkMember, BizmarkBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 53
+    CARGO_EXPORTS = [CERAMICS, ALLOY_TEMPERATURE]
+    CARGO_IMPORTS = [QUARTZ, CARBON, COOLANT]
     ASTEROID_ZONES = [
         BizmarkDebrisZone3,
     ]

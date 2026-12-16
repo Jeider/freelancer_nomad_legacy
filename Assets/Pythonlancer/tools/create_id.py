@@ -1,38 +1,59 @@
-import subprocess
-import pathlib
-import os
+import sys
+
+
+# CFLIDMaker uses a 30-bit CRC. 0x28004000 is 0x8005 reflected over 30 bits.
+def build_id_table():
+    table = []
+    for value in range(256):
+        for bit in range(8):
+            if value & 1:
+                value = (value >> 1) ^ 0x28004000
+            else:
+                value >>= 1
+        table.append(value)
+    return table
+
+
+ID_TABLE = build_id_table()
 
 
 class CreateId(object):
-    EXECUTABLE = 'createid.exe'
-    GET_ID_PARAMS = ['-h', '-oc']
 
     @staticmethod
-    def get_root_path():
-        current_path = pathlib.Path().resolve()
-        return current_path.parent.parent
+    def create_id(nickname):
+        encoding = 'mbcs' if sys.platform == 'win32' else 'utf-8'
+        name = nickname.encode(encoding)[:255].lower()
+        crc = 0
+        for byte in name:
+            index = (crc ^ byte) & 0xFF
+            crc = ID_TABLE[index] ^ (crc >> 8)
+
+        # The game reverses the byte order before setting the static ID flag.
+        value = int.from_bytes(crc.to_bytes(4, 'little'), 'big')
+        return (value >> 2) | 0x80000000
 
     @staticmethod
-    def run_command(nickname):
-        root_path = CreateId.get_root_path()
-        exec_path = root_path / CreateId.EXECUTABLE
-        exec_params = [exec_path]
-        exec_params.extend(CreateId.GET_ID_PARAMS)
-        exec_params.append(nickname)
-
-        cmd_output = subprocess.run(exec_params, cwd=root_path, capture_output=True)
-        cmd_string = cmd_output.stdout.decode()
-        return cmd_string.split(',')
+    def get_id(nickname):
+        base, separator, room = nickname.partition('/')
+        base_id = CreateId.create_id(base)
+        if separator:
+            return CreateId.create_id(f'{base_id:X}_{room}')
+        return base_id
 
     @staticmethod
     def get_hex_id(nickname):
-        return CreateId.run_command(nickname)[1]
+        return hex(CreateId.get_id(nickname))
 
     @staticmethod
     def get_audio_id(nickname):
-        the_id = CreateId.get_hex_id(nickname)
-        return f'0x{str(the_id)[2:].upper()}'
+        return f'0x{CreateId.get_id(nickname):X}'
 
     @staticmethod
     def get_int_id(nickname):
-        return CreateId.run_command(nickname)[0]
+        return str(CreateId.get_id(nickname))
+
+    @staticmethod
+    def run_command(nickname):
+        # Keep the original -h -oc columns for callers that read the raw result.
+        value = CreateId.get_id(nickname)
+        return [str(value), hex(value), f'"{nickname}"\r\n']

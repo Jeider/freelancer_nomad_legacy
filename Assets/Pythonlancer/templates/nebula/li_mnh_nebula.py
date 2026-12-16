@@ -7,9 +7,18 @@ class ManhattanNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\crow_shapes.ini
 
 [Volumetric]
+style = crow_exclusion
 cloud_colour_a = 80, 200, 200
 cloud_colour_b = 255, 255, 200
+brightness = 1.0
+contrast = 1.0
+saturation = 1.0
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1

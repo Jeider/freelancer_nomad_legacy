@@ -3,6 +3,7 @@ from fx.sound import Ambience
 
 from managers.tools import query as Q
 from world.names import *
+from universe.content import meta
 
 from universe import markets
 
@@ -97,7 +98,7 @@ BLUE_EXCLUSION_PARAMS = {
     'shell_scalar': 1,
     'max_alpha': 0.3,
     'exclusion_tint': '255, 255, 255',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -106,7 +107,7 @@ BLUE_ALT_EXCLUSION_PARAMS = {
     'shell_scalar': 1,
     'max_alpha': 0.3,
     'exclusion_tint': '255, 255, 255',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -354,6 +355,12 @@ class MunchDockring(MunchMember, main_objects.WaterPlanetDockring):
     DEALERS = dealers.RheinlandPlanetDealers
     SHIP_SET = markets.ShipSet('bw_elite')
     RU_NAME = MS('Планета Норторф', "Planet Nortorf")
+
+    BASE_PROPS = meta.WaterPlanet(
+        objectives=[
+            meta.ProduceBest(COOLANT),
+        ]
+    )
 
 
 class MunchTrading(MunchMember, main_objects.TradingBase):

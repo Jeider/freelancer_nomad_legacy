@@ -109,7 +109,7 @@ BLUE_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '60, 60, 90',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -136,8 +136,9 @@ class HonsDebrisZone4(HonsMember, zones.DebrisZone):
 class HonsBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_ku_debris'
+    CARGO_MARKET = 'ku_hns_03_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -152,6 +153,8 @@ class HonsBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class HonsDebrisFactory1(HonsMember, HonsBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [LIGHT_ALLOY, SHIP_HULL_PANELS]
+    CARGO_IMPORTS = [BAUXITE, TITANIUM]
     ASTEROID_ZONES = [
         HonsDebrisZone1,
     ]
@@ -167,6 +170,8 @@ class HonsDebrisFactory1(HonsMember, HonsBaseDebrisManufactoring):
 class HonsDebrisFactory2(HonsMember, HonsBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [STATION_PANELS, ALLOY_BASIC]
+    CARGO_IMPORTS = [IRON, MECH_RETURN]
     ASTEROID_ZONES = [
         HonsDebrisZone2,
     ]
@@ -182,6 +187,8 @@ class HonsDebrisFactory2(HonsMember, HonsBaseDebrisManufactoring):
 class HonsDebrisFactory3(HonsMember, HonsBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 53
+    CARGO_EXPORTS = [WIRE, DRIVES]
+    CARGO_IMPORTS = [COPPER, MECH_RETURN]
     ASTEROID_ZONES = [
         HonsDebrisZone3,
     ]
@@ -436,6 +443,10 @@ class HonsDockring(HonsMember, main_objects.LargePlanetDockring):
             meta.ProduceNormal(ROID_MINER_PARTS),
             meta.ProduceNormal(ENGINE_PARTS),
             meta.ProduceBad(MINING_EQUIPMENT),
+            meta.ProduceNormal(COOLANT),
+            meta.ProduceCheap(TEXTILES),
+            meta.Consume(DEAD_CELLS),
+            meta.Consume(LIGHT_ALLOY),
         ]
     )
 
@@ -453,6 +464,7 @@ class HonsMilitary(HonsMember, main_objects.MilitaryStation):
         objectives=[
             meta.SupportBattleships(),
             meta.ConsumeHeavyMunitions(),
+            meta.Consume(FILTERS),
         ]
     )
 
@@ -464,6 +476,13 @@ class HonsShipyard(HonsMember, main_objects.Shipyard):
     INTERIOR_CLASS = interior.StationInterior
     DEALERS = dealers.KusariCivilianDealers
     RU_NAME = MS('Верфь Окаяма', 'Okajama Shipyard')
+
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceNormal(CABINS),
+            meta.ProduceCheap(MECH_RETURN),
+        ]
+    )
 
 
 class HonsPrison(HonsMember, main_objects.Prison):
@@ -497,6 +516,7 @@ class HonsTrading(HonsMember, main_objects.TradingBase):
     BASE_PROPS = meta.TradingBase(
         objectives=[
             meta.HaveGreenhouse(),
+            meta.Consume(PUMPS),
         ]
     )
 

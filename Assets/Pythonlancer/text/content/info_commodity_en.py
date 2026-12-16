@@ -71,3 +71,148 @@ POLYMERS = ('High-strength polymer composites are indispensable in modern shipbu
             'shipyards across Sirius.')
 DEFENCE_SYSTEMS = ('Station defense systems are necessary to ensure security, including at restricted facilities. These systems enable automatic door lockdowns, video surveillance, as well as various combat elements like automated turrets. Such systems help reduce criminal activity even on regular freeports, but they are especially valuable in prisons and other high-security military installations.')
 OPTICAL_CHIPS = ('The core of modern high-performance systems. These chips, using light for information processing, are indispensable in the supercomputers of major stations, hyperspace route modeling systems, and long-range high-precision detection sensors. Their production is complex and localized in the most technologically advanced systems, making them a valuable and strategic commodity.')
+
+
+MED_KITS = ("A compact laboratory for a ship's sickbay. Disposable test cartridges help the medic check the "
+            'air supply and find out why a crew member has fallen ill. Passenger liners stock up before long '
+            'voyages, as each test uses a fresh cartridge.')
+
+
+TEXTILES = ('This polymer cloth stays flexible in a vacuum. Shipyards use it to make protective covers for '
+            'docking clamps and flexible hoses for transferring cargo between ships.')
+
+
+DEAD_CELLS = ("After years of service, a generator's storage cells can no longer hold a charge. Sending the "
+              'unit back to a solar plant would be a waste of a trip. Repair shops salvage the converters and '
+              'replace the worn cells.')
+
+
+MECH_RETURN = ('Pumps, gearboxes and actuators removed during overhauls. A single worn part can put an '
+               'expensive assembly out of service. Detroit buys these lots from shipyards and rebuilds entire '
+               'batches of pump modules.')
+
+
+ORGANICS = ('Food scraps and plant matter collected aboard liners and in station living quarters. Processing '
+            'plants separate material suitable for fertilizer and supply it to greenhouse operators.')
+
+
+HOT_PARTS = ('Pumps, heat exchangers and shielding removed from reactor compartments at the end of their '
+             'service life. They still require special handling after removal. Only plants with enclosed '
+             'dismantling facilities take these consignments.')
+
+
+E_SCRAP = ('Circuit boards, connectors and control units stripped from obsolete equipment. A tonne of '
+           'discarded instruments can contain more precious metal than a tonne of ore. Recyclers prize '
+           'consignments from research stations.')
+
+
+INERT = ('Gas separation plants recover small quantities of inert gases from liquefied gas. Shipyards use '
+         'them to shield welds on hull sections, while electronics plants use them to protect growing '
+         'crystals.')
+
+
+FILTERS = ('Fine polymer fibers trap dust in ventilation and cooling systems. Ore and gas miners sometimes '
+           'run through their stock of replacement cartridges before they run out of food.')
+
+
+SAMPLES = ('Each sample comes with a record of where it was taken and at what depth. Geologists use the '
+           'results to estimate reserves and select the next site for a mining ship. Research stations are '
+           'the main buyers.')
+
+
+PUMPS = ('A pump, drive and replaceable seals mounted on a single frame. A maintenance crew can swap out the '
+         'entire module while a second pump keeps the line under pressure. Gas miners and water treatment '
+         'plants buy them in quantity.')
+
+
+DRIVES = ('Built-in sensors let these actuators position heavy components with great accuracy. Shipyards use '
+          'them to align hull sections for welding. In laboratories they turn optical instruments by '
+          'fractions of a degree.')
+
+
+LIGHT_ALLOY = ('Smelters refine bauxite into aluminum for this lightweight alloy. It lacks the strength of '
+               'heavy alloy, but saves considerable weight in interior partitions and the frames of '
+               'habitation modules.')
+
+
+BAUXITE = ('The main source of aluminum. San Francisco Station collects bulk shipments of bauxite from mining '
+           'ships in California. Freighters carry the ore to plants that supply shipyards with light alloy.')
+
+
+IRON = ("Pittsburgh's mines recover iron ore alongside nickel. The low value of the ore makes freight a major "
+        'expense, so foundries prefer to buy entire trainloads from the nearest supplier.')
+
+
+QUARTZ = ('Washed and graded silica sand feeds glass furnaces and ceramics plants. Silicon wafer '
+          'manufacturers buy the purest batches and refine them further.')
+
+
+COPPER = ('Copper ore reaches the mills from Houston and the collection depot at Matsue. Cable makers demand '
+          'highly refined copper, as even a trace of impurities increases electrical resistance.')
+
+
+PLATINUM = ('Mining ships separate the heavy fraction of the ore on board. Refineries extract platinum group '
+            'metals from the resulting concentrate. Plants in Leeds and Tokyo use these metals to make '
+            'catalysts.')
+
+
+RARE_EARTH = ('A mineral concentrate rich in rare earth elements. Actuator manufacturers use these elements '
+              'to make compact magnets. Buyers value shipments from Kumamoto for their consistent '
+              'composition.')
+
+
+TITANIUM = ('Once waste rock is removed, titanium concentrate occupies a fraction of the space taken up by '
+            'the original ore. This makes even remote deposits worth working. Chicago uses titanium in its '
+            'high-temperature alloys.')
+
+
+PHOSPHATES = ('Phosphate minerals supply farms with phosphorus. Agricultural planets process them into '
+              'fertilizer for open fields, while greenhouse operators add phosphorus to nutrient solutions.')
+
+
+CABINS = ('Shipyards deliver living quarters in kit form. Each kit contains panels, pumps, filters and '
+          'fittings for station utilities. At a new mining site the first shift can assemble its own quarters '
+          'from these kits.')
+
+
+WIRE = ('Insulated copper cable travels in long runs wound onto drums. Trade lane crews replace the entire '
+        'damaged run between two ring assemblies to keep the number of splices to a minimum.')
+
+
+CERAMICS = ('Ceramic insulators, bushings and lining tiles withstand heat and corrosive gases. Plants that '
+            'purify gas harvested from nebulae need a steady supply of replacements.')
+
+
+CATALYSTS = ('Porous cartridges coated with platinum group metals speed up reactions during gas processing. '
+             'Impurities gradually clog the pores, forcing plants to order fresh cartridges at regular '
+             'intervals.')
+
+
+REAGENTS = ('Gas processing plants convert byproducts into chemicals for refining raw materials. Metal '
+            'producers use them to remove impurities from ore concentrates. Laboratories buy smaller lots for '
+            'sample analysis.')
+
+
+LUBRICANTS = ('Synthetic lubricants for joints, bearings and gearboxes retain their properties through sharp '
+              'temperature swings. Repair yards and trade lane maintenance crews are among the largest '
+              'buyers.')
+
+
+COOLANT = ("This fluid carries heat from running machinery to a station's external radiators. Some fluid is "
+           'lost whenever a pump is replaced, so maintenance crews order coolant along with new modules.')
+
+
+CARBON = ('Gas processors recover fine carbon powder from hydrocarbon gases. Factories mix it into polymers '
+          'for seals and protective coatings. Sealed liners keep the powder contained during transit.')
+
+
+SENSORS = ('An optical chip and a set of lenses measure the movement of parts without touching them. On trade '
+           'lane rings these sensors detect misaligned supports long before a passing crew would notice.')
+
+
+WAFERS = ('Thin slices of silicon crystal form the base of electronic circuits. Each wafer travels in a '
+          'separate slot because a single scratch can ruin dozens of circuits.')
+
+
+GLASS = ('Instrument makers grind these uniform glass blanks to the required shape. Even a tiny air bubble '
+         'can deflect a beam of light, so each blank is inspected against a light before shipment.')

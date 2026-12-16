@@ -55,6 +55,7 @@ class UniverseManager:
         self.interior_extra_rooms = []
         self.mbases_content = []
 
+        self.used_reward_groups_names = []
         self.used_extra_rooms = []
 
         self.objects_with_keys = []
@@ -94,6 +95,11 @@ class UniverseManager:
             return self.bases_db[base_name]
         except IndexError:
             raise Exception('Base %s isnt presented in universe' % base_name)
+
+    def append_reward_group_name(self, system, name):
+        if name in self.used_reward_groups_names:
+            raise Exception(f'Reward group name {name} already used in {system.NAME}')
+        self.used_reward_groups_names.append(name)
 
     def load_systems(self):
         shop_ammo = self.core.weapons.get_ammo_items()
@@ -296,14 +302,22 @@ class UniverseManager:
             data_folder.sync_system(the_system.NAME, the_system.SYSTEMS_ROOT, the_system.SYSTEM_FOLDER, the_system.get_content())
 
         # Satellite generation fills the root objects' trade_points lists.
-        from universe.content.trade_points import get_terminal_map
-        from universe.content.cargo_routes import BremenDelivery, EberbachDelivery, MatildaDelivery, RheinlandSupplyRoute
+        from universe.content.trade_points import get_commodity_map, get_terminal_map
+        from universe.content.cargo_routes import (
+            BremenDelivery, EberbachDelivery, MarpingenDelivery, MatildaDelivery, RheinlandSupplyRoute,
+            TuebingenDelivery, WadernDelivery
+        )
         terminals = get_terminal_map(self)
         data_folder.sync_data_file('MISSIONS/CargoRoute/terminals.json', json.dumps(terminals, indent=2))
+        commodities = get_commodity_map(self)
+        data_folder.sync_data_file('MISSIONS/CargoRoute/commodities.json', json.dumps(commodities, ensure_ascii=False, indent=2))
         data_folder.sync_data_file('MISSIONS/CargoRoute/route.ini', BremenDelivery(terminals).get_content())
         data_folder.sync_data_file('MISSIONS/CargoRoute/legacy.ini', RheinlandSupplyRoute(terminals).get_content())
         data_folder.sync_data_file('MISSIONS/CargoRoute/matilda.ini', MatildaDelivery(terminals).get_content())
         data_folder.sync_data_file('MISSIONS/CargoRoute/eberbach.ini', EberbachDelivery(terminals).get_content())
+        data_folder.sync_data_file('MISSIONS/CargoRoute/wadern.ini', WadernDelivery(terminals).get_content())
+        data_folder.sync_data_file('MISSIONS/CargoRoute/marpingen.ini', MarpingenDelivery(terminals, commodities).get_content())
+        data_folder.sync_data_file('MISSIONS/CargoRoute/tuebingen.ini', TuebingenDelivery(terminals, commodities).get_content())
 
         data_folder.sync_solar_gen_loadouts(self.get_system_loadouts())
         data_folder.sync_custom_enc_ships_loadouts(self.get_custom_enc_loadouts())

@@ -65,6 +65,10 @@ def build(build_props: BuildProp):
     data_folder = DataFolder(build_to_folder=build_props.folder)
     # data_folder.sync_tractor_beams()  # хуета от ИИ
 
+    for language, section, content in core.ids.get_localizations():
+        data_folder.sync_localization(language, section, content)
+    core.ids.write_translation_log()
+
     data_folder.sync_equip('weapon_equip', GENERATED, core.weapons.get_weapon_equip())
     data_folder.sync_equip('weapon_good', GENERATED, core.weapons.get_weapon_good())
 

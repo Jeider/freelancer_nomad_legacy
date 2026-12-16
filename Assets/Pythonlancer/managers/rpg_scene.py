@@ -22,12 +22,18 @@ class RpgSceneManager:
         self.templates = JinjaTemplateManager()
         self.templates.environment.loader = FileSystemLoader(self.project / 'templates')
 
-    def plan(self, languages):
+    def plan(self, languages, audio_files=None):
+        # A combined build can render scenes before publishing the sound bank.
+        def read_audio(name):
+            if audio_files is not None:
+                return audio_files[name]
+            return self.folder.data_path(name).read_bytes()
+
         script = self.script
-        manifest = json.loads(self.folder.data_path(f'AUDIO/RPG/{script.name}.json').read_text(encoding='utf-8'))
+        manifest = json.loads(read_audio(f'AUDIO/RPG/{script.name}.json').decode('utf-8'))
         if manifest.get('schema') != 1 or manifest.get('group') != script.name:
             raise ValueError('Unexpected installed audio manifest')
-        bank = self.folder.data_path(f'AUDIO/RPG/{script.name}_sounds.ini').read_text(encoding='utf-8')
+        bank = read_audio(f'AUDIO/RPG/{script.name}_sounds.ini').decode('utf-8')
         sounds = script.recording_group().get_sounds()
         inputs = []
         # Validate the whole requested batch before rendering or writing any THN.
@@ -47,7 +53,7 @@ class RpgSceneManager:
                     raise ValueError('Audio manifest identity mismatch')
                 if f'nickname = {nickname}\n' not in bank or f'file = {expected_file.replace(chr(47), chr(92))}\n' not in bank:
                     raise ValueError('Audio bank is missing the installed recording')
-                content = self.folder.data_path(expected_file).read_bytes()
+                content = read_audio(expected_file)
                 if hashlib.sha256(content).hexdigest() != row['sha256']:
                     raise ValueError('Installed WAV changed; reinstall audio first: ' + expected_file)
                 with wave.open(io.BytesIO(content), 'rb') as wav:

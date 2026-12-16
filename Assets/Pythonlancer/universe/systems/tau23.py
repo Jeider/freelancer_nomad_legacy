@@ -20,7 +20,7 @@ from universe.content import population
 
 from templates.nebula import exclusion
 from templates.nebula import tau23_nebula
-from templates.solar import gas_crystal
+from templates.solar import asteroid
 
 from templates.dockable import gas_miner
 from templates.dockable import trade_storages
@@ -106,7 +106,7 @@ BARRIER_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '120, 125, 130',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -160,9 +160,22 @@ class Tau23KusariStation(Tau23Kusari, Tau23Member, main_objects.GasMiningStation
     DEALERS = dealers.KusariCivilianDealers
     RU_NAME = MS('Станция Сибуя', "Shibuya Base")
 
+    TRADE_POINT_ORIENTS = [0]
+    TRADE_POINT_ADJUST_ROOT_ORIENT = True
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_Z = 450
+    TRADE_POINT_Y = -300
+
     NEBULA_EXCLUSION_ZONE_SIZE = 5000
     EXCLUSION_PARAMS = BARRIER_EXCLUSION_PARAMS
     NEBULA_ZONES = [Tau23Nebula]
+
+    BASE_PROPS = meta.GasMiningStation(
+        objectives=[
+            meta.ProduceNormal(INERT),
+            meta.ProduceCheap(CARBON),
+        ]
+    )
 
 
 class Tau23BretoniaBattleship(Tau23Member, Tau23Bretonia, main_objects.BretoniaBattleship):
@@ -519,9 +532,9 @@ class Tau23GasMiner10(Tau23Kusari, Tau23Member, Tau23BaseKusariGasMiner):
     )
 
 
-class Tau23SimpleCrystalRewards(Tau23Member, mineable.DefaultGasCrystalRewardsGroup):
+class Tau23SimpleCrystalRewards(Tau23Member, mineable.AsteroidRewardsGroupUltra):
     NAME = 'Tau23_gascryst_simple1'
-    SOLAR = gas_crystal.SimpleCrystalAsteroid
+    SOLAR = asteroid.AsteroidIceNormal
     REWARD_ITEM = 'comm_gas_balloons'
     ULTRA_REWARD_BASES = [
         Tau23GasMiner1,
@@ -546,7 +559,7 @@ class Tau23SimpleCrystalField(mineable.DefaultField):
     EMPTY_CHANCE = 0.3
 
 
-class Tau23BaseSimpleGasCrystalField(mineable.GasCrystalRewardField):
+class Tau23BaseSimpleGasCrystalField(mineable.AsteroidCrystalRewardField):
     FIELD_CLASS = Tau23SimpleCrystalField
     REWARDS_GROUP_CLASS = Tau23SimpleCrystalRewards
     MEDIUM_REWARD_CHANCE = 0.5
@@ -646,9 +659,9 @@ class Tau23AbandonedMiner3(Tau23Kusari, Tau23Member, Tau23BaseAbandonedMiner):
     )
 
 
-class Tau23ComplexCrystalRewards(Tau23Member, mineable.DefaultGasCrystalRewardsGroup):
+class Tau23ComplexCrystalRewards(Tau23Member, mineable.AsteroidRewardsGroupUltra):
     NAME = 'Tau23_gascryst_complex1'
-    SOLAR = gas_crystal.ComplexCrystalAsteroid
+    SOLAR = asteroid.AsteroidIceInsane
     REWARD_ITEM = 'comm_gas_balloons'
     ULTRA_REWARD_BASES = [
         Tau23AbandonedMiner1,
@@ -663,9 +676,13 @@ class Tau23ComplexCrystalField(mineable.DefaultField):
     DRIFT_X = 0.3
     DRIFT_Y = 0.5
     DRIFT_Z = 0.3
+    ROTATE_X_MIN = 0
+    ROTATE_X_MAX = 0
+    ROTATE_Z_MIN = 0
+    ROTATE_Z_MAX = 0
 
 
-class Tau23BaseComplexGasCrystalField(mineable.ComplexGasCrystalRewardField):
+class Tau23BaseComplexGasCrystalField(mineable.AsteroidComplexCrystalRewardField):
     FIELD_CLASS = Tau23ComplexCrystalField
     REWARDS_GROUP_CLASS = Tau23ComplexCrystalRewards
     MEDIUM_REWARD_CHANCE = 0.5

@@ -182,7 +182,7 @@ WHITE_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '95, 73, 67',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -306,9 +306,16 @@ class Tau4Station(Tau4Member, main_objects.TradelaneSupportStation):
     DEALERS = dealers.KusariCivilianDealers
     RU_NAME = MS('Станция +Осака', 'Osaka Station')
 
+    TRADE_POINTS_ORIENT_COUNT = 2
+    TRADE_POINT_RANDOM = False
+    TRADE_POINT_SIDES = True
+    TRADE_POINT_Y = -700
+    TRADE_POINT_Z = 1000
+
     BASE_PROPS = meta.TradelaneSupportStation(
         objectives=[
             meta.HaveGreenhouse(),
+            meta.Consume(PUMPS),
         ]
     )
 

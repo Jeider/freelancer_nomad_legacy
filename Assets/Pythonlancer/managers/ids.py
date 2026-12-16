@@ -1,3 +1,4 @@
+from files.writer import FileWriter
 from text.strings import IDsDatabase
 from text.static import RETURN_NAMES, STATIC_NAMES
 
@@ -41,6 +42,7 @@ class IDsManager:
 
     def __init__(self, core):
         self.core = core
+        self.missing_translations = []
 
         self.weapon = IDsDatabase('weapon', INITIAL_WEAPON_ID)
         self.equip = IDsDatabase('equip', INITIAL_EQUIP_ID)
@@ -95,6 +97,71 @@ class IDsManager:
 
         for item in STATIC_NAMES:
             self.static.add_force(item.ids, item.ru_name)
+
+    def get_equipment_localizations(self, missing=None):
+        from text.equipment.i18n import LANGUAGES, get_equipment_xml
+
+        localizations = []
+        for language in ('ru', 'en', *LANGUAGES):
+            try:
+                content = get_equipment_xml(self.core, language, missing=missing)
+            except KeyError as error:
+                raise ValueError(f'Missing equipment translation for {language}: {error}') from error
+            localizations.append((language, content))
+
+        return localizations
+
+    def get_localizations(self):
+        from text.equipment.i18n import LANGUAGES
+        from text.i18n import ContentTexts, get_ids_xml, load_language, story_keys
+
+        self.missing_translations.clear()
+        story = [self.story, self.story_save, self.history, self.script]
+        content = []
+        for db in self.databases:
+            if db in story or db in (self.equip, self.weapon, self.rumors):
+                continue
+            content.append(db)
+
+        localizations = []
+        for language, content_xml in self.get_equipment_localizations(missing=self.missing_translations):
+            localizations.append((language, 'equipment', content_xml))
+
+        keys = story_keys(self.core)
+        english_waypoints = load_language('en', 'waypoints')
+        for language in ('ru', 'en', *LANGUAGES):
+            story_texts = {}
+            content_texts = {}
+            extra = load_language(language, 'waypoints')
+            if language not in ('ru', 'en'):
+                translations = load_language(language, 'story')
+                for db in story:
+                    texts = translations.get(db.db_name, {})
+                    for row in db.ids:
+                        story_texts[row] = texts.get(keys[row])
+
+                for ids, text in english_waypoints.items():
+                    if not (extra.get(ids) or '').strip():
+                        self.missing_translations.append(f'{language} | waypoints | IDS {ids} | en')
+                        extra[ids] = text
+
+                content_texts = ContentTexts(self.core, language).get_values()
+
+            story_xml = get_ids_xml(story, language, 'Strings', story_texts, extra,
+                                    missing=self.missing_translations, keys=keys)
+            content_xml = get_ids_xml(content, language, 'Content', content_texts,
+                                      missing=self.missing_translations)
+            localizations.append((language, 'story', story_xml))
+            localizations.append((language, 'content', content_xml))
+
+        return localizations
+
+    def write_translation_log(self):
+        missing = self.core.script.missing_subtitles + self.missing_translations
+        FileWriter.write('i18n.log', '\n'.join(missing))
+        if missing:
+            print(f'NOTICE: Please warm up the translation cache. '
+                  f'Fallbacks used: {len(missing)}. See results/i18n.log')
 
     def get_databases(self):
         return self.databases

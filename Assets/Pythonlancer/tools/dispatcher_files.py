@@ -47,10 +47,8 @@ def utf_leaves(raw):
 
 @lru_cache(maxsize=None)
 def audio_key(game, code):
-    run=subprocess.run([str(Path(game)/'createid.exe'),'-h','-oc',code],
-                       cwd=game,capture_output=True,text=True)
-    # Retail utility prints a valid ID with exit status 1.
-    return '0x'+format(int(run.stdout.split(',')[1].strip(),16),'x')
+    from tools.create_id import CreateId
+    return CreateId.get_hex_id(code)
 
 
 def duration(raw):

@@ -211,7 +211,7 @@ WALKER_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.35,
     'exclusion_tint': '150, 150, 150',
-    'fog_far': 10000,
+    'fog_far': 5000,
 }
 
 
@@ -220,7 +220,7 @@ WALKER_DARK_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.35,
     'exclusion_tint': '200, 160, 70',
-    'fog_far': 10000,
+    'fog_far': 5000,
 }
 
 
@@ -241,6 +241,8 @@ class Om15AsteroidZone1(Omega15Member, zones.AsteroidZone):
 
 
 class Om15BaseRoidMiner(main_objects.RoidMiner):
+    CARGO_MARKET = 'om15_01_base'
+    CARGO_EXPORTS = [NIOBIUM]
     ALIAS = 'miner'
     ROTATE_RANDOM = True
     ARCHETYPE = 'Roid_Miner2'
@@ -300,6 +302,7 @@ class Om15RoidMiner3(Omega15Member, Om15BaseRoidMiner):
 class Om15RoidMiner4(Omega15Member, Om15BaseRoidMiner):
     INDEX = 4
     BASE_INDEX = 64
+    CARGO_EXPORTS = [NIOBIUM, IRON]
     RU_NAME = MS('Рудокоп Веста', "Roid Miner Vesta")
     MISC_EQUIP_TYPE = RH_MAIN
     WEAPON_FACTION = WEAPON_RH
@@ -312,6 +315,7 @@ class Om15RoidMiner4(Omega15Member, Om15BaseRoidMiner):
 class Om15RoidMiner5(Omega15Member, Om15BaseRoidMiner):
     INDEX = 5
     BASE_INDEX = 65
+    CARGO_EXPORTS = [NIOBIUM, TITANIUM]
     RU_NAME = MS('Рудокоп Паллада', 'Roid Miner Pallas')
     MISC_EQUIP_TYPE = RH_MAIN
     WEAPON_FACTION = WEAPON_RH
@@ -324,6 +328,7 @@ class Om15RoidMiner5(Omega15Member, Om15BaseRoidMiner):
 class Om15RoidMiner6(Omega15Member, Om15BaseRoidMiner):
     INDEX = 6
     BASE_INDEX = 66
+    CARGO_IMPORTS = [BASIC_CONSUMER]
     RU_NAME = MS('Рудокоп Матильда', "Roid Miner Matilda")
     MISC_EQUIP_TYPE = RH_MAIN
     WEAPON_FACTION = WEAPON_RH
@@ -473,7 +478,6 @@ class Om15StutJumpgate(Omega15Member, main_objects.Jumpgate):
 
 class Om15MiningStation(Omega15Member, main_objects.RoidMinerStation):
     BASE_INDEX = 1
-    TRADE_POINTS_ORIENT_COUNT = 1
     REL = BOTTOM
     SPACE_OBJECT_TEMPLATE = roid_mining.RheinlandRoidMining
     INTERIOR_CLASS = interior.OutpostShipdealerInterior
@@ -484,6 +488,10 @@ class Om15MiningStation(Omega15Member, main_objects.RoidMinerStation):
     BASE_PROPS = meta.RoidMiningStation(
         objectives=[
             meta.ProduceBest(NIOBIUM),
+            meta.ProduceCheap(SAMPLES),
+            meta.ProduceBest(IRON),
+            meta.ProduceCheap(MECH_RETURN),
+            meta.ProduceCheap(TITANIUM),
         ],
     )
 

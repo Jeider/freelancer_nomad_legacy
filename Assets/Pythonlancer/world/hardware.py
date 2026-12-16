@@ -165,8 +165,8 @@ class ShieldBattery(RepairKit):
     WEAPON_CODE = BATTERY
     ARCHETYPE = 'ShieldBattery'
 
-    INFO = MS('Набор батарей, предназначенных для быстрой перезарядки щита. Используйте в экстренных ситуациях, '
-              'когда вам нужно восстановить щит не дожидаясь его регенерации.',
+    INFO = MS('Батареи для быстрой перезарядки щита. Используйте их в экстренных ситуациях, '
+              'когда нужно восстановить щит, не дожидаясь его регенерации.',
               'Batteries pack, supposed to fast restore your shield. Use it in extremal situations, when you '
               'need to restore shield fast without waiting for regeneration.')
 
@@ -226,14 +226,14 @@ class CloakingDevice(Equipment, DefaultGood):
     COMBINABLE = False
     WEAPON_CODE = CLOAK
 
-    INFO1 = MS('Устройство, позволяющее вашему кораблю длительное время находиться в невидимости.',
+    INFO1 = MS('Устройство позволяет кораблю долго оставаться невидимым.',
                'With this device you can become invisible.')
 
-    INFO2 = MS('Вы можете установить данное устройство только на точку монтирования Контрмеры.',
+    INFO2 = MS('Устройство можно установить только в слот контрмер.',
                'You can mount this device only on Countermeassure mount point.')
 
-    INFO3 = MS('Для переключения режимов невидимости используйте ВТОРИЧНУЮ кнопку "МАГН.ЛУЧ (все). / Невидимость. '
-               'Комбинация ОБЯЗАТЕЛЬНО должна включать кнопку Ctrl.',
+    INFO3 = MS('Чтобы включить или выключить невидимость, используйте вторую комбинацию клавиш для команды '
+               '«МАГН.ЛУЧ (все) / Невидимость». В комбинацию обязательно должна входить клавиша Ctrl.',
                'To switch invisible modes use SECONDARY button "Tractor beam (ALL) / Invisibility". '
                'Combination MUST contain Ctrl button.')
 

@@ -125,7 +125,7 @@ WALKER_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '255, 255, 255',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -134,7 +134,7 @@ BARRIER_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '255, 180, 120',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -171,8 +171,9 @@ class HokkDebrisZone6(HokkMember, zones.DebrisZone):
 class HokkBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_ku_debris'
+    CARGO_MARKET = 'ku_hkd_03_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -187,6 +188,8 @@ class HokkBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class HokkDebrisFactory1(HokkMember, HokkBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [WIRE, ALLOY_CONDUCTOR]
+    CARGO_IMPORTS = [COPPER, E_SCRAP]
     ASTEROID_ZONES = [
         HokkDebrisZone1,
     ]
@@ -202,6 +205,8 @@ class HokkDebrisFactory1(HokkMember, HokkBaseDebrisManufactoring):
 class HokkDebrisFactory2(HokkMember, HokkBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [WAFERS, GLASS]
+    CARGO_IMPORTS = [QUARTZ, INERT]
     ASTEROID_ZONES = [
         HokkDebrisZone2,
     ]
@@ -217,6 +222,8 @@ class HokkDebrisFactory2(HokkMember, HokkBaseDebrisManufactoring):
 class HokkDebrisFactory3(HokkMember, HokkBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 53
+    CARGO_EXPORTS = [CERAMICS, ALLOY_TEMPERATURE]
+    CARGO_IMPORTS = [QUARTZ, CARBON]
     ASTEROID_ZONES = [
         HokkDebrisZone3,
     ]
@@ -232,6 +239,8 @@ class HokkDebrisFactory3(HokkMember, HokkBaseDebrisManufactoring):
 class HokkDebrisFactory4(HokkMember, HokkBaseDebrisManufactoring):
     INDEX = 4
     BASE_INDEX = 54
+    CARGO_EXPORTS = [POWER_SOLAR_EMPTY, SOLAR_PLANT_PARTS]
+    CARGO_IMPORTS = [ALLOY_CONDUCTOR, REAGENTS]
     ASTEROID_ZONES = [
         HokkDebrisZone4,
     ]
@@ -394,6 +403,8 @@ class HokkDockring(HokkMember, main_objects.LargePlanetDockring):
             meta.ProduceCheap(GREENHOUSE_PARTS),
             meta.ProduceNormal(SMELTER_PARTS),
             meta.ProduceBad(AMMUNITION),
+            meta.Consume(GLASS),
+            meta.Consume(PLATINUM),
         ]
     )
     RU_NAME = MS('Планета Хоккайдо', "Planet Hokkaido")
@@ -411,6 +422,7 @@ class HokkMegaShipyard(HokkMember, main_objects.Shipyard):
         objectives=[
             meta.SupportBattleships(),
             meta.ConsumeHeavyMunitions(),
+            meta.ProduceCheap(MECH_RETURN),
         ]
     )
     RU_NAME = MS('Верфь Имаб+ари', "Imbari Shipyard")
@@ -429,6 +441,12 @@ class HokkRefinery(HokkMember, main_objects.Refinery):
         objectives=[
             meta.ProduceBest(ALLOY_CONDUCTOR),
             meta.ProduceBad(ALLOY_RADIATION),
+            meta.ProduceBest(WIRE),
+            meta.ProduceBest(WAFERS),
+            meta.ProduceBest(GLASS),
+            meta.ProduceCheap(CERAMICS),
+            meta.Consume(CARBON),
+            meta.Consume(E_SCRAP),
         ]
     )
 
@@ -449,6 +467,12 @@ class HokkStation(HokkMember, main_objects.TradelaneSupportStation):
 
     ARCHETYPE = 'largestation1_old'
     LOADOUT = 'largestation_ku'
+
+    TRADE_POINT_ORIENTS = [0]
+    TRADE_POINT_ADJUST_ROOT_ORIENT = True
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_Z = 450
+    TRADE_POINT_Y = -300
 
     INTERIOR_CLASS = interior.StationInterior
     DEALERS = dealers.KusariCivilianDealers

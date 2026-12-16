@@ -32,7 +32,7 @@ vignette_type = open'''
 
 SYSTEM_TEMPLATE = '''[system]
 nickname = {nickname}
-file = {systems_root}\{folder}\{nickname}.ini
+file = {systems_root}\\{folder}\\{nickname}.ini
 pos = {navmap_pos}
 msg_id_prefix = {msg_prefix}
 visit = 0
@@ -186,6 +186,7 @@ distance = {tlr_distance}
             if issubclass(item, RewardsGroup):
                 reward_group_instance = item(self)
                 self.rewards_groups_list.append(reward_group_instance)
+                self.universe_manager.append_reward_group_name(self, item.NAME)
                 self.rewards_groups_db[item.__name__] = reward_group_instance
                 continue
 

@@ -110,7 +110,7 @@ BROWN_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '100, 80, 10',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -119,7 +119,7 @@ EDGE_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '200, 255, 200',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -209,10 +209,16 @@ class Sigma8EastAsteroidReward(Sigma8Member, mineable.AsteroidRewardsGroupMedium
     # REWARD_ITEM = 'comm_roid_niobium'
 
 
-class Sigma8LargeAsteroids1(Sigma8Member, mineable.AsteroidStaticField):
+class Sigma8QuartzReward(Sigma8Member, mineable.AsteroidRewardsGroupMedium):
+    NAME = 'sig8_quartz'
+    SOLAR = asteroid.AsteroidTau29
+    REWARD_ITEM = 'comm_quartz'
+
+
+class Sigma8LargeAsteroids1(Sigma8Member, mineable.AsteroidRewardField):
     INDEX = 1
     FIELD_CLASS = mineable.BackgroundAsteroidsField
-    REWARDS_GROUP_CLASS = Sigma8EastAsteroidReward
+    REWARDS_GROUP_CLASS = Sigma8QuartzReward
     MEDIUM_REWARD_CHANCE = 0.25
 
 
@@ -265,7 +271,15 @@ class Sig8Station(Sigma8Member, main_objects.TradelaneSupportStation):
     INTERIOR_CLASS = interior.StationInterior
     DEALERS = dealers.RheinlandCivilianDealers
 
+    TRADE_POINT_ORIENTS = [180]
+    TRADE_POINT_ADJUST_ROOT_ORIENT = True
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_Z = 600
+    TRADE_POINT_Y = -300
+
     RU_NAME = MS('Станция Штарке', 'Starke Station')
+
+
 
 
 class Sig8Freeport(Sigma8Member, main_objects.Freeport):
@@ -375,6 +389,7 @@ class Sig8ForbesJumphole(Sigma8Member, main_objects.Jumphole):
     TARGET_SYSTEM_NAME = 'li_for'
 
     LOADOUT = JumpholeEffect.GREEN
+    VISUAL_STYLE = 'edge'
 
     NEBULA_EXCLUSION_ZONE_SIZE = 2500
     EXCLUSION_PARAMS = EDGE_EXCLUSION_PARAMS

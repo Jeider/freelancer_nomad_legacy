@@ -121,7 +121,7 @@ CROW_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '255, 100, 235',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -143,8 +143,9 @@ class ColDebrisZone3(ColMember, zones.DebrisZone):
 class ColBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_li_debris'
+    CARGO_MARKET = 'li_col_06_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -159,6 +160,8 @@ class ColBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class ColDebrisFactory1(ColMember, ColBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [LIGHT_ALLOY, SHIP_HULL_PANELS]
+    CARGO_IMPORTS = [BAUXITE, METAL]
     ASTEROID_ZONES = [
         ColDebrisZone1,
     ]
@@ -174,6 +177,8 @@ class ColDebrisFactory1(ColMember, ColBaseDebrisManufactoring):
 class ColDebrisFactory2(ColMember, ColBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [CERAMICS, GLASS]
+    CARGO_IMPORTS = [QUARTZ, REAGENTS]
     ASTEROID_ZONES = [
         ColDebrisZone2,
     ]
@@ -189,6 +194,8 @@ class ColDebrisFactory2(ColMember, ColBaseDebrisManufactoring):
 class ColDebrisFactory3(ColMember, ColBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 53
+    CARGO_EXPORTS = [WAFERS, WIRE]
+    CARGO_IMPORTS = [QUARTZ, INERT, COPPER]
     ASTEROID_ZONES = [
         ColDebrisZone3,
     ]
@@ -559,6 +566,8 @@ class ColDockring(ColMember, main_objects.LargePlanetDockring):
             meta.ProduceCheap(MOX_FUEL),
             meta.ProduceNormal(PROD_MACHINES),
             meta.ProduceNormal(SMELTER_PARTS),
+            meta.Consume(FILTERS),
+            meta.Consume(PUMPS),
         ]
     )
 
@@ -577,6 +586,8 @@ class ColMiningDockring(ColMember, main_objects.MiningPlanetDockring):
             meta.ProduceNormal(DIAMONDS),
             meta.ProduceBad(NIOBIUM),
             meta.ProduceBad(GOLD),
+            meta.ProduceCheap(COPPER),
+            meta.ProduceCheap(PHOSPHATES),
         ]
     )
 
@@ -588,6 +599,12 @@ class ColShipyard(ColMember, main_objects.Shipyard):
     INTERIOR_CLASS = interior.StationInterior
     DEALERS = dealers.LibertyCivilianDealers
     RU_NAME = MS('Верфь Портленд', 'Portland Shipyard')
+
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceCheap(MECH_RETURN),
+        ]
+    )
 
 
 class ColPrison(ColMember, main_objects.Prison):
@@ -630,6 +647,12 @@ class ColProduction(ColMember, main_objects.Refinery):
             meta.ProduceBad(ALLOY_HEAVY),
             meta.ProduceBad(ALLOY_CONDUCTOR),
             meta.ProduceBad(ALLOY_RADIATION),
+            meta.ProduceCheap(WIRE),
+            meta.ProduceCheap(WAFERS),
+            meta.ProduceCheap(LIGHT_ALLOY),
+            meta.ProduceCheap(GLASS),
+            meta.ProduceNormal(CERAMICS),
+            meta.Consume(HOT_PARTS),
         ]
     )
 

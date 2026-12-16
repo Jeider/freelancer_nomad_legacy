@@ -40,11 +40,11 @@ class IngameMission(object):
         self.rtc = Rtc(self)
         self.offer = Offer(self)
 
-        self.title = ids.new_name(self.get_mission_title())
+        self.title = ids.new_name(self.get_mission_title(), key=f'{self.FOLDER}.title')
 
         if not self.INIT_OFFER:
             raise Exception(f'Mission {self.__class__.__name__} have no initital offer')
-        self.init_offer = ids.new_name(self.INIT_OFFER)
+        self.init_offer = ids.new_name(self.INIT_OFFER, key=f'{self.FOLDER}.offer')
 
         self.script = None
         if self.full_script and self.SCRIPT_INDEX:

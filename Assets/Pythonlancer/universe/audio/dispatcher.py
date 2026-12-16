@@ -1,5 +1,6 @@
 from universe.audio.pilot_line import PilotLine as L
 from universe.audio import parse_rule as R
+from universe.audio import cargo_dispatch
 from universe.audio.base_pilot import BaseIdentifiedVoice
 from universe.audio.static import dispatcher as dispatcher_static
 
@@ -192,11 +193,17 @@ class MaleDispatcher(StationDispatcher):
 
     def get_lines(self):
         from universe.audio.courier_ru import lines
-        return list({line.get_code(): line for line in [*super().get_lines(), *lines()]}.values())
+        result = {line.get_code(): line for line in [*super().get_lines(), *lines()]}
+        for line in cargo_dispatch.russian_lines(self.core.store):
+            result.setdefault(line.get_code(), line)
+        return list(result.values())
 
     def get_dynamic_lines(self):
         from universe.audio.courier_ru import lines
-        return list({line.get_code(): line for line in [*super().get_dynamic_lines(), *lines()]}.values())
+        result = {line.get_code(): line for line in [*super().get_dynamic_lines(), *lines()]}
+        for line in cargo_dispatch.russian_lines(self.core.store):
+            result.setdefault(line.get_code(), line)
+        return list(result.values())
 
     def get_mission_props_ini(self):
         from universe.audio.courier_ru import permutation_properties

@@ -4,6 +4,7 @@
     "rh_mnh_01_base": {
       "system": "rh_mnh",
       "object": "rh_mnh_01",
+      "voice_name": "gcs_refer_base_rh_mnh_01_base-",
       "terminals": [
         {
           "nickname": "rh_mnh_01_tr_point1",
@@ -11,7 +12,7 @@
           "position": [
             4500.0,
             -100.0,
-            25150.0
+            24850.0
           ]
         },
         {
@@ -20,7 +21,7 @@
           "position": [
             5500.0,
             -100.0,
-            25150.0
+            24850.0
           ]
         }
       ]
@@ -28,6 +29,7 @@
     "rh_mnh_02_base": {
       "system": "rh_mnh",
       "object": "rh_mnh_02",
+      "voice_name": "gcs_refer_base_rh_mnh_02_base-",
       "terminals": [
         {
           "nickname": "rh_mnh_02_tr_point1",
@@ -70,16 +72,19 @@
     "rh_mnh_03_base": {
       "system": "rh_mnh",
       "object": "rh_mnh_03",
+      "voice_name": "gcs_refer_base_rh_mnh_03_base-",
       "terminals": []
     },
     "rh_mnh_04_base": {
       "system": "rh_mnh",
       "object": "rh_mnh_04",
+      "voice_name": "gcs_refer_base_rh_mnh_04_base-",
       "terminals": []
     },
     "rh_biz_01_base": {
       "system": "rh_biz",
       "object": "rh_biz_01",
+      "voice_name": "gcs_refer_base_rh_biz_01_base-",
       "terminals": [
         {
           "nickname": "rh_biz_01_tr_point1",
@@ -122,6 +127,7 @@
     "rh_biz_02_base": {
       "system": "rh_biz",
       "object": "rh_biz_02",
+      "voice_name": "gcs_refer_base_rh_biz_02_base-",
       "terminals": [
         {
           "nickname": "rh_biz_02_tr_point1",
@@ -164,11 +170,13 @@
     "rh_biz_03_base": {
       "system": "rh_biz",
       "object": "rh_biz_03",
+      "voice_name": "gcs_refer_base_rh_biz_03_base-",
       "terminals": []
     },
     "rh_biz_04_base": {
       "system": "rh_biz",
       "object": "rh_biz_04",
+      "voice_name": "gcs_refer_base_rh_biz_04_base-",
       "terminals": [
         {
           "nickname": "rh_biz_04_tr_point1",
@@ -184,11 +192,13 @@
     "rh_biz_05_base": {
       "system": "rh_biz",
       "object": "rh_biz_05",
+      "voice_name": "gcs_refer_base_rh_biz_05_base-",
       "terminals": []
     },
     "rh_biz_06_base": {
       "system": "rh_biz",
       "object": "rh_biz_06",
+      "voice_name": "gcs_refer_base_rh_biz_06_base-",
       "terminals": [
         {
           "nickname": "rh_biz_06_tr_point1",
@@ -213,6 +223,7 @@
     "rh_biz_07_base": {
       "system": "rh_biz",
       "object": "rh_biz_07",
+      "voice_name": "gcs_refer_base_rh_biz_07_base-",
       "terminals": [
         {
           "nickname": "rh_biz_07_tr_point1",
@@ -237,16 +248,19 @@
     "rh_biz_08_base": {
       "system": "rh_biz",
       "object": "rh_biz_08",
+      "voice_name": "gcs_refer_base_rh_biz_08_base-",
       "terminals": []
     },
     "rh_biz_09_base": {
       "system": "rh_biz",
       "object": "rh_biz_09",
+      "voice_name": "gcs_refer_base_rh_biz_09_base-",
       "terminals": []
     },
     "rh_stut_01_base": {
       "system": "rh_stut",
       "object": "rh_stut_01",
+      "voice_name": "gcs_refer_base_rh_stut_01_base-",
       "terminals": [
         {
           "nickname": "rh_stut_01_tr_point1",
@@ -254,7 +268,7 @@
           "position": [
             20500.0,
             200.0,
-            -40150.0
+            -39850.0
           ]
         },
         {
@@ -263,7 +277,7 @@
           "position": [
             19500.0,
             200.0,
-            -40150.0
+            -39850.0
           ]
         },
         {
@@ -272,7 +286,7 @@
           "position": [
             20500.0,
             -200.0,
-            -40150.0
+            -39850.0
           ]
         },
         {
@@ -281,7 +295,7 @@
           "position": [
             19500.0,
             -200.0,
-            -40150.0
+            -39850.0
           ]
         }
       ]
@@ -289,14 +303,15 @@
     "rh_stut_02_base": {
       "system": "rh_stut",
       "object": "rh_stut_02",
+      "voice_name": "gcs_refer_base_rh_stut_02_base-",
       "terminals": [
         {
           "nickname": "rh_stut_02_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            -30707.106781186547,
+            -29292.893218813453,
             -500.0,
-            -30707.106781186547
+            -29292.893218813453
           ]
         }
       ]
@@ -304,6 +319,7 @@
     "rh_stut_03_base": {
       "system": "rh_stut",
       "object": "rh_stut_03",
+      "voice_name": "gcs_refer_base_rh_stut_03_base-",
       "terminals": [
         {
           "nickname": "rh_stut_03_tr_point1",
@@ -328,6 +344,7 @@
     "rh_stut_04_base": {
       "system": "rh_stut",
       "object": "rh_stut_04",
+      "voice_name": "gcs_refer_base_rh_stut_04_base-",
       "terminals": [
         {
           "nickname": "rh_stut_04_tr_point1",
@@ -370,6 +387,7 @@
     "rh_stut_05_base": {
       "system": "rh_stut",
       "object": "rh_stut_05",
+      "voice_name": "gcs_refer_base_rh_stut_05_base-",
       "terminals": [
         {
           "nickname": "rh_stut_05_tr_point1",
@@ -412,6 +430,7 @@
     "rh_stut_06_base": {
       "system": "rh_stut",
       "object": "rh_stut_06",
+      "voice_name": "gcs_refer_base_rh_stut_06_base-",
       "terminals": [
         {
           "nickname": "rh_stut_06_tr_point1",
@@ -419,7 +438,7 @@
           "position": [
             35500.0,
             -100.0,
-            -70150.0
+            -69850.0
           ]
         },
         {
@@ -428,7 +447,7 @@
           "position": [
             34500.0,
             -100.0,
-            -70150.0
+            -69850.0
           ]
         }
       ]
@@ -436,16 +455,19 @@
     "rh_stut_07_base": {
       "system": "rh_stut",
       "object": "rh_stut_07",
+      "voice_name": "gcs_refer_base_rh_stut_07_base-",
       "terminals": []
     },
     "rh_stut_08_base": {
       "system": "rh_stut",
       "object": "rh_stut_08",
+      "voice_name": "gcs_refer_base_rh_stut_08_base-",
       "terminals": []
     },
     "rh_ber_01_base": {
       "system": "rh_ber",
       "object": "rh_ber_01",
+      "voice_name": "gcs_refer_base_rh_ber_01_base-",
       "terminals": [
         {
           "nickname": "rh_ber_01_tr_point1",
@@ -488,6 +510,7 @@
     "rh_ber_02_base": {
       "system": "rh_ber",
       "object": "rh_ber_02",
+      "voice_name": "gcs_refer_base_rh_ber_02_base-",
       "terminals": [
         {
           "nickname": "rh_ber_02_tr_point1",
@@ -495,7 +518,7 @@
           "position": [
             -24292.893218813453,
             -500.0,
-            15707.106781186547
+            14292.893218813453
           ]
         }
       ]
@@ -503,11 +526,50 @@
     "rh_ber_04_base": {
       "system": "rh_ber",
       "object": "rh_ber_04",
-      "terminals": []
+      "voice_name": "gcs_refer_base_rh_ber_04_base-",
+      "terminals": [
+        {
+          "nickname": "rh_ber_04_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            37292.89321881345,
+            -1000.0,
+            18707.106781186547
+          ]
+        },
+        {
+          "nickname": "rh_ber_04_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            37292.89321881345,
+            -1000.0,
+            17292.893218813453
+          ]
+        },
+        {
+          "nickname": "rh_ber_04_tr_point3",
+          "archetype": "depot_terminal_C",
+          "position": [
+            38707.10678118655,
+            -1000.0,
+            17292.893218813453
+          ]
+        },
+        {
+          "nickname": "rh_ber_04_tr_point4",
+          "archetype": "depot_terminal_D",
+          "position": [
+            38707.10678118655,
+            -1000.0,
+            18707.106781186547
+          ]
+        }
+      ]
     },
     "rh_ber_06_base": {
       "system": "rh_ber",
       "object": "rh_ber_06",
+      "voice_name": "gcs_refer_base_rh_ber_06_base-",
       "terminals": [
         {
           "nickname": "rh_ber_06_tr_point1",
@@ -515,7 +577,7 @@
           "position": [
             12707.106781186547,
             -500.0,
-            -30707.106781186547
+            -29292.893218813453
           ]
         }
       ]
@@ -523,6 +585,7 @@
     "rh_ber_03_base": {
       "system": "rh_ber",
       "object": "rh_ber_03",
+      "voice_name": "gcs_refer_base_rh_ber_03_base-",
       "terminals": [
         {
           "nickname": "rh_ber_03_tr_point1",
@@ -547,6 +610,7 @@
     "rh_ber_09_base": {
       "system": "rh_ber",
       "object": "rh_ber_09",
+      "voice_name": "gcs_refer_base_rh_ber_09_base-",
       "terminals": [
         {
           "nickname": "rh_ber_09_tr_point1",
@@ -589,6 +653,7 @@
     "rh_ber_07_base": {
       "system": "rh_ber",
       "object": "rh_ber_07",
+      "voice_name": "gcs_refer_base_rh_ber_07_base-",
       "terminals": [
         {
           "nickname": "rh_ber_07_tr_point1",
@@ -613,26 +678,41 @@
     "rh_ber_08_base": {
       "system": "rh_ber",
       "object": "rh_ber_08",
+      "voice_name": "gcs_refer_base_rh_ber_08_base-",
       "terminals": []
     },
     "rh_ber_05_base": {
       "system": "rh_ber",
       "object": "rh_ber_05",
+      "voice_name": "gcs_refer_base_rh_ber_05_base-",
       "terminals": []
     },
     "rh_ber_10_base": {
       "system": "rh_ber",
       "object": "rh_ber_10",
+      "voice_name": "gcs_refer_base_rh_ber_10_base-",
       "terminals": []
     },
     "sig8_01_base": {
       "system": "sig8",
       "object": "sig8_01",
-      "terminals": []
+      "voice_name": "gcs_refer_base_sig8_01_base-",
+      "terminals": [
+        {
+          "nickname": "sig8_01_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            -25980.384757729338,
+            -300.0,
+            -20200.0
+          ]
+        }
+      ]
     },
     "sig8_02_base": {
       "system": "sig8",
       "object": "sig8_02",
+      "voice_name": "gcs_refer_base_sig8_02_base-",
       "terminals": [
         {
           "nickname": "sig8_02_tr_point1",
@@ -657,14 +737,15 @@
     "sig8_03_base": {
       "system": "sig8",
       "object": "sig8_03",
+      "voice_name": "gcs_refer_base_sig8_03_base-",
       "terminals": [
         {
           "nickname": "sig8_03_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            5707.106781186548,
+            4292.893218813452,
             -500.0,
-            24342.893218813453
+            25757.106781186547
           ]
         }
       ]
@@ -672,24 +753,36 @@
     "sig8_04_base": {
       "system": "sig8",
       "object": "sig8_04",
+      "voice_name": "gcs_refer_base_sig8_04_base-",
       "terminals": []
     },
     "sig8_05_base": {
       "system": "sig8",
       "object": "sig8_05",
+      "voice_name": "gcs_refer_base_sig8_05_base-",
       "terminals": []
     },
     "om15_01_base": {
       "system": "om15",
       "object": "om15_01",
+      "voice_name": "gcs_refer_base_om15_01_base-",
       "terminals": [
         {
           "nickname": "om15_01_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
             -7707.106781186548,
-            -700.0,
+            -1000.0,
             28707.106781186547
+          ]
+        },
+        {
+          "nickname": "om15_01_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            -6292.893218813452,
+            -1000.0,
+            27292.893218813453
           ]
         }
       ]
@@ -697,12 +790,13 @@
     "om15_02_base": {
       "system": "om15",
       "object": "om15_02",
+      "voice_name": "gcs_refer_base_om15_02_base-",
       "terminals": [
         {
           "nickname": "om15_02_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            28707.106781186547,
+            27292.893218813453,
             -500.0,
             21292.893218813453
           ]
@@ -712,6 +806,7 @@
     "om15_03_base": {
       "system": "om15",
       "object": "om15_03",
+      "voice_name": "gcs_refer_base_om15_03_base-",
       "terminals": [
         {
           "nickname": "om15_03_tr_point1",
@@ -736,26 +831,60 @@
     "om15_04_base": {
       "system": "om15",
       "object": "om15_04",
+      "voice_name": "gcs_refer_base_om15_04_base-",
       "terminals": []
     },
     "sig13_02_base": {
       "system": "sig13",
       "object": "sig13_02",
-      "terminals": []
+      "voice_name": "gcs_refer_base_sig13_02_base-",
+      "terminals": [
+        {
+          "nickname": "sig13_02_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            -4775.0,
+            -300.0,
+            -30389.711431703
+          ]
+        }
+      ]
     },
     "sig13_01_base": {
       "system": "sig13",
       "object": "sig13_01",
-      "terminals": []
+      "voice_name": "gcs_refer_base_sig13_01_base-",
+      "terminals": [
+        {
+          "nickname": "sig13_01_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            -25707.106781186547,
+            -700.0,
+            35707.10678118655
+          ]
+        },
+        {
+          "nickname": "sig13_01_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            -25707.106781186547,
+            -700.0,
+            34292.89321881345
+          ]
+        }
+      ]
     },
     "sig13_04_base": {
       "system": "sig13",
       "object": "sig13_04",
+      "voice_name": "gcs_refer_base_sig13_04_base-",
       "terminals": []
     },
     "sig13_05_base": {
       "system": "sig13",
       "object": "sig13_05",
+      "voice_name": "gcs_refer_base_sig13_05_base-",
       "terminals": [
         {
           "nickname": "sig13_05_tr_point1",
@@ -780,21 +909,25 @@
     "sig13_06_base": {
       "system": "sig13",
       "object": "sig13_06",
+      "voice_name": "gcs_refer_base_sig13_06_base-",
       "terminals": []
     },
     "sig13_07_base": {
       "system": "sig13",
       "object": "sig13_07",
+      "voice_name": "gcs_refer_base_sig13_07_base-",
       "terminals": []
     },
     "sig13_08_base": {
       "system": "sig13",
       "object": "sig13_08",
+      "voice_name": "gcs_refer_base_sig13_08_base-",
       "terminals": []
     },
     "li_cal_01_base": {
       "system": "li_cal",
       "object": "li_cal_01",
+      "voice_name": "gcs_refer_base_li_cal_01_base-",
       "terminals": [
         {
           "nickname": "li_cal_01_tr_point1",
@@ -802,7 +935,7 @@
           "position": [
             -12241.0,
             200.0,
-            -32724.0
+            -32424.0
           ]
         },
         {
@@ -811,7 +944,7 @@
           "position": [
             -13241.0,
             200.0,
-            -32724.0
+            -32424.0
           ]
         },
         {
@@ -820,7 +953,7 @@
           "position": [
             -12241.0,
             -200.0,
-            -32724.0
+            -32424.0
           ]
         },
         {
@@ -829,7 +962,7 @@
           "position": [
             -13241.0,
             -200.0,
-            -32724.0
+            -32424.0
           ]
         }
       ]
@@ -837,11 +970,32 @@
     "li_cal_02_base": {
       "system": "li_cal",
       "object": "li_cal_02",
-      "terminals": []
+      "voice_name": "gcs_refer_base_li_cal_02_base-",
+      "terminals": [
+        {
+          "nickname": "li_cal_02_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            -33707.10678118655,
+            -1000.0,
+            3707.1067811865473
+          ]
+        },
+        {
+          "nickname": "li_cal_02_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            -32292.893218813453,
+            -1000.0,
+            2292.8932188134527
+          ]
+        }
+      ]
     },
     "li_cal_03_base": {
       "system": "li_cal",
       "object": "li_cal_03",
+      "voice_name": "gcs_refer_base_li_cal_03_base-",
       "terminals": [
         {
           "nickname": "li_cal_03_tr_point1",
@@ -849,7 +1003,7 @@
           "position": [
             -24292.893218813453,
             -500.0,
-            40707.10678118655
+            39292.89321881345
           ]
         }
       ]
@@ -857,11 +1011,13 @@
     "li_cal_04_base": {
       "system": "li_cal",
       "object": "li_cal_04",
+      "voice_name": "gcs_refer_base_li_cal_04_base-",
       "terminals": []
     },
     "li_cal_05_base": {
       "system": "li_cal",
       "object": "li_cal_05",
+      "voice_name": "gcs_refer_base_li_cal_05_base-",
       "terminals": [
         {
           "nickname": "li_cal_05_tr_point1",
@@ -904,16 +1060,19 @@
     "li_cal_06_base": {
       "system": "li_cal",
       "object": "li_cal_06",
+      "voice_name": "gcs_refer_base_li_cal_06_base-",
       "terminals": []
     },
     "li_cal_07_base": {
       "system": "li_cal",
       "object": "li_cal_07",
+      "voice_name": "gcs_refer_base_li_cal_07_base-",
       "terminals": []
     },
     "sig22_01_base": {
       "system": "sig22",
       "object": "sig22_01",
+      "voice_name": "gcs_refer_base_sig22_01_base-",
       "terminals": [
         {
           "nickname": "sig22_01_tr_point1",
@@ -921,7 +1080,7 @@
           "position": [
             -17500.0,
             -100.0,
-            20150.0
+            19850.0
           ]
         },
         {
@@ -930,7 +1089,7 @@
           "position": [
             -16500.0,
             -100.0,
-            20150.0
+            19850.0
           ]
         }
       ]
@@ -938,6 +1097,7 @@
     "sig22_02_base": {
       "system": "sig22",
       "object": "sig22_02",
+      "voice_name": "gcs_refer_base_sig22_02_base-",
       "terminals": [
         {
           "nickname": "sig22_02_tr_point1",
@@ -980,21 +1140,25 @@
     "sig22_03_base": {
       "system": "sig22",
       "object": "sig22_03",
+      "voice_name": "gcs_refer_base_sig22_03_base-",
       "terminals": []
     },
     "sig22_04_base": {
       "system": "sig22",
       "object": "sig22_04",
+      "voice_name": "gcs_refer_base_sig22_04_base-",
       "terminals": []
     },
     "sig22_05_base": {
       "system": "sig22",
       "object": "sig22_05",
+      "voice_name": "gcs_refer_base_sig22_05_base-",
       "terminals": []
     },
     "li_mnh_01_base": {
       "system": "li_mnh",
       "object": "li_mnh_01",
+      "voice_name": "gcs_refer_base_li_mnh_01_base-",
       "terminals": [
         {
           "nickname": "li_mnh_01_tr_point1",
@@ -1002,7 +1166,7 @@
           "position": [
             -24767.0,
             200.0,
-            -28960.0
+            -28660.0
           ]
         },
         {
@@ -1011,7 +1175,7 @@
           "position": [
             -25767.0,
             200.0,
-            -28960.0
+            -28660.0
           ]
         },
         {
@@ -1020,7 +1184,7 @@
           "position": [
             -24767.0,
             -200.0,
-            -28960.0
+            -28660.0
           ]
         },
         {
@@ -1029,7 +1193,7 @@
           "position": [
             -25767.0,
             -200.0,
-            -28960.0
+            -28660.0
           ]
         }
       ]
@@ -1037,6 +1201,7 @@
     "li_mnh_02_base": {
       "system": "li_mnh",
       "object": "li_mnh_02",
+      "voice_name": "gcs_refer_base_li_mnh_02_base-",
       "terminals": [
         {
           "nickname": "li_mnh_02_tr_point1",
@@ -1079,6 +1244,7 @@
     "li_mnh_03_base": {
       "system": "li_mnh",
       "object": "li_mnh_03",
+      "voice_name": "gcs_refer_base_li_mnh_03_base-",
       "terminals": [
         {
           "nickname": "li_mnh_03_tr_point1",
@@ -1103,6 +1269,7 @@
     "li_mnh_04_base": {
       "system": "li_mnh",
       "object": "li_mnh_04",
+      "voice_name": "gcs_refer_base_li_mnh_04_base-",
       "terminals": [
         {
           "nickname": "li_mnh_04_tr_point1",
@@ -1145,6 +1312,7 @@
     "li_mnh_05_base": {
       "system": "li_mnh",
       "object": "li_mnh_05",
+      "voice_name": "gcs_refer_base_li_mnh_05_base-",
       "terminals": [
         {
           "nickname": "li_mnh_05_tr_point1",
@@ -1169,6 +1337,7 @@
     "li_mnh_06_base": {
       "system": "li_mnh",
       "object": "li_mnh_06",
+      "voice_name": "gcs_refer_base_li_mnh_06_base-",
       "terminals": [
         {
           "nickname": "li_mnh_06_tr_point1",
@@ -1211,6 +1380,7 @@
     "li_mnh_07_base": {
       "system": "li_mnh",
       "object": "li_mnh_07",
+      "voice_name": "gcs_refer_base_li_mnh_07_base-",
       "terminals": [
         {
           "nickname": "li_mnh_07_tr_point1",
@@ -1218,7 +1388,7 @@
           "position": [
             -54707.10678118655,
             -500.0,
-            -28707.106781186547
+            -27292.893218813453
           ]
         }
       ]
@@ -1226,6 +1396,7 @@
     "li_mnh_08_base": {
       "system": "li_mnh",
       "object": "li_mnh_08",
+      "voice_name": "gcs_refer_base_li_mnh_08_base-",
       "terminals": [
         {
           "nickname": "li_mnh_08_tr_point1",
@@ -1250,14 +1421,15 @@
     "li_mnh_09_base": {
       "system": "li_mnh",
       "object": "li_mnh_09",
+      "voice_name": "gcs_refer_base_li_mnh_09_base-",
       "terminals": [
         {
           "nickname": "li_mnh_09_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            -43292.89321881345,
+            -44707.10678118655,
             -500.0,
-            65707.10678118655
+            64292.89321881345
           ]
         }
       ]
@@ -1265,16 +1437,19 @@
     "li_mnh_10_base": {
       "system": "li_mnh",
       "object": "li_mnh_10",
+      "voice_name": "gcs_refer_base_li_mnh_10_base-",
       "terminals": []
     },
     "li_mnh_11_base": {
       "system": "li_mnh",
       "object": "li_mnh_11",
+      "voice_name": "gcs_refer_base_li_mnh_11_base-",
       "terminals": []
     },
     "li_for_01_base": {
       "system": "li_for",
       "object": "li_for_01",
+      "voice_name": "gcs_refer_base_li_for_01_base-",
       "terminals": [
         {
           "nickname": "li_for_01_tr_point1",
@@ -1317,6 +1492,7 @@
     "li_for_02_base": {
       "system": "li_for",
       "object": "li_for_02",
+      "voice_name": "gcs_refer_base_li_for_02_base-",
       "terminals": [
         {
           "nickname": "li_for_02_tr_point1",
@@ -1341,6 +1517,7 @@
     "li_for_03_base": {
       "system": "li_for",
       "object": "li_for_03",
+      "voice_name": "gcs_refer_base_li_for_03_base-",
       "terminals": [
         {
           "nickname": "li_for_03_tr_point1",
@@ -1365,6 +1542,7 @@
     "li_for_04_base": {
       "system": "li_for",
       "object": "li_for_04",
+      "voice_name": "gcs_refer_base_li_for_04_base-",
       "terminals": [
         {
           "nickname": "li_for_04_tr_point1",
@@ -1380,6 +1558,7 @@
     "li_for_05_base": {
       "system": "li_for",
       "object": "li_for_05",
+      "voice_name": "gcs_refer_base_li_for_05_base-",
       "terminals": [
         {
           "nickname": "li_for_05_tr_point1",
@@ -1422,6 +1601,7 @@
     "li_for_06_base": {
       "system": "li_for",
       "object": "li_for_06",
+      "voice_name": "gcs_refer_base_li_for_06_base-",
       "terminals": [
         {
           "nickname": "li_for_06_tr_point1",
@@ -1437,16 +1617,19 @@
     "li_for_07_base": {
       "system": "li_for",
       "object": "li_for_07",
+      "voice_name": "gcs_refer_base_li_for_07_base-",
       "terminals": []
     },
     "li_for_08_base": {
       "system": "li_for",
       "object": "li_for_08",
+      "voice_name": "gcs_refer_base_li_for_08_base-",
       "terminals": []
     },
     "sig17_01_base": {
       "system": "sig17",
       "object": "sig17_01",
+      "voice_name": "gcs_refer_base_sig17_01_base-",
       "terminals": [
         {
           "nickname": "sig17_01_tr_point1",
@@ -1471,19 +1654,21 @@
     "sig17_02_base": {
       "system": "sig17",
       "object": "sig17_02",
+      "voice_name": "gcs_refer_base_sig17_02_base-",
       "terminals": []
     },
     "sig17_03_base": {
       "system": "sig17",
       "object": "sig17_03",
+      "voice_name": "gcs_refer_base_sig17_03_base-",
       "terminals": [
         {
           "nickname": "sig17_03_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            15707.106781186547,
+            14292.893218813453,
             -500.0,
-            -24292.893218813453
+            -25707.106781186547
           ]
         }
       ]
@@ -1491,21 +1676,25 @@
     "sig17_04_base": {
       "system": "sig17",
       "object": "sig17_04",
+      "voice_name": "gcs_refer_base_sig17_04_base-",
       "terminals": []
     },
     "sig17_05_base": {
       "system": "sig17",
       "object": "sig17_05",
+      "voice_name": "gcs_refer_base_sig17_05_base-",
       "terminals": []
     },
     "sig17_06_base": {
       "system": "sig17",
       "object": "sig17_06",
+      "voice_name": "gcs_refer_base_sig17_06_base-",
       "terminals": []
     },
     "li_col_01_base": {
       "system": "li_col",
       "object": "li_col_01",
+      "voice_name": "gcs_refer_base_li_col_01_base-",
       "terminals": [
         {
           "nickname": "li_col_01_tr_point1",
@@ -1513,7 +1702,7 @@
           "position": [
             24500.0,
             200.0,
-            30150.0
+            29850.0
           ]
         },
         {
@@ -1522,7 +1711,7 @@
           "position": [
             25500.0,
             200.0,
-            30150.0
+            29850.0
           ]
         },
         {
@@ -1531,7 +1720,7 @@
           "position": [
             24500.0,
             -200.0,
-            30150.0
+            29850.0
           ]
         },
         {
@@ -1540,7 +1729,7 @@
           "position": [
             25500.0,
             -200.0,
-            30150.0
+            29850.0
           ]
         }
       ]
@@ -1548,6 +1737,7 @@
     "li_col_02_base": {
       "system": "li_col",
       "object": "li_col_02",
+      "voice_name": "gcs_refer_base_li_col_02_base-",
       "terminals": [
         {
           "nickname": "li_col_02_tr_point1",
@@ -1590,6 +1780,7 @@
     "li_col_03_base": {
       "system": "li_col",
       "object": "li_col_03",
+      "voice_name": "gcs_refer_base_li_col_03_base-",
       "terminals": [
         {
           "nickname": "li_col_03_tr_point1",
@@ -1614,6 +1805,7 @@
     "li_col_04_base": {
       "system": "li_col",
       "object": "li_col_04",
+      "voice_name": "gcs_refer_base_li_col_04_base-",
       "terminals": [
         {
           "nickname": "li_col_04_tr_point1",
@@ -1621,7 +1813,7 @@
           "position": [
             34292.89321881345,
             -500.0,
-            -5707.106781186548
+            -4292.893218813452
           ]
         }
       ]
@@ -1629,12 +1821,13 @@
     "li_col_05_base": {
       "system": "li_col",
       "object": "li_col_05",
+      "voice_name": "gcs_refer_base_li_col_05_base-",
       "terminals": [
         {
           "nickname": "li_col_05_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            -15707.106781186547,
+            -14292.893218813453,
             -500.0,
             39292.89321881345
           ]
@@ -1644,6 +1837,7 @@
     "li_col_06_base": {
       "system": "li_col",
       "object": "li_col_06",
+      "voice_name": "gcs_refer_base_li_col_06_base-",
       "terminals": [
         {
           "nickname": "li_col_06_tr_point1",
@@ -1668,6 +1862,7 @@
     "li_col_07_base": {
       "system": "li_col",
       "object": "li_col_07",
+      "voice_name": "gcs_refer_base_li_col_07_base-",
       "terminals": [
         {
           "nickname": "li_col_07_tr_point1",
@@ -1710,26 +1905,41 @@
     "li_col_08_base": {
       "system": "li_col",
       "object": "li_col_08",
+      "voice_name": "gcs_refer_base_li_col_08_base-",
       "terminals": []
     },
     "li_col_09_base": {
       "system": "li_col",
       "object": "li_col_09",
+      "voice_name": "gcs_refer_base_li_col_09_base-",
       "terminals": []
     },
     "tau31_01_base": {
       "system": "tau31",
       "object": "tau31_01",
-      "terminals": []
+      "voice_name": "gcs_refer_base_tau31_01_base-",
+      "terminals": [
+        {
+          "nickname": "tau31_01_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            14775.0,
+            -300.0,
+            -25389.711431703
+          ]
+        }
+      ]
     },
     "tau31_02_base": {
       "system": "tau31",
       "object": "tau31_02",
+      "voice_name": "gcs_refer_base_tau31_02_base-",
       "terminals": []
     },
     "tau31_03_base": {
       "system": "tau31",
       "object": "tau31_03",
+      "voice_name": "gcs_refer_base_tau31_03_base-",
       "terminals": [
         {
           "nickname": "tau31_03_tr_point1",
@@ -1772,16 +1982,19 @@
     "tau31_04_base": {
       "system": "tau31",
       "object": "tau31_04",
+      "voice_name": "gcs_refer_base_tau31_04_base-",
       "terminals": []
     },
     "tau31_05_base": {
       "system": "tau31",
       "object": "tau31_05",
+      "voice_name": "gcs_refer_base_tau31_05_base-",
       "terminals": []
     },
     "br_wrw_01_base": {
       "system": "br_wrw",
       "object": "br_wrw_01",
+      "voice_name": "gcs_refer_base_br_wrw_01_base-",
       "terminals": [
         {
           "nickname": "br_wrw_01_tr_point1",
@@ -1789,7 +2002,7 @@
           "position": [
             -21500.0,
             200.0,
-            -30150.0
+            -29850.0
           ]
         },
         {
@@ -1798,7 +2011,7 @@
           "position": [
             -22500.0,
             200.0,
-            -30150.0
+            -29850.0
           ]
         },
         {
@@ -1807,7 +2020,7 @@
           "position": [
             -21500.0,
             -200.0,
-            -30150.0
+            -29850.0
           ]
         },
         {
@@ -1816,7 +2029,7 @@
           "position": [
             -22500.0,
             -200.0,
-            -30150.0
+            -29850.0
           ]
         }
       ]
@@ -1824,6 +2037,7 @@
     "br_wrw_02_base": {
       "system": "br_wrw",
       "object": "br_wrw_02",
+      "voice_name": "gcs_refer_base_br_wrw_02_base-",
       "terminals": [
         {
           "nickname": "br_wrw_02_tr_point1",
@@ -1866,6 +2080,7 @@
     "br_wrw_03_base": {
       "system": "br_wrw",
       "object": "br_wrw_03",
+      "voice_name": "gcs_refer_base_br_wrw_03_base-",
       "terminals": [
         {
           "nickname": "br_wrw_03_tr_point1",
@@ -1890,6 +2105,7 @@
     "br_wrw_04_base": {
       "system": "br_wrw",
       "object": "br_wrw_04",
+      "voice_name": "gcs_refer_base_br_wrw_04_base-",
       "terminals": [
         {
           "nickname": "br_wrw_04_tr_point1",
@@ -1897,7 +2113,7 @@
           "position": [
             -15707.106781186547,
             -500.0,
-            50707.10678118655
+            49292.89321881345
           ]
         }
       ]
@@ -1905,6 +2121,7 @@
     "br_wrw_05_base": {
       "system": "br_wrw",
       "object": "br_wrw_05",
+      "voice_name": "gcs_refer_base_br_wrw_05_base-",
       "terminals": [
         {
           "nickname": "br_wrw_05_tr_point1",
@@ -1929,21 +2146,44 @@
     "br_wrw_06_base": {
       "system": "br_wrw",
       "object": "br_wrw_06",
+      "voice_name": "gcs_refer_base_br_wrw_06_base-",
       "terminals": []
     },
     "br_wrw_08_base": {
       "system": "br_wrw",
       "object": "br_wrw_08",
+      "voice_name": "gcs_refer_base_br_wrw_08_base-",
       "terminals": []
     },
     "tau29_01_base": {
       "system": "tau29",
       "object": "tau29_01",
-      "terminals": []
+      "voice_name": "gcs_refer_base_tau29_01_base-",
+      "terminals": [
+        {
+          "nickname": "tau29_01_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            34292.89321881345,
+            -700.0,
+            -21292.893218813453
+          ]
+        },
+        {
+          "nickname": "tau29_01_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            34292.89321881345,
+            -700.0,
+            -22707.106781186547
+          ]
+        }
+      ]
     },
     "tau29_02_base": {
       "system": "tau29",
       "object": "tau29_02",
+      "voice_name": "gcs_refer_base_tau29_02_base-",
       "terminals": [
         {
           "nickname": "tau29_02_tr_point1",
@@ -1986,12 +2226,13 @@
     "tau29_03_base": {
       "system": "tau29",
       "object": "tau29_03",
+      "voice_name": "gcs_refer_base_tau29_03_base-",
       "terminals": [
         {
           "nickname": "tau29_03_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            -20707.106781186547,
+            -19292.893218813453,
             -500.0,
             24292.893218813453
           ]
@@ -2001,16 +2242,19 @@
     "tau29_04_base": {
       "system": "tau29",
       "object": "tau29_04",
+      "voice_name": "gcs_refer_base_tau29_04_base-",
       "terminals": []
     },
     "tau29_05_base": {
       "system": "tau29",
       "object": "tau29_05",
+      "voice_name": "gcs_refer_base_tau29_05_base-",
       "terminals": []
     },
     "br_cam_01_base": {
       "system": "br_cam",
       "object": "br_cam_01",
+      "voice_name": "gcs_refer_base_br_cam_01_base-",
       "terminals": [
         {
           "nickname": "br_cam_01_tr_point1",
@@ -2018,7 +2262,7 @@
           "position": [
             -25500.0,
             200.0,
-            30150.0
+            29850.0
           ]
         },
         {
@@ -2027,7 +2271,7 @@
           "position": [
             -24500.0,
             200.0,
-            30150.0
+            29850.0
           ]
         },
         {
@@ -2036,7 +2280,7 @@
           "position": [
             -25500.0,
             -200.0,
-            30150.0
+            29850.0
           ]
         },
         {
@@ -2045,7 +2289,7 @@
           "position": [
             -24500.0,
             -200.0,
-            30150.0
+            29850.0
           ]
         }
       ]
@@ -2053,11 +2297,23 @@
     "br_cam_02_base": {
       "system": "br_cam",
       "object": "br_cam_02",
-      "terminals": []
+      "voice_name": "gcs_refer_base_br_cam_02_base-",
+      "terminals": [
+        {
+          "nickname": "br_cam_02_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            15000.0,
+            -300.0,
+            37450.0
+          ]
+        }
+      ]
     },
     "br_cam_03_base": {
       "system": "br_cam",
       "object": "br_cam_03",
+      "voice_name": "gcs_refer_base_br_cam_03_base-",
       "terminals": [
         {
           "nickname": "br_cam_03_tr_point1",
@@ -2100,6 +2356,7 @@
     "br_cam_04_base": {
       "system": "br_cam",
       "object": "br_cam_04",
+      "voice_name": "gcs_refer_base_br_cam_04_base-",
       "terminals": [
         {
           "nickname": "br_cam_04_tr_point1",
@@ -2124,12 +2381,13 @@
     "br_cam_05_base": {
       "system": "br_cam",
       "object": "br_cam_05",
+      "voice_name": "gcs_refer_base_br_cam_05_base-",
       "terminals": [
         {
           "nickname": "br_cam_05_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            29292.893218813453,
+            30707.106781186547,
             -500.0,
             -26292.893218813453
           ]
@@ -2139,6 +2397,7 @@
     "br_cam_06_base": {
       "system": "br_cam",
       "object": "br_cam_06",
+      "voice_name": "gcs_refer_base_br_cam_06_base-",
       "terminals": [
         {
           "nickname": "br_cam_06_tr_point1",
@@ -2163,6 +2422,7 @@
     "br_cam_07_base": {
       "system": "br_cam",
       "object": "br_cam_07",
+      "voice_name": "gcs_refer_base_br_cam_07_base-",
       "terminals": [
         {
           "nickname": "br_cam_07_tr_point1",
@@ -2178,21 +2438,44 @@
     "br_cam_08_base": {
       "system": "br_cam",
       "object": "br_cam_08",
+      "voice_name": "gcs_refer_base_br_cam_08_base-",
       "terminals": []
     },
     "br_cam_09_base": {
       "system": "br_cam",
       "object": "br_cam_09",
+      "voice_name": "gcs_refer_base_br_cam_09_base-",
       "terminals": []
     },
     "tau37_01_base": {
       "system": "tau37",
       "object": "tau37_01",
-      "terminals": []
+      "voice_name": "gcs_refer_base_tau37_01_base-",
+      "terminals": [
+        {
+          "nickname": "tau37_01_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            24292.893218813453,
+            -1000.0,
+            -9292.893218813453
+          ]
+        },
+        {
+          "nickname": "tau37_01_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            25707.106781186547,
+            -1000.0,
+            -10707.106781186547
+          ]
+        }
+      ]
     },
     "tau37_02_base": {
       "system": "tau37",
       "object": "tau37_02",
+      "voice_name": "gcs_refer_base_tau37_02_base-",
       "terminals": [
         {
           "nickname": "tau37_02_tr_point1",
@@ -2217,16 +2500,19 @@
     "tau37_03_base": {
       "system": "tau37",
       "object": "tau37_03",
+      "voice_name": "gcs_refer_base_tau37_03_base-",
       "terminals": []
     },
     "tau37_04_base": {
       "system": "tau37",
       "object": "tau37_04",
+      "voice_name": "gcs_refer_base_tau37_04_base-",
       "terminals": []
     },
     "br_avl_01_base": {
       "system": "br_avl",
       "object": "br_avl_01",
+      "voice_name": "gcs_refer_base_br_avl_01_base-",
       "terminals": [
         {
           "nickname": "br_avl_01_tr_point1",
@@ -2269,6 +2555,7 @@
     "br_avl_02_base": {
       "system": "br_avl",
       "object": "br_avl_02",
+      "voice_name": "gcs_refer_base_br_avl_02_base-",
       "terminals": [
         {
           "nickname": "br_avl_02_tr_point1",
@@ -2293,6 +2580,7 @@
     "br_avl_03_base": {
       "system": "br_avl",
       "object": "br_avl_03",
+      "voice_name": "gcs_refer_base_br_avl_03_base-",
       "terminals": [
         {
           "nickname": "br_avl_03_tr_point1",
@@ -2308,6 +2596,7 @@
     "br_avl_04_base": {
       "system": "br_avl",
       "object": "br_avl_04",
+      "voice_name": "gcs_refer_base_br_avl_04_base-",
       "terminals": [
         {
           "nickname": "br_avl_04_tr_point1",
@@ -2350,6 +2639,7 @@
     "br_avl_05_base": {
       "system": "br_avl",
       "object": "br_avl_05",
+      "voice_name": "gcs_refer_base_br_avl_05_base-",
       "terminals": [
         {
           "nickname": "br_avl_05_tr_point1",
@@ -2374,14 +2664,15 @@
     "br_avl_06_base": {
       "system": "br_avl",
       "object": "br_avl_06",
+      "voice_name": "gcs_refer_base_br_avl_06_base-",
       "terminals": [
         {
           "nickname": "br_avl_06_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            -22292.893218813453,
+            -23707.106781186547,
             -500.0,
-            -59292.89321881345
+            -60707.10678118655
           ]
         }
       ]
@@ -2389,26 +2680,31 @@
     "br_avl_07_base": {
       "system": "br_avl",
       "object": "br_avl_07",
+      "voice_name": "gcs_refer_base_br_avl_07_base-",
       "terminals": []
     },
     "br_avl_08_base": {
       "system": "br_avl",
       "object": "br_avl_08",
+      "voice_name": "gcs_refer_base_br_avl_08_base-",
       "terminals": []
     },
     "br_avl_99_base": {
       "system": "br_avl",
       "object": "br_avl_99",
+      "voice_name": "gcs_refer_base_prince_wales-",
       "terminals": []
     },
     "br_avl_98_base": {
       "system": "br_avl",
       "object": "br_avl_98",
+      "voice_name": "gcs_refer_base_prince_wales-",
       "terminals": []
     },
     "sig42_01_base": {
       "system": "sig42",
       "object": "sig42_01",
+      "voice_name": "gcs_refer_base_sig42_01_base-",
       "terminals": [
         {
           "nickname": "sig42_01_tr_point1",
@@ -2416,7 +2712,7 @@
           "position": [
             -26500.0,
             200.0,
-            20150.0
+            19850.0
           ]
         },
         {
@@ -2425,7 +2721,7 @@
           "position": [
             -25500.0,
             200.0,
-            20150.0
+            19850.0
           ]
         },
         {
@@ -2434,7 +2730,7 @@
           "position": [
             -26500.0,
             -200.0,
-            20150.0
+            19850.0
           ]
         },
         {
@@ -2443,7 +2739,7 @@
           "position": [
             -25500.0,
             -200.0,
-            20150.0
+            19850.0
           ]
         }
       ]
@@ -2451,11 +2747,32 @@
     "sig42_02_base": {
       "system": "sig42",
       "object": "sig42_02",
-      "terminals": []
+      "voice_name": "gcs_refer_base_sig42_02_base-",
+      "terminals": [
+        {
+          "nickname": "sig42_02_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            -707.1067811865476,
+            -1000.0,
+            -26292.893218813453
+          ]
+        },
+        {
+          "nickname": "sig42_02_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            707.1067811865474,
+            -1000.0,
+            -27707.106781186547
+          ]
+        }
+      ]
     },
     "sig42_03_base": {
       "system": "sig42",
       "object": "sig42_03",
+      "voice_name": "gcs_refer_base_sig42_03_base-",
       "terminals": [
         {
           "nickname": "sig42_03_tr_point1",
@@ -2471,51 +2788,90 @@
     "sig42_04_base": {
       "system": "sig42",
       "object": "sig42_04",
+      "voice_name": "gcs_refer_base_sig42_04_base-",
       "terminals": []
     },
     "sig42_05_base": {
       "system": "sig42",
       "object": "sig42_05",
+      "voice_name": "gcs_refer_base_sig42_05_base-",
       "terminals": []
     },
     "sig42_06_base": {
       "system": "sig42",
       "object": "sig42_06",
+      "voice_name": "gcs_refer_base_sig42_06_base-",
       "terminals": []
     },
     "sig42_99_base": {
       "system": "sig42",
       "object": "sig42_99",
+      "voice_name": "gcs_refer_base_osiris-",
       "terminals": []
     },
     "sig42_98_base": {
       "system": "sig42",
       "object": "sig42_98",
+      "voice_name": "gcs_refer_base_musashi-",
       "terminals": []
     },
     "tau23_01_base": {
       "system": "tau23",
       "object": "tau23_01",
-      "terminals": []
+      "voice_name": "gcs_refer_base_tau23_01_base-",
+      "terminals": [
+        {
+          "nickname": "tau23_01_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            9292.893218813453,
+            -700.0,
+            -21292.893218813453
+          ]
+        },
+        {
+          "nickname": "tau23_01_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            9292.893218813453,
+            -700.0,
+            -22707.106781186547
+          ]
+        }
+      ]
     },
     "tau23_02_base": {
       "system": "tau23",
       "object": "tau23_02",
-      "terminals": []
+      "voice_name": "gcs_refer_base_tau23_02_base-",
+      "terminals": [
+        {
+          "nickname": "tau23_02_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            15344.71999940354,
+            -300.0,
+            19710.745575641056
+          ]
+        }
+      ]
     },
     "tau23_03_base": {
       "system": "tau23",
       "object": "tau23_03",
+      "voice_name": "gcs_refer_base_tau23_03_base-",
       "terminals": []
     },
     "tau23_04_base": {
       "system": "tau23",
       "object": "tau23_04",
+      "voice_name": "gcs_refer_base_tau23_04_base-",
       "terminals": []
     },
     "tau23_05_base": {
       "system": "tau23",
       "object": "tau23_05",
+      "voice_name": "gcs_refer_base_tau23_05_base-",
       "terminals": [
         {
           "nickname": "tau23_05_tr_point1",
@@ -2540,16 +2896,19 @@
     "tau23_06_base": {
       "system": "tau23",
       "object": "tau23_06",
+      "voice_name": "gcs_refer_base_tau23_06_base-",
       "terminals": []
     },
     "tau23_07_base": {
       "system": "tau23",
       "object": "tau23_07",
+      "voice_name": "gcs_refer_base_tau23_07_base-",
       "terminals": []
     },
     "ku_ksu_01_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_01",
+      "voice_name": "gcs_refer_base_ku_ksu_01_base-",
       "terminals": [
         {
           "nickname": "ku_ksu_01_tr_point1",
@@ -2592,6 +2951,7 @@
     "ku_ksu_02_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_02",
+      "voice_name": "gcs_refer_base_ku_ksu_02_base-",
       "terminals": [
         {
           "nickname": "ku_ksu_02_tr_point1",
@@ -2599,7 +2959,7 @@
           "position": [
             45500.0,
             200.0,
-            -32150.0
+            -31850.0
           ]
         },
         {
@@ -2608,7 +2968,7 @@
           "position": [
             44500.0,
             200.0,
-            -32150.0
+            -31850.0
           ]
         },
         {
@@ -2617,7 +2977,7 @@
           "position": [
             45500.0,
             -200.0,
-            -32150.0
+            -31850.0
           ]
         },
         {
@@ -2626,7 +2986,7 @@
           "position": [
             44500.0,
             -200.0,
-            -32150.0
+            -31850.0
           ]
         }
       ]
@@ -2634,6 +2994,7 @@
     "ku_ksu_03_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_03",
+      "voice_name": "gcs_refer_base_ku_ksu_03_base-",
       "terminals": [
         {
           "nickname": "ku_ksu_03_tr_point1",
@@ -2676,6 +3037,7 @@
     "ku_ksu_04_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_04",
+      "voice_name": "gcs_refer_base_ku_ksu_04_base-",
       "terminals": [
         {
           "nickname": "ku_ksu_04_tr_point1",
@@ -2700,6 +3062,7 @@
     "ku_ksu_05_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_05",
+      "voice_name": "gcs_refer_base_ku_ksu_05_base-",
       "terminals": [
         {
           "nickname": "ku_ksu_05_tr_point1",
@@ -2742,6 +3105,7 @@
     "ku_ksu_06_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_06",
+      "voice_name": "gcs_refer_base_ku_ksu_06_base-",
       "terminals": [
         {
           "nickname": "ku_ksu_06_tr_point1",
@@ -2757,6 +3121,7 @@
     "ku_ksu_07_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_07",
+      "voice_name": "gcs_refer_base_ku_ksu_07_base-",
       "terminals": [
         {
           "nickname": "ku_ksu_07_tr_point1",
@@ -2764,7 +3129,7 @@
           "position": [
             5707.106781186548,
             -500.0,
-            -42707.10678118655
+            -41292.89321881345
           ]
         }
       ]
@@ -2772,26 +3137,50 @@
     "ku_ksu_08_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_08",
+      "voice_name": "gcs_refer_base_ku_ksu_08_base-",
       "terminals": []
     },
     "ku_ksu_09_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_09",
+      "voice_name": "gcs_refer_base_ku_ksu_09_base-",
       "terminals": []
     },
     "ku_ksu_10_base": {
       "system": "ku_ksu",
       "object": "ku_ksu_10",
+      "voice_name": "gcs_refer_base_ku_ksu_10_base-",
       "terminals": []
     },
     "tau4_01_base": {
       "system": "tau4",
       "object": "tau4_01",
-      "terminals": []
+      "voice_name": "gcs_refer_base_tau4_01_base-",
+      "terminals": [
+        {
+          "nickname": "tau4_01_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            -25707.106781186547,
+            -700.0,
+            -14292.893218813453
+          ]
+        },
+        {
+          "nickname": "tau4_01_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            -24292.893218813453,
+            -700.0,
+            -15707.106781186547
+          ]
+        }
+      ]
     },
     "tau4_02_base": {
       "system": "tau4",
       "object": "tau4_02",
+      "voice_name": "gcs_refer_base_tau4_02_base-",
       "terminals": [
         {
           "nickname": "tau4_02_tr_point1",
@@ -2816,21 +3205,25 @@
     "tau4_03_base": {
       "system": "tau4",
       "object": "tau4_03",
+      "voice_name": "gcs_refer_base_tau4_03_base-",
       "terminals": []
     },
     "tau4_04_base": {
       "system": "tau4",
       "object": "tau4_04",
+      "voice_name": "gcs_refer_base_tau4_04_base-",
       "terminals": []
     },
     "tau4_05_base": {
       "system": "tau4",
       "object": "tau4_05",
+      "voice_name": "gcs_refer_base_tau4_05_base-",
       "terminals": []
     },
     "ku_hns_01_base": {
       "system": "ku_hns",
       "object": "ku_hns_01",
+      "voice_name": "gcs_refer_base_ku_hns_01_base-",
       "terminals": [
         {
           "nickname": "ku_hns_01_tr_point1",
@@ -2873,6 +3266,7 @@
     "ku_hns_02_base": {
       "system": "ku_hns",
       "object": "ku_hns_02",
+      "voice_name": "gcs_refer_base_ku_hns_02_base-",
       "terminals": [
         {
           "nickname": "ku_hns_02_tr_point1",
@@ -2897,6 +3291,7 @@
     "ku_hns_03_base": {
       "system": "ku_hns",
       "object": "ku_hns_03",
+      "voice_name": "gcs_refer_base_ku_hns_03_base-",
       "terminals": [
         {
           "nickname": "ku_hns_03_tr_point1",
@@ -2921,14 +3316,15 @@
     "ku_hns_04_base": {
       "system": "ku_hns",
       "object": "ku_hns_04",
+      "voice_name": "gcs_refer_base_ku_hns_04_base-",
       "terminals": [
         {
           "nickname": "ku_hns_04_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            -19292.893218813453,
+            -20707.106781186547,
             -500.0,
-            36292.89321881345
+            37707.10678118655
           ]
         }
       ]
@@ -2936,14 +3332,15 @@
     "ku_hns_05_base": {
       "system": "ku_hns",
       "object": "ku_hns_05",
+      "voice_name": "gcs_refer_base_ku_hns_05_base-",
       "terminals": [
         {
           "nickname": "ku_hns_05_tr_point1",
           "archetype": "depot_terminal_A",
           "position": [
-            39292.89321881345,
+            40707.10678118655,
             -500.0,
-            -10707.106781186547
+            -9292.893218813453
           ]
         }
       ]
@@ -2951,6 +3348,7 @@
     "ku_hns_06_base": {
       "system": "ku_hns",
       "object": "ku_hns_06",
+      "voice_name": "gcs_refer_base_ku_hns_06_base-",
       "terminals": [
         {
           "nickname": "ku_hns_06_tr_point1",
@@ -2993,16 +3391,19 @@
     "ku_hns_07_base": {
       "system": "ku_hns",
       "object": "ku_hns_07",
+      "voice_name": "gcs_refer_base_ku_hns_07_base-",
       "terminals": []
     },
     "ku_hns_08_base": {
       "system": "ku_hns",
       "object": "ku_hns_08",
+      "voice_name": "gcs_refer_base_ku_hns_08_base-",
       "terminals": []
     },
     "ku_tgk_01_base": {
       "system": "ku_tgk",
       "object": "ku_tgk_01",
+      "voice_name": "gcs_refer_base_ku_tgk_01_base-",
       "terminals": [
         {
           "nickname": "ku_tgk_01_tr_point1",
@@ -3045,11 +3446,32 @@
     "ku_tgk_02_base": {
       "system": "ku_tgk",
       "object": "ku_tgk_02",
-      "terminals": []
+      "voice_name": "gcs_refer_base_ku_tgk_02_base-",
+      "terminals": [
+        {
+          "nickname": "ku_tgk_02_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            -35707.10678118655,
+            -1000.0,
+            15707.106781186547
+          ]
+        },
+        {
+          "nickname": "ku_tgk_02_tr_point2",
+          "archetype": "depot_terminal_B",
+          "position": [
+            -34292.89321881345,
+            -1000.0,
+            14292.893218813453
+          ]
+        }
+      ]
     },
     "ku_tgk_03_base": {
       "system": "ku_tgk",
       "object": "ku_tgk_03",
+      "voice_name": "gcs_refer_base_ku_tgk_03_base-",
       "terminals": [
         {
           "nickname": "ku_tgk_03_tr_point1",
@@ -3074,16 +3496,19 @@
     "ku_tgk_04_base": {
       "system": "ku_tgk",
       "object": "ku_tgk_04",
+      "voice_name": "gcs_refer_base_ku_tgk_04_base-",
       "terminals": []
     },
     "ku_tgk_05_base": {
       "system": "ku_tgk",
       "object": "ku_tgk_05",
+      "voice_name": "gcs_refer_base_ku_tgk_05_base-",
       "terminals": []
     },
     "ku_hkd_01_base": {
       "system": "ku_hkd",
       "object": "ku_hkd_01",
+      "voice_name": "gcs_refer_base_ku_hkd_01_base-",
       "terminals": [
         {
           "nickname": "ku_hkd_01_tr_point1",
@@ -3091,7 +3516,7 @@
           "position": [
             -21500.0,
             200.0,
-            -25150.0
+            -24850.0
           ]
         },
         {
@@ -3100,7 +3525,7 @@
           "position": [
             -22500.0,
             200.0,
-            -25150.0
+            -24850.0
           ]
         },
         {
@@ -3109,7 +3534,7 @@
           "position": [
             -21500.0,
             -200.0,
-            -25150.0
+            -24850.0
           ]
         },
         {
@@ -3118,7 +3543,7 @@
           "position": [
             -22500.0,
             -200.0,
-            -25150.0
+            -24850.0
           ]
         }
       ]
@@ -3126,6 +3551,7 @@
     "ku_hkd_02_base": {
       "system": "ku_hkd",
       "object": "ku_hkd_02",
+      "voice_name": "gcs_refer_base_ku_hkd_02_base-",
       "terminals": [
         {
           "nickname": "ku_hkd_02_tr_point1",
@@ -3150,6 +3576,7 @@
     "ku_hkd_03_base": {
       "system": "ku_hkd",
       "object": "ku_hkd_03",
+      "voice_name": "gcs_refer_base_ku_hkd_03_base-",
       "terminals": [
         {
           "nickname": "ku_hkd_03_tr_point1",
@@ -3174,6 +3601,7 @@
     "ku_hkd_04_base": {
       "system": "ku_hkd",
       "object": "ku_hkd_04",
+      "voice_name": "gcs_refer_base_ku_hkd_04_base-",
       "terminals": [
         {
           "nickname": "ku_hkd_04_tr_point1",
@@ -3181,7 +3609,7 @@
           "position": [
             30707.106781186547,
             -500.0,
-            30707.106781186547
+            29292.893218813453
           ]
         }
       ]
@@ -3189,11 +3617,23 @@
     "ku_hkd_05_base": {
       "system": "ku_hkd",
       "object": "ku_hkd_05",
-      "terminals": []
+      "voice_name": "gcs_refer_base_ku_hkd_05_base-",
+      "terminals": [
+        {
+          "nickname": "ku_hkd_05_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            -20000.0,
+            -300.0,
+            45450.0
+          ]
+        }
+      ]
     },
     "ku_hkd_06_base": {
       "system": "ku_hkd",
       "object": "ku_hkd_06",
+      "voice_name": "gcs_refer_base_ku_hkd_06_base-",
       "terminals": [
         {
           "nickname": "ku_hkd_06_tr_point1",
@@ -3236,31 +3676,57 @@
     "ku_hkd_07_base": {
       "system": "ku_hkd",
       "object": "ku_hkd_07",
+      "voice_name": "gcs_refer_base_ku_hkd_07_base-",
       "terminals": []
     },
     "ku_hkd_08_base": {
       "system": "ku_hkd",
       "object": "ku_hkd_08",
+      "voice_name": "gcs_refer_base_ku_hkd_08_base-",
       "terminals": []
     },
     "om7_01_base": {
       "system": "om7",
       "object": "om7_01",
-      "terminals": []
+      "voice_name": "gcs_refer_base_om7_01_base-",
+      "terminals": [
+        {
+          "nickname": "om7_01_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            -26921.85832004988,
+            -300.0,
+            -30443.163488855495
+          ]
+        }
+      ]
     },
     "om7_02_base": {
       "system": "om7",
       "object": "om7_02",
-      "terminals": []
+      "voice_name": "gcs_refer_base_om7_02_base-",
+      "terminals": [
+        {
+          "nickname": "om7_02_tr_point1",
+          "archetype": "depot_terminal_A",
+          "position": [
+            24610.288568297,
+            -300.0,
+            -3225.0
+          ]
+        }
+      ]
     },
     "om7_03_base": {
       "system": "om7",
       "object": "om7_03",
+      "voice_name": "gcs_refer_base_om7_03_base-",
       "terminals": []
     },
     "om7_04_base": {
       "system": "om7",
       "object": "om7_04",
+      "voice_name": "gcs_refer_base_om7_04_base-",
       "terminals": [
         {
           "nickname": "om7_04_tr_point1",
@@ -3285,46 +3751,55 @@
     "om7_05_base": {
       "system": "om7",
       "object": "om7_05",
+      "voice_name": "gcs_refer_base_om7_05_base-",
       "terminals": []
     },
     "om7_06_base": {
       "system": "om7",
       "object": "om7_06",
+      "voice_name": "gcs_refer_base_om7_06_base-",
       "terminals": []
     },
     "om7_99_base": {
       "system": "om7",
       "object": "om7_99",
+      "voice_name": "gcs_refer_base_musashi-",
       "terminals": []
     },
     "co_cur_02_base": {
       "system": "co_cur",
       "object": "co_cur_02",
+      "voice_name": "gcs_refer_base_co_cur_02_base-",
       "terminals": []
     },
     "co_cur_01_base": {
       "system": "co_cur",
       "object": "co_cur_01",
+      "voice_name": "gcs_refer_base_co_cur_01_base-",
       "terminals": []
     },
     "co_cur_03_base": {
       "system": "co_cur",
       "object": "co_cur_03",
+      "voice_name": "gcs_refer_base_co_cur_03_base-",
       "terminals": []
     },
     "co_mad_02_base": {
       "system": "co_mad",
       "object": "co_mad_02",
+      "voice_name": "gcs_refer_base_co_mad_02_base-",
       "terminals": []
     },
     "co_mad_03_base": {
       "system": "co_mad",
       "object": "co_mad_03",
+      "voice_name": "gcs_refer_base_co_mad_03_base-",
       "terminals": []
     },
     "co_mad_01_base": {
       "system": "co_mad",
       "object": "co_mad_01",
+      "voice_name": "gcs_refer_base_co_mad_01_base-",
       "terminals": [
         {
           "nickname": "co_mad_01_tr_point1",
@@ -3332,7 +3807,7 @@
           "position": [
             33972.0,
             200.0,
-            30150.0
+            29850.0
           ]
         },
         {
@@ -3341,7 +3816,7 @@
           "position": [
             34972.0,
             200.0,
-            30150.0
+            29850.0
           ]
         },
         {
@@ -3350,7 +3825,7 @@
           "position": [
             33972.0,
             -200.0,
-            30150.0
+            29850.0
           ]
         },
         {
@@ -3359,7 +3834,7 @@
           "position": [
             34972.0,
             -200.0,
-            30150.0
+            29850.0
           ]
         }
       ]
@@ -3367,106 +3842,127 @@
     "co_mad_04_base": {
       "system": "co_mad",
       "object": "co_mad_04",
+      "voice_name": "gcs_refer_base_co_mad_04_base-",
       "terminals": []
     },
     "co_och_01_base": {
       "system": "co_och",
       "object": "co_och_01",
+      "voice_name": "gcs_refer_base_co_och_01_base-",
       "terminals": []
     },
     "co_och_02_base": {
       "system": "co_och",
       "object": "co_och_02",
+      "voice_name": "gcs_refer_base_co_och_02_base-",
       "terminals": []
     },
     "co_och_90_base": {
       "system": "co_och",
       "object": "co_och_90",
+      "voice_name": "gcs_refer_base_co_och_90_base-",
       "terminals": []
     },
     "co_och_91_base": {
       "system": "co_och",
       "object": "co_och_91",
+      "voice_name": "gcs_refer_base_co_och_91_base-",
       "terminals": []
     },
     "co_cad_99_base": {
       "system": "co_cad",
       "object": "co_cad_99",
+      "voice_name": "gcs_refer_base_co_cad_99_base-",
       "terminals": []
     },
     "om11_01_base": {
       "system": "om11",
       "object": "om11_01",
+      "voice_name": "gcs_refer_base_om11_01_base-",
       "terminals": []
     },
     "sphere_01_base": {
       "system": "sphere",
       "object": "sphere_01",
+      "voice_name": "gcs_refer_base_missouri-",
       "terminals": []
     },
     "sphere_02_base": {
       "system": "sphere",
       "object": "sphere_02",
+      "voice_name": "gcs_refer_base_missouri-",
       "terminals": []
     },
     "m8_tau44_99_base": {
       "system": "m8_tau44",
       "object": "m8_tau44_99",
+      "voice_name": "gcs_refer_base_prince_wales-",
       "terminals": []
     },
     "sphere2_99_base": {
       "system": "sphere2",
       "object": "sphere2_99",
+      "voice_name": "gcs_refer_base_osiris-",
       "terminals": []
     },
     "om13_alt_99_base": {
       "system": "om13_alt",
       "object": "om13_alt_99",
+      "voice_name": "gcs_refer_base_osiris-",
       "terminals": []
     },
     "asf_prom_99_base": {
       "system": "asf_prom",
       "object": "asf_prom_99",
+      "voice_name": "gcs_refer_base_osiris-",
       "terminals": []
     },
     "or_hq_99_base": {
       "system": "or_hq",
       "object": "or_hq_99",
+      "voice_name": "gcs_refer_base_musashi-",
       "terminals": []
     },
     "rh_vien_99_base": {
       "system": "rh_vien",
       "object": "rh_vien_99",
+      "voice_name": "gcs_refer_base_musashi-",
       "terminals": []
     },
     "xen_99_base": {
       "system": "xen",
       "object": "xen_99",
+      "voice_name": "gcs_refer_base_musashi-",
       "terminals": []
     },
     "xen_98_base": {
       "system": "xen",
       "object": "xen_98",
+      "voice_name": "gcs_refer_base_musashi-",
       "terminals": []
     },
     "arch_01_base": {
       "system": "arch",
       "object": "arch_01",
+      "voice_name": "gcs_refer_base_arch_01_base-",
       "terminals": []
     },
     "heavy_barrel1_01_base": {
       "system": "heavy_barrel1",
       "object": "heavy_barrel1_01",
+      "voice_name": "gcs_refer_base_heavy_barrel1_01_base-",
       "terminals": []
     },
     "heavy_barrel2_01_base": {
       "system": "heavy_barrel2",
       "object": "heavy_barrel2_01",
+      "voice_name": "gcs_refer_base_heavy_barrel2_01_base-",
       "terminals": []
     },
     "heavy_barrel2_02_base": {
       "system": "heavy_barrel2",
       "object": "heavy_barrel2_02",
+      "voice_name": "gcs_refer_base_heavy_barrel2_02_base-",
       "terminals": []
     }
   }

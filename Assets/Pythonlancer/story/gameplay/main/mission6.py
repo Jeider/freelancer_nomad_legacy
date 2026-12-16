@@ -382,7 +382,7 @@ class Misson06(ingame_mission.IngameMission):
             NNObj(self, MS('Направляйтесь к месту сражения', 'Go to battle zone'), name='22_destroy_torpedoes_look_at',
                   target='22_destroy_torpedoes_look_at'),
             NNObj(self, MS('Уничтожьте торпеды', "Destroy torpedoes"), name='22_destroy_torpedoes'),
-            NNObj(self, MS('Направлятесь к гипердыре в Большой Омикрон', 'Go to jumphole to Omicron Major'), name='23_goto_omicron_major_jumphole',
+            NNObj(self, MS('Направляйтесь к гипердыре в Большой Омикрон', 'Go to jumphole to Omicron Major'), name='23_goto_omicron_major_jumphole',
                   target='sphere_to_omicron1B', towards=True),
             NNObj(self, MS('Используйте гипердыру в Большой Омикрон', 'Use jumphole to Omicron Major'), name='24_jump_to_omicron_major',
                   target='sphere_to_omicron1B'),

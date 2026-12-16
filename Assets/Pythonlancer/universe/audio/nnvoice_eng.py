@@ -1,6 +1,7 @@
 from universe.audio.base_pilot import PilotVoice
 from universe.audio.pilot_line import PilotLine as L
 from universe.audio.parse_rule import RuleNNVoice, RuleNNVoiceHigh, RuleNNVoiceFast, RuleNNVoiceXFast, RuleNNVoiceSlow
+from audio.delivery import HIGH_PITCH_FAST
 
 
 class NNVoiceEng(PilotVoice):
@@ -40,6 +41,8 @@ class NNVoiceEng(PilotVoice):
     # STEOS_ID = 549  # Atomic Heart, Filatova
     STEOS_ID = 219  # Witcher, Yennifer
     FOLDER = 'nnvoice_eng'
+    VOICE_DELIVERY = HIGH_PITCH_FAST
+    SOURCE_LANG = 'en'
 
 
 

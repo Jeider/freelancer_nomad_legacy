@@ -67,6 +67,55 @@ step = 0, eberbach
 step = 1, freeport
 '''
 
+WADERN_TEMPLATE = '''[Route]
+nickname = rh_wadern_delivery
+revision = 1
+employer = tr_grp_rh
+base = rh_biz_01_base
+vehicle = ge_transport_player
+capacity = 2
+reward = 15000
+title = 238481
+description = 238482
+step = 0, bismarck
+step = 1, wadern
+step = 0, wadern
+step = 1, bremen
+'''
+
+MARPINGEN_TEMPLATE = '''[Route]
+nickname = rh_marpingen_delivery
+revision = 1
+employer = tr_grp_rh
+base = rh_biz_01_base
+vehicle = ge_transport_player
+capacity = 2
+reward = 18000
+title = 238484
+description = 238485
+step = 0, bismarck
+step = 1, marpingen
+step = 0, marpingen
+step = 1, muenster
+'''
+
+TUEBINGEN_TEMPLATE = '''[Route]
+nickname = rh_tuebingen_delivery
+revision = 1
+employer = tr_grp_rh
+base = rh_biz_01_base
+vehicle = ge_train_test_player
+trailer = tc_wagons_04
+capacity = 8
+reward = 45000
+title = 239464
+description = 239465
+step = 0, bismarck
+step = 1, tuebingen
+step = 0, tuebingen
+step = 1, baden
+'''
+
 LOT_TEMPLATE = '''[Lot]
 commodity = {commodity}
 source = {source}
@@ -76,24 +125,34 @@ units = {units}
 mass = {mass}
 '''
 
-DEFAULT_INTAKE = '''intake = 150, 0, 100
+DEFAULT_INTAKE = '''intake_hint = 239450
+intake = 150, 0, 100
 finish = 150, 0, 0
 lift = 0, 60, 0
 half = 18, 12, 24'''
 
-MINER_INTAKE = '''hardpoint = HpDockMountB
+MINER_INTAKE = '''intake_hint = 239451
+hardpoint = HpDockMountB
 intake = 0, 0, 35
 finish = 0, 0, -18
 lift = 0, 20, 0
 half = 12, 8, 15'''
 
-GAS_MINER_INTAKE = '''half = 25, 6, 19'''
+GAS_MINER_INTAKE = '''intake_hint = 239452
+half = 25, 6, 19'''
+
+FOUNDRY_INTAKE = '''intake_hint = 239453
+half = 14, 14, 10'''
+
+SOLAR_INTAKE = '''intake_hint = 239468
+service_animation = Sc_solar_fold, Sc_solar_unfold
+half = 13, 13, 10'''
 
 PORT_TEMPLATE = '''[Port]
 nickname = {nickname}
 system = {system}{via}
 object = {object}
-name = {name}
+name = {name}{voice_name}
 position = {position}
 {berth_hardpoint}
 berth = {berth}
@@ -133,6 +192,7 @@ class Port:
     berth_hardpoint: str = ''
     berth_rotation: tuple = (0, 0, 0)
     via: tuple = ()
+    voice_name: str = ''
 
     def get_context(self):
         hardpoint = ''
@@ -141,6 +201,7 @@ class Port:
 
         return dict(nickname=self.nickname, system=self.system, object=self.object,
                     via=''.join(f'\nvia = {system}' for system in self.via),
+                    voice_name=f'\nvoice_name = {self.voice_name}' if self.voice_name else '',
                     name=self.name, position=coordinates(self.position), berth=coordinates(self.berth),
                     berth_hardpoint=hardpoint, berth_rotation=coordinates(self.berth_rotation),
                     intake=self.intake,
@@ -183,7 +244,17 @@ class TerminalRoute:
                 slots.append((f'HpCargo{side}{7 - index:02}', receive + '_bottom', receive + '_hidden'))
         point = base['terminals'][0]
         return Port(nickname, base['system'], point['nickname'], name_id, tuple(point['position']),
+                    voice_name=base.get('voice_name', ''),
                     terminal_slots=tuple(slots), travel_seconds=2.5, lift_seconds=2.5)
+
+    def foundry(self, nickname, object_name, name_id, position):
+        return Port(nickname, 'rh_biz', object_name, name_id, position,
+                    intake=FOUNDRY_INTAKE, source_hardpoints=('HpCargo01', 'HpCargo05'),
+                    terminal_slots=(
+                        ('HpFoundry01', 'HpFoundry01_inside', 'HpFoundry01_hidden'),
+                        ('HpFoundry02', 'HpFoundry02_inside', 'HpFoundry02_hidden'),
+                    ),
+                    travel_seconds=1.1, lift_seconds=2.2)
 
     def bismarck(self, terminals, berth=(0, 0, 0)):
         terminal = self.terminal(terminals, 'rh_biz_01_base', 'bismarck', 238462)
@@ -272,3 +343,82 @@ class EberbachDelivery(TerminalRoute):
             eberbach,
             self.terminal(terminals, 'sig13_05_base', 'freeport', 238480),
         )
+
+
+class WadernDelivery(TerminalRoute):
+    TEMPLATE = WADERN_TEMPLATE
+    LOTS = (
+        Lot('comm_basic_water', 'bismarck', 'wadern', 2),
+        Lot('comm_scrap_metal', 'wadern', 'bremen', 2),
+    )
+
+    def __init__(self, terminals):
+        wadern = self.foundry('wadern', 'rh_biz_51', 238483, (5000, 0, 40000))
+        self.ports = (
+            self.bismarck(terminals, berth=(0, 60, 0)),
+            wadern,
+            self.terminal(terminals, 'rh_biz_02_base', 'bremen', 238474),
+        )
+
+
+class TuebingenDelivery(TerminalRoute):
+    TEMPLATE = TUEBINGEN_TEMPLATE
+    LOTS = (
+        Lot('comm_solarplant_parts', 'bismarck', 'tuebingen', 3),
+        Lot('comm_power_solar', 'tuebingen', 'baden', 3),
+    )
+
+    def __init__(self, terminals, commodities):
+        site = commodities['sites']['rh_stut_61']
+        plant = Port('tuebingen', 'rh_stut', 'rh_stut_61', 239466, tuple(site['position']),
+                     via=('om15',), intake=SOLAR_INTAKE,
+                     source_hardpoints=('HpCargo01', 'HpCargo02', 'HpCargo03'),
+                     terminal_slots=(('HpFreight01', 'HpFreight01_inside', 'HpFreight01_hidden'),),
+                     travel_seconds=1.5, lift_seconds=1.5)
+        self.ports = (
+            self.bismarck(terminals),
+            plant,
+            self.terminal(terminals, 'rh_stut_06_base', 'baden', 239467),
+        )
+
+        parts, cells = self.LOTS
+        bismarck = commodities['markets']['rh_biz_01_base']
+        baden = commodities['markets']['rh_stut_06_base']
+        if parts.commodity not in bismarck['supply'] or parts.commodity not in site['imports']:
+            raise ValueError('Tuebingen needs solar plant components from Bismarck')
+        if cells.commodity not in baden['demand']:
+            raise ValueError('Baden-Baden does not buy charged power cells')
+        if cells.commodity not in site['exports']:
+            raise ValueError('Tuebingen does not supply charged power cells')
+
+
+class MarpingenDelivery(TerminalRoute):
+    TEMPLATE = MARPINGEN_TEMPLATE
+    LOTS = (
+        Lot('comm_smelter_parts', 'bismarck', 'marpingen', 1),
+        Lot('comm_basic_consumer', 'bismarck', 'marpingen', 1),
+        Lot('comm_glass', 'marpingen', 'muenster', 1),
+        Lot('comm_alloy_basic', 'marpingen', 'muenster', 1),
+    )
+
+    def __init__(self, terminals, commodities):
+        site = commodities['sites']['rh_biz_52']
+        marpingen = self.foundry('marpingen', 'rh_biz_52', 238486, tuple(site['position']))
+        self.ports = (
+            self.bismarck(terminals, berth=(0, 60, 0)),
+            marpingen,
+            self.terminal(terminals, 'rh_biz_04_base', 'muenster', 238487),
+        )
+
+        bismarck = commodities['markets']['rh_biz_01_base']
+        muenster = commodities['markets']['rh_biz_04_base']
+        for lot in self.LOTS:
+            if lot.source == 'bismarck':
+                if lot.commodity not in bismarck['supply'] or lot.commodity not in site['imports']:
+                    raise ValueError(f'Marpingen cannot receive {lot.commodity} from Bismarck')
+            elif lot.commodity not in muenster['demand']:
+                raise ValueError(f'Muenster does not buy {lot.commodity}')
+
+        pods = [site['pods'][hp] for hp in marpingen.source_hardpoints]
+        if pods != [lot.commodity for lot in self.LOTS if lot.source == 'marpingen']:
+            raise ValueError('Marpingen drum cargo does not match the delivery to Muenster')

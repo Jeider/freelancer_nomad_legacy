@@ -1,19 +1,21 @@
 from pathlib import Path
 
 
-# Starting column for each system. Each field takes one model from each row.
+# Zero-based position of the first debris field in each system.
 SYSTEMS = {
-    'rh_biz': 2, 'rh_stut': 7, 'rh_ber': 5,
-    'li_mnh': 6, 'li_for': 0, 'li_col': 8,
-    'br_wrw': 1, 'br_cam': 10, 'br_avl': 11,
-    'ku_ksu': 4, 'ku_hns': 3, 'ku_hkd': 9,
+    'rh_biz': 0, 'rh_stut': 4, 'rh_ber': 7,
+    'li_mnh': 12, 'li_for': 17, 'li_col': 23,
+    'br_wrw': 26, 'br_cam': 31, 'br_avl': 35,
+    'ku_ksu': 38, 'ku_hns': 42, 'ku_hkd': 46,
 }
 
-SHAFTS = (97, 98, 99, 100, 101, 102, 121, 122, 123, 124, 125, 126)
-WALLS = (103, 104, 105, 106, 107, 108, 127, 128, 129, 130, 131, 132)
-FRAMES = (109, 110, 111, 112, 113, 114, 133, 134, 135, 136, 137, 138)
-DECKS = (115, 116, 117, 118, 119, 120, 139, 140, 141, 142, 143, 144)
-MODELS = tuple(f'din_debris_d{number}' for number in range(97, 145))
+# Two 200 m sections and two 100 m assemblies per field.
+LONG_A = (145, 157, 169, 181, 193, 146, 158, 170, 182, 194, 147, 159, 171, 183, 195)
+LONG_B = (160, 172, 184, 196, 148, 161, 173, 185, 197, 149, 162, 174, 186, 198, 150)
+COMPACT_A = (151, 163, 175, 187, 199, 152, 164, 176, 188, 200, 153, 165, 177, 189, 201)
+COMPACT_B = (166, 178, 190, 202, 154, 167, 179, 191, 203, 155, 168, 180, 192, 204, 156)
+NUMBERS = range(145, 205)
+MODELS = tuple(f'din_debris_d{number}' for number in NUMBERS)
 
 DYNAMIC = """[DynamicAsteroids]
 asteroid = din_debris_d{number}
@@ -44,27 +46,27 @@ ids_name = 60200
 ids_info = 60200
 type = SERVER_ASTEROID
 destructible = true
-LODranges = 0, 180, 6000
+LODranges = 0, 800, 6000
 MinSpecLOD = 0
 distance_render = 6000
 """
 
 
 def get_field_content(system, index):
-    start = SYSTEMS[system]
-    zone = index - 1
-    # Different strides give 52 distinct groups, each model appears 4 or 5 times.
+    field = SYSTEMS[system] + index - 1
+    # Change partners after each pass through the 15 columns.
+    rotation = field // 15
     return '\n'.join([
-        DYNAMIC.format(number=SHAFTS[(start + 2 * zone) % 12], count=20),
-        DYNAMIC.format(number=WALLS[(start + 7 * zone) % 12], count=20),
-        DYNAMIC.format(number=FRAMES[(start + 10 * zone) % 12], count=20),
-        DYNAMIC.format(number=DECKS[(start + 11 * zone) % 12], count=8),
+        DYNAMIC.format(number=LONG_A[field % 15], count=20),
+        DYNAMIC.format(number=COMPACT_A[(field + 2 * rotation) % 15], count=20),
+        DYNAMIC.format(number=LONG_B[(field + rotation) % 15], count=20),
+        DYNAMIC.format(number=COMPACT_B[(field + 3 * rotation) % 15], count=8),
     ])
 
 
 def get_archetypes(template):
     entries = []
-    for number in range(97, 145):
+    for number in NUMBERS:
         model = MODEL.format(number=number)
         entries.append(template.format(number=number, model=model))
     return '\n'.join(entries)
@@ -75,7 +77,7 @@ def sync(data_folder):
         return
 
     source = Path(__file__).resolve().parents[2] / 'assets' / 'asteroid_debris'
-    for number in range(97, 145):
+    for number in NUMBERS:
         for extension in ('3db', 'sur'):
             name = f'dyn_debris_d{number}.{extension}'
             data_folder.sync_data_file('SOLAR/ASTEROIDS_MOD/DEBRIS/' + name, (source / name).read_bytes())

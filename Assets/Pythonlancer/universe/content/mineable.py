@@ -733,6 +733,14 @@ class DebrisBoxRewardField(AsteroidRewardField):
     ALIAS = 'deb'
 
 
+class AsteroidCrystalRewardField(AsteroidRewardField):
+    ALIAS = 'cryst'
+
+
+class AsteroidComplexCrystalRewardField(AsteroidRewardField):
+    ALIAS = 'bigcryst'
+
+
 class GasCrystalRewardField(RewardField):
     ALIAS = 'cryst'
     ULTRA_BOXES_COUNT = 2

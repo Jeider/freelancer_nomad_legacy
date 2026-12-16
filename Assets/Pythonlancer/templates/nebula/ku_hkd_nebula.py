@@ -9,10 +9,18 @@ class KuHkdOrangeNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\walker_shapes.ini
 
 [Volumetric]
+style = walker
 cloud_colour_a = 211, 120, 68
 cloud_colour_b = 50, 29, 18
+brightness = 1.0
+contrast = 1.0
 saturation = 0.55
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1
@@ -76,9 +84,18 @@ class HokkaidoBarrierNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\generic_shapes.ini
 
 [Volumetric]
+style = generic
 cloud_colour_a = 200, 40, 150
 cloud_colour_b = 140, 40, 80
+brightness = 1.0
+contrast = 1.0
+saturation = 1.0
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1

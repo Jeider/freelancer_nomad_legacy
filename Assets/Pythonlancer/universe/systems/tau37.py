@@ -136,7 +136,7 @@ BARRIER_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '200, 200, 180',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -165,6 +165,8 @@ class Tau37AsteroidZone3(Tau37Member, Tau37AsteroidZone):
 
 
 class Tau37BaseRoidMiner(main_objects.RoidMiner):
+    CARGO_MARKET = 'tau37_01_base'
+    CARGO_EXPORTS = [URANIUM]
     ALIAS = 'miner'
     ROTATE_RANDOM = True
     ARCHETYPE = 'Roid_Miner2'
@@ -238,6 +240,7 @@ class Tau37RoidMiner4(Tau37Member, Tau37BaseRoidMiner):
 class Tau37RoidMiner5(Tau37Member, Tau37BaseRoidMiner):
     INDEX = 5
     BASE_INDEX = 65
+    CARGO_EXPORTS = [URANIUM, PLATINUM]
     ASTEROID_ZONES = [Tau37AsteroidZone3]
     NEBULA_ZONES = [Tau37EastNebula]
     RU_NAME = MS('Рудокоп Грантем', 'Roid Miner Grantham')
@@ -378,6 +381,10 @@ class Tau37MiningStation(Tau37Member, main_objects.RoidMinerStation):
         objectives=[
             meta.ProduceBest(URANIUM),
             meta.HaveSolarPanels(),
+            meta.ProduceCheap(SAMPLES),
+            meta.ProduceNormal(DEAD_CELLS),
+            meta.ProduceNormal(MECH_RETURN),
+            meta.ProduceBest(PLATINUM),
         ]
     )
 

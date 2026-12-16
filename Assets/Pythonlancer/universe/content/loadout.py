@@ -46,6 +46,39 @@ class Loadout(object):
         return self.loadout
 
 
+class ManufacturingPlatformLoadout(Loadout):
+    EQUIPMENT = {
+        'mplatform_rh_debris': ('rh_station_turret01', 'Yellow'),
+        'mplatform_li_debris': ('li_double_turret01', 'Blue'),
+        'mplatform_ku_debris': ('ku_station_turret01', 'Yellow'),
+    }
+
+    def __init__(self, loadout_nickname, variant, pods):
+        super().__init__(loadout_nickname)
+        turret, color = self.EQUIPMENT[variant]
+        self.add_equip('infinite_power')
+        self.add_equip('scanner_npc')
+        self.add_equip('mplatform_animate1')
+        self.add_equip('sfx_rumble_platform')
+
+        for index in range(2, 6):
+            self.add_equip(turret, f'HpTurret_S1_{index:02}')
+
+        for index in range(1, 21):
+            if index == 18:
+                continue
+            light = 'StationSmall' if index == 8 else 'SlowLarge'
+            self.add_equip(light + color, f'HpRunningLight{index:02}')
+
+        for index in range(1, 4):
+            self.add_equip('mplatform_smoke_black', f'HpExhaust{index:02}')
+
+        for hp, item in pods.items():
+            self.add_equip('cargopod_' + item.get_pod(), hp)
+        for hp, item in pods.items():
+            self.add_cargo(item.get_nickname(), 63, hp)
+
+
 class DynamicAttachedCargoLoadout(Loadout):
     def __init__(self, loadout_nickname, cargo_item, hardpoints, min, max, empty_chance=0, init_items=None):
         try:

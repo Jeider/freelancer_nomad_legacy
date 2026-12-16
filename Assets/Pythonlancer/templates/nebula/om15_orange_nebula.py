@@ -11,10 +11,18 @@ class Omega15LargeNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\walker_shapes.ini
 
 [Volumetric]
+style = walker
 cloud_colour_a = 211, 195, 232
 cloud_colour_b = 50, 47, 62
+brightness = 1.0
+contrast = 1.0
 saturation = 0.55
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1
@@ -85,10 +93,18 @@ class Omega15DangerNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\walker_shapes.ini
 
 [Volumetric]
+style = walker
 cloud_colour_a = 211, 169, 138
 cloud_colour_b = 50, 40, 37
+brightness = 1.0
+contrast = 1.0
 saturation = 0.55
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1
@@ -164,10 +180,18 @@ class Omega15SmallNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\walker_shapes.ini
 
 [Volumetric]
+style = walker
 cloud_colour_a = 211, 195, 232
 cloud_colour_b = 50, 47, 62
+brightness = 1.0
+contrast = 1.0
 saturation = 0.55
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1
@@ -239,10 +263,18 @@ class Omega15NorthStoryNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\walker_shapes.ini
 
 [Volumetric]
+style = walker
 cloud_colour_a = 211, 195, 232
 cloud_colour_b = 50, 47, 62
+brightness = 1.0
+contrast = 1.0
 saturation = 0.55
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1

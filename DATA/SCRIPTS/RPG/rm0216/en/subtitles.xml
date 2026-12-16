@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Subtitles>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0043_l001_vendor.wav" TextArea="Cinematic">Hi, Trent. I've got freight jobs available. Want a run, or should I show you how it works first?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0044_l001_vendor.wav" TextArea="Cinematic">After launch, hail terminal A above Bismarck. Click Select transport. Choose a ship to see the jobs it can handle.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0004_l001_vendor.wav" TextArea="Cinematic">Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0005_l001_vendor.wav" TextArea="Cinematic">Choose your transport first. Cargo contracts lists jobs that fit your ship. Check the route and pay, then click Confirm.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0006_l001_vendor.wav" TextArea="Cinematic">Choose Collect cargo in the Hail menu. Wait for the terminal to slide the containers out. You'll move them one at a time.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0007_l001_vendor.wav" TextArea="Cinematic">In your own ship, click the lightning bolt on the right. Hold the glowing tip of the beam against the container. No need to target it.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0008_l001_vendor.wav" TextArea="Cinematic">Once the clamps release, ease away from the rack. The container will follow the beam. Click the lightning bolt again to let go.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0009_l001_vendor.wav" TextArea="Cinematic">Look for free mounts under the transport or on a wagon. Guide the centre of the container into an outline. Keep the beam on. The cargo will align itself.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0010_l001_vendor.wav" TextArea="Cinematic">Wait for the cargo to lock in. The beam lets go on its own. You can pick up the next container without switching it back on.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0011_l001_vendor.wav" TextArea="Cinematic">Once everything is secure, fly up to the transport, target it and press F3. If you got a train, target the locomotive.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0012_l001_vendor.wav" TextArea="Cinematic">Slow down at your destination. Within 800 metres, target the terminal or facility named in the job. Click Hail, then Deliver cargo.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0013_l001_vendor.wav" TextArea="Cinematic">Stop nearby. Click Leave transport at the top and confirm. You'll be back in your ship. The transport and its cargo will stay put.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0014_l001_vendor.wav" TextArea="Cinematic">Check the list at the top right. Green brackets mark the containers due here. Hold the beam tip against one until the clamps let go.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0015_l001_vendor.wav" TextArea="Cinematic">Guide the container into a free terminal bay. Once the bay takes over, your beam is free. Go straight back for the next one.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0016_l001_vendor.wav" TextArea="Cinematic">Look for the recess at the stern of an ore miner. Lift cargo to the ceiling inside a gas miner's tunnel. At a smelter, use either end of the drum.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0017_l001_vendor.wav" TextArea="Cinematic">Finish unloading here first. If you also have a pickup here, target the same facility, click Hail and choose Collect cargo.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0018_l001_vendor.wav" TextArea="Cinematic">If the beam is on but the cargo won't budge, check your clearance through Hail. Keep the tip on the container. A quick touch won't do.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0019_l001_vendor.wav" TextArea="Cinematic">What else would you like to know, Trent?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0045_l001_vendor.wav" TextArea="Cinematic">You'll need a positive reputation with Rheinland to get a job. I can still walk you through loading.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0021_l001_vendor.wav" TextArea="Cinematic">You've already got an assignment. I can still explain how to hail a terminal or move containers.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0046_l001_vendor.wav" TextArea="Cinematic">I can't get you a transport right now. Come back later. Any questions about handling freight?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0023_l001_vendor.wav" TextArea="Cinematic">Safe travels, Trent.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0047_l001_player.wav" TextArea="Cinematic">I'd like to take on a job.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0026_l001_player.wav" TextArea="Cinematic">How do I hail the terminal?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0027_l001_player.wav" TextArea="Cinematic">Where do I pick a job?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0028_l001_player.wav" TextArea="Cinematic">How do I collect the cargo?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0029_l001_player.wav" TextArea="Cinematic">How do I use the magnetic beam?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0030_l001_player.wav" TextArea="Cinematic">How do I move and release cargo?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0031_l001_player.wav" TextArea="Cinematic">How do I attach a container?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0032_l001_player.wav" TextArea="Cinematic">When can I grab the next one?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0033_l001_player.wav" TextArea="Cinematic">How do I board the transport?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0034_l001_player.wav" TextArea="Cinematic">How do I deliver the cargo?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0035_l001_player.wav" TextArea="Cinematic">How do I get back to my ship?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0036_l001_player.wav" TextArea="Cinematic">Which containers do I take off and how?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0037_l001_player.wav" TextArea="Cinematic">Where does it go at the terminal?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0038_l001_player.wav" TextArea="Cinematic">What if it's a miner or a plant?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0039_l001_player.wav" TextArea="Cinematic">What if I have a pickup here too?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0040_l001_player.wav" TextArea="Cinematic">Why won't the beam grab the cargo?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0041_l001_player.wav" TextArea="Cinematic">I have another question.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0042_l001_player.wav" TextArea="Cinematic">Thanks. See you around.</Static>
+</Subtitles>

@@ -53,6 +53,26 @@ CONSUMES_PER_PRODUCE = {
     GAS_MINER_PARTS: [ALLOY_HEAVY, PROD_MACHINES],
     SOLAR_PLANT_PARTS: [ALLOY_CONDUCTOR, PROD_MACHINES],
     RESEARCH_EQUIP: [OPTICAL_CHIPS, ELECTRONICS, PROD_MACHINES],
+
+    MED_KITS: [RESEARCH_EQUIP, BASIC_MEDS],
+    TEXTILES: [POLYMERS],
+    DEAD_CELLS: [POWER_SOLAR_EMPTY],
+    HOT_PARTS: [REACTORS],
+    INERT: [GAS_BALLOONS],
+    FILTERS: [POLYMERS],
+    PUMPS: [MECH_RETURN, POLYMERS],
+    DRIVES: [RARE_EARTH, ELECTRONICS],
+    LIGHT_ALLOY: [BAUXITE],
+    CABINS: [STATION_PANELS, PUMPS, FILTERS],
+    WIRE: [COPPER],
+    CERAMICS: [QUARTZ],
+    CATALYSTS: [PLATINUM],
+    REAGENTS: [GAS_BALLOONS],
+    LUBRICANTS: [GAS_BALLOONS],
+    CARBON: [GAS_BALLOONS],
+    SENSORS: [OPTICAL_CHIPS, GLASS],
+    WAFERS: [QUARTZ, INERT],
+    GLASS: [QUARTZ],
 }
 
 
@@ -127,7 +147,7 @@ class ProduceBest(SingleObjective):
 class Consume(SingleObjective):
 
     def get_actions(self):
-        return [CommProduce(self.comm_name, CONSUME)]
+        return [CommConsume(self.comm_name)]
 
 
 class Resell(SingleObjective):
@@ -436,6 +456,11 @@ class MiningPlanet(BaseProps):
     CHARS_MILITARY = 0
     CHARS_JOURNEYMAN = 2
     CHARS_PEASANT = 5
+    DEFAULT_OBJECTIVES = [
+        Consume(CABINS),
+        Consume(LUBRICANTS),
+        Consume(MED_KITS),
+    ]
 
 
 class ResortPlanet(BaseProps):
@@ -477,6 +502,9 @@ class WaterPlanet(BaseProps):
     CHARS_MILITARY = 0
     CHARS_JOURNEYMAN = 2
     CHARS_PEASANT = 5
+    DEFAULT_OBJECTIVES = [
+        Consume(PUMPS),
+    ]
 
 
 class SpaceStation(BaseProps):
@@ -501,18 +529,35 @@ class SpaceStation(BaseProps):
 class TradelaneSupportStation(SpaceStation):
     DEFAULT_OBJECTIVES = [
         SupportTradelanes(),
+        Consume(COOLANT),
+        Consume(LUBRICANTS),
+        Consume(SENSORS),
+        Consume(WIRE),
+        ProduceNormal(E_SCRAP),
+        ProduceNormal(MECH_RETURN),
     ]
 
 
 class GasMiningStation(SpaceStation):
     DEFAULT_OBJECTIVES = [
         CollectGas(),
+        Consume(CABINS),
+        Consume(CATALYSTS),
+        Consume(CERAMICS),
+        Consume(COOLANT),
+        Consume(FILTERS),
+        Consume(PUMPS),
+        Consume(SENSORS),
     ]
 
 
 class RoidMiningStation(SpaceStation):
     DEFAULT_OBJECTIVES = [
         SupportRoidMiners(),
+        Consume(CABINS),
+        Consume(LUBRICANTS),
+        Consume(MED_KITS),
+        Consume(SENSORS),
     ]
 
 
@@ -542,6 +587,9 @@ class LargeTradingBase(MediumStation):
     CHARS_MILITARY = 0
     CHARS_JOURNEYMAN = 2
     CHARS_PEASANT = 2
+    DEFAULT_OBJECTIVES = [
+        Consume(CABINS),
+    ]
 
 
 class TradingBase(MediumStation):
@@ -561,6 +609,12 @@ class Shipyard(SpaceStation):
     POPULATION = POP_SMALL_BASE
     DEFAULT_OBJECTIVES = [
         SupportShips(),
+        Consume(DRIVES),
+        Consume(INERT),
+        Consume(LIGHT_ALLOY),
+        Consume(LUBRICANTS),
+        Consume(TEXTILES),
+        Consume(WIRE),
     ]
 
 
@@ -568,6 +622,8 @@ class Refinery(SpaceStation):
     POPULATION = POP_SMALL_BASE
     DEFAULT_OBJECTIVES = [
         AlloyProducerJob(),
+        Consume(COOLANT),
+        Consume(REAGENTS),
     ]
 
 
@@ -582,12 +638,20 @@ class Freeport(SpaceStation):
 class Outpost(SpaceStation):
     POPULATION = POP_SMALL_BASE
     DEFENCE_EFFECT = DEFENCE_OUTPOST
+    DEFAULT_OBJECTIVES = [
+        Consume(FILTERS),
+    ]
 
 
 class Research(SpaceStation):
     POPULATION = POP_SMALL_BASE
     DEFAULT_OBJECTIVES = [
         MakeResearch(),
+        Consume(COOLANT),
+        Consume(DRIVES),
+        Consume(INERT),
+        Consume(REAGENTS),
+        Consume(SAMPLES),
     ]
 
 
@@ -596,6 +660,9 @@ class Prison(SpaceStation):
     DEFENCE_EFFECT = DEFENCE_PRISON
     DEFAULT_OBJECTIVES = [
         DefendPrison(),
+        Consume(FILTERS),
+        Consume(MED_KITS),
+        Consume(TEXTILES),
     ]
 
 
@@ -617,6 +684,8 @@ class LuxuryLiner(SpaceStation):
     POPULATION = POP_BATTLESHIP_CREW
     DEFAULT_OBJECTIVES = [
         HaveReactor(),
+        Consume(MED_KITS),
+        ProduceNormal(ORGANICS),
     ]
     OFFICIAL_BARTENDER = True
     CHARS_TRADER = 3

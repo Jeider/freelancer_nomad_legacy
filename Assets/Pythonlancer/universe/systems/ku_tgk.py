@@ -155,6 +155,8 @@ class TekagiAsteroidZone13(TekagiMember, TekagiAsteroidZone):
 
 
 class TekagiBaseRoidMiner(main_objects.RoidMiner):
+    CARGO_MARKET = 'ku_tgk_02_base'
+    CARGO_EXPORTS = [GOLD]
     ALIAS = 'miner'
     ROTATE_RANDOM = True
     ARCHETYPE = 'Roid_Miner2'
@@ -171,6 +173,7 @@ class TekagiBaseRoidMiner(main_objects.RoidMiner):
 class TekagiRoidMiner1(TekagiMember, TekagiBaseRoidMiner):
     INDEX = 1
     BASE_INDEX = 61
+    CARGO_EXPORTS = [GOLD, COPPER]
     ASTEROID_ZONES = [TekagiAsteroidZone2]
     RU_NAME = MS('Рудокоп Нагато', "Roid Miner Nagato")
     MISC_EQUIP_TYPE = KU_MAIN
@@ -249,6 +252,7 @@ class TekagiRoidMiner6(TekagiMember, TekagiBaseRoidMiner):
 class TekagiRoidMiner7(TekagiMember, TekagiBaseRoidMiner):
     INDEX = 7
     BASE_INDEX = 67
+    CARGO_EXPORTS = [GOLD, PLATINUM]
     ASTEROID_ZONES = [TekagiAsteroidZone5]
     RU_NAME = MS('Рудокоп Идзумо', "Roid Miner Ijumo")
     MISC_EQUIP_TYPE = KU_MAIN
@@ -322,6 +326,31 @@ class TekagiMineableField(mineable.MineableAsteroidField):
     DRIFT_X = 0.3
     DRIFT_Y = 0
     DRIFT_Z = 0.3
+
+
+class TekagiCopperReward(TekagiMember, mineable.AsteroidRewardsGroupMedium):
+    NAME = 'ku_tgk_copper'
+    SOLAR = asteroid_solar.AsteroidTekagi
+    REWARD_ITEM = 'comm_copper'
+
+
+class TekagiPlatinumReward(TekagiMember, mineable.AsteroidRewardsGroupMedium):
+    NAME = 'ku_tgk_platinum'
+    SOLAR = asteroid_solar.AsteroidTekagi
+    REWARD_ITEM = 'comm_platinum'
+
+
+class TekagiCopperAsteroids(TekagiMember, mineable.AsteroidRewardField):
+    INDEX = 11
+    FIELD_CLASS = TekagiMineableField
+    REWARDS_GROUP_CLASS = TekagiCopperReward
+    MEDIUM_REWARD_CHANCE = 0.25
+
+
+class TekagiPlatinumAsteroids(TekagiMember, mineable.AsteroidRewardField):
+    INDEX = 13
+    FIELD_CLASS = TekagiMineableField
+    REWARDS_GROUP_CLASS = TekagiPlatinumReward
 
 
 class TekagiBaseAsteroidRewardField(mineable.AsteroidRewardField):
@@ -418,6 +447,12 @@ file = Universe\\SYSTEMS_MOD\\KU_TAGAKI\\Room\\ku_tgk_01_palace.ini
             meta.ProduceBest(ELECTRONICS),
             meta.ProduceBad(TLR_PARTS),
             meta.ProduceBad(JUMPGATE_PARTS),
+            meta.ProduceNormal(DRIVES),
+            meta.ProduceCheap(E_SCRAP),
+            meta.Consume(COOLANT),
+            meta.Consume(INERT),
+            meta.Consume(WAFERS),
+            meta.Consume(WIRE),
         ]
     )
 
@@ -434,6 +469,10 @@ class TekagiMiningStation(TekagiMember, main_objects.RoidMinerStation):
     BASE_PROPS = meta.RoidMiningStation(
         objectives=[
             meta.ProduceBest(GOLD),
+            meta.ProduceCheap(SAMPLES),
+            meta.ProduceNormal(MECH_RETURN),
+            meta.ProduceBest(COPPER),
+            meta.ProduceCheap(PLATINUM),
         ]
     )
 

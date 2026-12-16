@@ -119,7 +119,7 @@ CROW_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '100, 255, 155',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -151,8 +151,9 @@ class ManhDebrisZone5(ManhMember, zones.DebrisZone):
 class ManhBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_li_debris'
+    CARGO_MARKET = 'li_mnh_08_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -167,6 +168,8 @@ class ManhBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class ManhDebrisFactory1(ManhMember, ManhBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [LIGHT_ALLOY, SHIP_HULL_PANELS]
+    CARGO_IMPORTS = [BAUXITE, SMELTER_PARTS]
     ASTEROID_ZONES = [
         ManhDebrisZone1,
     ]
@@ -182,6 +185,8 @@ class ManhDebrisFactory1(ManhMember, ManhBaseDebrisManufactoring):
 class ManhDebrisFactory2(ManhMember, ManhBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [ALLOY_BASIC, ALLOY_HEAVY]
+    CARGO_IMPORTS = [IRON, METAL]
     ASTEROID_ZONES = [
         ManhDebrisZone2,
     ]
@@ -197,6 +202,8 @@ class ManhDebrisFactory2(ManhMember, ManhBaseDebrisManufactoring):
 class ManhDebrisFactory3(ManhMember, ManhBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 53
+    CARGO_EXPORTS = [ALLOY_TEMPERATURE, ALLOY_RADIATION]
+    CARGO_IMPORTS = [NIOBIUM, PLUMBUM]
     ASTEROID_ZONES = [
         ManhDebrisZone3,
     ]
@@ -211,6 +218,8 @@ class ManhDebrisFactory3(ManhMember, ManhBaseDebrisManufactoring):
 class ManhDebrisFactory4(ManhMember, ManhBaseDebrisManufactoring):
     INDEX = 4
     BASE_INDEX = 54
+    CARGO_EXPORTS = [POWER_SOLAR_EMPTY, SOLAR_PLANT_PARTS]
+    CARGO_IMPORTS = [ALLOY_CONDUCTOR, REAGENTS]
     ASTEROID_ZONES = [
         ManhDebrisZone4,
     ]
@@ -290,6 +299,9 @@ class ManhDockring(ManhMember, main_objects.LargePlanetDockring):
             meta.ProduceCheap(MINING_EQUIPMENT),
             meta.ProduceNormal(LUXURY_GOLD),
             meta.ProduceBad(OPTICAL_CHIPS),
+            meta.ProduceCheap(ORGANICS),
+            meta.ProduceCheap(E_SCRAP),
+            meta.Consume(WAFERS),
         ]
     )
 
@@ -307,6 +319,7 @@ class ManhMiningDockring(ManhMember, main_objects.MiningPlanetDockring):
         objectives=[
             meta.ProduceBest(NICOLLUM),
             meta.ProduceNormal(BERILIUM),
+            meta.ProduceCheap(IRON),
         ]
     )
 
@@ -326,6 +339,8 @@ class ManhShipyard(ManhMember, main_objects.Shipyard):
             meta.HaveReactor(),
             meta.HaveGreenhouse(),
             meta.SupportBattleships(),
+            meta.ProduceCheap(CABINS),
+            meta.ProduceNormal(HOT_PARTS),
         ]
     )
 
@@ -338,6 +353,12 @@ class ManhProduction(ManhMember, main_objects.ProductionStation):
     DEALERS = dealers.LibertyCivilianDealers
     RU_NAME = MS('Станция Финикс', "Phoenix Station")
 
+    BASE_PROPS = meta.SpaceStation(
+        objectives=[
+            meta.Consume(FILTERS),
+        ]
+    )
+
 
 class ManhMilitary(ManhMember, main_objects.MilitaryStation):
     ALIAS = 'military'
@@ -347,6 +368,12 @@ class ManhMilitary(ManhMember, main_objects.MilitaryStation):
     INTERIOR_CLASS = interior.StationInterior
     DEALERS = dealers.LibertyMilitaryDealers
     RU_NAME = MS('Станция Вашингтон', "Washington Station")
+
+    BASE_PROPS = meta.SpaceStation(
+        objectives=[
+            meta.Consume(FILTERS),
+        ]
+    )
 
 
 class ManhTrading(ManhMember, main_objects.TradingBase):
@@ -381,6 +408,8 @@ class ManhRefinery(ManhMember, main_objects.Refinery):
             meta.ProduceBad(ALLOY_RADIATION),
             meta.ProduceBad(ALLOY_CONDUCTOR),
             meta.ProduceBad(ALLOY_TEMPERATURE),
+            meta.ProduceBest(LIGHT_ALLOY),
+            meta.Consume(IRON),
         ]
     )
 

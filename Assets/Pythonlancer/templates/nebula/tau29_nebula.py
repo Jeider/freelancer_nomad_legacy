@@ -6,9 +6,18 @@ class Tau29MainNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\white_shapes.ini
 
 [Volumetric]
+style = crow_exclusion
 cloud_colour_a = 100, 200, 255
 cloud_colour_b = 50, 100, 200
+brightness = 1.0
+contrast = 1.0
+saturation = 1.0
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1

@@ -240,12 +240,12 @@ material_library = equipment\\models\\ge_equip.mat'''
         MainMiscEquip.BR_CIV: 'Стандартный форсаж',
         MainMiscEquip.BR_PIRATE: 'Продвинутый форсаж',
 
-        MainMiscEquip.KU_MAIN: 'Форсаж тип В',
-        MainMiscEquip.KU_CIV: 'Форсаж тип А',
-        MainMiscEquip.KU_PIRATE: 'Форсаж тип Б',
+        MainMiscEquip.KU_MAIN: 'Форсаж типа В',
+        MainMiscEquip.KU_CIV: 'Форсаж типа А',
+        MainMiscEquip.KU_PIRATE: 'Форсаж типа Б',
 
         MainMiscEquip.CO_ORDER: 'Элитный форсаж',
-        MainMiscEquip.CO_CORSAIR: 'Тяжелый форсаж',
+        MainMiscEquip.CO_CORSAIR: 'Тяжёлый форсаж',
         MainMiscEquip.CO_OUTCAST: 'Перегруженный форсаж',
     }
 
@@ -342,14 +342,14 @@ material_library = equipment\\models\\ge_equip.mat'''
 
 
 RU_FEATURES_PER_FACTION = {
-    MainMiscEquip.FACTION_RH: 'Рейнландские форсажи развивают повышенную скорость, но тратят больше энергии',
-    MainMiscEquip.FACTION_LI: 'Форсажи Либерти на 50% лучше защищены от взрывов ракет, мин и т.п.',
-    MainMiscEquip.FACTION_BR: 'Бретонские форсажи развивают низкую скорость, но при этом тратят значительно меньше энергии',
-    MainMiscEquip.FACTION_KU: 'Форсажи Кусари тратят немного меньше энергии',
-    MainMiscEquip.FACTION_CO: 'Форсажи кораблей пограничных миров развивают большую скорость, но при этом тратят значительно больше энергии',
+    MainMiscEquip.FACTION_RH: 'Рейнландские форсажи позволяют развивать более высокую скорость, но расходуют больше энергии.',
+    MainMiscEquip.FACTION_LI: 'Форсажи Либерти на 50% лучше защищены от взрывов ракет, мин и других боеприпасов.',
+    MainMiscEquip.FACTION_BR: 'Бретонские форсажи уступают в скорости, но расходуют значительно меньше энергии.',
+    MainMiscEquip.FACTION_KU: 'Форсажи Кусари расходуют немного меньше энергии.',
+    MainMiscEquip.FACTION_CO: 'Форсажи Пограничных миров позволяют развивать высокую скорость, но расходуют значительно больше энергии.',
 }
 
-RU_THRUSTER_SPEED_HINT = 'Совет: Двигатель может влиять на скорость форсажа. С двигателями Рейнланда форсажи становятся медленнее, с двигателями Кусари быстрее'
+RU_THRUSTER_SPEED_HINT = 'Совет: скорость на форсаже зависит от двигателя. С двигателями Рейнланда она ниже, а с двигателями Кусари — выше.'
 
 
 EN_FEATURES_PER_FACTION = {

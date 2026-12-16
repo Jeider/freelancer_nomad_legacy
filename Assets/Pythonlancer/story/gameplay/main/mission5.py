@@ -137,8 +137,8 @@ class ScientPods:
         self.reward_solar = Solar(self.mission, S.sig17, 'research_reward',
                                   ru_name=MS('Награда', 'Reward'), archetype='hidden_connect',
                                   loadout='m05_scient_reward')
-        self.mandrake_ids_name = self.mission.ids.new_name(self.MANDRAKE_NAME)
-        self.scient_ids_name = self.mission.ids.new_name(self.SCIENT_NAME)
+        self.mandrake_ids_name = self.mission.ids.new_name(self.MANDRAKE_NAME, key='M05.mandrake')
+        self.scient_ids_name = self.mission.ids.new_name(self.SCIENT_NAME, key='M05.scientist')
         self.init_chunks()
 
     def init_chunks(self):

@@ -1,14 +1,14 @@
 {
   "base": "rh_biz_01_base",
   "choice": {
-    "ru": "Покажите рейсы до Бремена, в Омегу-15 и Сигму-13.",
-    "en": "Show me the Bremen, Omega-15 and Sigma-13 contracts.",
+    "ru": "Какие есть рейсы в Бисмарке, Омеге-15 и Сигме-13?",
+    "en": "What contracts are available in Bismarck, Omega-15 and Sigma-13?",
     "first_wagons": 0
   },
   "pools": {
     "licensed_offer": {
-      "ru": "На транспорте с двумя креплениями можно доставить груз в Бремен или забрать газ с Эбербаха в Сигме-13. Для рейсов в Омегу-15 выдадим поезд на восемь контейнеров. Там можно развезти припасы или забрать ниобий с Матильды.",
-      "en": "Take a two-container transport to Bremen or collect gas from Eberbach in Sigma-13. For Omega-15 we'll issue an eight-container train. You can deliver supplies or pick up niobium from Matilda."
+      "ru": "В Бремен можно лететь напрямую или через Вадерн, где обменяете воду на металлолом. Ещё Марпинген ждёт детали и ширпотреб, а оттуда повезёте стекло и сплав в Мюнстер. В Сигме-13 заберёте газ с Эбербаха. Для рейсов в Омегу-15 дадим поезд. Там можно развезти припасы или забрать ниобий с Матильды.",
+      "en": "Fly straight to Bremen or trade water for scrap metal at Wadern. Marpingen needs parts and consumer goods and has glass and alloy for Münster. You can also collect gas from Eberbach in Sigma-13. For Omega-15 we'll issue a train to deliver supplies or pick up niobium from Matilda."
     },
     "choose_2": {
       "ru": "Выберу рейс на терминале.",

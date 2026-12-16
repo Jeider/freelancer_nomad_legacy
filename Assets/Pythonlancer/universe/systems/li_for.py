@@ -109,7 +109,7 @@ FORBES_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '200, 200, 255',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -146,8 +146,9 @@ class ForbesDebrisZone6(ForbesMember, zones.DebrisZone):
 class ForbesBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_li_debris'
+    CARGO_MARKET = 'li_for_03_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -162,6 +163,8 @@ class ForbesBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class ForbesDebrisFactory1(ForbesMember, ForbesBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [ALLOY_TEMPERATURE, ALLOY_HEAVY]
+    CARGO_IMPORTS = [TITANIUM]
     ASTEROID_ZONES = [
         ForbesDebrisZone1,
     ]
@@ -177,6 +180,8 @@ class ForbesDebrisFactory1(ForbesMember, ForbesBaseDebrisManufactoring):
 class ForbesDebrisFactory2(ForbesMember, ForbesBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [ALLOY_BASIC, SHIP_HULL_PANELS]
+    CARGO_IMPORTS = [METAL]
     ASTEROID_ZONES = [
         ForbesDebrisZone2,
     ]
@@ -192,6 +197,8 @@ class ForbesDebrisFactory2(ForbesMember, ForbesBaseDebrisManufactoring):
 class ForbesDebrisFactory3(ForbesMember, ForbesBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 53
+    CARGO_EXPORTS = [METAL, ALLOY_CONDUCTOR]
+    CARGO_IMPORTS = [E_SCRAP]
     ASTEROID_ZONES = [
         ForbesDebrisZone3,
     ]
@@ -207,6 +214,8 @@ class ForbesDebrisFactory3(ForbesMember, ForbesBaseDebrisManufactoring):
 class ForbesDebrisFactory4(ForbesMember, ForbesBaseDebrisManufactoring):
     INDEX = 4
     BASE_INDEX = 54
+    CARGO_EXPORTS = [METAL, GAS_BALLOONS]
+    CARGO_IMPORTS = [MECH_RETURN]
     ASTEROID_ZONES = [
         ForbesDebrisZone4,
     ]
@@ -341,6 +350,10 @@ class ForbesDockring(ForbesMember, main_objects.LargePlanetDockring):
             meta.ProduceNormal(PROD_MACHINES),
             meta.ProduceNormal(GAS_MINER_PARTS),
             meta.ProduceBad(RESEARCH_EQUIP),
+            meta.ProduceCheap(DRIVES),
+            meta.Consume(CERAMICS),
+            meta.Consume(DEAD_CELLS),
+            meta.Consume(INERT),
         ]
     )
 
@@ -360,6 +373,12 @@ class ForbesShipyard(ForbesMember, main_objects.Shipyard):
     ]
     EXCLUSION_PARAMS = FORBES_EXCLUSION_PARAMS
 
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceNormal(MECH_RETURN),
+        ]
+    )
+
 
 class ForbesRefinery(ForbesMember, main_objects.Refinery):
     BASE_INDEX = 3
@@ -373,6 +392,9 @@ class ForbesRefinery(ForbesMember, main_objects.Refinery):
     BASE_PROPS = meta.Refinery(
         objectives=[
             meta.ProduceNormal(ALLOY_TEMPERATURE),
+            meta.Consume(CARBON),
+            meta.Consume(E_SCRAP),
+            meta.Consume(TITANIUM),
         ]
     )
 
@@ -403,6 +425,8 @@ class ForbesLargeStation(ForbesMember, main_objects.LargeStation):
             meta.ProduceNormal(DEFENCE_SYSTEMS),
             meta.ProduceBad(SOLAR_PLANT_PARTS),
             meta.HaveReactor(),
+            meta.ProduceCheap(PUMPS),
+            meta.Consume(FILTERS),
         ]
     )
 
@@ -417,6 +441,14 @@ class ForbesResearch(ForbesMember, main_objects.ResearchStation):
     INTERIOR_CLASS = interior.OutpostInterior
     DEALERS = dealers.LibertyCivilianDealers
     RU_NAME = MS('Исследовательская станция Ок-Ридж', 'Oak Ridge Research Station')
+
+    BASE_PROPS = meta.Research(
+        objectives=[
+            meta.ProduceCheap(MED_KITS),
+            meta.ProduceCheap(SENSORS),
+            meta.ProduceCheap(E_SCRAP),
+        ]
+    )
 
 
 class ForbesPlanet1(ForbesMember, main_objects.Planet):

@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Subtitles>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0043_l001_vendor.wav" TextArea="Cinematic">Привет, Трент. Есть работа по перевозке грузов. Хочешь взять рейс или сначала рассказать, как всё устроено?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0044_l001_vendor.wav" TextArea="Cinematic">После взлёта вызови терминал А над Бисмарком. Нажми «Выбор транспорта». Когда выберешь корабль, увидишь подходящие рейсы.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0004_l001_vendor.wav" TextArea="Cinematic">Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0005_l001_vendor.wav" TextArea="Cinematic">Сначала выбери транспорт. В разделе «Грузовые контракты» увидишь рейсы по его вместимости. Проверь маршрут и оплату, затем нажми «Подтвердить».</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0006_l001_vendor.wav" TextArea="Cinematic">В меню связи выбери «Получить груз». Дождись, пока терминал выдвинет контейнеры. Переносить их будешь сам, по одному.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0007_l001_vendor.wav" TextArea="Cinematic">На личном корабле нажми кнопку с молнией справа. Подведи светящийся конец луча к контейнеру и задержи. Выделять груз не нужно.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0008_l001_vendor.wav" TextArea="Cinematic">Как только груз отцепится, плавно отлети от крепления. Контейнер пойдёт за лучом. Выключишь луч той же кнопкой — отпустишь груз.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0009_l001_vendor.wav" TextArea="Cinematic">Под транспортом или на вагоне увидишь свободные крепления. Заведи центр контейнера в рамку. Луч держи включённым, груз выровняется сам.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0010_l001_vendor.wav" TextArea="Cinematic">Как только крепление подхватит груз, луч освободится сам. Сразу бери следующий контейнер. Включать луч заново не нужно.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0011_l001_vendor.wav" TextArea="Cinematic">Закончил погрузку? Подлети поближе к транспорту, выбери его и нажми F3. Если дали поезд, выбирай локомотив.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0012_l001_vendor.wav" TextArea="Cinematic">У получателя сбавь ход. В пределах 800 метров выбери терминал или саму установку по заданию. Нажми «Связь», потом «Сдать груз».</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0013_l001_vendor.wav" TextArea="Cinematic">Остановись рядом. Вверху нажми «Покинуть транспорт» и подтверди выход. Вернёшься на свой корабль, а транспорт с грузом останется на месте.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0014_l001_vendor.wav" TextArea="Cinematic">Справа вверху указано, что здесь ждут. Ищи зелёные рамки на грузе. Подержи конец луча у нужного контейнера, пока крепление не отпустит.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0015_l001_vendor.wav" TextArea="Cinematic">Подведи контейнер к свободному пазу терминала. Когда приёмник перехватит груз, луч освободится. За следующей коробкой можно лететь сразу.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0016_l001_vendor.wav" TextArea="Cinematic">У рудокопа ищи нишу в корме. У газодобытчика подними груз под потолок внутри тоннеля. У плавильни подойдёт любой торец барабана.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0017_l001_vendor.wav" TextArea="Cinematic">Сначала сдай всё, что здесь ждут. Если отсюда везёшь ещё груз, снова выбери эту базу и запроси по связи «Получить груз».</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0018_l001_vendor.wav" TextArea="Cinematic">Если луч горит, а груз стоит, проверь разрешение по связи. Держи у контейнера именно конец луча. Одного касания мало.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0019_l001_vendor.wav" TextArea="Cinematic">Что ещё хочешь узнать, Трент?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0045_l001_vendor.wav" TextArea="Cinematic">Чтобы получить работу, нужна положительная репутация у Рейнланда. А про погрузку могу рассказать уже сейчас.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0021_l001_vendor.wav" TextArea="Cinematic">У тебя уже есть задание. Могу подсказать, как вызвать терминал или перегрузить контейнеры.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0046_l001_vendor.wav" TextArea="Cinematic">Сейчас выдать транспорт не получится. Загляни позже. Остались вопросы по работе с грузом?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0023_l001_vendor.wav" TextArea="Cinematic">Удачного рейса, Трент.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0047_l001_player.wav" TextArea="Cinematic">Хочу получить миссии</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0026_l001_player.wav" TextArea="Cinematic">Как вызвать терминал по связи?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0027_l001_player.wav" TextArea="Cinematic">Где выбрать рейс?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0028_l001_player.wav" TextArea="Cinematic">Как получить груз?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0029_l001_player.wav" TextArea="Cinematic">Как пользоваться магнитным лучом?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0030_l001_player.wav" TextArea="Cinematic">Как перенести и отпустить груз?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0031_l001_player.wav" TextArea="Cinematic">Как закрепить контейнер?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0032_l001_player.wav" TextArea="Cinematic">Когда можно брать следующий?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0033_l001_player.wav" TextArea="Cinematic">Как сесть в транспорт?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0034_l001_player.wav" TextArea="Cinematic">Как сдать груз?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0035_l001_player.wav" TextArea="Cinematic">Как вернуться на свой корабль?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0036_l001_player.wav" TextArea="Cinematic">Какие контейнеры снимать и как?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0037_l001_player.wav" TextArea="Cinematic">Куда ставить груз на терминале?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0038_l001_player.wav" TextArea="Cinematic">А если это рудокоп или завод?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0039_l001_player.wav" TextArea="Cinematic">А если здесь же забирать груз?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0040_l001_player.wav" TextArea="Cinematic">Почему луч не цепляет груз?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0041_l001_player.wav" TextArea="Cinematic">У меня другой вопрос.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0042_l001_player.wav" TextArea="Cinematic">Спасибо, до встречи.</Static>
+</Subtitles>

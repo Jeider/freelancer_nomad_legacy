@@ -23,7 +23,7 @@ class RpgAudioManager:
         folder = 'AUDIO_CUTSCENE_RU' if language == 'ru' else 'AUDIO_CUTSCENE_EN'
         return self.project.parent / folder / self.script.name / (self.script.line_name(fragment) + '.wav')
 
-    def plan(self, languages):
+    def plan(self, languages, register_sounds=True):
         group = self.script.name
         manifest_path = f'AUDIO/RPG/{group}.json'
         previous = self.folder.data_path(manifest_path)
@@ -80,9 +80,10 @@ class RpgAudioManager:
         files[f'AUDIO/RPG/{group}_sounds.ini'] = sound_bank(records).encode('utf-8')
         files[manifest_path] = audio_manifest(group, records).encode('utf-8')
         configs = {}
-        for name in ('freelancer.ini', 'freelan_en.ini'):
-            path = self.folder.rpg_bin_path(name)
-            configs[name] = register_bank(path.read_bytes(), group)
+        if register_sounds:
+            for name in ('freelancer.ini', 'freelan_en.ini'):
+                path = self.folder.rpg_bin_path(name)
+                configs[name] = register_bank(path.read_bytes(), group)
         return files, configs, records
 
     def install(self, languages, output, dry_run=False):

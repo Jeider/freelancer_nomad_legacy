@@ -8,9 +8,19 @@ file = solar\\nebula\\generic_shapes.ini
 file = solar\\nebula\\edge_shapes.ini
 
 [Volumetric]
+style = edge
 cloud_colour_a = 0, 50, 50
 cloud_colour_b = 60, 150, 100
+brightness = 1.0
+contrast = 1.0
+saturation = 1.0
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
+vein_frequency = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1
@@ -109,10 +119,18 @@ class OchWalkerNebulaTemplate(SimpleTemplate):
 file = solar\\nebula\\walker_shapes.ini
 
 [Volumetric]
+style = walker
 cloud_colour_a = 211, 87, 45
 cloud_colour_b = 50, 21, 12
+brightness = 1.0
+contrast = 1.0
 saturation = 0.55
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
+vein_intensity = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1

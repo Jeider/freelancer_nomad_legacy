@@ -1,0 +1,1319 @@
+{
+  "schema": 1,
+  "group": "rm0216",
+  "language": "ru",
+  "runtime_connected": false,
+  "contract": {
+    "actor_binding": {
+      "vendor": "rpg_biz_contact",
+      "player": "Player"
+    },
+    "bind_mode": 2,
+    "require_existing_actors": true,
+    "session_cameras": {
+      "vendor": "RpgCamera_vendor",
+      "player": "RpgCamera_player"
+    },
+    "position_actors_once": true,
+    "skip": "current_fragment_only"
+  },
+  "dialogue": {
+    "schema": 1,
+    "id": "rm0216",
+    "status": "authored",
+    "scenario": "bismarck_cargo_trader",
+    "start": "greeting",
+    "binding": {
+      "vendor": "rpg_biz_contact",
+      "player": "Player"
+    },
+    "casting": {
+      "vendor": "RpgTradeDirector",
+      "player": "Trent"
+    },
+    "rules": {
+      "reputation": {
+        "enabled": true,
+        "faction": "contact.affiliation",
+        "minimum": 0,
+        "strict": true
+      },
+      "first_greeting": "rm0216_frag0043",
+      "rotation": "shuffle_bag_no_immediate_repeat",
+      "escape_during_speech": "skip_current_fragment"
+    },
+    "fragments": [
+      {
+        "id": "rm0216_frag0043",
+        "role": "vendor",
+        "pool": "greeting",
+        "ru": "Привет, Трент. Есть работа по перевозке грузов. Хочешь взять рейс или сначала рассказать, как всё устроено?",
+        "en": "Hi, Trent. I've got freight jobs available. Want a run, or should I show you how it works first?"
+      },
+      {
+        "id": "rm0216_frag0044",
+        "role": "vendor",
+        "pool": "issued",
+        "ru": "После взлёта вызови терминал А над Бисмарком. Нажми «Выбор транспорта». Когда выберешь корабль, увидишь подходящие рейсы.",
+        "en": "After launch, hail terminal A above Bismarck. Click Select transport. Choose a ship to see the jobs it can handle."
+      },
+      {
+        "id": "rm0216_frag0004",
+        "role": "vendor",
+        "pool": "hail",
+        "ru": "Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны.",
+        "en": "Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left."
+      },
+      {
+        "id": "rm0216_frag0005",
+        "role": "vendor",
+        "pool": "contracts",
+        "ru": "Сначала выбери транспорт. В разделе «Грузовые контракты» увидишь рейсы по его вместимости. Проверь маршрут и оплату, затем нажми «Подтвердить».",
+        "en": "Choose your transport first. Cargo contracts lists jobs that fit your ship. Check the route and pay, then click Confirm."
+      },
+      {
+        "id": "rm0216_frag0006",
+        "role": "vendor",
+        "pool": "pickup",
+        "ru": "В меню связи выбери «Получить груз». Дождись, пока терминал выдвинет контейнеры. Переносить их будешь сам, по одному.",
+        "en": "Choose Collect cargo in the Hail menu. Wait for the terminal to slide the containers out. You'll move them one at a time."
+      },
+      {
+        "id": "rm0216_frag0007",
+        "role": "vendor",
+        "pool": "magnet",
+        "ru": "На личном корабле нажми кнопку с молнией справа. Подведи светящийся конец луча к контейнеру и задержи. Выделять груз не нужно.",
+        "en": "In your own ship, click the lightning bolt on the right. Hold the glowing tip of the beam against the container. No need to target it."
+      },
+      {
+        "id": "rm0216_frag0008",
+        "role": "vendor",
+        "pool": "carry",
+        "ru": "Как только груз отцепится, плавно отлети от крепления. Контейнер пойдёт за лучом. Выключишь луч той же кнопкой — отпустишь груз.",
+        "en": "Once the clamps release, ease away from the rack. The container will follow the beam. Click the lightning bolt again to let go."
+      },
+      {
+        "id": "rm0216_frag0009",
+        "role": "vendor",
+        "pool": "mount",
+        "ru": "Под транспортом или на вагоне увидишь свободные крепления. Заведи центр контейнера в рамку. Луч держи включённым, груз выровняется сам.",
+        "en": "Look for free mounts under the transport or on a wagon. Guide the centre of the container into an outline. Keep the beam on. The cargo will align itself."
+      },
+      {
+        "id": "rm0216_frag0010",
+        "role": "vendor",
+        "pool": "mounted",
+        "ru": "Как только крепление подхватит груз, луч освободится сам. Сразу бери следующий контейнер. Включать луч заново не нужно.",
+        "en": "Wait for the cargo to lock in. The beam lets go on its own. You can pick up the next container without switching it back on."
+      },
+      {
+        "id": "rm0216_frag0011",
+        "role": "vendor",
+        "pool": "boarding",
+        "ru": "Закончил погрузку? Подлети поближе к транспорту, выбери его и нажми F3. Если дали поезд, выбирай локомотив.",
+        "en": "Once everything is secure, fly up to the transport, target it and press F3. If you got a train, target the locomotive."
+      },
+      {
+        "id": "rm0216_frag0012",
+        "role": "vendor",
+        "pool": "delivery",
+        "ru": "У получателя сбавь ход. В пределах 800 метров выбери терминал или саму установку по заданию. Нажми «Связь», потом «Сдать груз».",
+        "en": "Slow down at your destination. Within 800 metres, target the terminal or facility named in the job. Click Hail, then Deliver cargo."
+      },
+      {
+        "id": "rm0216_frag0013",
+        "role": "vendor",
+        "pool": "disembark",
+        "ru": "Остановись рядом. Вверху нажми «Покинуть транспорт» и подтверди выход. Вернёшься на свой корабль, а транспорт с грузом останется на месте.",
+        "en": "Stop nearby. Click Leave transport at the top and confirm. You'll be back in your ship. The transport and its cargo will stay put."
+      },
+      {
+        "id": "rm0216_frag0014",
+        "role": "vendor",
+        "pool": "detach",
+        "ru": "Справа вверху указано, что здесь ждут. Ищи зелёные рамки на грузе. Подержи конец луча у нужного контейнера, пока крепление не отпустит.",
+        "en": "Check the list at the top right. Green brackets mark the containers due here. Hold the beam tip against one until the clamps let go."
+      },
+      {
+        "id": "rm0216_frag0015",
+        "role": "vendor",
+        "pool": "deliver",
+        "ru": "Подведи контейнер к свободному пазу терминала. Когда приёмник перехватит груз, луч освободится. За следующей коробкой можно лететь сразу.",
+        "en": "Guide the container into a free terminal bay. Once the bay takes over, your beam is free. Go straight back for the next one."
+      },
+      {
+        "id": "rm0216_frag0016",
+        "role": "vendor",
+        "pool": "facilities",
+        "ru": "У рудокопа ищи нишу в корме. У газодобытчика подними груз под потолок внутри тоннеля. У плавильни подойдёт любой торец барабана.",
+        "en": "Look for the recess at the stern of an ore miner. Lift cargo to the ceiling inside a gas miner's tunnel. At a smelter, use either end of the drum."
+      },
+      {
+        "id": "rm0216_frag0017",
+        "role": "vendor",
+        "pool": "backhaul",
+        "ru": "Сначала сдай всё, что здесь ждут. Если отсюда везёшь ещё груз, снова выбери эту базу и запроси по связи «Получить груз».",
+        "en": "Finish unloading here first. If you also have a pickup here, target the same facility, click Hail and choose Collect cargo."
+      },
+      {
+        "id": "rm0216_frag0018",
+        "role": "vendor",
+        "pool": "trouble",
+        "ru": "Если луч горит, а груз стоит, проверь разрешение по связи. Держи у контейнера именно конец луча. Одного касания мало.",
+        "en": "If the beam is on but the cargo won't budge, check your clearance through Hail. Keep the tip on the container. A quick touch won't do."
+      },
+      {
+        "id": "rm0216_frag0019",
+        "role": "vendor",
+        "pool": "resume",
+        "ru": "Что ещё хочешь узнать, Трент?",
+        "en": "What else would you like to know, Trent?"
+      },
+      {
+        "id": "rm0216_frag0045",
+        "role": "vendor",
+        "pool": "bad_reputation",
+        "ru": "Чтобы получить работу, нужна положительная репутация у Рейнланда. А про погрузку могу рассказать уже сейчас.",
+        "en": "You'll need a positive reputation with Rheinland to get a job. I can still walk you through loading."
+      },
+      {
+        "id": "rm0216_frag0021",
+        "role": "vendor",
+        "pool": "busy",
+        "ru": "У тебя уже есть задание. Могу подсказать, как вызвать терминал или перегрузить контейнеры.",
+        "en": "You've already got an assignment. I can still explain how to hail a terminal or move containers."
+      },
+      {
+        "id": "rm0216_frag0046",
+        "role": "vendor",
+        "pool": "failed",
+        "ru": "Сейчас выдать транспорт не получится. Загляни позже. Остались вопросы по работе с грузом?",
+        "en": "I can't get you a transport right now. Come back later. Any questions about handling freight?"
+      },
+      {
+        "id": "rm0216_frag0023",
+        "role": "vendor",
+        "pool": "farewell",
+        "ru": "Удачного рейса, Трент.",
+        "en": "Safe travels, Trent."
+      },
+      {
+        "id": "rm0216_frag0047",
+        "role": "player",
+        "pool": "ask_missions",
+        "ru": "Хочу получить миссии",
+        "en": "I'd like to take on a job."
+      },
+      {
+        "id": "rm0216_frag0026",
+        "role": "player",
+        "pool": "ask_hail",
+        "ru": "Как вызвать терминал по связи?",
+        "en": "How do I hail the terminal?"
+      },
+      {
+        "id": "rm0216_frag0027",
+        "role": "player",
+        "pool": "ask_contracts",
+        "ru": "Где выбрать рейс?",
+        "en": "Where do I pick a job?"
+      },
+      {
+        "id": "rm0216_frag0028",
+        "role": "player",
+        "pool": "ask_pickup",
+        "ru": "Как получить груз?",
+        "en": "How do I collect the cargo?"
+      },
+      {
+        "id": "rm0216_frag0029",
+        "role": "player",
+        "pool": "ask_magnet",
+        "ru": "Как пользоваться магнитным лучом?",
+        "en": "How do I use the magnetic beam?"
+      },
+      {
+        "id": "rm0216_frag0030",
+        "role": "player",
+        "pool": "ask_carry",
+        "ru": "Как перенести и отпустить груз?",
+        "en": "How do I move and release cargo?"
+      },
+      {
+        "id": "rm0216_frag0031",
+        "role": "player",
+        "pool": "ask_mount",
+        "ru": "Как закрепить контейнер?",
+        "en": "How do I attach a container?"
+      },
+      {
+        "id": "rm0216_frag0032",
+        "role": "player",
+        "pool": "ask_mounted",
+        "ru": "Когда можно брать следующий?",
+        "en": "When can I grab the next one?"
+      },
+      {
+        "id": "rm0216_frag0033",
+        "role": "player",
+        "pool": "ask_boarding",
+        "ru": "Как сесть в транспорт?",
+        "en": "How do I board the transport?"
+      },
+      {
+        "id": "rm0216_frag0034",
+        "role": "player",
+        "pool": "ask_delivery",
+        "ru": "Как сдать груз?",
+        "en": "How do I deliver the cargo?"
+      },
+      {
+        "id": "rm0216_frag0035",
+        "role": "player",
+        "pool": "ask_disembark",
+        "ru": "Как вернуться на свой корабль?",
+        "en": "How do I get back to my ship?"
+      },
+      {
+        "id": "rm0216_frag0036",
+        "role": "player",
+        "pool": "ask_detach",
+        "ru": "Какие контейнеры снимать и как?",
+        "en": "Which containers do I take off and how?"
+      },
+      {
+        "id": "rm0216_frag0037",
+        "role": "player",
+        "pool": "ask_deliver",
+        "ru": "Куда ставить груз на терминале?",
+        "en": "Where does it go at the terminal?"
+      },
+      {
+        "id": "rm0216_frag0038",
+        "role": "player",
+        "pool": "ask_facilities",
+        "ru": "А если это рудокоп или завод?",
+        "en": "What if it's a miner or a plant?"
+      },
+      {
+        "id": "rm0216_frag0039",
+        "role": "player",
+        "pool": "ask_backhaul",
+        "ru": "А если здесь же забирать груз?",
+        "en": "What if I have a pickup here too?"
+      },
+      {
+        "id": "rm0216_frag0040",
+        "role": "player",
+        "pool": "ask_trouble",
+        "ru": "Почему луч не цепляет груз?",
+        "en": "Why won't the beam grab the cargo?"
+      },
+      {
+        "id": "rm0216_frag0041",
+        "role": "player",
+        "pool": "ask_back",
+        "ru": "У меня другой вопрос.",
+        "en": "I have another question."
+      },
+      {
+        "id": "rm0216_frag0042",
+        "role": "player",
+        "pool": "ask_leave",
+        "ru": "Спасибо, до встречи.",
+        "en": "Thanks. See you around."
+      }
+    ],
+    "nodes": {
+      "greeting": {
+        "pool": "greeting",
+        "choices": "main"
+      },
+      "issued": {
+        "pool": "issued",
+        "choices": "help"
+      },
+      "hail": {
+        "pool": "hail",
+        "choices": "terminal",
+        "escape": "resume"
+      },
+      "contracts": {
+        "pool": "contracts",
+        "choices": "orders",
+        "escape": "resume"
+      },
+      "pickup": {
+        "pool": "pickup",
+        "choices": "collection",
+        "escape": "resume"
+      },
+      "magnet": {
+        "pool": "magnet",
+        "choices": "beam",
+        "escape": "resume"
+      },
+      "carry": {
+        "pool": "carry",
+        "choices": "handling",
+        "escape": "resume"
+      },
+      "mount": {
+        "pool": "mount",
+        "choices": "loading",
+        "escape": "resume"
+      },
+      "mounted": {
+        "pool": "mounted",
+        "choices": "loaded",
+        "escape": "resume"
+      },
+      "boarding": {
+        "pool": "boarding",
+        "choices": "travel",
+        "escape": "resume"
+      },
+      "delivery": {
+        "pool": "delivery",
+        "choices": "unload",
+        "escape": "resume"
+      },
+      "disembark": {
+        "pool": "disembark",
+        "choices": "unloading",
+        "escape": "resume"
+      },
+      "detach": {
+        "pool": "detach",
+        "choices": "removal",
+        "escape": "resume"
+      },
+      "deliver": {
+        "pool": "deliver",
+        "choices": "handoff",
+        "escape": "resume"
+      },
+      "facilities": {
+        "pool": "facilities",
+        "choices": "handoff",
+        "escape": "resume"
+      },
+      "backhaul": {
+        "pool": "backhaul",
+        "choices": "collection",
+        "escape": "resume"
+      },
+      "trouble": {
+        "pool": "trouble",
+        "choices": "problems",
+        "escape": "resume"
+      },
+      "resume": {
+        "pool": "resume",
+        "choices": "main"
+      },
+      "bad_reputation": {
+        "pool": "bad_reputation",
+        "choices": "help"
+      },
+      "busy": {
+        "pool": "busy",
+        "choices": "help"
+      },
+      "failed": {
+        "pool": "failed",
+        "choices": "help"
+      },
+      "farewell": {
+        "pool": "farewell",
+        "terminal": true
+      }
+    },
+    "choice_sets": {
+      "main": [
+        "missions",
+        "hail",
+        "magnet",
+        "leave"
+      ],
+      "help": [
+        "hail",
+        "magnet",
+        "delivery",
+        "leave"
+      ],
+      "terminal": [
+        "contracts",
+        "pickup",
+        "delivery",
+        "back"
+      ],
+      "orders": [
+        "pickup",
+        "hail",
+        "back",
+        "leave"
+      ],
+      "collection": [
+        "magnet",
+        "mount",
+        "trouble",
+        "back"
+      ],
+      "beam": [
+        "carry",
+        "mount",
+        "detach",
+        "back"
+      ],
+      "handling": [
+        "mount",
+        "trouble",
+        "back",
+        "leave"
+      ],
+      "loading": [
+        "mounted",
+        "boarding",
+        "back",
+        "leave"
+      ],
+      "loaded": [
+        "boarding",
+        "delivery",
+        "back",
+        "leave"
+      ],
+      "travel": [
+        "delivery",
+        "disembark",
+        "back",
+        "leave"
+      ],
+      "unload": [
+        "disembark",
+        "detach",
+        "deliver",
+        "back"
+      ],
+      "unloading": [
+        "detach",
+        "magnet",
+        "back",
+        "leave"
+      ],
+      "removal": [
+        "deliver",
+        "facilities",
+        "trouble",
+        "back"
+      ],
+      "handoff": [
+        "backhaul",
+        "hail",
+        "back",
+        "leave"
+      ],
+      "problems": [
+        "hail",
+        "pickup",
+        "magnet",
+        "back"
+      ]
+    },
+    "choices": {
+      "missions": {
+        "pool": "ask_missions",
+        "ru": "Хочу получить миссии",
+        "en": "I'd like to take on a job.",
+        "action": "start_train_courier",
+        "first_wagons": 0,
+        "outcomes": {
+          "started": "issued",
+          "bad_reputation": "bad_reputation",
+          "busy": "busy",
+          "failed": "failed"
+        }
+      },
+      "hail": {
+        "pool": "ask_hail",
+        "ru": "Как вызвать терминал по связи?",
+        "en": "How do I hail the terminal?",
+        "goto": "hail"
+      },
+      "contracts": {
+        "pool": "ask_contracts",
+        "ru": "Где выбрать рейс?",
+        "en": "Where do I pick a job?",
+        "goto": "contracts"
+      },
+      "pickup": {
+        "pool": "ask_pickup",
+        "ru": "Как получить груз?",
+        "en": "How do I collect the cargo?",
+        "goto": "pickup"
+      },
+      "magnet": {
+        "pool": "ask_magnet",
+        "ru": "Как пользоваться магнитным лучом?",
+        "en": "How do I use the magnetic beam?",
+        "goto": "magnet"
+      },
+      "carry": {
+        "pool": "ask_carry",
+        "ru": "Как перенести и отпустить груз?",
+        "en": "How do I move and release cargo?",
+        "goto": "carry"
+      },
+      "mount": {
+        "pool": "ask_mount",
+        "ru": "Как закрепить контейнер?",
+        "en": "How do I attach a container?",
+        "goto": "mount"
+      },
+      "mounted": {
+        "pool": "ask_mounted",
+        "ru": "Когда можно брать следующий?",
+        "en": "When can I grab the next one?",
+        "goto": "mounted"
+      },
+      "boarding": {
+        "pool": "ask_boarding",
+        "ru": "Как сесть в транспорт?",
+        "en": "How do I board the transport?",
+        "goto": "boarding"
+      },
+      "delivery": {
+        "pool": "ask_delivery",
+        "ru": "Как сдать груз?",
+        "en": "How do I deliver the cargo?",
+        "goto": "delivery"
+      },
+      "disembark": {
+        "pool": "ask_disembark",
+        "ru": "Как вернуться на свой корабль?",
+        "en": "How do I get back to my ship?",
+        "goto": "disembark"
+      },
+      "detach": {
+        "pool": "ask_detach",
+        "ru": "Какие контейнеры снимать и как?",
+        "en": "Which containers do I take off and how?",
+        "goto": "detach"
+      },
+      "deliver": {
+        "pool": "ask_deliver",
+        "ru": "Куда ставить груз на терминале?",
+        "en": "Where does it go at the terminal?",
+        "goto": "deliver"
+      },
+      "facilities": {
+        "pool": "ask_facilities",
+        "ru": "А если это рудокоп или завод?",
+        "en": "What if it's a miner or a plant?",
+        "goto": "facilities"
+      },
+      "backhaul": {
+        "pool": "ask_backhaul",
+        "ru": "А если здесь же забирать груз?",
+        "en": "What if I have a pickup here too?",
+        "goto": "backhaul"
+      },
+      "trouble": {
+        "pool": "ask_trouble",
+        "ru": "Почему луч не цепляет груз?",
+        "en": "Why won't the beam grab the cargo?",
+        "goto": "trouble"
+      },
+      "back": {
+        "pool": "ask_back",
+        "ru": "У меня другой вопрос.",
+        "en": "I have another question.",
+        "goto": "resume"
+      },
+      "leave": {
+        "pool": "ask_leave",
+        "ru": "Спасибо, до встречи.",
+        "en": "Thanks. See you around.",
+        "goto": "farewell"
+      }
+    }
+  },
+  "fragments": [
+    {
+      "id": "rm0216_frag0043",
+      "role": "vendor",
+      "pool": "greeting",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0043.thn",
+      "sha256": "53ab7371f26cea79dcac0e596c33ffeb54ba61813b7fb7568f3e8ba99e52a0cf",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0043_l001_vendor.wav",
+      "audio_sha256": "c5669a22588cda273c937a8284ee4c8d3fed39fdb3f2d5541c1fc914c1fcbded",
+      "sound": "DX_rm0216_frag0043_l001_vendor_ru",
+      "speech_seconds": 5.846958333333333,
+      "scene_seconds": 7.296958333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Привет, Трент. Есть работа по перевозке грузов. Хочешь взять рейс или сначала рассказать, как всё устроено?"
+    },
+    {
+      "id": "rm0216_frag0044",
+      "role": "vendor",
+      "pool": "issued",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0044.thn",
+      "sha256": "1539900a0de2e589d47bd3a9cd4b3881de62907739b7320891ae09f3713f7a1b",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0044_l001_vendor.wav",
+      "audio_sha256": "0f58bcb368573baea4f09c8e114290387fc77415234ff5bc8478c6efc61725c3",
+      "sound": "DX_rm0216_frag0044_l001_vendor_ru",
+      "speech_seconds": 6.653666666666667,
+      "scene_seconds": 8.103666666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "После взлёта вызови терминал А над Бисмарком. Нажми «Выбор транспорта». Когда выберешь корабль, увидишь подходящие рейсы."
+    },
+    {
+      "id": "rm0216_frag0004",
+      "role": "vendor",
+      "pool": "hail",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0004.thn",
+      "sha256": "229c7611595620bbca5837cc31e68fc0fd780961e98d5b68b8b9d050f14f099b",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0004_l001_vendor.wav",
+      "audio_sha256": "29bf1c574b98abbc902cda64f732dd1900a9577f51debdb3fc19a757b2814e74",
+      "sound": "DX_rm0216_frag0004_l001_vendor_ru",
+      "speech_seconds": 6.454666666666666,
+      "scene_seconds": 7.9046666666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны."
+    },
+    {
+      "id": "rm0216_frag0005",
+      "role": "vendor",
+      "pool": "contracts",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0005.thn",
+      "sha256": "eaa62499601124b1d67313f584ad5f81483256ca9bc1a09c45d663bb765eb673",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0005_l001_vendor.wav",
+      "audio_sha256": "3d242f625b93907c508f14bc39d63ab8d0baa2962605ca22f0a9395d52a79a34",
+      "sound": "DX_rm0216_frag0005_l001_vendor_ru",
+      "speech_seconds": 7.2964166666666666,
+      "scene_seconds": 8.746416666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Сначала выбери транспорт. В разделе «Грузовые контракты» увидишь рейсы по его вместимости. Проверь маршрут и оплату, затем нажми «Подтвердить»."
+    },
+    {
+      "id": "rm0216_frag0006",
+      "role": "vendor",
+      "pool": "pickup",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0006.thn",
+      "sha256": "5698bc911ca6abcd328261e634cb2ef3b010de1626445479735e56996643ebc0",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0006_l001_vendor.wav",
+      "audio_sha256": "d1a12ce8b9c8d99550c000681a6a54d52e77c933b4dccad13b9da047c741fe10",
+      "sound": "DX_rm0216_frag0006_l001_vendor_ru",
+      "speech_seconds": 6.370166666666667,
+      "scene_seconds": 7.820166666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "В меню связи выбери «Получить груз». Дождись, пока терминал выдвинет контейнеры. Переносить их будешь сам, по одному."
+    },
+    {
+      "id": "rm0216_frag0007",
+      "role": "vendor",
+      "pool": "magnet",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0007.thn",
+      "sha256": "259fa119b3cef079ea3bcf2a3a9edb03362ef4abaa2fc61b1828b35f111dcbda",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0007_l001_vendor.wav",
+      "audio_sha256": "30da41bb3df87f05689a6b117ca57ab32559a255e0432eb7ab9d1c119a450b4a",
+      "sound": "DX_rm0216_frag0007_l001_vendor_ru",
+      "speech_seconds": 6.8533333333333335,
+      "scene_seconds": 8.303333333333335,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "На личном корабле нажми кнопку с молнией справа. Подведи светящийся конец луча к контейнеру и задержи. Выделять груз не нужно."
+    },
+    {
+      "id": "rm0216_frag0008",
+      "role": "vendor",
+      "pool": "carry",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0008.thn",
+      "sha256": "00f19f1dd813de607d3e8c442f7a4bfcf72a294ec9b04134875bb0605dc89a45",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0008_l001_vendor.wav",
+      "audio_sha256": "bc74a2323401f1d943b1dbe2ffa2b4125241055371b807a39adb62c6fb9365c4",
+      "sound": "DX_rm0216_frag0008_l001_vendor_ru",
+      "speech_seconds": 6.854,
+      "scene_seconds": 8.304,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как только груз отцепится, плавно отлети от крепления. Контейнер пойдёт за лучом. Выключишь луч той же кнопкой — отпустишь груз."
+    },
+    {
+      "id": "rm0216_frag0009",
+      "role": "vendor",
+      "pool": "mount",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0009.thn",
+      "sha256": "cb656d201c8d84e9fe2b22c79d1f18a3458c42cc8ecd0971681f2abaf7071444",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0009_l001_vendor.wav",
+      "audio_sha256": "e07532097313e109078dd872d6cc981f0408a30a321ae28077bf9ea0b844760b",
+      "sound": "DX_rm0216_frag0009_l001_vendor_ru",
+      "speech_seconds": 7.3897916666666665,
+      "scene_seconds": 8.839791666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Под транспортом или на вагоне увидишь свободные крепления. Заведи центр контейнера в рамку. Луч держи включённым, груз выровняется сам."
+    },
+    {
+      "id": "rm0216_frag0010",
+      "role": "vendor",
+      "pool": "mounted",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0010.thn",
+      "sha256": "338d5ffb89f55d7be0d5f091c513e023b3d659281b06a66855946b03cc5ef000",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0010_l001_vendor.wav",
+      "audio_sha256": "cc7a2880f6747d9b36ec8402c7e15b86a805072eecbf4f99681775258b7ce20a",
+      "sound": "DX_rm0216_frag0010_l001_vendor_ru",
+      "speech_seconds": 6.506875,
+      "scene_seconds": 7.956875,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как только крепление подхватит груз, луч освободится сам. Сразу бери следующий контейнер. Включать луч заново не нужно."
+    },
+    {
+      "id": "rm0216_frag0011",
+      "role": "vendor",
+      "pool": "boarding",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0011.thn",
+      "sha256": "b478a644059de80a6e0def07882f5ba627521c6ee49d240e9597edd6171e7f1b",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0011_l001_vendor.wav",
+      "audio_sha256": "a3ca176f2929fb245b9c5a7c674d96e8662a3b96bfe41a4bf991bc6fd03dc5cf",
+      "sound": "DX_rm0216_frag0011_l001_vendor_ru",
+      "speech_seconds": 5.867916666666667,
+      "scene_seconds": 7.317916666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Закончил погрузку? Подлети поближе к транспорту, выбери его и нажми F3. Если дали поезд, выбирай локомотив."
+    },
+    {
+      "id": "rm0216_frag0012",
+      "role": "vendor",
+      "pool": "delivery",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0012.thn",
+      "sha256": "6df4ffc746914f9274265903583c063eff8b6220c4e734db479a090d7185388c",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0012_l001_vendor.wav",
+      "audio_sha256": "31e71aca1674b7ef2f6de36d4107b321371e98bfa6ace3973e5bd17e25371589",
+      "sound": "DX_rm0216_frag0012_l001_vendor_ru",
+      "speech_seconds": 6.957958333333333,
+      "scene_seconds": 8.407958333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "У получателя сбавь ход. В пределах 800 метров выбери терминал или саму установку по заданию. Нажми «Связь», потом «Сдать груз»."
+    },
+    {
+      "id": "rm0216_frag0013",
+      "role": "vendor",
+      "pool": "disembark",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0013.thn",
+      "sha256": "6e0fad36a3f80636f226af4608049cbfb3a4d09f60b0d369d5c89ac9007d5d44",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0013_l001_vendor.wav",
+      "audio_sha256": "6fef9a6e80cd5c605602ecd55d694d203d7e02d084529725483415fe55a06241",
+      "sound": "DX_rm0216_frag0013_l001_vendor_ru",
+      "speech_seconds": 7.358208333333334,
+      "scene_seconds": 8.808208333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Остановись рядом. Вверху нажми «Покинуть транспорт» и подтверди выход. Вернёшься на свой корабль, а транспорт с грузом останется на месте."
+    },
+    {
+      "id": "rm0216_frag0014",
+      "role": "vendor",
+      "pool": "detach",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0014.thn",
+      "sha256": "7675ab6490af6335396ac0eb255613788f22b0b5a118d957fdc1215a52de41ef",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0014_l001_vendor.wav",
+      "audio_sha256": "bdd48a5f13cd814ac0c5b9dbe3cd02604a5cef1ce440323bccf5c46d690d245d",
+      "sound": "DX_rm0216_frag0014_l001_vendor_ru",
+      "speech_seconds": 7.2679583333333335,
+      "scene_seconds": 8.717958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Справа вверху указано, что здесь ждут. Ищи зелёные рамки на грузе. Подержи конец луча у нужного контейнера, пока крепление не отпустит."
+    },
+    {
+      "id": "rm0216_frag0015",
+      "role": "vendor",
+      "pool": "deliver",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0015.thn",
+      "sha256": "bbcd6a18ea0241a245bdaa7463eba18dcf6f8837544b4d450f36a0c1c19f4a4d",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0015_l001_vendor.wav",
+      "audio_sha256": "722c33a5a95fff7d11fdd59e68e23dc8c83cfe574776f25bcc77d7ed489ef49c",
+      "sound": "DX_rm0216_frag0015_l001_vendor_ru",
+      "speech_seconds": 7.516875,
+      "scene_seconds": 8.966875,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Подведи контейнер к свободному пазу терминала. Когда приёмник перехватит груз, луч освободится. За следующей коробкой можно лететь сразу."
+    },
+    {
+      "id": "rm0216_frag0016",
+      "role": "vendor",
+      "pool": "facilities",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0016.thn",
+      "sha256": "0f3785cd3f698730856c874f04194748ebebca071f825737079d7e05db8e66ea",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0016_l001_vendor.wav",
+      "audio_sha256": "e3cce92bf60c5ec2ecb8b0da3a58b9ea87bbd3231ba4f744f21d587ef8222523",
+      "sound": "DX_rm0216_frag0016_l001_vendor_ru",
+      "speech_seconds": 7.007958333333334,
+      "scene_seconds": 8.457958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "У рудокопа ищи нишу в корме. У газодобытчика подними груз под потолок внутри тоннеля. У плавильни подойдёт любой торец барабана."
+    },
+    {
+      "id": "rm0216_frag0017",
+      "role": "vendor",
+      "pool": "backhaul",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0017.thn",
+      "sha256": "71e53d56c4c90f26d01a83ee70a301a78ef46d13fca1abc92a9f73b95ff375fc",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0017_l001_vendor.wav",
+      "audio_sha256": "86c7f703da69965b7017d835c12926348decf4d0df8e4f8e75898b3d075539a3",
+      "sound": "DX_rm0216_frag0017_l001_vendor_ru",
+      "speech_seconds": 6.351125,
+      "scene_seconds": 7.801125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Сначала сдай всё, что здесь ждут. Если отсюда везёшь ещё груз, снова выбери эту базу и запроси по связи «Получить груз»."
+    },
+    {
+      "id": "rm0216_frag0018",
+      "role": "vendor",
+      "pool": "trouble",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0018.thn",
+      "sha256": "e52822f4b096c1e8b04f776b92f3af12cd43bce46bacc8cf2ae91880fbfcd351",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0018_l001_vendor.wav",
+      "audio_sha256": "3aa64a018d105867fe209d2c93c4c4345d3e1629ea9cc11f29bd82e09206dc01",
+      "sound": "DX_rm0216_frag0018_l001_vendor_ru",
+      "speech_seconds": 6.331458333333333,
+      "scene_seconds": 7.781458333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Если луч горит, а груз стоит, проверь разрешение по связи. Держи у контейнера именно конец луча. Одного касания мало."
+    },
+    {
+      "id": "rm0216_frag0019",
+      "role": "vendor",
+      "pool": "resume",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0019.thn",
+      "sha256": "6e77269aa0d6d9255d659668f3a5052943a555ee5e5587c0e384e2498035ecef",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0019_l001_vendor.wav",
+      "audio_sha256": "ee280ac9ad77d12bf236ca901cbfb54005830073409ca772a16b9ab86b7f170c",
+      "sound": "DX_rm0216_frag0019_l001_vendor_ru",
+      "speech_seconds": 1.65625,
+      "scene_seconds": 3.10625,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Что ещё хочешь узнать, Трент?"
+    },
+    {
+      "id": "rm0216_frag0045",
+      "role": "vendor",
+      "pool": "bad_reputation",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0045.thn",
+      "sha256": "7ba7b52897b44a9423ad71dadb7336fdfbf5b16c844a83d711f40d5f358ab7db",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0045_l001_vendor.wav",
+      "audio_sha256": "c1cb6c7d925a369b20352876250687b469836c2455728564a4ad6e66fedc682a",
+      "sound": "DX_rm0216_frag0045_l001_vendor_ru",
+      "speech_seconds": 5.811583333333333,
+      "scene_seconds": 7.261583333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Чтобы получить работу, нужна положительная репутация у Рейнланда. А про погрузку могу рассказать уже сейчас."
+    },
+    {
+      "id": "rm0216_frag0021",
+      "role": "vendor",
+      "pool": "busy",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0021.thn",
+      "sha256": "9877b96ca0915ea600771f97f6ab7330f4d28734cb9c3884286c052cb59d2e03",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0021_l001_vendor.wav",
+      "audio_sha256": "c27057cc3db2a70ff8b5aece15b89f944e17f7e61278031c4a5227d574828888",
+      "sound": "DX_rm0216_frag0021_l001_vendor_ru",
+      "speech_seconds": 5.002291666666666,
+      "scene_seconds": 6.4522916666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "У тебя уже есть задание. Могу подсказать, как вызвать терминал или перегрузить контейнеры."
+    },
+    {
+      "id": "rm0216_frag0046",
+      "role": "vendor",
+      "pool": "failed",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0046.thn",
+      "sha256": "b61b0c8bbb2d1730af4502b96fb63eaa2d240f31efc9ed1b7a8b91d9003ccd33",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0046_l001_vendor.wav",
+      "audio_sha256": "fced72da69856b7cf710ea072f2c5989805708d205edb3a3ace281ad6b9dbced",
+      "sound": "DX_rm0216_frag0046_l001_vendor_ru",
+      "speech_seconds": 4.781833333333333,
+      "scene_seconds": 6.231833333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Сейчас выдать транспорт не получится. Загляни позже. Остались вопросы по работе с грузом?"
+    },
+    {
+      "id": "rm0216_frag0023",
+      "role": "vendor",
+      "pool": "farewell",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0023.thn",
+      "sha256": "760a9a0f022b68f495598ea5f7423abe7af8105e517c8b5462504584e2fcca2c",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0023_l001_vendor.wav",
+      "audio_sha256": "9902ce298f0a5d2b8d3b74af9349b1ee9ed9b840af5fad127a25dae51abd9808",
+      "sound": "DX_rm0216_frag0023_l001_vendor_ru",
+      "speech_seconds": 1.5453333333333332,
+      "scene_seconds": 2.995333333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Удачного рейса, Трент."
+    },
+    {
+      "id": "rm0216_frag0047",
+      "role": "player",
+      "pool": "ask_missions",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0047.thn",
+      "sha256": "ef58b814c2cbf870bb2911d58389217325a2a5ab3ea97866c90d3ffd167a3061",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0047_l001_player.wav",
+      "audio_sha256": "65e695274b0d8597c68c1a78924b19bc95c018089e4947c22ddeb751485c785a",
+      "sound": "DX_rm0216_frag0047_l001_player_ru",
+      "speech_seconds": 1.701125,
+      "scene_seconds": 3.151125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Хочу получить миссии"
+    },
+    {
+      "id": "rm0216_frag0026",
+      "role": "player",
+      "pool": "ask_hail",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0026.thn",
+      "sha256": "38cac617ac14bbcb7833fe3da1f95190f34076501765a9be6f7b289b43f6a561",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0026_l001_player.wav",
+      "audio_sha256": "f88ded89f854fce6655099d0726dead100fac83458995431d65ea10f3009df4a",
+      "sound": "DX_rm0216_frag0026_l001_player_ru",
+      "speech_seconds": 2.2687916666666665,
+      "scene_seconds": 3.7187916666666663,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как вызвать терминал по связи?"
+    },
+    {
+      "id": "rm0216_frag0027",
+      "role": "player",
+      "pool": "ask_contracts",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0027.thn",
+      "sha256": "227e9c64b3387ff864467640ffc8ce22168a498ac1ffb892a48c33ff19080825",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0027_l001_player.wav",
+      "audio_sha256": "80e8e6b54a86919138a1170e32c386c5e37ea7830e0e6dca18424a2969abf29a",
+      "sound": "DX_rm0216_frag0027_l001_player_ru",
+      "speech_seconds": 1.6965,
+      "scene_seconds": 3.1465,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Где выбрать рейс?"
+    },
+    {
+      "id": "rm0216_frag0028",
+      "role": "player",
+      "pool": "ask_pickup",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0028.thn",
+      "sha256": "ec7d08e28fdb65bb9f6a3a3ac499360aad31bb5d9398705ce5698d4b9db4ad16",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0028_l001_player.wav",
+      "audio_sha256": "7697b97f755adcd57bb4a16e08dff18c538d3b969ac0f7370a40edfb19c0e38f",
+      "sound": "DX_rm0216_frag0028_l001_player_ru",
+      "speech_seconds": 1.6754166666666668,
+      "scene_seconds": 3.1254166666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как получить груз?"
+    },
+    {
+      "id": "rm0216_frag0029",
+      "role": "player",
+      "pool": "ask_magnet",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0029.thn",
+      "sha256": "6641b97b71e37952955acc2f1c063269a2136b07b988151fbac0aebc5d006b8f",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0029_l001_player.wav",
+      "audio_sha256": "87c564983e0d03d9b9099b24bc4e4cc803764bcaecdd0e2ae4fffe3856974ffe",
+      "sound": "DX_rm0216_frag0029_l001_player_ru",
+      "speech_seconds": 2.2281666666666666,
+      "scene_seconds": 3.6781666666666664,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как пользоваться магнитным лучом?"
+    },
+    {
+      "id": "rm0216_frag0030",
+      "role": "player",
+      "pool": "ask_carry",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0030.thn",
+      "sha256": "c2a52403f3d2f4fa4614ed61f4a8736123b2df37299c606a6c0e102f36ecf352",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0030_l001_player.wav",
+      "audio_sha256": "a0b2f5623ab9189fdeadecb4f4dedaa0871ba29e66b0b8f12b3e3d27337fd5c8",
+      "sound": "DX_rm0216_frag0030_l001_player_ru",
+      "speech_seconds": 2.318208333333333,
+      "scene_seconds": 3.768208333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как перенести и отпустить груз?"
+    },
+    {
+      "id": "rm0216_frag0031",
+      "role": "player",
+      "pool": "ask_mount",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0031.thn",
+      "sha256": "f9cc3fcfb8f2d150a27d912be34809e20a8fe7901e81a10c0690c15ea03ef3b0",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0031_l001_player.wav",
+      "audio_sha256": "3c76d38fabedbbb3c7201f568794649b9467233bd643a25b359ded154c23f959",
+      "sound": "DX_rm0216_frag0031_l001_player_ru",
+      "speech_seconds": 1.9323333333333332,
+      "scene_seconds": 3.382333333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как закрепить контейнер?"
+    },
+    {
+      "id": "rm0216_frag0032",
+      "role": "player",
+      "pool": "ask_mounted",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0032.thn",
+      "sha256": "ddfba91ca021f1e61f41a1d357f7d538904bb4a7812c2e1dfff73ddcd8dc2b7b",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0032_l001_player.wav",
+      "audio_sha256": "5f5456bfff59a19eb775cab4e1f90803e38e7aa18cdb754723aa427d459e64c0",
+      "sound": "DX_rm0216_frag0032_l001_player_ru",
+      "speech_seconds": 2.1234583333333332,
+      "scene_seconds": 3.573458333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Когда можно брать следующий?"
+    },
+    {
+      "id": "rm0216_frag0033",
+      "role": "player",
+      "pool": "ask_boarding",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0033.thn",
+      "sha256": "6ab85ce06c0c7940c71dfac58e033fed001568b330ba0d8a9c60bfe70d173c4d",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0033_l001_player.wav",
+      "audio_sha256": "6adb6e72275e6f54a7e702c959fc6f3936b81aad31eea33248ba8b4d754eeac0",
+      "sound": "DX_rm0216_frag0033_l001_player_ru",
+      "speech_seconds": 1.6035833333333334,
+      "scene_seconds": 3.0535833333333335,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как сесть в транспорт?"
+    },
+    {
+      "id": "rm0216_frag0034",
+      "role": "player",
+      "pool": "ask_delivery",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0034.thn",
+      "sha256": "c1486bb8f819632cc5f5b9bf637faffb876de2f0d0c767c937733d5f0010ede6",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0034_l001_player.wav",
+      "audio_sha256": "3c81727278e0cc7ce65bb89356ed20768b63f7de17bcf5cb5b4b9e1095db43cb",
+      "sound": "DX_rm0216_frag0034_l001_player_ru",
+      "speech_seconds": 1.4223333333333332,
+      "scene_seconds": 2.872333333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как сдать груз?"
+    },
+    {
+      "id": "rm0216_frag0035",
+      "role": "player",
+      "pool": "ask_disembark",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0035.thn",
+      "sha256": "d21a196d0f80dd602e2fa7effb495f1c11b23dd85f08514d1916f5e389eb6e3b",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0035_l001_player.wav",
+      "audio_sha256": "60b829c6bd774950becfa59b3c68c39e6b91bfcac388f8d047823a3f32a3516d",
+      "sound": "DX_rm0216_frag0035_l001_player_ru",
+      "speech_seconds": 2.257375,
+      "scene_seconds": 3.707375,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как вернуться на свой корабль?"
+    },
+    {
+      "id": "rm0216_frag0036",
+      "role": "player",
+      "pool": "ask_detach",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0036.thn",
+      "sha256": "698d0acd52673aa157e312a9ae83790a750b312ed2f0be40567e610fd6c91be8",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0036_l001_player.wav",
+      "audio_sha256": "f5c7ff4868768d42ce5e0d0383222bd4a628ef58814cafd21472206d8586474a",
+      "sound": "DX_rm0216_frag0036_l001_player_ru",
+      "speech_seconds": 2.384916666666667,
+      "scene_seconds": 3.8349166666666665,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Какие контейнеры снимать и как?"
+    },
+    {
+      "id": "rm0216_frag0037",
+      "role": "player",
+      "pool": "ask_deliver",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0037.thn",
+      "sha256": "1ea9406a7a93ead94ec19475798ca4c9cfd68c089248710cd7171e6d79984977",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0037_l001_player.wav",
+      "audio_sha256": "db4c6850cae9bb1d9315a62d5e76dcf804e1b267264fe1085de987f72a6cdd13",
+      "sound": "DX_rm0216_frag0037_l001_player_ru",
+      "speech_seconds": 2.1838333333333333,
+      "scene_seconds": 3.633833333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Куда ставить груз на терминале?"
+    },
+    {
+      "id": "rm0216_frag0038",
+      "role": "player",
+      "pool": "ask_facilities",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0038.thn",
+      "sha256": "f5fc6ef56bcc7ecc7775a475f8727b11474e23a823cfb81e1e207826a4fa8ed0",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0038_l001_player.wav",
+      "audio_sha256": "8d6f097058b817ec5ade71f0612af80ed56ae6765378fe0c166e4f4c9d9003f8",
+      "sound": "DX_rm0216_frag0038_l001_player_ru",
+      "speech_seconds": 2.101875,
+      "scene_seconds": 3.551875,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "А если это рудокоп или завод?"
+    },
+    {
+      "id": "rm0216_frag0039",
+      "role": "player",
+      "pool": "ask_backhaul",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0039.thn",
+      "sha256": "1c1b42a6f34e1a5562f46d4c76749c29cd8e3a7752779686dabaac28b581f508",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0039_l001_player.wav",
+      "audio_sha256": "0d70d0baa52d466b89624876e9262c73d3530f818e4d926e7035cc5ddd834f72",
+      "sound": "DX_rm0216_frag0039_l001_player_ru",
+      "speech_seconds": 2.1228333333333333,
+      "scene_seconds": 3.572833333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "А если здесь же забирать груз?"
+    },
+    {
+      "id": "rm0216_frag0040",
+      "role": "player",
+      "pool": "ask_trouble",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0040.thn",
+      "sha256": "0e2686b495c0ba20a70075b87bb01abf478618a568ca90f4aff6033ab58176b1",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0040_l001_player.wav",
+      "audio_sha256": "b61fa861b8b6a8850a04c032a79e71f0c7c235ec8ded2d1c91ca0461110a9f98",
+      "sound": "DX_rm0216_frag0040_l001_player_ru",
+      "speech_seconds": 2.0083333333333333,
+      "scene_seconds": 3.458333333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Почему луч не цепляет груз?"
+    },
+    {
+      "id": "rm0216_frag0041",
+      "role": "player",
+      "pool": "ask_back",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0041.thn",
+      "sha256": "b420ee11e4ae4cc9f857997d33eb8ac1f377d4dcfb790e5525f424fd8de2e19c",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0041_l001_player.wav",
+      "audio_sha256": "2c87eed1be0cd0117ab7302fca5804ded454e3a3d86fd9638539e9b561954ab8",
+      "sound": "DX_rm0216_frag0041_l001_player_ru",
+      "speech_seconds": 1.7275,
+      "scene_seconds": 3.1774999999999998,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "У меня другой вопрос."
+    },
+    {
+      "id": "rm0216_frag0042",
+      "role": "player",
+      "pool": "ask_leave",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0042.thn",
+      "sha256": "a398aca27f29634dfc866fa24036907d7bdc0c62a762ec7a38fe49cc327c575c",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0042_l001_player.wav",
+      "audio_sha256": "97f46fec4e8337698c83280bca6bb94e97f8c994e4cb044f869b7e6700253320",
+      "sound": "DX_rm0216_frag0042_l001_player_ru",
+      "speech_seconds": 1.526125,
+      "scene_seconds": 2.9761249999999997,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Спасибо, до встречи."
+    }
+  ],
+  "gestures": [
+    {
+      "role": "vendor",
+      "step": 0,
+      "path": "SCRIPTS/RPG/rm0216/gestures/vendor_01.thn",
+      "duration": 14.4,
+      "sha256": "6fac4da043fba11ede1d46b98eb71031831623f224d091c47d3c5ac5c0bd9e89"
+    },
+    {
+      "role": "vendor",
+      "step": 1,
+      "path": "SCRIPTS/RPG/rm0216/gestures/vendor_02.thn",
+      "duration": 10.15,
+      "sha256": "0659bca222a510d01236fbf7a93b5a863fbf2b0d5bad68b0aaaa9e1056e3526f"
+    },
+    {
+      "role": "vendor",
+      "step": 2,
+      "path": "SCRIPTS/RPG/rm0216/gestures/vendor_03.thn",
+      "duration": 10.15,
+      "sha256": "da1c571561371cee42021e68f0895694c0d6f39f55a14b4074f08469055ea8cb"
+    },
+    {
+      "role": "vendor",
+      "step": 3,
+      "path": "SCRIPTS/RPG/rm0216/gestures/vendor_04.thn",
+      "duration": 14.4,
+      "sha256": "6fac4da043fba11ede1d46b98eb71031831623f224d091c47d3c5ac5c0bd9e89"
+    },
+    {
+      "role": "vendor",
+      "step": 4,
+      "path": "SCRIPTS/RPG/rm0216/gestures/vendor_05.thn",
+      "duration": 10.15,
+      "sha256": "0659bca222a510d01236fbf7a93b5a863fbf2b0d5bad68b0aaaa9e1056e3526f"
+    },
+    {
+      "role": "vendor",
+      "step": 5,
+      "path": "SCRIPTS/RPG/rm0216/gestures/vendor_06.thn",
+      "duration": 10.15,
+      "sha256": "da1c571561371cee42021e68f0895694c0d6f39f55a14b4074f08469055ea8cb"
+    },
+    {
+      "role": "vendor",
+      "step": 6,
+      "path": "SCRIPTS/RPG/rm0216/gestures/vendor_07.thn",
+      "duration": 10.4,
+      "sha256": "b774c68cd982450c45bf9abc1974409eafaf90bada8a4c924848f5f69ebb800c"
+    },
+    {
+      "role": "vendor",
+      "step": 7,
+      "path": "SCRIPTS/RPG/rm0216/gestures/vendor_08.thn",
+      "duration": 10.4,
+      "sha256": "0e5617cf8bf2173f2715c86fe2db1204e14854f330f19504dbc86f449ceab94d"
+    },
+    {
+      "role": "player",
+      "step": 0,
+      "path": "SCRIPTS/RPG/rm0216/gestures/player_01.thn",
+      "duration": 14.4,
+      "sha256": "ad101b339a81a29f1dde78cea72f43e7455854d89a3582a4e69e0f3108a815f5"
+    },
+    {
+      "role": "player",
+      "step": 1,
+      "path": "SCRIPTS/RPG/rm0216/gestures/player_02.thn",
+      "duration": 10.15,
+      "sha256": "75894e334c66c5295c28591c58a240451d7e209ab8834d49c570aac3eff958b3"
+    },
+    {
+      "role": "player",
+      "step": 2,
+      "path": "SCRIPTS/RPG/rm0216/gestures/player_03.thn",
+      "duration": 10.15,
+      "sha256": "04c74550bc445148e7e2164d5510b7258905ff5539462fa29249206a29e75213"
+    },
+    {
+      "role": "player",
+      "step": 3,
+      "path": "SCRIPTS/RPG/rm0216/gestures/player_04.thn",
+      "duration": 14.4,
+      "sha256": "ad101b339a81a29f1dde78cea72f43e7455854d89a3582a4e69e0f3108a815f5"
+    },
+    {
+      "role": "player",
+      "step": 4,
+      "path": "SCRIPTS/RPG/rm0216/gestures/player_05.thn",
+      "duration": 10.15,
+      "sha256": "75894e334c66c5295c28591c58a240451d7e209ab8834d49c570aac3eff958b3"
+    },
+    {
+      "role": "player",
+      "step": 5,
+      "path": "SCRIPTS/RPG/rm0216/gestures/player_06.thn",
+      "duration": 10.15,
+      "sha256": "04c74550bc445148e7e2164d5510b7258905ff5539462fa29249206a29e75213"
+    },
+    {
+      "role": "player",
+      "step": 6,
+      "path": "SCRIPTS/RPG/rm0216/gestures/player_07.thn",
+      "duration": 10.4,
+      "sha256": "080ba30e1651912c10e3b56437b8da463a9c1779516fa451665ecf3c29e5e657"
+    },
+    {
+      "role": "player",
+      "step": 7,
+      "path": "SCRIPTS/RPG/rm0216/gestures/player_08.thn",
+      "duration": 10.4,
+      "sha256": "f16fbab30e398535f39f1bade8ae287e742867068e636d8fd4b89b4156506173"
+    }
+  ],
+  "gesture_sequence": "SEQUENCE_MALE_STAND_RHAND_ALT2"
+}

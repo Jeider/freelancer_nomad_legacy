@@ -308,18 +308,18 @@ class Power(MainEquipPrice, AdoxaEquipClassGood, BasePower):
 
 
 RU_FEATURES_PER_FACTION = {
-    MainMiscEquip.FACTION_RH: 'Рейнландские генераторы характеризуются на 10% большим объемом хранимой энергии',
-    MainMiscEquip.FACTION_LI: 'Генераторы Либерти отличаются на 50% большим объемом энергии для форсажа',
-    MainMiscEquip.FACTION_BR: 'Бретонские генераторы имеют на 5% больше объема и генерации, но при этом имеют на треть меньший объем энергии для форсажа',
-    MainMiscEquip.FACTION_KU: 'Генераторы Кусари на 10% быстрее регенерируют энергию',
-    MainMiscEquip.FACTION_CO: 'Генераторы кораблей пограничных миров на 33% быстрее регенерируют форсаж',
+    MainMiscEquip.FACTION_RH: 'Рейнландские генераторы запасают на 10% больше энергии.',
+    MainMiscEquip.FACTION_LI: 'У генераторов Либерти запас энергии для форсажа на 50% больше.',
+    MainMiscEquip.FACTION_BR: 'У бретонских генераторов ёмкость и скорость восстановления энергии на 5% выше, но запас энергии для форсажа на треть меньше.',
+    MainMiscEquip.FACTION_KU: 'Генераторы Кусари восстанавливают энергию на 10% быстрее.',
+    MainMiscEquip.FACTION_CO: 'Генераторы Пограничных миров восстанавливают запас энергии для форсажа на 33% быстрее.',
 }
 
 
 RU_RESTRICTIONS_PER_SHIPCLASS = {
-    MainMiscEquip.SHIPCLASS_FIGHTER: 'Этот генератор можно установить только на легкий истребитель',
-    MainMiscEquip.SHIPCLASS_ELITE: 'Этот генератор можно установить только на тяжелый истребитель',
-    MainMiscEquip.SHIPCLASS_FREIGHTER: 'Этот генератор можно установить только на грузовик или CSV',
+    MainMiscEquip.SHIPCLASS_FIGHTER: 'Этот генератор можно установить только на лёгкий истребитель.',
+    MainMiscEquip.SHIPCLASS_ELITE: 'Этот генератор можно установить только на тяжёлый истребитель.',
+    MainMiscEquip.SHIPCLASS_FREIGHTER: 'Этот генератор можно установить только на грузовик или CSV.',
 }
 
 RU_POWERPLANT_WARNING = 'Корабль не сможет взлететь без установленного генератора!'

@@ -355,7 +355,9 @@ class Solar(DefinedStaticMixin, Point):
         self.faction = faction
         self.pilot = pilot
         super().__init__(*args, **kwargs)
-        self.ids_name = self.mission.ids.new_name(self.ru_name)
+        self.ids_name = self.mission.ids.new_name(
+            self.ru_name, key=f'{self.mission.FOLDER}.solar.{self.alias}'
+        )
         self.defined = False
         if self.auto_archetype:
             self.archetype = self.get_archetype()
@@ -727,6 +729,7 @@ class Ship(Target):
 
     def get_mission_npc(self, index=1):
         npc_name = self.get_mission_npc_name(index)
+        key = f'{self.mission.FOLDER}.npc.{npc_name}'
         npc_shiparch = self.get_npc_shiparch_name() if self.npc else self.static_npc_shiparch
         if not npc_shiparch:
             raise Exception(f'npc {npc_name} have no npc shiparch')
@@ -738,7 +741,7 @@ class Ship(Target):
         ]
         if self.actor:
             if self.actor.RU_NAME:
-                ids_name = self.ids.new_name(self.actor.RU_NAME)
+                ids_name = self.ids.new_name(self.actor.RU_NAME, key=key)
                 items.append(f'individual_name = {ids_name.id}')
             if self.actor.COMM_APPEARANCE:
                 items.append(f'space_costume = {self.actor.COMM_APPEARANCE}')
@@ -750,12 +753,12 @@ class Ship(Target):
                     ids_name = self.ids.new_name(MS(
                         f'{self.base_name.get_ru()} {index}',
                         f'{self.base_name.get_en()} {index}'
-                    ))
+                    ), key=key)
                     items.append(f'individual_name = {ids_name.id}')
                 except IndexError:
                     pass
             elif self.force_name:
-                ids_name = self.ids.new_name(self.force_name)
+                ids_name = self.ids.new_name(self.force_name, key=key)
                 items.append(f'individual_name = {ids_name.id}')
 
         return SINGLE_DIVIDER.join(items)
@@ -1156,10 +1159,10 @@ class NNObj:
                  towards=False, nag=True, force_jumpgate=False,
                  reach_range=DEFAULT_REACH_RANGE, open_access=True):
         self.mission = mission
-        self.ids_name = self.mission.ids.new_name(ru_action)
         self.target = target
         self.target_point = self.get_target_point()
         self.name = f'nn_{name}' if name else self.generate_name()
+        self.ids_name = self.mission.ids.new_name(ru_action, key=f'{self.mission.FOLDER}.{self.name}')
         self.towards = towards
         self.nag = nag
         self.force_jumpgate = force_jumpgate
@@ -1409,7 +1412,9 @@ class Capital(DefinedStaticMixin):
         self.alias = alias
         self.npc_ship_arch = npc_ship_arch
         self.ru_name = ru_name
-        self.ids_name = self.mission.ids.new_name(self.ru_name)
+        self.ids_name = self.mission.ids.new_name(
+            self.ru_name, key=f'{self.mission.FOLDER}.capital.{self.alias}'
+        )
         self.faction = faction or DEFAULT_AFFILIATION
         self.labels = labels or []
         self.arrival_obj = arrival_obj
@@ -1624,7 +1629,8 @@ class Direct:
         )
 
     def new_string_id(self, ru_name, en_name):
-        return self.mission.ids.new_name(MS(ru_name, en_name)).id
+        key = f'{self.mission.FOLDER}.direct.{en_name}'
+        return self.mission.ids.new_name(MS(ru_name, en_name), key=key).id
 
     def define_solar_group(self, group_name):
         group = self.mission.get_solar_group(group_name)
@@ -1842,7 +1848,8 @@ class SaveState:
             MS(
                 f'Миссия {mission.SCRIPT_INDEX}. {ru_name.get_ru()}',
                 f'Mission {mission.SCRIPT_INDEX}. {ru_name.get_en()}'
-            )
+            ),
+            key=f'{mission.FOLDER}.save.{code}'
         )
 
     def get_code(self):
@@ -1897,8 +1904,9 @@ class TextDialog:
         self.dialog_type = dialog_type
         self.ru_author = ru_author
         self.ru_content = ru_content.get_content()
-        self.ids_author = self.mission.ids.new_name(self.ru_author)
-        self.ids_content = self.mission.ids.new_name(self.ru_content)
+        key = f'{mission.FOLDER}.dialog.{code}'
+        self.ids_author = self.mission.ids.new_name(self.ru_author, key=f'{key}.author')
+        self.ids_content = self.mission.ids.new_name(self.ru_content, key=f'{key}.content')
 
     def get_code(self):
         return self.code

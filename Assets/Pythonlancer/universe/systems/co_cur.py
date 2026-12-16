@@ -491,7 +491,7 @@ class CurAbandonedAstBase1(CurMember, main_objects.AbandonedAsteroid):
 
 
 class CurPirateAsteroidReward(CurMember, mineable.AsteroidRewardsGroupUltra):
-    NAME = 'rh_biz_rock'
+    NAME = 'co_cur_pir_rock'
     SOLAR = asteroid.AsteroidCuracao
     REWARD_ITEM = roid(BERILIUM)
     ULTRA_REWARD_BASES = [

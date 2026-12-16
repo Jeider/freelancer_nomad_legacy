@@ -93,7 +93,7 @@ CROW_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '240, 240, 160',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -158,10 +158,16 @@ class CamLargeAsteroids2(CamMember, mineable.AsteroidStaticField):
     MEDIUM_REWARD_CHANCE = 0.25
 
 
-class CamLargeAsteroids3(CamMember, mineable.AsteroidStaticField):
+class CamTitaniumReward(CamMember, mineable.AsteroidRewardsGroupMedium):
+    NAME = 'br_cam_titanium'
+    SOLAR = asteroid.AsteroidCalifornia
+    REWARD_ITEM = 'comm_titanium'
+
+
+class CamLargeAsteroids3(CamMember, mineable.AsteroidRewardField):
     INDEX = 3
     FIELD_CLASS = mineable.BackgroundAsteroidsField
-    REWARDS_GROUP_CLASS = CamEastAsteroidReward
+    REWARDS_GROUP_CLASS = CamTitaniumReward
     MEDIUM_REWARD_CHANCE = 0.25
 
 
@@ -220,8 +226,9 @@ class CamDebrisZone4(CamMember, zones.DebrisZone):
 class CamBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_rh_debris'
+    CARGO_MARKET = 'br_cam_06_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -236,6 +243,8 @@ class CamBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class CamDebrisFactory1(CamMember, CamBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [LIGHT_ALLOY, SHIP_HULL_PANELS]
+    CARGO_IMPORTS = [BAUXITE, METAL]
     ASTEROID_ZONES = [
         CamDebrisZone1,
     ]
@@ -251,6 +260,8 @@ class CamDebrisFactory1(CamMember, CamBaseDebrisManufactoring):
 class CamDebrisFactory2(CamMember, CamBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [ALLOY_TEMPERATURE, ALLOY_HEAVY]
+    CARGO_IMPORTS = [TITANIUM, COOLANT]
     ASTEROID_ZONES = [
         CamDebrisZone2,
     ]
@@ -266,6 +277,8 @@ class CamDebrisFactory2(CamMember, CamBaseDebrisManufactoring):
 class CamDebrisFactory3(CamMember, CamBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 53
+    CARGO_EXPORTS = [METAL, ALLOY_RADIATION]
+    CARGO_IMPORTS = [HOT_PARTS, REAGENTS]
     ASTEROID_ZONES = [
         CamDebrisZone3,
     ]
@@ -418,6 +431,9 @@ class CamDockring(CamMember, main_objects.LargePlanetDockring):
             meta.ProduceNormal(OPTICAL_CHIPS),
             meta.ProduceBad(PROD_MACHINES),
             meta.ProduceBad(WATER_EXTRA),
+            meta.ProduceCheap(COOLANT),
+            meta.Consume(DEAD_CELLS),
+            meta.Consume(GLASS),
         ]
     )
 
@@ -429,6 +445,12 @@ class CamStation(CamMember, main_objects.TradelaneSupportStation):
 
     ARCHETYPE = 'largestation1_old'
     LOADOUT = 'largestation_br'
+
+    TRADE_POINT_ORIENTS = [0]
+    TRADE_POINT_ADJUST_ROOT_ORIENT = True
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_Z = 450
+    TRADE_POINT_Y = -300
 
     INTERIOR_CLASS = interior.StationInterior
     DEALERS = dealers.BretoniaCivilianDealers
@@ -461,6 +483,12 @@ class CamShipyard(CamMember, main_objects.Shipyard):
 
     RU_NAME = MS('Верфь Кардифф', 'Cardiff Shipyard')
 
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceCheap(MECH_RETURN),
+        ]
+    )
+
 
 class CamPolice(CamMember, main_objects.Outpost):
     ALIAS = 'police'
@@ -492,6 +520,9 @@ class CamRefinery(CamMember, main_objects.Refinery):
         objectives=[
             meta.ProduceBest(ALLOY_RADIATION),
             meta.ProduceBad(ALLOY_TEMPERATURE),
+            meta.ProduceNormal(LIGHT_ALLOY),
+            meta.Consume(HOT_PARTS),
+            meta.Consume(TITANIUM),
         ]
     )
 
@@ -512,6 +543,11 @@ class CamResearch(CamMember, main_objects.ResearchStation):
         objectives=[
             meta.HaveSolarPanels(),
             meta.HaveGreenhouse(),
+            meta.ProduceBest(MED_KITS),
+            meta.ProduceCheap(SENSORS),
+            meta.ProduceNormal(DEAD_CELLS),
+            meta.ProduceCheap(E_SCRAP),
+            meta.Consume(PUMPS),
         ]
     )
 

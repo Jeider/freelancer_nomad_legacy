@@ -21,7 +21,7 @@ from templates.solar import suprise
 
 from templates.nebula import exclusion
 from templates.nebula import om7_nebula
-from templates.solar import gas_crystal
+from templates.solar import asteroid
 from templates.solar import hackable
 
 from templates.dockable import gas_miner
@@ -78,8 +78,8 @@ battle = music_omega_battle
 color = 0,0,0
 
 [Background]
-complex_stars = solar\stars_mod\new_generic.cmp
-basic_stars = solar\stars_mod\new_generic.cmp
+complex_stars = solar\\stars_mod\\new_generic.cmp
+basic_stars = solar\\stars_mod\\new_generic.cmp
 
 [zone]
 nickname = zone_om7_system_status
@@ -112,7 +112,7 @@ WALKER_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '120, 125, 130',
-    'fog_far': 20000,
+    'fog_far': 7000,
 }
 
 
@@ -144,9 +144,21 @@ class Om7KusariStation(Om7Member, Om7Kusari, main_objects.GasMiningStation):
     DEALERS = dealers.KusariCivilianDealers
     RU_NAME = MS('Станция Харадзюку', 'Harajuku Station')
 
+    TRADE_POINT_ORIENTS = [0]
+    TRADE_POINT_ADJUST_ROOT_ORIENT = True
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_Z = 450
+    TRADE_POINT_Y = -300
+
     NEBULA_EXCLUSION_ZONE_SIZE = 5000
     EXCLUSION_PARAMS = WALKER_EXCLUSION_PARAMS
     NEBULA_ZONES = [Om7Nebula]
+
+    BASE_PROPS = meta.GasMiningStation(
+        objectives=[
+            meta.ProduceCheap(INERT),
+        ]
+    )
 
 
 class Om7RheinlandStation(Om7Rheinland, Om7Member, main_objects.GasMiningStation):
@@ -161,9 +173,21 @@ class Om7RheinlandStation(Om7Rheinland, Om7Member, main_objects.GasMiningStation
     DEALERS = dealers.RheinlandCivilianDealers
     RU_NAME = MS('Станция Вольфсбург', "Wolfsburg Station")
 
+    TRADE_POINT_ORIENTS = [0]
+    TRADE_POINT_ADJUST_ROOT_ORIENT = True
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_Z = 450
+    TRADE_POINT_Y = -300
+
     NEBULA_EXCLUSION_ZONE_SIZE = 5000
     EXCLUSION_PARAMS = WALKER_EXCLUSION_PARAMS
     NEBULA_ZONES = [Om7Nebula]
+
+    BASE_PROPS = meta.GasMiningStation(
+        objectives=[
+            meta.ProduceNormal(LUBRICANTS),
+        ]
+    )
 
 
 class Om7Battleship(Om7Rheinland, Om7Member, main_objects.RheinlandBattleship):
@@ -556,9 +580,9 @@ class Om7GasMiner9(Om7Member, Om7BaseRheinlandGasMiner):
     )
 
 
-class Om7SimpleCrystalRewards(Om7Member, mineable.DefaultGasCrystalRewardsGroup):
-    NAME = 'Om7_gascryst_simple1'
-    SOLAR = gas_crystal.SimpleCrystalAsteroid
+class Om7SimpleCrystalRewards(Om7Member, mineable.AsteroidRewardsGroupUltra):
+    NAME = 'om7_gascryst_simple1'
+    SOLAR = asteroid.AsteroidIceNormal
     REWARD_ITEM = 'comm_gas_balloons'
     ULTRA_REWARD_BASES = [
         Om7GasMiner1,
@@ -582,7 +606,7 @@ class Om7SimpleCrystalField(mineable.DefaultField):
     EMPTY_CHANCE = 0.3
 
 
-class Om7BaseSimpleGasCrystalField(mineable.GasCrystalRewardField):
+class Om7BaseSimpleGasCrystalField(mineable.AsteroidCrystalRewardField):
     FIELD_CLASS = Om7SimpleCrystalField
     REWARDS_GROUP_CLASS = Om7SimpleCrystalRewards
     MEDIUM_REWARD_CHANCE = 0.5
@@ -677,9 +701,9 @@ class Om7AbandonedMiner3(Om7Member, Om7Kusari, Om7BaseAbandonedMiner):
     )
 
 
-class Om7ComplexCrystalRewards(Om7Member, mineable.DefaultGasCrystalRewardsGroup):
-    NAME = 'Om7_gascryst_complex1'
-    SOLAR = gas_crystal.ComplexCrystalAsteroid
+class Om7ComplexCrystalRewards(Om7Member, mineable.AsteroidRewardsGroupUltra):
+    NAME = 'om7_gascryst_complex1'
+    SOLAR = asteroid.AsteroidIceInsane
     REWARD_ITEM = 'comm_gas_balloons'
     ULTRA_REWARD_BASES = [
         Om7AbandonedMiner1,
@@ -694,9 +718,13 @@ class Om7ComplexCrystalField(mineable.DefaultField):
     DRIFT_X = 0.3
     DRIFT_Y = 0.5
     DRIFT_Z = 0.3
+    ROTATE_X_MIN = 0
+    ROTATE_X_MAX = 0
+    ROTATE_Z_MIN = 0
+    ROTATE_Z_MAX = 0
 
 
-class Om7BaseComplexGasCrystalField(mineable.ComplexGasCrystalRewardField):
+class Om7BaseComplexGasCrystalField(mineable.AsteroidComplexCrystalRewardField):
     FIELD_CLASS = Om7ComplexCrystalField
     REWARDS_GROUP_CLASS = Om7ComplexCrystalRewards
     MEDIUM_REWARD_CHANCE = 0.5

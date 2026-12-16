@@ -277,6 +277,10 @@ class Sig42Dockring(Sig42Member, Sig42Bretonia, main_objects.MiningPlanetDockrin
         objectives=[
             meta.ProduceBad(URANIUM),
             meta.ProduceBad(NICOLLUM),
+            meta.ProduceNormal(SAMPLES),
+            meta.ProduceCheap(IRON),
+            meta.ProduceBest(TITANIUM),
+            meta.ProduceBest(PHOSPHATES),
         ]
     )
 
@@ -290,9 +294,15 @@ class Sig42BretoniaStation(Sig42Member, Sig42Bretonia, main_objects.TradelaneSup
     DEALERS = dealers.BretoniaCivilianDealers
     RU_NAME = MS('Станция Ант+арес', 'Antares Station')
 
+    TRADE_POINTS_ORIENT_COUNT = 2
+    TRADE_POINT_RANDOM = False
+    TRADE_POINT_SIDES = True
+    TRADE_POINT_Y = -1000
+
     BASE_PROPS = meta.TradelaneSupportStation(
         objectives=[
             meta.HaveGreenhouse(),
+            meta.Consume(PUMPS),
         ]
     )
 
@@ -311,6 +321,10 @@ class Sig42KusariStation(Sig42Member, Sig42Kusari, main_objects.ResearchStation)
         objectives=[
             meta.HaveGreenhouse(),
             meta.HaveSolarPanels(),
+            meta.ProduceNormal(DEAD_CELLS),
+            meta.ProduceNormal(E_SCRAP),
+            meta.Consume(GLASS),
+            meta.Consume(PUMPS),
         ]
     )
 

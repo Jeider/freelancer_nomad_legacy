@@ -1,6 +1,7 @@
 from universe.audio.pilot_line import PilotLine as L
 from universe.audio import parse_rule as R
 from universe.audio import evacuation_en
+from universe.audio import cargo_dispatch
 from universe.audio.base_pilot import EnglishBaseIdentifiedVoice, EnglishCommodityVoice
 from universe.audio.static import dispatcher as dispatcher_static
 
@@ -85,6 +86,7 @@ class EnglishStationDispatcher(EnglishBaseIdentifiedVoice):
 class EngMaleDispatcher(EnglishCommodityVoice, EnglishStationDispatcher):
     STEOS_ID = 294  # lebedev, stalker
     FOLDER = 'dispatcher_en01'
+    COMMODITY_LINE = cargo_dispatch.CargoDispatchLine
     ATTENUATION = -4
 
     def get_dynamic_lines(self):
@@ -229,6 +231,7 @@ class EngMaleDispatcher(EnglishCommodityVoice, EnglishStationDispatcher):
             L('tc_reposition_empty_10-', 'The receiving crew will handle the train you delivered. Head to the new marker with the locomotive only. Here are the details of the next load.', R.RuleDefaultNoProcess),
         ])
         lines.extend(evacuation_en.lines())
+        lines.extend(cargo_dispatch.english_lines())
         return lines
 
 

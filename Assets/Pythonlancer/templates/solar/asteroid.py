@@ -37,7 +37,6 @@ HARDPOINT_NAME_TEMPLATE = 'HpFX{index:02d}'
 
 FUSE_MAIN = 'xast_dmg_ast'
 
-CHUNKS = 10
 
 INIT_ITEMS_TEMPLATE = 'equip = {exploder_normal}, {hp}'
 INIT_ITEMS_ULTRA_TEMPLATE = 'equip = {exploder_ultra}, {hp}'
@@ -45,6 +44,7 @@ INIT_ITEMS_ULTRA_TEMPLATE = 'equip = {exploder_ultra}, {hp}'
 
 class AsteroidSolar(MineableSolar):
     ALIAS = 'asteroid'
+    CHUNKS = 10
 
     DEFAULT_ARCHETYPE = None
     ARCHETYPE_REWARD_MEDIUM = None
@@ -58,7 +58,7 @@ class AsteroidSolar(MineableSolar):
         self.collis = []
         self.fuses = []
         self.hardpoints = []
-        for i in range(1, CHUNKS+1):
+        for i in range(1, self.CHUNKS+1):
             self.collis.append(COLLISION_TEMPLATE.format(fuse_name=FUSE_MAIN, index=i))
             self.fuses.append(FUSE_TEMPLATE.format(fuse_main_name=FUSE_MAIN, index=i))
             self.hardpoints.append(HARDPOINT_NAME_TEMPLATE.format(index=i))
@@ -222,3 +222,31 @@ class AsteroidLava(AsteroidOmega15):
     #     'tau29_static_large_ast03',
     #     'tau29_static_large_ast04',
     # ]
+
+
+class AsteroidIceNormal(AsteroidOmega15):
+    CHUNKS = 6
+    DEFAULT_ARCHETYPE = 'icecrystal_mineast_super'
+    ARCHETYPE_REWARD_ULTRA = 'icecrystal_mineast_super_ultra'
+
+    EXPLODER_NORMAL = 'attached_icecrystal_xast_exploder'
+    EXPLODER_ULTRA = 'attached_icecrystal_xast_exploder_ultra'
+
+    #
+    # STATIC_ARCHETYPES = [
+    #     'tau29_static_large_ast01',
+    #     'tau29_static_large_ast02',
+    #     'tau29_static_large_ast03',
+    #     'tau29_static_large_ast04',
+    # ]
+
+
+
+class AsteroidIceInsane(AsteroidOmega15):
+    CHUNKS = 12
+
+    DEFAULT_ARCHETYPE = 'ice_asteroid_insane'
+    ARCHETYPE_REWARD_ULTRA = 'ice_asteroid_insane_ultra'
+
+    EXPLODER_NORMAL = 'attached_icecrystal_xast_exploder'
+    EXPLODER_ULTRA = 'attached_icecrystal_xast_exploder_ultra'

@@ -110,8 +110,8 @@ class MiscEquipManager:
                 ru_fullname='Одноразовое устройство невидимости',
                 en_name='Cloaking device (disposable)',
                 en_fullname='Disposable cloaking device',
-                ru_extra_descript='Вы можете использовать это устройство невидимости только единожды. Выключайте его '
-                                  'только по сигналу ваших союзников',
+                ru_extra_descript='Устройство невидимости можно использовать только один раз. Отключайте его '
+                                  'только по сигналу союзников.',
                 en_extra_descript='You can use this cloaking device only once. You should deactivate it only by '
                                   'command from allies.',
                 price=5000,

@@ -12,12 +12,13 @@ def install_runtime(project, script, game_root, output, dry_run=False):
     if script.name == 'rm0002':
         from managers.rpg_parking import install_parking_runtime
         return install_parking_runtime(project, script, game_root, output, dry_run)
-    if script.name != 'rm0001':
-        raise ValueError('This contact binding is specific to rm0001')
-    if (project/'story/rpg/courier_owners.json').exists():
+    if script.name not in ('rm0001', 'rm0216'):
+        raise ValueError('Unknown courier dialogue group')
+    if script.name == 'rm0216' or (project/'story/rpg/courier_owners.json').exists():
         from managers.courier_owners import refresh
         from tools.data_folder import DataFolder
-        return refresh(project, DataFolder(root=game_root or project.parent.parent), output, dry_run)
+        folder = DataFolder(root=game_root or project.parent.parent)
+        return refresh(project, folder, output, dry_run, voice_group=script.name)
     scenes = RpgSceneManager(project, script, game_root)
     folder = scenes.folder
     # The user may temporarily remove voices while rerecording. Do not restore them.

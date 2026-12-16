@@ -10,9 +10,17 @@ file = solar\\nebula\\generic_shapes.ini
 flag = nebula
 
 [Volumetric]
+style = badlands
 cloud_colour_a = 33.15, 30.6, 61.2
 cloud_colour_b = 102, 91.8, 140.25
+brightness = 1.0
+contrast = 1.0
+saturation = 1.0
+density_scale = 1.0
+cloud_scale = 1.0
+detail_scale = 1.0
 exclusion_density = 0.25
+object_fog_scale = 1.0
 
 [Fog]
 fog_enabled = 1

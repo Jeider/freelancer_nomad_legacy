@@ -105,8 +105,9 @@ class KyushuDebrisZone4(KyushuMember, zones.DebrisZone):
 class KyushuBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_ku_debris'
+    CARGO_MARKET = 'ku_ksu_03_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -121,6 +122,8 @@ class KyushuBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class KyushuDebrisFactory1(KyushuMember, KyushuBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [METAL, ALLOY_BASIC]
+    CARGO_IMPORTS = [MECH_RETURN, BASIC_WATER]
     ASTEROID_ZONES = [
         KyushuDebrisZone1,
     ]
@@ -136,6 +139,8 @@ class KyushuDebrisFactory1(KyushuMember, KyushuBaseDebrisManufactoring):
 class KyushuDebrisFactory2(KyushuMember, KyushuBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [STATION_PANELS, ALLOY_HEAVY]
+    CARGO_IMPORTS = [IRON, METAL]
     ASTEROID_ZONES = [
         KyushuDebrisZone2,
     ]
@@ -151,6 +156,8 @@ class KyushuDebrisFactory2(KyushuMember, KyushuBaseDebrisManufactoring):
 class KyushuDebrisFactory3(KyushuMember, KyushuBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 53
+    CARGO_EXPORTS = [FILTERS, CATALYSTS]
+    CARGO_IMPORTS = [PLATINUM, POLYMERS]
     ASTEROID_ZONES = [
         KyushuDebrisZone3,
     ]
@@ -357,6 +364,7 @@ class KyushuDockring(KyushuMember, main_objects.LargePlanetDockring):
             meta.ProduceCheap(ELECTRONICS),
             meta.ProduceCheap(DEFENCE_SYSTEMS),
             meta.ProduceBad(MOX_FUEL),
+            meta.Consume(E_SCRAP),
         ]
     )
     RU_NAME = MS('Планета Кусю', 'Planet Kyushu')
@@ -375,6 +383,8 @@ class KyushuMiningDockring(KyushuMember, main_objects.MiningPlanetDockring):
         objectives=[
             meta.ProduceBest(SILVER),
             meta.ProduceBad(GOLD),
+            meta.ProduceBest(QUARTZ),
+            meta.ProduceBest(RARE_EARTH),
         ]
     )
 
@@ -394,6 +404,11 @@ class KyushuMegastation(KyushuMember, main_objects.LargeStation):
             meta.ProduceNormal(POLYMERS),
             meta.HaveGreenhouse(),
             meta.HaveReactor(),
+            meta.ProduceCheap(CATALYSTS),
+            meta.ProduceNormal(PUMPS),
+            meta.ProduceNormal(ORGANICS),
+            meta.ProduceCheap(FILTERS),
+            meta.ProduceCheap(HOT_PARTS),
         ]
     )
 
@@ -405,6 +420,12 @@ class KyushuShipyard(KyushuMember, main_objects.Shipyard):
     INTERIOR_CLASS = interior.StationInterior
     DEALERS = dealers.KusariCivilianDealers
     RU_NAME = MS('Верфь Нагоя', 'Nagoya Shipyard')
+
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceNormal(MECH_RETURN),
+        ]
+    )
 
 
 class KyushuTrading(KyushuMember, main_objects.TradingBase):
@@ -428,6 +449,10 @@ class KyushuResearch(KyushuMember, main_objects.ResearchStation):
     BASE_PROPS = meta.Research(
         objectives=[
             meta.HaveSolarPanels(),
+            meta.ProduceCheap(MED_KITS),
+            meta.ProduceBest(SENSORS),
+            meta.ProduceNormal(DEAD_CELLS),
+            meta.ProduceCheap(E_SCRAP),
         ]
     )
 

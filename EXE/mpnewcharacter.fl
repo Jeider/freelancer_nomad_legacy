@@ -11,8 +11,8 @@ voice = trent_voice
 costume = %%BASE_COSTUME%%
 com_costume = %%COMM_COSTUME%%
 
-system = sig13
-base = sig13_01_base
+system = rh_biz
+base = rh_biz_01_base
 
 house = 0, li_n_grp
 house = 0, li_lsf_grp

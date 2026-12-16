@@ -23,7 +23,9 @@ def dialog_ini(script, voiced_fragments=None):
                   'text_en = ' + node.get('text_en', rows[0]['en'])]
         lines += ['fragment = ' + row['id'] for row in rows
                   if voiced_fragments is None or row['id'] in voiced_fragments]
-        if node.get('choices') == 'wagons':
+        if 'escape' in node:
+            lines.append('escape = ' + node['escape'])
+        elif node.get('choices') == 'wagons':
             lines.append('escape = resume')
         for key in data['choice_sets'].get(node.get('choices'), []):
             choice = data['choices'][key]

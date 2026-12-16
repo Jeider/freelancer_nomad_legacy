@@ -1,0 +1,622 @@
+{
+  "schema": 1,
+  "id": "rm0216",
+  "status": "authored",
+  "scenario": "bismarck_cargo_trader",
+  "start": "greeting",
+  "binding": {
+    "vendor": "rpg_biz_contact",
+    "player": "Player"
+  },
+  "casting": {
+    "vendor": "RpgTradeDirector",
+    "player": "Trent"
+  },
+  "rules": {
+    "reputation": {
+      "enabled": true,
+      "faction": "contact.affiliation",
+      "minimum": 0,
+      "strict": true
+    },
+    "first_greeting": "rm0216_frag0043",
+    "rotation": "shuffle_bag_no_immediate_repeat",
+    "escape_during_speech": "skip_current_fragment"
+  },
+  "fragments": [
+    {
+      "id": "rm0216_frag0043",
+      "role": "vendor",
+      "pool": "greeting",
+      "ru": "Привет, Трент. Есть работа по перевозке грузов. Хочешь взять рейс или сначала рассказать, как всё устроено?",
+      "en": "Hi, Trent. I've got freight jobs available. Want a run, or should I show you how it works first?"
+    },
+    {
+      "id": "rm0216_frag0044",
+      "role": "vendor",
+      "pool": "issued",
+      "ru": "После взлёта вызови терминал А над Бисмарком. Нажми «Выбор транспорта». Когда выберешь корабль, увидишь подходящие рейсы.",
+      "en": "After launch, hail terminal A above Bismarck. Click Select transport. Choose a ship to see the jobs it can handle."
+    },
+    {
+      "id": "rm0216_frag0004",
+      "role": "vendor",
+      "pool": "hail",
+      "ru": "Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны.",
+      "en": "Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left."
+    },
+    {
+      "id": "rm0216_frag0005",
+      "role": "vendor",
+      "pool": "contracts",
+      "ru": "Сначала выбери транспорт. В разделе «Грузовые контракты» увидишь рейсы по его вместимости. Проверь маршрут и оплату, затем нажми «Подтвердить».",
+      "en": "Choose your transport first. Cargo contracts lists jobs that fit your ship. Check the route and pay, then click Confirm."
+    },
+    {
+      "id": "rm0216_frag0006",
+      "role": "vendor",
+      "pool": "pickup",
+      "ru": "В меню связи выбери «Получить груз». Дождись, пока терминал выдвинет контейнеры. Переносить их будешь сам, по одному.",
+      "en": "Choose Collect cargo in the Hail menu. Wait for the terminal to slide the containers out. You'll move them one at a time."
+    },
+    {
+      "id": "rm0216_frag0007",
+      "role": "vendor",
+      "pool": "magnet",
+      "ru": "На личном корабле нажми кнопку с молнией справа. Подведи светящийся конец луча к контейнеру и задержи. Выделять груз не нужно.",
+      "en": "In your own ship, click the lightning bolt on the right. Hold the glowing tip of the beam against the container. No need to target it."
+    },
+    {
+      "id": "rm0216_frag0008",
+      "role": "vendor",
+      "pool": "carry",
+      "ru": "Как только груз отцепится, плавно отлети от крепления. Контейнер пойдёт за лучом. Выключишь луч той же кнопкой — отпустишь груз.",
+      "en": "Once the clamps release, ease away from the rack. The container will follow the beam. Click the lightning bolt again to let go."
+    },
+    {
+      "id": "rm0216_frag0009",
+      "role": "vendor",
+      "pool": "mount",
+      "ru": "Под транспортом или на вагоне увидишь свободные крепления. Заведи центр контейнера в рамку. Луч держи включённым, груз выровняется сам.",
+      "en": "Look for free mounts under the transport or on a wagon. Guide the centre of the container into an outline. Keep the beam on. The cargo will align itself."
+    },
+    {
+      "id": "rm0216_frag0010",
+      "role": "vendor",
+      "pool": "mounted",
+      "ru": "Как только крепление подхватит груз, луч освободится сам. Сразу бери следующий контейнер. Включать луч заново не нужно.",
+      "en": "Wait for the cargo to lock in. The beam lets go on its own. You can pick up the next container without switching it back on."
+    },
+    {
+      "id": "rm0216_frag0011",
+      "role": "vendor",
+      "pool": "boarding",
+      "ru": "Закончил погрузку? Подлети поближе к транспорту, выбери его и нажми F3. Если дали поезд, выбирай локомотив.",
+      "en": "Once everything is secure, fly up to the transport, target it and press F3. If you got a train, target the locomotive."
+    },
+    {
+      "id": "rm0216_frag0012",
+      "role": "vendor",
+      "pool": "delivery",
+      "ru": "У получателя сбавь ход. В пределах 800 метров выбери терминал или саму установку по заданию. Нажми «Связь», потом «Сдать груз».",
+      "en": "Slow down at your destination. Within 800 metres, target the terminal or facility named in the job. Click Hail, then Deliver cargo."
+    },
+    {
+      "id": "rm0216_frag0013",
+      "role": "vendor",
+      "pool": "disembark",
+      "ru": "Остановись рядом. Вверху нажми «Покинуть транспорт» и подтверди выход. Вернёшься на свой корабль, а транспорт с грузом останется на месте.",
+      "en": "Stop nearby. Click Leave transport at the top and confirm. You'll be back in your ship. The transport and its cargo will stay put."
+    },
+    {
+      "id": "rm0216_frag0014",
+      "role": "vendor",
+      "pool": "detach",
+      "ru": "Справа вверху указано, что здесь ждут. Ищи зелёные рамки на грузе. Подержи конец луча у нужного контейнера, пока крепление не отпустит.",
+      "en": "Check the list at the top right. Green brackets mark the containers due here. Hold the beam tip against one until the clamps let go."
+    },
+    {
+      "id": "rm0216_frag0015",
+      "role": "vendor",
+      "pool": "deliver",
+      "ru": "Подведи контейнер к свободному пазу терминала. Когда приёмник перехватит груз, луч освободится. За следующей коробкой можно лететь сразу.",
+      "en": "Guide the container into a free terminal bay. Once the bay takes over, your beam is free. Go straight back for the next one."
+    },
+    {
+      "id": "rm0216_frag0016",
+      "role": "vendor",
+      "pool": "facilities",
+      "ru": "У рудокопа ищи нишу в корме. У газодобытчика подними груз под потолок внутри тоннеля. У плавильни подойдёт любой торец барабана.",
+      "en": "Look for the recess at the stern of an ore miner. Lift cargo to the ceiling inside a gas miner's tunnel. At a smelter, use either end of the drum."
+    },
+    {
+      "id": "rm0216_frag0017",
+      "role": "vendor",
+      "pool": "backhaul",
+      "ru": "Сначала сдай всё, что здесь ждут. Если отсюда везёшь ещё груз, снова выбери эту базу и запроси по связи «Получить груз».",
+      "en": "Finish unloading here first. If you also have a pickup here, target the same facility, click Hail and choose Collect cargo."
+    },
+    {
+      "id": "rm0216_frag0018",
+      "role": "vendor",
+      "pool": "trouble",
+      "ru": "Если луч горит, а груз стоит, проверь разрешение по связи. Держи у контейнера именно конец луча. Одного касания мало.",
+      "en": "If the beam is on but the cargo won't budge, check your clearance through Hail. Keep the tip on the container. A quick touch won't do."
+    },
+    {
+      "id": "rm0216_frag0019",
+      "role": "vendor",
+      "pool": "resume",
+      "ru": "Что ещё хочешь узнать, Трент?",
+      "en": "What else would you like to know, Trent?"
+    },
+    {
+      "id": "rm0216_frag0045",
+      "role": "vendor",
+      "pool": "bad_reputation",
+      "ru": "Чтобы получить работу, нужна положительная репутация у Рейнланда. А про погрузку могу рассказать уже сейчас.",
+      "en": "You'll need a positive reputation with Rheinland to get a job. I can still walk you through loading."
+    },
+    {
+      "id": "rm0216_frag0021",
+      "role": "vendor",
+      "pool": "busy",
+      "ru": "У тебя уже есть задание. Могу подсказать, как вызвать терминал или перегрузить контейнеры.",
+      "en": "You've already got an assignment. I can still explain how to hail a terminal or move containers."
+    },
+    {
+      "id": "rm0216_frag0046",
+      "role": "vendor",
+      "pool": "failed",
+      "ru": "Сейчас выдать транспорт не получится. Загляни позже. Остались вопросы по работе с грузом?",
+      "en": "I can't get you a transport right now. Come back later. Any questions about handling freight?"
+    },
+    {
+      "id": "rm0216_frag0023",
+      "role": "vendor",
+      "pool": "farewell",
+      "ru": "Удачного рейса, Трент.",
+      "en": "Safe travels, Trent."
+    },
+    {
+      "id": "rm0216_frag0047",
+      "role": "player",
+      "pool": "ask_missions",
+      "ru": "Хочу получить миссии",
+      "en": "I'd like to take on a job."
+    },
+    {
+      "id": "rm0216_frag0026",
+      "role": "player",
+      "pool": "ask_hail",
+      "ru": "Как вызвать терминал по связи?",
+      "en": "How do I hail the terminal?"
+    },
+    {
+      "id": "rm0216_frag0027",
+      "role": "player",
+      "pool": "ask_contracts",
+      "ru": "Где выбрать рейс?",
+      "en": "Where do I pick a job?"
+    },
+    {
+      "id": "rm0216_frag0028",
+      "role": "player",
+      "pool": "ask_pickup",
+      "ru": "Как получить груз?",
+      "en": "How do I collect the cargo?"
+    },
+    {
+      "id": "rm0216_frag0029",
+      "role": "player",
+      "pool": "ask_magnet",
+      "ru": "Как пользоваться магнитным лучом?",
+      "en": "How do I use the magnetic beam?"
+    },
+    {
+      "id": "rm0216_frag0030",
+      "role": "player",
+      "pool": "ask_carry",
+      "ru": "Как перенести и отпустить груз?",
+      "en": "How do I move and release cargo?"
+    },
+    {
+      "id": "rm0216_frag0031",
+      "role": "player",
+      "pool": "ask_mount",
+      "ru": "Как закрепить контейнер?",
+      "en": "How do I attach a container?"
+    },
+    {
+      "id": "rm0216_frag0032",
+      "role": "player",
+      "pool": "ask_mounted",
+      "ru": "Когда можно брать следующий?",
+      "en": "When can I grab the next one?"
+    },
+    {
+      "id": "rm0216_frag0033",
+      "role": "player",
+      "pool": "ask_boarding",
+      "ru": "Как сесть в транспорт?",
+      "en": "How do I board the transport?"
+    },
+    {
+      "id": "rm0216_frag0034",
+      "role": "player",
+      "pool": "ask_delivery",
+      "ru": "Как сдать груз?",
+      "en": "How do I deliver the cargo?"
+    },
+    {
+      "id": "rm0216_frag0035",
+      "role": "player",
+      "pool": "ask_disembark",
+      "ru": "Как вернуться на свой корабль?",
+      "en": "How do I get back to my ship?"
+    },
+    {
+      "id": "rm0216_frag0036",
+      "role": "player",
+      "pool": "ask_detach",
+      "ru": "Какие контейнеры снимать и как?",
+      "en": "Which containers do I take off and how?"
+    },
+    {
+      "id": "rm0216_frag0037",
+      "role": "player",
+      "pool": "ask_deliver",
+      "ru": "Куда ставить груз на терминале?",
+      "en": "Where does it go at the terminal?"
+    },
+    {
+      "id": "rm0216_frag0038",
+      "role": "player",
+      "pool": "ask_facilities",
+      "ru": "А если это рудокоп или завод?",
+      "en": "What if it's a miner or a plant?"
+    },
+    {
+      "id": "rm0216_frag0039",
+      "role": "player",
+      "pool": "ask_backhaul",
+      "ru": "А если здесь же забирать груз?",
+      "en": "What if I have a pickup here too?"
+    },
+    {
+      "id": "rm0216_frag0040",
+      "role": "player",
+      "pool": "ask_trouble",
+      "ru": "Почему луч не цепляет груз?",
+      "en": "Why won't the beam grab the cargo?"
+    },
+    {
+      "id": "rm0216_frag0041",
+      "role": "player",
+      "pool": "ask_back",
+      "ru": "У меня другой вопрос.",
+      "en": "I have another question."
+    },
+    {
+      "id": "rm0216_frag0042",
+      "role": "player",
+      "pool": "ask_leave",
+      "ru": "Спасибо, до встречи.",
+      "en": "Thanks. See you around."
+    }
+  ],
+  "nodes": {
+    "greeting": {
+      "pool": "greeting",
+      "choices": "main"
+    },
+    "issued": {
+      "pool": "issued",
+      "choices": "help"
+    },
+    "hail": {
+      "pool": "hail",
+      "choices": "terminal",
+      "escape": "resume"
+    },
+    "contracts": {
+      "pool": "contracts",
+      "choices": "orders",
+      "escape": "resume"
+    },
+    "pickup": {
+      "pool": "pickup",
+      "choices": "collection",
+      "escape": "resume"
+    },
+    "magnet": {
+      "pool": "magnet",
+      "choices": "beam",
+      "escape": "resume"
+    },
+    "carry": {
+      "pool": "carry",
+      "choices": "handling",
+      "escape": "resume"
+    },
+    "mount": {
+      "pool": "mount",
+      "choices": "loading",
+      "escape": "resume"
+    },
+    "mounted": {
+      "pool": "mounted",
+      "choices": "loaded",
+      "escape": "resume"
+    },
+    "boarding": {
+      "pool": "boarding",
+      "choices": "travel",
+      "escape": "resume"
+    },
+    "delivery": {
+      "pool": "delivery",
+      "choices": "unload",
+      "escape": "resume"
+    },
+    "disembark": {
+      "pool": "disembark",
+      "choices": "unloading",
+      "escape": "resume"
+    },
+    "detach": {
+      "pool": "detach",
+      "choices": "removal",
+      "escape": "resume"
+    },
+    "deliver": {
+      "pool": "deliver",
+      "choices": "handoff",
+      "escape": "resume"
+    },
+    "facilities": {
+      "pool": "facilities",
+      "choices": "handoff",
+      "escape": "resume"
+    },
+    "backhaul": {
+      "pool": "backhaul",
+      "choices": "collection",
+      "escape": "resume"
+    },
+    "trouble": {
+      "pool": "trouble",
+      "choices": "problems",
+      "escape": "resume"
+    },
+    "resume": {
+      "pool": "resume",
+      "choices": "main"
+    },
+    "bad_reputation": {
+      "pool": "bad_reputation",
+      "choices": "help"
+    },
+    "busy": {
+      "pool": "busy",
+      "choices": "help"
+    },
+    "failed": {
+      "pool": "failed",
+      "choices": "help"
+    },
+    "farewell": {
+      "pool": "farewell",
+      "terminal": true
+    }
+  },
+  "choice_sets": {
+    "main": [
+      "missions",
+      "hail",
+      "magnet",
+      "leave"
+    ],
+    "help": [
+      "hail",
+      "magnet",
+      "delivery",
+      "leave"
+    ],
+    "terminal": [
+      "contracts",
+      "pickup",
+      "delivery",
+      "back"
+    ],
+    "orders": [
+      "pickup",
+      "hail",
+      "back",
+      "leave"
+    ],
+    "collection": [
+      "magnet",
+      "mount",
+      "trouble",
+      "back"
+    ],
+    "beam": [
+      "carry",
+      "mount",
+      "detach",
+      "back"
+    ],
+    "handling": [
+      "mount",
+      "trouble",
+      "back",
+      "leave"
+    ],
+    "loading": [
+      "mounted",
+      "boarding",
+      "back",
+      "leave"
+    ],
+    "loaded": [
+      "boarding",
+      "delivery",
+      "back",
+      "leave"
+    ],
+    "travel": [
+      "delivery",
+      "disembark",
+      "back",
+      "leave"
+    ],
+    "unload": [
+      "disembark",
+      "detach",
+      "deliver",
+      "back"
+    ],
+    "unloading": [
+      "detach",
+      "magnet",
+      "back",
+      "leave"
+    ],
+    "removal": [
+      "deliver",
+      "facilities",
+      "trouble",
+      "back"
+    ],
+    "handoff": [
+      "backhaul",
+      "hail",
+      "back",
+      "leave"
+    ],
+    "problems": [
+      "hail",
+      "pickup",
+      "magnet",
+      "back"
+    ]
+  },
+  "choices": {
+    "missions": {
+      "pool": "ask_missions",
+      "ru": "Хочу получить миссии",
+      "en": "I'd like to take on a job.",
+      "action": "start_train_courier",
+      "first_wagons": 0,
+      "outcomes": {
+        "started": "issued",
+        "bad_reputation": "bad_reputation",
+        "busy": "busy",
+        "failed": "failed"
+      }
+    },
+    "hail": {
+      "pool": "ask_hail",
+      "ru": "Как вызвать терминал по связи?",
+      "en": "How do I hail the terminal?",
+      "goto": "hail"
+    },
+    "contracts": {
+      "pool": "ask_contracts",
+      "ru": "Где выбрать рейс?",
+      "en": "Where do I pick a job?",
+      "goto": "contracts"
+    },
+    "pickup": {
+      "pool": "ask_pickup",
+      "ru": "Как получить груз?",
+      "en": "How do I collect the cargo?",
+      "goto": "pickup"
+    },
+    "magnet": {
+      "pool": "ask_magnet",
+      "ru": "Как пользоваться магнитным лучом?",
+      "en": "How do I use the magnetic beam?",
+      "goto": "magnet"
+    },
+    "carry": {
+      "pool": "ask_carry",
+      "ru": "Как перенести и отпустить груз?",
+      "en": "How do I move and release cargo?",
+      "goto": "carry"
+    },
+    "mount": {
+      "pool": "ask_mount",
+      "ru": "Как закрепить контейнер?",
+      "en": "How do I attach a container?",
+      "goto": "mount"
+    },
+    "mounted": {
+      "pool": "ask_mounted",
+      "ru": "Когда можно брать следующий?",
+      "en": "When can I grab the next one?",
+      "goto": "mounted"
+    },
+    "boarding": {
+      "pool": "ask_boarding",
+      "ru": "Как сесть в транспорт?",
+      "en": "How do I board the transport?",
+      "goto": "boarding"
+    },
+    "delivery": {
+      "pool": "ask_delivery",
+      "ru": "Как сдать груз?",
+      "en": "How do I deliver the cargo?",
+      "goto": "delivery"
+    },
+    "disembark": {
+      "pool": "ask_disembark",
+      "ru": "Как вернуться на свой корабль?",
+      "en": "How do I get back to my ship?",
+      "goto": "disembark"
+    },
+    "detach": {
+      "pool": "ask_detach",
+      "ru": "Какие контейнеры снимать и как?",
+      "en": "Which containers do I take off and how?",
+      "goto": "detach"
+    },
+    "deliver": {
+      "pool": "ask_deliver",
+      "ru": "Куда ставить груз на терминале?",
+      "en": "Where does it go at the terminal?",
+      "goto": "deliver"
+    },
+    "facilities": {
+      "pool": "ask_facilities",
+      "ru": "А если это рудокоп или завод?",
+      "en": "What if it's a miner or a plant?",
+      "goto": "facilities"
+    },
+    "backhaul": {
+      "pool": "ask_backhaul",
+      "ru": "А если здесь же забирать груз?",
+      "en": "What if I have a pickup here too?",
+      "goto": "backhaul"
+    },
+    "trouble": {
+      "pool": "ask_trouble",
+      "ru": "Почему луч не цепляет груз?",
+      "en": "Why won't the beam grab the cargo?",
+      "goto": "trouble"
+    },
+    "back": {
+      "pool": "ask_back",
+      "ru": "У меня другой вопрос.",
+      "en": "I have another question.",
+      "goto": "resume"
+    },
+    "leave": {
+      "pool": "ask_leave",
+      "ru": "Спасибо, до встречи.",
+      "en": "Thanks. See you around.",
+      "goto": "farewell"
+    }
+  }
+}

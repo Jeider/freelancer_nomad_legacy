@@ -109,8 +109,9 @@ class AvalDebrisZone3(AvalMember, zones.DebrisZone):
 class AvalBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_rh_debris'
+    CARGO_MARKET = 'br_avl_01_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -125,6 +126,8 @@ class AvalBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class AvalDebrisFactory1(AvalMember, AvalBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [ALLOY_CONDUCTOR, WAFERS]
+    CARGO_IMPORTS = [COPPER, QUARTZ, INERT]
     ASTEROID_ZONES = [
         AvalDebrisZone2,
     ]
@@ -140,6 +143,8 @@ class AvalDebrisFactory1(AvalMember, AvalBaseDebrisManufactoring):
 class AvalDebrisFactory2(AvalMember, AvalBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [ALLOY_TEMPERATURE, ALLOY_RADIATION]
+    CARGO_IMPORTS = [HOT_PARTS, COOLANT]
     ASTEROID_ZONES = [
         AvalDebrisZone3,
     ]
@@ -507,6 +512,11 @@ class AvalDockring(AvalMember, main_objects.LargePlanetDockring):
             meta.ProduceNormal(RESEARCH_EQUIP),
             meta.ProduceBad(LUXURY_DIAMONDS),
             meta.ProduceBad(LUXURY_GOODS),
+            meta.ProduceCheap(ORGANICS),
+            meta.ProduceBest(TEXTILES),
+            meta.Consume(PHOSPHATES),
+            meta.Consume(REAGENTS),
+            meta.Consume(WAFERS),
         ]
     )
 
@@ -521,6 +531,13 @@ class AvalShipyard(AvalMember, main_objects.Shipyard):
 
     INTERIOR_CLASS = interior.OutpostInterior
     DEALERS = dealers.BretoniaCivilianDealers
+
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceNormal(CABINS),
+            meta.ProduceCheap(MECH_RETURN),
+        ]
+    )
 
 
 class AvalPolice(AvalMember, main_objects.Outpost):
@@ -562,6 +579,7 @@ class AvalMilitary(AvalMember, main_objects.MilitaryStation):
     BASE_PROPS = meta.MediumStation(
         objectives=[
             meta.SupportBattleships(),
+            meta.Consume(FILTERS),
         ]
     )
 

@@ -710,10 +710,10 @@ class WaterExtra(Luxury, Commodity):
 
 class Berilium(Roid, Commodity):
     ALIAS = BERILIUM
-    RU_NAME = MS('Бер+илий', 'Berilium')
+    RU_NAME = MS('Бер+иллий', 'Berilium')
     # RU_NAME_REL1 = RU_NAME
-    RU_NAME_REL2 = 'берилия'
-    RU_NAME_REL3 = 'берилии'
+    RU_NAME_REL2 = 'бериллия'
+    RU_NAME_REL3 = 'бериллии'
     NICKNAME = 'comm_roid_berilium'
     POD = POD_RAWMATS
     ICON = ICON_ROID
@@ -1030,3 +1030,390 @@ class ResearchEquip(Product, Commodity):
     POD = POD_HIGHTECH
     ICON = ICON_INDUSTRIAL
     RU_INFO = ru_info.RESEARCH_EQUIP
+
+
+class DiagnosticKits(Product, Commodity):
+    ALIAS = MED_KITS
+    RU_NAME = MS('Диагност+ические наб+оры', 'Diagnostic kits')
+    RU_NAME_REL2 = 'диагностических наборов'
+    RU_NAME_REL3 = 'диагностических наборах'
+    NICKNAME = 'comm_med_kits'
+    POD = POD_MEDICAL
+    ICON = ICON_DRUGS
+    RU_INFO = ru_info.MED_KITS
+    DEFAULT_PRICE = 145
+
+
+class TechnicalTextiles(DefaultCommodity, Commodity):
+    ALIAS = TEXTILES
+    RU_NAME = MS('Техн+ические тк+ани', 'Technical textiles')
+    RU_NAME_REL2 = 'технических тканей'
+    RU_NAME_REL3 = 'технических тканях'
+    NICKNAME = 'comm_textiles'
+    POD = POD_CONSUMER
+    ICON = ICON_CONSUMER
+    RU_INFO = ru_info.TEXTILES
+    DEFAULT_PRICE = 60
+
+
+class WornGenerators(DefaultCommodity, Commodity):
+    ALIAS = DEAD_CELLS
+    RU_NAME = MS('Изн+ошенные генер+аторы', 'Worn-out generators')
+    RU_NAME_REL2 = 'изношенных генераторов'
+    RU_NAME_REL3 = 'изношенных генераторах'
+    NICKNAME = 'comm_dead_cells'
+    POD = POD_MACHINES
+    ICON = ICON_BATTERY
+    RU_INFO = ru_info.DEAD_CELLS
+    DEFAULT_PRICE = 45
+
+
+class WornMachinery(DefaultCommodity, Commodity):
+    ALIAS = MECH_RETURN
+    RU_NAME = MS('Изн+ошенные механ+измы', 'Worn machinery')
+    RU_NAME_REL2 = 'изношенных механизмов'
+    RU_NAME_REL3 = 'изношенных механизмах'
+    NICKNAME = 'comm_mech_return'
+    POD = POD_MACHINES
+    ICON = ICON_MACHINES
+    RU_INFO = ru_info.MECH_RETURN
+    DEFAULT_PRICE = 45
+
+
+class OrganicWaste(BasicCommodity, Commodity):
+    ALIAS = ORGANICS
+    RU_NAME = MS('Орган+ические отх+оды', 'Organic waste')
+    RU_NAME_REL2 = 'органических отходов'
+    RU_NAME_REL3 = 'органических отходах'
+    NICKNAME = 'comm_organics'
+    POD = POD_FOODS
+    ICON = ICON_FERTILIZER
+    RU_INFO = ru_info.ORGANICS
+    DEFAULT_PRICE = 30
+
+
+class RetiredReactorEquipment(DefaultCommodity, Commodity):
+    ALIAS = HOT_PARTS
+    RU_NAME = MS('Сп+исанное ре+акторное обор+удование', 'Retired reactor equipment')
+    RU_NAME_REL2 = 'списанного реакторного оборудования'
+    RU_NAME_REL3 = 'списанном реакторном оборудовании'
+    NICKNAME = 'comm_hot_parts'
+    POD = POD_INDUSTRIAL
+    ICON = ICON_TOXIC
+    RU_INFO = ru_info.HOT_PARTS
+    DEFAULT_PRICE = 45
+
+
+class ElectronicScrap(DefaultCommodity, Commodity):
+    ALIAS = E_SCRAP
+    RU_NAME = MS('Электр+онный лом', 'Electronic scrap')
+    RU_NAME_REL2 = 'электронного лома'
+    RU_NAME_REL3 = 'электронном ломе'
+    NICKNAME = 'comm_e_scrap'
+    POD = POD_ELECTRONICS
+    ICON = ICON_ELECTRONICS
+    RU_INFO = ru_info.E_SCRAP
+    DEFAULT_PRICE = 45
+
+
+class InertGases(DefaultCommodity, Commodity):
+    ALIAS = INERT
+    RU_NAME = MS('Ин+ертные г+азы', 'Inert gases')
+    RU_NAME_REL2 = 'инертных газов'
+    RU_NAME_REL3 = 'инертных газах'
+    NICKNAME = 'comm_inert'
+    POD = POD_TRANSPARTS
+    ICON = ICON_HFUEL
+    RU_INFO = ru_info.INERT
+    DEFAULT_PRICE = 80
+
+
+class ReplacementFilters(DefaultCommodity, Commodity):
+    ALIAS = FILTERS
+    RU_NAME = MS('См+енные ф+ильтры', 'Replacement filters')
+    RU_NAME_REL2 = 'сменных фильтров'
+    RU_NAME_REL3 = 'сменных фильтрах'
+    NICKNAME = 'comm_filters'
+    POD = POD_INDUSTRIAL
+    ICON = ICON_INDUSTRIAL
+    RU_INFO = ru_info.FILTERS
+    DEFAULT_PRICE = 45
+
+
+class GeologicalSamples(DefaultCommodity, Commodity):
+    ALIAS = SAMPLES
+    RU_NAME = MS('Геолог+ические образц+ы', 'Geological samples')
+    RU_NAME_REL2 = 'геологических образцов'
+    RU_NAME_REL3 = 'геологических образцах'
+    NICKNAME = 'comm_samples'
+    POD = POD_HIGHTECH
+    ICON = ICON_ROID
+    RU_INFO = ru_info.SAMPLES
+    DEFAULT_PRICE = 90
+
+
+class PumpModules(Product, Commodity):
+    ALIAS = PUMPS
+    RU_NAME = MS('Нас+осные м+одули', 'Pump modules')
+    RU_NAME_REL2 = 'насосных модулей'
+    RU_NAME_REL3 = 'насосных модулях'
+    NICKNAME = 'comm_pumps'
+    POD = POD_MACHINES
+    ICON = ICON_MACHINES
+    RU_INFO = ru_info.PUMPS
+    DEFAULT_PRICE = 160
+
+
+class PrecisionActuators(Product, Commodity):
+    ALIAS = DRIVES
+    RU_NAME = MS('Прецизи+онные прив+оды', 'Precision actuators')
+    RU_NAME_REL2 = 'прецизионных приводов'
+    RU_NAME_REL3 = 'прецизионных приводах'
+    NICKNAME = 'comm_drives'
+    POD = POD_HIGHTECH
+    ICON = ICON_OPTRONICS
+    RU_INFO = ru_info.DRIVES
+    DEFAULT_PRICE = 180
+
+
+class LightAlloy(Alloy, Commodity):
+    ALIAS = LIGHT_ALLOY
+    RU_NAME = MS('Л+ёгкий сплав', 'Light alloy')
+    RU_NAME_REL2 = 'лёгкого сплава'
+    RU_NAME_REL3 = 'лёгком сплаве'
+    NICKNAME = 'comm_light_alloy'
+    POD = POD_REFINEDMATS
+    ICON = ICON_METAL
+    RU_INFO = ru_info.LIGHT_ALLOY
+    DEFAULT_PRICE = 110
+
+
+class Bauxite(Roid, Commodity):
+    ALIAS = BAUXITE
+    RU_NAME = MS('Бокс+иты', 'Bauxite')
+    RU_NAME_REL2 = 'бокситов'
+    RU_NAME_REL3 = 'бокситах'
+    NICKNAME = 'comm_bauxite'
+    POD = POD_RAWMATS
+    ICON = ICON_ROID
+    RU_INFO = ru_info.BAUXITE
+    DEFAULT_PRICE = 55
+
+
+class IronOre(Roid, Commodity):
+    ALIAS = IRON
+    RU_NAME = MS('Жел+езная руд+а', 'Iron ore')
+    RU_NAME_REL1 = 'железную руду'
+    RU_NAME_REL2 = 'железной руды'
+    RU_NAME_REL3 = 'железной руде'
+    NICKNAME = 'comm_iron'
+    POD = POD_RAWMATS
+    ICON = ICON_ROID
+    RU_INFO = ru_info.IRON
+    DEFAULT_PRICE = 45
+
+
+class SilicaSand(Roid, Commodity):
+    ALIAS = QUARTZ
+    RU_NAME = MS('Кв+арцевый пес+ок', 'Silica sand')
+    RU_NAME_REL2 = 'кварцевого песка'
+    RU_NAME_REL3 = 'кварцевом песке'
+    NICKNAME = 'comm_quartz'
+    POD = POD_RAWMATS
+    ICON = ICON_ROID
+    RU_INFO = ru_info.QUARTZ
+    DEFAULT_PRICE = 45
+
+
+class CopperOre(Roid, Commodity):
+    ALIAS = COPPER
+    RU_NAME = MS('М+едная руд+а', 'Copper ore')
+    RU_NAME_REL1 = 'медную руду'
+    RU_NAME_REL2 = 'медной руды'
+    RU_NAME_REL3 = 'медной руде'
+    NICKNAME = 'comm_copper'
+    POD = POD_RAWMATS
+    ICON = ICON_ROID
+    RU_INFO = ru_info.COPPER
+    DEFAULT_PRICE = 85
+
+
+class PlatinumConcentrate(Roid, Commodity):
+    ALIAS = PLATINUM
+    RU_NAME = MS('Плат+иновый концентр+ат', 'Platinum concentrate')
+    RU_NAME_REL2 = 'платинового концентрата'
+    RU_NAME_REL3 = 'платиновом концентрате'
+    NICKNAME = 'comm_platinum'
+    POD = POD_RAWMATS
+    ICON = ICON_ROID
+    RU_INFO = ru_info.PLATINUM
+    DEFAULT_PRICE = 200
+
+
+class RareEarthConcentrate(Roid, Commodity):
+    ALIAS = RARE_EARTH
+    RU_NAME = MS('Редкозем+ельный концентр+ат', 'Rare earth concentrate')
+    RU_NAME_REL2 = 'редкоземельного концентрата'
+    RU_NAME_REL3 = 'редкоземельном концентрате'
+    NICKNAME = 'comm_rare_earth'
+    POD = POD_RAWMATS
+    ICON = ICON_ROID
+    RU_INFO = ru_info.RARE_EARTH
+    DEFAULT_PRICE = 175
+
+
+class TitaniumConcentrate(Roid, Commodity):
+    ALIAS = TITANIUM
+    RU_NAME = MS('Тит+ановый концентр+ат', 'Titanium concentrate')
+    RU_NAME_REL2 = 'титанового концентрата'
+    RU_NAME_REL3 = 'титановом концентрате'
+    NICKNAME = 'comm_titanium'
+    POD = POD_RAWMATS
+    ICON = ICON_ROID
+    RU_INFO = ru_info.TITANIUM
+    DEFAULT_PRICE = 155
+
+
+class Phosphates(Roid, Commodity):
+    ALIAS = PHOSPHATES
+    RU_NAME = MS('Фосф+аты', 'Phosphates')
+    RU_NAME_REL2 = 'фосфатов'
+    RU_NAME_REL3 = 'фосфатах'
+    NICKNAME = 'comm_phosphates'
+    POD = POD_RAWMATS
+    ICON = ICON_FERTILIZER
+    RU_INFO = ru_info.PHOSPHATES
+    DEFAULT_PRICE = 55
+
+
+class HabitationModules(Product, Commodity):
+    ALIAS = CABINS
+    RU_NAME = MS('Жил+ые м+одули', 'Habitation modules')
+    RU_NAME_REL2 = 'жилых модулей'
+    RU_NAME_REL3 = 'жилых модулях'
+    NICKNAME = 'comm_cabins'
+    POD = POD_INDUSTRIAL
+    ICON = ICON_HULLPANELS
+    RU_INFO = ru_info.CABINS
+    DEFAULT_PRICE = 180
+
+
+class CableReels(Alloy, Commodity):
+    ALIAS = WIRE
+    RU_NAME = MS('К+абельные б+ухты', 'Cable reels')
+    RU_NAME_REL2 = 'кабельных бухт'
+    RU_NAME_REL3 = 'кабельных бухтах'
+    NICKNAME = 'comm_wire'
+    POD = POD_INDUSTRIAL
+    ICON = ICON_TLRPARTS
+    RU_INFO = ru_info.WIRE
+    DEFAULT_PRICE = 95
+
+
+class IndustrialCeramics(Alloy, Commodity):
+    ALIAS = CERAMICS
+    RU_NAME = MS('Пром+ышленная кер+амика', 'Industrial ceramics')
+    RU_NAME_REL1 = 'промышленную керамику'
+    RU_NAME_REL2 = 'промышленной керамики'
+    RU_NAME_REL3 = 'промышленной керамике'
+    NICKNAME = 'comm_ceramics'
+    POD = POD_REFINEDMATS
+    ICON = ICON_REFINEDMATS
+    RU_INFO = ru_info.CERAMICS
+    DEFAULT_PRICE = 105
+
+
+class Catalysts(Product, Commodity):
+    ALIAS = CATALYSTS
+    RU_NAME = MS('Катализ+аторы', 'Catalysts')
+    RU_NAME_REL2 = 'катализаторов'
+    RU_NAME_REL3 = 'катализаторах'
+    NICKNAME = 'comm_catalysts'
+    POD = POD_HIGHTECH
+    ICON = ICON_CHEMICAL
+    RU_INFO = ru_info.CATALYSTS
+    DEFAULT_PRICE = 180
+
+
+class IndustrialReagents(DefaultCommodity, Commodity):
+    ALIAS = REAGENTS
+    RU_NAME = MS('Пром+ышленные реаг+енты', 'Industrial reagents')
+    RU_NAME_REL2 = 'промышленных реагентов'
+    RU_NAME_REL3 = 'промышленных реагентах'
+    NICKNAME = 'comm_reagents'
+    POD = POD_TRANSPARTS
+    ICON = ICON_CHEMICAL
+    RU_INFO = ru_info.REAGENTS
+    DEFAULT_PRICE = 75
+
+
+class IndustrialLubricants(DefaultCommodity, Commodity):
+    ALIAS = LUBRICANTS
+    RU_NAME = MS('Пром+ышленные см+азки', 'Industrial lubricants')
+    RU_NAME_REL2 = 'промышленных смазок'
+    RU_NAME_REL3 = 'промышленных смазках'
+    NICKNAME = 'comm_lubricants'
+    POD = POD_TRANSPARTS
+    ICON = ICON_CHEMICAL
+    RU_INFO = ru_info.LUBRICANTS
+    DEFAULT_PRICE = 45
+
+
+class Coolant(DefaultCommodity, Commodity):
+    ALIAS = COOLANT
+    RU_NAME = MS('Теплонос+итель', 'Coolant')
+    RU_NAME_REL2 = 'теплоносителя'
+    RU_NAME_REL3 = 'теплоносителе'
+    NICKNAME = 'comm_coolant'
+    POD = POD_TRANSPARTS
+    ICON = ICON_CHEMICAL
+    RU_INFO = ru_info.COOLANT
+    DEFAULT_PRICE = 45
+
+
+class IndustrialCarbon(DefaultCommodity, Commodity):
+    ALIAS = CARBON
+    RU_NAME = MS('Техн+ический углер+од', 'Industrial carbon')
+    RU_NAME_REL2 = 'технического углерода'
+    RU_NAME_REL3 = 'техническом углероде'
+    NICKNAME = 'comm_carbon'
+    POD = POD_RAWMATS
+    ICON = ICON_REFINEDMATS
+    RU_INFO = ru_info.CARBON
+    DEFAULT_PRICE = 55
+
+
+class IndustrialSensors(Product, Commodity):
+    ALIAS = SENSORS
+    RU_NAME = MS('Измер+ительные д+атчики', 'Industrial sensors')
+    RU_NAME_REL2 = 'измерительных датчиков'
+    RU_NAME_REL3 = 'измерительных датчиках'
+    NICKNAME = 'comm_sensors'
+    POD = POD_ELECTRONICS
+    ICON = ICON_OPTRONICS
+    RU_INFO = ru_info.SENSORS
+    DEFAULT_PRICE = 155
+
+
+class SiliconWafers(Product, Commodity):
+    ALIAS = WAFERS
+    RU_NAME = MS('Кр+емниевые пласт+ины', 'Silicon wafers')
+    RU_NAME_REL2 = 'кремниевых пластин'
+    RU_NAME_REL3 = 'кремниевых пластинах'
+    NICKNAME = 'comm_wafers'
+    POD = POD_ELECTRONICS
+    ICON = ICON_CHIP
+    RU_INFO = ru_info.WAFERS
+    DEFAULT_PRICE = 135
+
+
+class OpticalGlass(Alloy, Commodity):
+    ALIAS = GLASS
+    RU_NAME = MS('Опт+ическое стекл+о', 'Optical glass')
+    RU_NAME_REL2 = 'оптического стекла'
+    RU_NAME_REL3 = 'оптическом стекле'
+    NICKNAME = 'comm_glass'
+    POD = POD_REFINEDMATS
+    ICON = ICON_OPTRONICS
+    RU_INFO = ru_info.GLASS
+    DEFAULT_PRICE = 110

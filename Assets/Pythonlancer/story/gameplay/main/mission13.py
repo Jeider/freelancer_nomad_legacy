@@ -338,7 +338,7 @@ class BlackholePower:
         self.hazards: list[Hazard] = []
         self.objects_defined = False
         self.triggers_defined = False
-        self.hazard_ids_name = self.mission.ids.new_name(self.SCIENT_NAME)
+        self.hazard_ids_name = self.mission.ids.new_name(self.SCIENT_NAME, key='M13.hazard')
         self.init_hazards()
 
     def init_hazards(self):
@@ -1416,7 +1416,7 @@ class Misson13(ingame_mission.IngameMission):
 
             NNObj(self, O.DESTROY_ROAD_LOCK, name='kernels1_door1', target='om13alt_ast_b_dmg2'),
             NNObj(self, O.DESTROY_ROAD_LOCK, name='kernels1_door2', target='om13alt_ast_b_dmg1'),
-            NNObj(self, MS('Destroy kernel'), name='destroy_inside_kernel01', target='inside_kernel01'),
+            NNObj(self, MS('Уничтожьте ядро', 'Destroy the core'), name='destroy_inside_kernel01', target='inside_kernel01'),
 
             NNObj(self, O.DESTROY_ROAD_LOCK, name='om13alt_ast_a_dmg01', target='om13alt_ast_a_dmg01'),
             NNObj(self, O.DESTROY_ROAD_LOCK, name='om13alt_ast_a_dmg02', target='om13alt_ast_a_dmg02'),

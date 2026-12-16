@@ -221,7 +221,7 @@ CROW_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '255, 255, 200',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -252,6 +252,8 @@ class CalAsteroidZone3(CalMember, CalAsteroidZone):
 
 
 class CalBaseRoidMiner(main_objects.RoidMiner):
+    CARGO_MARKET = 'li_cal_02_base'
+    CARGO_EXPORTS = [BERILIUM]
     ALIAS = 'miner'
     ROTATE_RANDOM = True
     ARCHETYPE = 'Roid_Miner2'
@@ -279,6 +281,7 @@ class CalNebula2RoidMiner(CalBaseRoidMiner):
 class CalRoidMiner1(CalMember, CalNebula1RoidMiner):
     INDEX = 1
     BASE_INDEX = 61
+    CARGO_EXPORTS = [BERILIUM, BAUXITE]
     RU_NAME = MS('Рудокоп Астория', "Astoria Roid Miner")
     MISC_EQUIP_TYPE = LI_MAIN
     WEAPON_FACTION = WEAPON_LI
@@ -363,6 +366,7 @@ class CalRoidMiner7(CalMember, CalNebula2RoidMiner):
 class CalRoidMiner8(CalMember, CalNebula2RoidMiner):
     INDEX = 8
     BASE_INDEX = 68
+    CARGO_EXPORTS = [BERILIUM, RARE_EARTH]
     RU_NAME = MS('Рудокоп Эврика', 'Roid Miner Eureka')
     MISC_EQUIP_TYPE = LI_MAIN
     WEAPON_FACTION = WEAPON_LI
@@ -493,6 +497,15 @@ class CalDockring(CalMember, main_objects.LargePlanetDockring):
             meta.ProduceCheap(GREENHOUSE_PARTS),
             meta.ProduceNormal(LUXURY_FOOD),
             meta.ProduceNormal(WATER_EXTRA),
+            meta.ProduceBest(REAGENTS),
+            meta.ProduceCheap(LUBRICANTS),
+            meta.ProduceBest(FILTERS),
+            meta.ProduceCheap(COOLANT),
+            meta.ProduceNormal(TEXTILES),
+            meta.ProduceNormal(CARBON),
+            meta.Consume(CATALYSTS),
+            meta.Consume(ORGANICS),
+            meta.Consume(PHOSPHATES),
         ]
     )
 
@@ -509,6 +522,9 @@ class CalMiningStation(CalMember, main_objects.RoidMinerStation):
     BASE_PROPS = meta.RoidMiningStation(
         objectives=[
             meta.ProduceBest(BERILIUM),
+            meta.ProduceBest(BAUXITE),
+            meta.ProduceNormal(MECH_RETURN),
+            meta.ProduceCheap(RARE_EARTH),
         ]
     )
 

@@ -71,6 +71,7 @@ def assign_registry(project, rows):
                                      'body':region+'_commtrader_body'})
         if base == 'rh_biz_01_base':
             entry['actor'] = 'rpg_biz_contact'
+            entry['voice_group'] = 'rm0216'
             entry['appearance'] = {'head':'br_brighton_head','body':'rh_commtrader_body'}
         result.append(entry)
     if len({r['base'] for r in result}) != len(result) or len({r['group'] for r in result}) != len(result):
@@ -217,7 +218,7 @@ def extend_catalog(universe, folder, registry, project=None, universe_data=None)
     return (content+''.join(extra)).encode('utf-8')
 
 
-def plan(project, folder, registry, catalog):
+def plan(project, folder, registry, catalog, cargo_scenes=None):
     from managers.rpg_scene import RpgSceneManager
     from story.rpg.scene import GestureScene, GESTURE_COUNT
     read = lambda p: asset_path(project,folder,p).read_bytes()
@@ -241,7 +242,6 @@ def plan(project, folder, registry, catalog):
     parts={one(r,'nickname').lower() for k,r in parse(read('CHARACTERS/bodyparts.ini'))}
     files={'MISSIONS/TrainCourier/catalog.ini':catalog}
     entries=[]; report=[]
-    route_trader = json.loads((project/'story/rpg/cargo_route_trader.json').read_text(encoding='utf-8'))
     for entry in registry['bases']:
         base,group=entry['base'],entry['group']
         source=RpgScript.load(project/'story/rpg'/f'{entry["voice_group"]}.json')
@@ -260,15 +260,12 @@ def plan(project, folder, registry, catalog):
         if not all(p.lower() in parts for p in entry['appearance'].values()):raise ValueError('Missing civilian costume: '+base)
         data=copy.deepcopy(source.data)
         data['binding']['vendor']=entry['actor'];data['vendor_posture']=entry['posture']
-        if base == route_trader['base']:
-            data['choice_sets']['wagons'] = ['choose_2']
-            data['choices']['choose_2'].update(route_trader['choice'])
-            for fragment in data['fragments']:
-                if fragment['pool'] in route_trader['pools']:
-                    fragment.update(route_trader['pools'][fragment['pool']])
         script=RpgScript(data)
         voiced=set()
         for lang in ('ru','en'):
+            if cargo_scenes is not None and source.name == 'rm0216':
+                voiced.update(row['id'] for row in cargo_scenes[lang]['fragments'])
+                continue
             manifest=asset_path(project,folder,f'SCRIPTS/RPG/{source.name}/{lang}/manifest.json')
             if not manifest.exists():continue
             current={r['id']:r for r in script.fragments}
@@ -303,11 +300,36 @@ def plan(project, folder, registry, catalog):
     return files,report
 
 
+def build_dialogues(project, folder, registry, catalog, output, dry_run):
+    from managers.rpg_audio import RpgAudioManager
+    from managers.rpg_scene import RpgSceneManager
+
+    if not any(row['voice_group'] == 'rm0216' for row in registry['bases']):
+        return plan(project, folder, registry, catalog)
+
+    # Bismarck has its own dialogue. Build both languages from the source WAVs
+    # before connecting the contact, including on the very first build.
+    script = RpgScript.load(project / 'story/rpg/rm0216.json')
+    languages = ('ru', 'en')
+    audio = RpgAudioManager(project, script, folder.get_root())
+    scenes = RpgSceneManager(project, script, folder.get_root())
+    # A DATA-only export has no launcher configurations.
+    register = not folder.build_to_folder or folder.rpg_bin_path('freelancer.ini').is_file()
+    recordings, configs, _ = audio.plan(languages, register_sounds=register)
+    scene_files, catalogs = scenes.plan(languages, recordings)
+    files, report = plan(project, folder, registry, catalog, cargo_scenes=catalogs)
+    if not dry_run:
+        backup = output / 'backups' / datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f')
+        folder.sync_rpg_audio(script.name, recordings, configs, backup / 'audio')
+        folder.sync_rpg_scenes(script.name, scene_files, backup / 'scenes')
+    return files, report
+
+
 def generate(universe, folder, project, output, dry_run=False):
     registry=assign_registry(project,source_bases(universe))
     transfers=transfer_plan(project,folder,registry)
     catalog=extend_catalog(universe,folder,registry,project,transfers['UNIVERSE/universe.ini'])
-    files,report=plan(project,folder,registry,catalog)
+    files, report = build_dialogues(project, folder, registry, catalog, output, dry_run)
     files.update(transfers)
     output.mkdir(parents=True,exist_ok=True)
     (output/'coverage.json').write_text(json.dumps(report,ensure_ascii=False,indent=2),encoding='utf-8')
@@ -324,10 +346,20 @@ def sync_from_universe(universe, folder):
         generate(universe,folder,project,project/'results/courier_owners')
 
 
-def refresh(project, folder, output, dry_run=False):
-    """Reconnect freshly recorded shared speech without rebuilding the universe."""
-    registry=json.loads((project/'story/rpg/courier_owners.json').read_text(encoding='utf-8'))
-    files,report=plan(project,folder,registry,folder.data_path('MISSIONS/TrainCourier/catalog.ini').read_bytes())
+def refresh(project, folder, output, dry_run=False, voice_group=None):
+    """Reconnect freshly recorded speech without rebuilding the universe."""
+    registry = json.loads((project / 'story/rpg/courier_owners.json').read_text(encoding='utf-8'))
+    if voice_group:
+        registry['bases'] = [row for row in registry['bases'] if row['voice_group'] == voice_group]
+        if not registry['bases']:
+            raise ValueError('No courier contact for ' + voice_group)
+
+    catalog = folder.data_path('MISSIONS/TrainCourier/catalog.ini').read_bytes()
+    files, report = build_dialogues(project, folder, registry, catalog, output, dry_run)
+    if voice_group:
+        # A partial registry cannot rebuild the shared list of contacts or routes.
+        del files['RPG/courier_contacts.ini']
+        del files['MISSIONS/TrainCourier/catalog.ini']
     if not dry_run:
         folder.sync_courier_owners(files,output/'backups'/datetime.datetime.now().strftime('%Y%m%d_%H%M%S_%f'))
     output.mkdir(parents=True,exist_ok=True)

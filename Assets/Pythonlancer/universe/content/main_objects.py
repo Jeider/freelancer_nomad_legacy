@@ -14,7 +14,7 @@ from universe.content.zones import DynamicZone, DynamicSphereZone, RawZone
 from universe.content import interior
 from universe.content.locked_dock_key import LockedDockKey
 from universe.audio.space_voice import SpaceVoice, SpaceCostume
-from universe.content.loadout import Loadout
+from universe.content.loadout import Loadout, ManufacturingPlatformLoadout
 from universe import connection
 from universe import faction
 from text.content import mineable_info, dockable_info
@@ -678,15 +678,15 @@ class JumpableObject(NamedObject):
 
     def load_key(self):
         key_name = MS(
-            f'Ключ для {self.get_name().get_ru()}',
+            f'Ключ «{self.get_space_name().get_ru()}»',
             f'Key for {self.get_name().get_en()}'
         )
         key_desc = MS(
             InfocardBuilder.build_equip_infocard(
                 key_name.get_ru(),
                 [
-                    f'Открывает доступ к объекту {self.get_space_name().get_ru()} в системе {self.system.get_ru_name()}',
-                    'Вы можете продать ключ после использования. Вы всегда сможете добыть его снова при необходимости.'
+                    f'Открывает доступ к объекту «{self.get_space_name().get_ru()}» в системе {self.system.get_ru_name()}.',
+                    'После использования ключ можно продать. При необходимости вы сможете добыть его снова.'
                 ]
             ),
             InfocardBuilder.build_equip_infocard(
@@ -861,6 +861,12 @@ class Jumphole(JumpableObject):
     ARCHETYPE = 'jumphole'
     LOADOUT = 'hole_effect_edge'
 
+    VISUAL_STYLE = None
+    BASE_COLOR = None
+    VORTEX_COLOR = None
+    REFRACTION = None
+    DUST = None
+
     DEFENCE_LEVEL = None
 
     CONNECTION_KIND = connection.CONNECTION_UNLAWFUL
@@ -870,6 +876,22 @@ class Jumphole(JumpableObject):
 
     def get_ids_info(self):
         return self.IDS_INFO
+
+    def get_inspace_parameters(self):
+        params = super().get_inspace_parameters()
+
+        if self.VISUAL_STYLE:
+            params['jumphole_style'] = self.VISUAL_STYLE
+        if self.BASE_COLOR is not None:
+            params['jumphole_base_color'] = '{}, {}, {}'.format(*self.BASE_COLOR)
+        if self.VORTEX_COLOR is not None:
+            params['jumphole_vortex_color'] = '{}, {}, {}'.format(*self.VORTEX_COLOR)
+        if self.REFRACTION is not None:
+            params['jumphole_refraction'] = self.REFRACTION
+        if self.DUST is not None:
+            params['jumphole_dust'] = self.DUST
+
+        return params
 
 
 class JumpgateAlt(Jumpgate):
@@ -904,15 +926,15 @@ class DangeonTradelane(NamedObject):
 
     def load_keys(self):
         key_name = MS(
-            f'Ключ для {self.get_name().get_ru()}',
+            f'Ключ «{self.get_space_name().get_ru()}»',
             f'Key for {self.get_name().get_en()}'
         )
         key_desc = MS(
             InfocardBuilder.build_equip_infocard(
                 key_name.get_ru(),
                 [
-                    f'Открывает доступ к объекту {self.get_space_name().get_ru()} в системе {self.system.get_ru_name()}',
-                    'Вы можете продать ключ после использования. Вы всегда сможете добыть его снова при необходимости.'
+                    f'Открывает доступ к объекту «{self.get_space_name().get_ru()}» в системе {self.system.get_ru_name()}.',
+                    'После использования ключ можно продать. При необходимости вы сможете добыть его снова.'
                 ]
             ),
             InfocardBuilder.build_equip_infocard(
@@ -1406,6 +1428,11 @@ class DockableObject(NamedObject):
     BG2_KEY = 'terrain_sml'
 
     CALC_STORE = True
+
+    # Physical cargo for contracts, separate from the commodity dealer.
+    CARGO_MARKET = None
+    CARGO_EXPORTS = ()
+    CARGO_IMPORTS = ()
     HAVE_CHARACTERS = True
 
     ROOM_SUBFOLDER = None
@@ -1435,6 +1462,7 @@ BGCS_base_run_by = W02bF44'''
     TRADE_POINT_Y = -500
     TRADE_POINT_Z = 1000
     TRADE_POINT_ORIENTS = [45, 135, 225, 315]
+    TRADE_POINT_ADJUST_ROOT_ORIENT = False
     TRADE_POINTS_ORIENT_COUNT = 0
     TRADE_POINT_RANDOM = False
     TRADE_POINT_SIDES = False
@@ -1468,15 +1496,15 @@ BGCS_base_run_by = W02bF44'''
 
     def load_key(self):
         key_name = MS(
-            f'Ключ для {self.get_name().get_ru()}',
+            f'Ключ «{self.get_space_name().get_ru()}»',
             f'Key for {self.get_name().get_en()}'
         )
         key_desc = MS(
             InfocardBuilder.build_equip_infocard(
                 key_name.get_ru(),
                 [
-                    f'Открывает доступ к объекту {self.get_space_name().get_ru()} в системе {self.system.get_ru_name()}',
-                    'Вы можете продать ключ после использования. Вы всегда сможете добыть его снова при необходимости.'
+                    f'Открывает доступ к объекту «{self.get_space_name().get_ru()}» в системе {self.system.get_ru_name()}.',
+                    'После использования ключ можно продать. При необходимости вы сможете добыть его снова.'
                 ]
             ),
             InfocardBuilder.build_equip_infocard(
@@ -1738,17 +1766,25 @@ BGCS_base_run_by = W02bF44'''
         root_name = self.get_space_object_name()
         root_pos = self.get_position()
         main_rotate = self.get_main_rotate()
+        rel = self.get_rel()
 
         i = 1
         for fixture_offset in self.TRADE_POINTS_OFFSETS:
             if main_rotate != 0:
                 fixture_offset = relocate_point(fixture_offset, rotate_y=main_rotate)
 
-            fixture_pos = [
-                root_pos[0] + fixture_offset[0],
-                root_pos[1] + fixture_offset[1],
-                root_pos[2] + fixture_offset[2],
-            ]
+            if rel in [RIGHT, LEFT]:
+                fixture_pos = [
+                    root_pos[0] + fixture_offset[0],
+                    root_pos[1] + fixture_offset[1],
+                    root_pos[2] + fixture_offset[2],
+                ]
+            else:
+                fixture_pos = [
+                    root_pos[0] + fixture_offset[0],
+                    root_pos[1] + fixture_offset[1],
+                    root_pos[2] - fixture_offset[2],
+                ]
 
             point_object_name = f'{root_name}_tr_point{i}'
             point_arch = self.TRADE_POINT_ARCHETYPE.get_real_archetype(i)
@@ -1838,6 +1874,12 @@ behavior = NOTHING
             raise Exception(f'Point of {self} cannot be used with sides')
 
         orients = self.TRADE_POINT_ORIENTS.copy()
+
+        root_or = self.get_rotate()[1]
+
+        if self.TRADE_POINT_ADJUST_ROOT_ORIENT:
+            orients = [o+root_or for o in orients]
+
         if self.TRADE_POINT_RANDOM:
             random.shuffle(orients)
         if self.TRADE_POINT_SIDES:
@@ -2143,11 +2185,17 @@ class ResearchStation(Station):
 class GasMiningStation(Station):
     BASE_PROPS = meta.GasMiningStation()
     RU_TYPE = MS('Газодобывающая станция', 'Gas mining station')
+    TRADE_POINTS_ORIENT_COUNT = 2
 
 
 class RoidMinerStation(Station):
     BASE_PROPS = meta.RoidMiningStation()
     RU_TYPE = MS('Станция обеспечения добычи руды', 'Roid mining support station')
+
+    TRADE_POINTS_ORIENT_COUNT = 2
+    TRADE_POINT_RANDOM = False
+    TRADE_POINT_SIDES = True
+    TRADE_POINT_Y = -1000
 
 
 class AbandonedAsteroid(DockableObject):
@@ -2187,6 +2235,35 @@ class GasMinerOld(Station):
     RU_TYPE = MS('Газодобытчик', 'Gas Miner')
 
 
+class SolarGen:
+    def __init__(self, root):
+        self.root = root
+        self.loadout = None
+        self.archetype = None
+
+    def set_loadout(self, loadout):
+        self.loadout = loadout
+
+    def set_archetype(self, archetype):
+        self.archetype = archetype
+
+    def get_archetype(self):
+        if self.archetype is None:
+            raise Exception(f'SolarGen {self.root} have no archetype')
+        return self.archetype
+
+    def get_loadout(self):
+        if self.loadout is None:
+            raise Exception(f'SolarGen {self.root} have no loadout')
+        return self.loadout
+
+    def have_loadout(self):
+        return self.loadout is not None
+
+    def have_archetype(self):
+        return self.archetype is not None
+
+
 class SolarPlant(Station):
     ALIAS = 'solar'
     RANDOM_ROBOT = True
@@ -2198,6 +2275,111 @@ class SolarPlant(Station):
     AUDIO_PREFIX = SpaceVoice.SOLAR_PLANT
     DEFENCE_LEVEL = None
     RU_TYPE = MS('Солнечный генератор', 'Solar Plant')
+
+    CARGO_IMPORTS = [SOLAR_PLANT_PARTS, POWER_SOLAR_EMPTY]
+    CARGO_EXPORTS = [POWER_SOLAR]
+
+    GENS_COUNT = 6
+    EMPTY_GENS = 2
+
+    GEN_ARCHETYPE_NORMAL = 'solar_satellite_core'
+    GEN_ARCHETYPE_ULTRA = 'solar_satellite_core_ultra'
+
+    GEN_LOADOUT_EMPTY = 'solar_plant_activator00'
+    GEN_LOADOUTS_LOADED = [
+        'solar_plant_activator01',
+        'solar_plant_activator02',
+        'solar_plant_activator03',
+    ]
+    GEN_ORIENT_DRIFT = 5
+    GEN_RADIUS_DRIFT = 100
+    GEN_RADIUS = 800
+    GEN_SINGLE_EQUIP = 'solar_satellite_generator'
+    GEN_HARDPOINTS = ['HpGen01', 'HpGen02', 'HpGen03']
+
+    def get_ultra_loadout_name(self):
+        return f'{self.get_base_nickname()}_gen_open_key'
+
+    def get_gen_ultra_loadout(self):
+        loadout = Loadout(loadout_nickname=self.get_ultra_loadout_name())
+        base_key = self.get_key_name()
+        loadout.add_cargo(base_key)
+
+        if bool(random.getrandbits(1)):  # fast choice true / false
+            loadout.add_equip(self.GEN_SINGLE_EQUIP, random.choice(self.GEN_HARDPOINTS))
+
+        return loadout
+
+    def get_loadouts(self):
+        return [self.get_gen_ultra_loadout()]
+
+    def get_sattelites(self):
+        sattelites = super().get_sattelites()
+
+        items = []
+        for _ in range(self.GENS_COUNT):
+            item = SolarGen(self)
+            items.append(item)
+            item.set_archetype(self.GEN_ARCHETYPE_NORMAL)
+
+        winner = random.choice(items)
+        winner.set_archetype(self.GEN_ARCHETYPE_ULTRA)
+        winner.set_loadout(self.get_ultra_loadout_name())
+
+        for item in random.choices(items, k=self.EMPTY_GENS):
+            if item.have_archetype():
+                continue
+            item.set_loadout(self.GEN_LOADOUT_EMPTY)
+
+        for item in items:
+            if item.have_loadout():
+                continue
+
+            item.set_loadout(random.choice(self.GEN_LOADOUTS_LOADED))
+
+        root_name = self.get_inspace_nickname()
+        root_pos = self.get_position()
+
+        orient = random.randint(0, 360)
+        orient_step = 360 / self.GENS_COUNT
+
+        i = 1
+        for item in items:
+            orient += random.randint(-self.GEN_ORIENT_DRIFT, self.GEN_ORIENT_DRIFT)
+            radius = self.GEN_RADIUS + random.randint(-self.GEN_RADIUS_DRIFT, self.GEN_RADIUS_DRIFT)
+
+            gen_pos = relocate_point([radius, 0, 0], rotate_y=orient)
+
+            gen_pos = [
+                root_pos[0] + gen_pos[0],
+                root_pos[1] + gen_pos[1],
+                root_pos[2] + gen_pos[2]
+            ]
+
+            sattelites.append(f'''[Object]
+nickname = {root_name}_storage{i:02d}
+pos = {gen_pos[0]:0.3f}, {gen_pos[1]:0.3f}, {gen_pos[2]:0.3f} 
+rotate = 0, {random.randint(0, 360)}, 0
+archetype = {item.get_archetype()}
+loadout = {item.get_loadout()}
+''')
+
+            orient += orient_step
+
+            i += 1
+
+        return sattelites
+
+
+
+
+
+
+
+
+
+
+
 
 
 class RoidMiner(Station):
@@ -2254,6 +2436,31 @@ class DebrisManufactoring(Station):
     DEFENCE_LEVEL = None
     RU_TYPE = MS('Промышленная платформа', 'Manufactoring platform')
 
+    def get_cargo_pods(self):
+        # Each half of the drum has four hardpoints.
+        if len(self.CARGO_EXPORTS) not in (1, 2):
+            raise ValueError(f'{self.get_space_object_name()} needs one or two drum commodities')
+
+        store = self.system.core.store
+        first = store.get_by_name(self.CARGO_EXPORTS[0])
+        second = store.get_by_name(self.CARGO_EXPORTS[-1])
+        pods = {}
+        for index in range(1, 5):
+            pods[f'HpCargo{index:02}'] = first
+        for index in range(5, 9):
+            pods[f'HpCargo{index:02}'] = second
+        return pods
+
+    def get_loadout(self):
+        if not self.CARGO_EXPORTS:
+            return super().get_loadout()
+        return f'mplatform_{self.get_space_object_name()}'
+
+    def get_loadouts(self):
+        if not self.CARGO_EXPORTS:
+            return super().get_loadouts()
+        return [ManufacturingPlatformLoadout(self.get_loadout(), self.LOADOUT, self.get_cargo_pods())]
+
 
 class Outpost(DockableObject):
     ALIAS = 'outpost'
@@ -2299,7 +2506,7 @@ class TradingBase(DockableObject):
     BASE_PROPS = meta.TradingBase()
     EQUIP_SET = markets.StationSet
     MISC_EQUIP_GEN_TYPE = GEN_CIV
-    RU_TYPE = MS('Торгоговая база', 'Trading base')
+    RU_TYPE = MS('Торговая база', 'Trading base')
 
     TRADE_POINT_Y = -500
     TRADE_POINT_Z = 1000
@@ -3041,6 +3248,14 @@ size = {size}'''
                 (attacker_base_pos[0], 0, attacker_base_pos[2]),
             ]
         )
+
+
+class VerticalTradelane(Tradelane):
+    ARCHETYPE = 'Trade_Lane_Ring_Vertical'
+
+
+class VerticalTradeConnection(TradeConnection):
+    TRADELANE_CLASS = VerticalTradelane
 
 
 class LargeTradelane(Tradelane):

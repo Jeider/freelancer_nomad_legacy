@@ -272,9 +272,9 @@ combinable = {combinable}'''
 
     def get_ru_shipclass_fullname(self):
         if self.ship_class == self.SHIPCLASS_FIGHTER:
-            return '(для легких истребителей)'
+            return '(для лёгких истребителей)'
         if self.ship_class == self.SHIPCLASS_ELITE:
-            return '(для тяжелых истребителей)'
+            return '(для тяжёлых истребителей)'
         if self.ship_class == self.SHIPCLASS_FREIGHTER:
             return '(для грузовиков)'
 
@@ -470,21 +470,27 @@ class MainMiscEquip(Equipment):
 
         raise Exception('unknown faction code')
 
-    def get_ru_equip_efficienty(self):
+    def get_equip_efficiency(self, military, civilian, professional):
         if self.equip_type in self.MAIN_EQUIP:
-            return 'Класс эффективности: военный'
+            return military
         if self.equip_type in self.CIV_EQUIP:
-            return 'Класс эффективности: гражданский'
+            return civilian
         if self.equip_type in self.PIRATE_EQUIP:
-            return 'Класс эффективности: профессиональный'
+            return professional
+
+    def get_ru_equip_efficienty(self):
+        return self.get_equip_efficiency(
+            'Класс эффективности: военный',
+            'Класс эффективности: гражданский',
+            'Класс эффективности: профессиональный',
+        )
 
     def get_en_equip_efficienty(self):
-        if self.equip_type in self.MAIN_EQUIP:
-            return 'Efficiency class: military'
-        if self.equip_type in self.CIV_EQUIP:
-            return 'Efficiency class: civilian'
-        if self.equip_type in self.PIRATE_EQUIP:
-            return 'Efficiency class: professional'
+        return self.get_equip_efficiency(
+            'Efficiency class: military',
+            'Efficiency class: civilian',
+            'Efficiency class: professional',
+        )
 
 
 class MainInternalEquip(MainMiscEquip):

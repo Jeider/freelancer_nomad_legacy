@@ -401,7 +401,7 @@ class Base:
                     continue
                 try:
                     depth = self.graph.get_depth_by_base_name(producer.get_base_name())
-                    depth_map.append((depth, producer))
+                    depth_map.append((depth + 1, producer))
                 except KeyError:
                     raise Exception(f'Graph not contain base {producer.get_base_name()}')
 

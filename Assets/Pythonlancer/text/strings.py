@@ -3,10 +3,11 @@ INFOCARD = 'INFOCARD'
 
 
 class TheID:
-    def __init__(self, id_value, text, kind):
+    def __init__(self, id_value, text, kind, key=None):
         self.id = id_value
         self.text = text
         self.kind = kind
+        self.key = key
 
     def __str__(self):
         return str(self.id)
@@ -58,11 +59,11 @@ class IDsDatabase:
         self.ids.append(the_id)
         return the_id
 
-    def new_name(self, multi_string):
+    def new_name(self, multi_string, key=None):
         if multi_string.__class__.__name__ != MultiString.__name__:
             raise Exception(f'String {multi_string} is not instance of MultiString')
 
-        the_id = TheID(self.get_next_id(), multi_string, kind=NAME)
+        the_id = TheID(self.get_next_id(), multi_string, kind=NAME, key=key)
         self.ids.append(the_id)
         return the_id
 

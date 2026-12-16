@@ -1,4 +1,5 @@
 import re
+from xml.sax.saxutils import escape
 
 from story.actors import Actor
 from text.dividers import SINGLE_DIVIDER
@@ -187,8 +188,9 @@ class SpaceSound(Sound):
             params.append(f'file = {sound_root}\\{self.get_nickname()}.wav')
         return SINGLE_DIVIDER.join(params)
 
-    def get_subtitle_content(self, russian=True, root=''):
-        return f'<Static TextArea="{self.get_text_area()}" Voice="{root}" Msg="{self.get_nickname()}">{self.line.get_subtitle_text(russian)}</Static>'
+    def get_subtitle_content(self, russian=True, root='', translation=None):
+        text = self.line.get_subtitle_text(russian) if translation is None else escape(translation)
+        return f'<Static TextArea="{self.get_text_area()}" Voice="{root}" Msg="{self.get_nickname()}">{text}</Static>'
         # return f'<Static AudioFile="{root}.utf|{self.get_nickname_hash()}" TextArea="Cinematic">{self.line.get_subtitle_text(russian)}</Static>'
 
 
@@ -227,9 +229,10 @@ class CutsceneSound(Sound):
             'is_2d = true',
         ])
 
-    def get_subtitle_content(self, russian=True, root=''):
+    def get_subtitle_content(self, russian=True, root='', translation=None):
         suffix = "" if russian else "_ENG"
-        return f'<Static AudioFile="{self.get_short_destination(suffix)}\\{self.get_filename()}" TextArea="Cinematic">{self.line.get_subtitle_text(russian)}</Static>'
+        text = self.line.get_subtitle_text(russian) if translation is None else escape(translation)
+        return f'<Static AudioFile="{self.get_short_destination(suffix)}\\{self.get_filename()}" TextArea="Cinematic">{text}</Static>'
 
     def get_thorn(self):
         nickname = self.get_nickname()

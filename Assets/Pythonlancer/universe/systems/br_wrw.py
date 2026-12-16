@@ -112,6 +112,19 @@ class WarwickPirateAsteroids(WarwickMember, mineable.AsteroidRewardField):
     MEDIUM_REWARD_CHANCE = 0.25
 
 
+class WarwickBauxiteReward(WarwickMember, mineable.AsteroidRewardsGroupMedium):
+    NAME = 'br_wrw_bauxite'
+    SOLAR = asteroid.AsteroidTau37
+    REWARD_ITEM = 'comm_bauxite'
+
+
+class WarwickBauxiteAsteroids(WarwickMember, mineable.AsteroidRewardField):
+    INDEX = 2
+    FIELD_CLASS = WarwickAstField
+    REWARDS_GROUP_CLASS = WarwickBauxiteReward
+    MEDIUM_REWARD_CHANCE = 0.25
+
+
 class WarwickPirateAsteroidDefinition(asteroid_definition.Tau37AsteroidDefinition):
     ABSTRACT = False
     DYNAST = True
@@ -158,8 +171,9 @@ class WarwickDebrisZone5(WarwickMember, zones.DebrisZone):
 class WarwickBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_rh_debris'
+    CARGO_MARKET = 'br_wrw_03_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -174,6 +188,8 @@ class WarwickBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class WarwickDebrisFactory1(WarwickMember, WarwickBaseDebrisManufactoring):
     INDEX = 1
     BASE_INDEX = 51
+    CARGO_EXPORTS = [ALLOY_BASIC, ALLOY_HEAVY]
+    CARGO_IMPORTS = [IRON, METAL]
     ASTEROID_ZONES = [
         WarwickDebrisZone1,
     ]
@@ -189,6 +205,8 @@ class WarwickDebrisFactory1(WarwickMember, WarwickBaseDebrisManufactoring):
 class WarwickDebrisFactory2(WarwickMember, WarwickBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_EXPORTS = [METAL, ALLOY_CONDUCTOR]
+    CARGO_IMPORTS = [E_SCRAP, REAGENTS]
     ASTEROID_ZONES = [
         WarwickDebrisZone2,
     ]
@@ -204,6 +222,8 @@ class WarwickDebrisFactory2(WarwickMember, WarwickBaseDebrisManufactoring):
 class WarwickDebrisFactory3(WarwickMember, WarwickBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 53
+    CARGO_EXPORTS = [ALLOY_RADIATION, GAS_BALLOONS]
+    CARGO_IMPORTS = [PLUMBUM, SMELTER_PARTS]
     ASTEROID_ZONES = [
         WarwickDebrisZone3,
     ]
@@ -219,6 +239,8 @@ class WarwickDebrisFactory3(WarwickMember, WarwickBaseDebrisManufactoring):
 class WarwickDebrisFactory4(WarwickMember, WarwickBaseDebrisManufactoring):
     INDEX = 4
     BASE_INDEX = 54
+    CARGO_EXPORTS = [SHIP_HULL_PANELS, ALLOY_TEMPERATURE]
+    CARGO_IMPORTS = [NIOBIUM, COOLANT]
     ASTEROID_ZONES = [
         WarwickDebrisZone4,
     ]
@@ -312,6 +334,9 @@ class WarwickDockring(WarwickMember, main_objects.LargePlanetDockring):
             meta.ProduceNormal(GAS_MINER_PARTS),
             meta.ProduceBad(SMELTER_PARTS),
             meta.ProduceBad(ROID_MINER_PARTS),
+            meta.ProduceCheap(BAUXITE),
+            meta.Consume(CERAMICS),
+            meta.Consume(HOT_PARTS),
         ]
     )
 
@@ -336,6 +361,18 @@ class WarwickLargeStation(WarwickMember, main_objects.LargeStation):
             meta.HaveGreenhouse(),
             meta.HaveSolarPanels(),
             meta.HaveReactor(),
+            meta.ProduceCheap(DEAD_CELLS),
+            meta.ProduceBest(CATALYSTS),
+            meta.ProduceNormal(FILTERS),
+            meta.ProduceCheap(HOT_PARTS),
+            meta.Consume(COOLANT),
+            meta.Consume(DRIVES),
+            meta.Consume(MECH_RETURN),
+            meta.Consume(ORGANICS),
+            meta.Consume(PHOSPHATES),
+            meta.Consume(PUMPS),
+            meta.Consume(REAGENTS),
+            meta.Consume(TEXTILES),
         ]
     )
 
@@ -354,6 +391,8 @@ class WarwickRefinery(WarwickMember, main_objects.Refinery):
             meta.ProduceNormal(ALLOY_RADIATION),
             meta.ProduceBad(ALLOY_HEAVY),
             meta.ProduceBad(ALLOY_TEMPERATURE),
+            meta.Consume(E_SCRAP),
+            meta.Consume(IRON),
         ]
     )
 
@@ -374,6 +413,12 @@ class WarwickShipyard(WarwickMember, main_objects.Shipyard):
     INTERIOR_CLASS = interior.OutpostInterior
     DEALERS = dealers.BretoniaCivilianDealers
     RU_NAME = MS('Верфь Бристоль', "Bristol Shipyard")
+
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceNormal(MECH_RETURN),
+        ]
+    )
 
 
 class WarwickPiratesTop(WarwickMember, main_objects.PirateAsteroid):

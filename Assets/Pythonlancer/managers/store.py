@@ -85,16 +85,14 @@ class StoreManager:
             'Docking fixture'
         ))
         self.depot_fixture_info = self.ids_space.new_info(MS(
-            'Данный причал используется для разгрузки транспортов. Причаленные транспорты дожидаются тягачей, '
-            'которые смогут доставить товары на базу или переложить на другие транспорты, чтобы продолжить движение '
-            'на другом судне.',
+            'У этого причала разгружают транспорты. После швартовки судно ждёт тягачей. '
+            'Они доставят груз на базу или перегрузят его на другой транспорт.',
             'Those docking fixture are using for unloading of cargo from transport. Moored transport are waiting '
             'for heavy lifters. Lifters will move cargo to nearest base or reload it to another transport.'
         ))
         self.legal_depot_ids_info = self.ids_space.new_info(MS(
-            'В этом объекте находятся товары, готовые к рагрузке тягачами. Вы можете атаковать контейнеры своими '
-            'пушками, чтобы получить товары из контейнеров. Но при этом вы значительно ухудшите репутацию с владельцем '
-            'данного транспорта.',
+            'Груз готов к разгрузке тягачами. Вы можете обстрелять контейнеры и забрать их содержимое, '
+            'но это серьёзно испортит ваши отношения с владельцем транспорта.',
 
             'This objects contains commodities, ready for detached by lifters. You can attack containers by '
             'your guns and get access to commodities inside. But you will get huge reputation damage to owner of '

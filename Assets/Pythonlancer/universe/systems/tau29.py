@@ -200,7 +200,7 @@ BARRIER_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '120, 180, 200',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -284,7 +284,7 @@ class Tau29GasMiner3(Tau29Member, Tau29BaseGasMiner):
 
 
 class Tau29SimpleCrystalRewards(Tau29Member, mineable.DefaultGasCrystalRewardsGroup):
-    NAME = 'sig13_gascryst_simple1'
+    NAME = 'tau29_gascryst_simple1'
     SOLAR = gas_crystal.SimpleCrystalAsteroid
     REWARD_ITEM = 'comm_gas_balloons'
     ULTRA_REWARD_BASES = [
@@ -398,6 +398,7 @@ class Tau29LargeStation(Tau29Member, main_objects.GasMiningStation):
         objectives=[
             meta.CollectGas(),
             meta.HaveSolarPanels(),
+            meta.ProduceNormal(DEAD_CELLS),
         ]
     )
     RU_NAME = MS('Станция Арендал', 'Arendal Station')

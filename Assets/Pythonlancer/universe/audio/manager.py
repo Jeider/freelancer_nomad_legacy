@@ -4,8 +4,8 @@ from managers.jinja_manager import JinjaTemplateManager
 from universe.audio.pilot import ShipVoice
 from universe.audio import pilot_en
 from universe.audio.base_pilot import PilotVoice
-from universe.audio.dispatcher import StationDispatcher
-from universe.audio import dispatcher_en
+from universe.audio.dispatcher import StationDispatcher, MaleDispatcher
+from universe.audio import dispatcher_en, cargo_dispatch
 
 from tools.data_folder import DataFolder
 from tools.audio_pilot import TempPilot
@@ -49,10 +49,11 @@ class PilotManager:
 
         data_folder = DataFolder()
 
+        english_dispatcher = dispatcher_en.EngMaleDispatcher(core=self.core)
         voice_male_params = {
             'voices': DIVIDER.join(male_voices),
             'props': DIVIDER.join(male_props),
-            'dispatcher_en01_props': dispatcher_en.EngMaleDispatcher(core=self.core).get_file_sounds_ini(),
+            'dispatcher_en01_props': english_dispatcher.get_file_sounds_ini(),
             'pilot_en_mil01_props': pilot_en.EngMilitaryOne(core=self.core).get_file_sounds_ini(),
             'pilot_en_mil02_props': pilot_en.EngMilitaryTwo(core=self.core).get_file_sounds_ini(),
             'pilot_en_leg01_props': pilot_en.EngLegalOne(core=self.core).get_file_sounds_ini(),
@@ -79,8 +80,25 @@ class PilotManager:
                 'props': DIVIDER.join(mission_props),
             }).encode('utf-8'),
         }
+        files.update(cargo_dispatch.english_recordings(english_dispatcher))
         project = Path(__file__).resolve().parents[2]
         return compile_dispatchers(project, data_folder, files, output=project/'results/dispatcher_files')
+
+    def prepare_cargo_dispatch_audio(self):
+        # Record only freight phrases and missing commodity names. The regular
+        # dispatcher already has the spoken base names.
+        goods = {item.get_msg_id_prefix() for item in self.core.store.get_commodities()}
+        for voice in (MaleDispatcher, dispatcher_en.EngMaleDispatcher):
+            pilot = voice(self.core)
+            lines = []
+            for line in pilot.get_dynamic_lines():
+                code = line.get_code()
+                if code.startswith('cr_') or code in goods:
+                    lines.append(line)
+
+            TempPilot.prepare_temp_folders(pilot)
+            TempPilot.fill_audio(pilot, skip=True, lines=lines)
+            TempPilot.fill_files_for_xml(pilot, russian=pilot.SOURCE_LANG == 'ru', lines=lines)
 
     def prepare_pilots_audio(self):
         for a_pilot in pilot_en.EnglishShipVoice.subclasses:

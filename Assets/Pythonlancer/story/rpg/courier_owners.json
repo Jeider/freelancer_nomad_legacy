@@ -281,7 +281,7 @@
       "name_ru": "Планета Бисмарк",
       "name_en": "Planet Bismarck",
       "group": "rm0216",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "rpg_biz_contact",
       "appearance": {
         "head": "br_brighton_head",

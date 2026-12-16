@@ -102,7 +102,7 @@ WALKER_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '255, 255, 255',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -124,8 +124,9 @@ class StutDebrisZone3(StutMember, zones.DebrisZone):
 class StutBaseDebrisManufactoring(main_objects.DebrisManufactoring):
     ALIAS = 'deb'
     ROTATE_RANDOM = True
-    ARCHETYPE = 'mplatform'
+    ARCHETYPE = 'mplatform_cargo'
     LOADOUT = 'mplatform_rh_debris'
+    CARGO_MARKET = 'rh_stut_04_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -140,6 +141,8 @@ class StutBaseDebrisManufactoring(main_objects.DebrisManufactoring):
 class StutDebrisFactory1(StutMember, StutBaseDebrisManufactoring):
     INDEX = 2
     BASE_INDEX = 51
+    CARGO_EXPORTS = [ALLOY_HEAVY, STATION_PANELS]
+    CARGO_IMPORTS = [METAL, IRON]
     ASTEROID_ZONES = [
         StutDebrisZone2,
     ]
@@ -155,6 +158,8 @@ class StutDebrisFactory1(StutMember, StutBaseDebrisManufactoring):
 class StutDebrisFactory2(StutMember, StutBaseDebrisManufactoring):
     INDEX = 3
     BASE_INDEX = 52
+    CARGO_EXPORTS = [ALLOY_CONDUCTOR, ALLOY_TEMPERATURE]
+    CARGO_IMPORTS = [COPPER, TITANIUM]
     ASTEROID_ZONES = [
         StutDebrisZone3,
     ]
@@ -200,6 +205,7 @@ class StutBaseSolarPlant(main_objects.SolarPlant):
     ROTATE_RANDOM = True
     ARCHETYPE = 'solar_plant_old'
     LOADOUT = 'solar_plant_rh'
+    CARGO_MARKET = 'rh_stut_06_base'
     INTERIOR_CLASS = interior.EquipDeckInterior
     DEFENCE_LEVEL = None
     LOCKED_DOCK = True
@@ -219,38 +225,38 @@ class StutBaseMinesZone(zones.AsteroidZone):
     INTERFERENCE = 0.1
     DRAG_MODIFIER = 1.5
     PROPERTY_FLAGS = 4128
-
-
-class StutSolarMinesZone1(StutMember, StutBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 1
-
-
-class StutSolarMinesZone2(StutMember, StutBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 2
-
-
-class StutSolarMinesZone3(StutMember, StutBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 3
-
-
-class StutSolarMinesZone4(StutMember, StutBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 4
-
-
-class StutSolarMinesZone5(StutMember, StutBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 5
+#
+#
+# class StutSolarMinesZone1(StutMember, StutBaseMinesZone):
+#     ALIAS = 'solar'
+#     INDEX = 1
+#
+#
+# class StutSolarMinesZone2(StutMember, StutBaseMinesZone):
+#     ALIAS = 'solar'
+#     INDEX = 2
+#
+#
+# class StutSolarMinesZone3(StutMember, StutBaseMinesZone):
+#     ALIAS = 'solar'
+#     INDEX = 3
+#
+#
+# class StutSolarMinesZone4(StutMember, StutBaseMinesZone):
+#     ALIAS = 'solar'
+#     INDEX = 4
+#
+#
+# class StutSolarMinesZone5(StutMember, StutBaseMinesZone):
+#     ALIAS = 'solar'
+#     INDEX = 5
 
 
 class StutSolarPlant1(StutMember, StutBaseSolarPlant):
     INDEX = 1
     BASE_INDEX = 61
     ASTEROID_ZONES = [
-        StutSolarMinesZone1,
+        # StutSolarMinesZone1,
     ]
     RU_NAME = MS('Солн.генератор Тюбинген', 'Solar Plant Tübingen ')
     MISC_EQUIP_TYPE = RH_PIRATE
@@ -264,7 +270,7 @@ class StutSolarPlant2(StutMember, StutBaseSolarPlant):
     INDEX = 2
     BASE_INDEX = 62
     ASTEROID_ZONES = [
-        StutSolarMinesZone2,
+        # StutSolarMinesZone2,
     ]
     RU_NAME = MS('Солн.генератор Хейльбронн', 'Solar Plant Heilbronn')
     MISC_EQUIP_TYPE = RH_PIRATE
@@ -278,7 +284,7 @@ class StutSolarPlant3(StutMember, StutBaseSolarPlant):
     INDEX = 3
     BASE_INDEX = 63
     ASTEROID_ZONES = [
-        StutSolarMinesZone3,
+        # StutSolarMinesZone3,
     ]
     RU_NAME = MS('Солн.генератор Кобленц', 'Solar Plant Koblenz')
     MISC_EQUIP_TYPE = RH_PIRATE
@@ -292,7 +298,7 @@ class StutSolarPlant4(StutMember, StutBaseSolarPlant):
     INDEX = 4
     BASE_INDEX = 64
     ASTEROID_ZONES = [
-        StutSolarMinesZone4,
+        # StutSolarMinesZone4,
     ]
     RU_NAME = MS('Солн.генератор Хамм', 'Solar Plant Hamm')
     MISC_EQUIP_TYPE = RH_PIRATE
@@ -306,7 +312,7 @@ class StutSolarPlant5(StutMember, StutBaseSolarPlant):
     INDEX = 5
     BASE_INDEX = 65
     ASTEROID_ZONES = [
-        StutSolarMinesZone5,
+        # StutSolarMinesZone5,
     ]
     RU_NAME = MS('Солн.генератор Кассель', "Solar Plant Kassel")
     MISC_EQUIP_TYPE = RH_PIRATE
@@ -314,60 +320,6 @@ class StutSolarPlant5(StutMember, StutBaseSolarPlant):
         Q.Power(RH_CIV, eq_classes=markets.SECRET3),
         Q.Shield(RH_PIRATE, eq_classes=markets.SECRET2),
     )
-
-
-class StutSolarSupriseRewards(StutMember, mineable.DefaultSupriseRewardsGroup):
-    NAME = 'rh_stut_solar_suprise'
-    SOLAR = suprise.RheinlandMiscFighter
-    REWARD_ITEM = None
-    ULTRA_REWARD_BASES = [
-        StutSolarPlant1,
-        StutSolarPlant2,
-        StutSolarPlant3,
-        StutSolarPlant4,
-        StutSolarPlant5,
-    ]
-
-
-class StutSolarSupriseField(mineable.DefaultField):
-    BOX_SIZE = 400
-    DENSITY_MULTIPLER = 4
-    DRIFT_X = 0.5
-    DRIFT_Y = 0.5
-    DRIFT_Z = 0.5
-    EMPTY_CHANCE = 0.2
-
-
-class StutBaseSolarSupriseRewardField(mineable.SupriseRewardField):
-    ALIAS = 'solar'
-    FIELD_CLASS = StutSolarSupriseField
-    REWARDS_GROUP_CLASS = StutSolarSupriseRewards
-    ULTRA_REWARD = True
-
-
-class StutSolarSupriseRewardField1(StutMember, StutBaseSolarSupriseRewardField):
-    INDEX = 1
-    ULTRA_BASE = StutSolarPlant1
-
-
-class StutSolarSupriseRewardField2(StutMember, StutBaseSolarSupriseRewardField):
-    INDEX = 2
-    ULTRA_BASE = StutSolarPlant2
-
-
-class StutSolarSupriseRewardField3(StutMember, StutBaseSolarSupriseRewardField):
-    INDEX = 3
-    ULTRA_BASE = StutSolarPlant3
-
-
-class StutSolarSupriseRewardField4(StutMember, StutBaseSolarSupriseRewardField):
-    INDEX = 4
-    ULTRA_BASE = StutSolarPlant4
-
-
-class StutSolarSupriseRewardField5(StutMember, StutBaseSolarSupriseRewardField):
-    INDEX = 5
-    ULTRA_BASE = StutSolarPlant5
 
 
 class StutSun(StutMember, main_objects.Sun):
@@ -402,6 +354,8 @@ class StutDockring(StutMember, main_objects.LargePlanetDockring):
             meta.ProduceCheap(PROD_MACHINES),
             meta.ProduceNormal(JUMPGATE_PARTS),
             meta.ProduceNormal(POLYMERS),
+            meta.Consume(CATALYSTS),
+            meta.Consume(DRIVES),
         ]
     )
 
@@ -422,6 +376,12 @@ class StutShipyard(StutMember, main_objects.Shipyard):
     INTERIOR_CLASS = interior.OutpostInterior
     DEALERS = dealers.RheinlandMilitaryDealers
     RU_NAME = MS('Верфь Росток', 'Rostock Shipyard')
+
+    BASE_PROPS = meta.Shipyard(
+        objectives=[
+            meta.ProduceNormal(MECH_RETURN),
+        ]
+    )
 
 
 class StutMegabase(StutMember, main_objects.LargeStation):
@@ -445,6 +405,8 @@ class StutMegabase(StutMember, main_objects.LargeStation):
             meta.ProduceBad(ALLOY_CONDUCTOR),
             meta.ProduceBad(ENGINE_PARTS),
             meta.SupportBattleships(),
+            meta.ProduceBest(CABINS),
+            meta.Consume(DRIVES),
         ]
     )
 
@@ -466,6 +428,12 @@ class StutLuxuryDockring(StutMember, main_objects.ResortPlanetDockring):
     DEALERS = dealers.RheinlandPlanetDealers
     SHIP_SET = markets.ShipSet('bw_fighter')
     RU_NAME = MS('Планета Баден-Баден', 'Planet Baden-Baden')
+
+    BASE_PROPS = meta.ResortPlanet(
+        objectives=[
+            meta.ProduceCheap(ORGANICS),
+        ]
+    )
 
 
 class StutNebulaPirates(StutMember, main_objects.PirateStation):

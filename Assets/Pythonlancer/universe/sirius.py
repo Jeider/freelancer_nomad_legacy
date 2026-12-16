@@ -909,7 +909,7 @@ class lair_enter(system.StorySystem, system.SiriusSystem):
 class monkey(system.StorySystem, system.SiriusSystem):
     NAME = 'monkey'
     DIRECT_TEMPLATE_NAME = 'mnk_dev'
-    RU_NAME = MS('Обезъянья неизвестная', "Monkey's monkown")
+    RU_NAME = MS('Обезьянья неизвестная', "Monkey's monkown")
     CONTENT = monkey_content
 
     ALLOW_SYNC = True

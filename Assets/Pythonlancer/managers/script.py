@@ -12,7 +12,7 @@ SCRIPT_SUBFOLDER = 'script'
 
 SUBTITLES_TEMPLATE = '''<?xml version="1.0" encoding="UTF-8"?>
 
-<Subtitles>
+<Subtitles{language}>
 
 {subtitles}
 
@@ -25,6 +25,7 @@ class ScriptManager(object):
     def __init__(self, ids=None, core=None):
         self.core = core
 
+        self.missing_subtitles = []
         self.script_missions_db = {}
         self.script_missions_list = []
 
@@ -59,12 +60,37 @@ class ScriptManager(object):
                     SCRIPT_SUBFOLDER, mission.get_actor_file_link(actor), mission.get_story_script(actor)
                 )
 
+    def get_localized_subtitles(self, sounds):
+        from text.equipment.i18n import LANGUAGES
+        from text.i18n import load_language
+
+        self.missing_subtitles.clear()
+        for language in LANGUAGES:
+            translations = load_language(language, 'subtitles')
+            subtitles = []
+            for sound, root in sounds:
+                text = translations.get(sound.name) or ''
+                if not text.strip():
+                    text = sound.line.get_subtitle_text(russian=False) or ''
+                    fallback = 'en'
+                    if not text.strip():
+                        text = sound.line.get_subtitle_text(russian=True)
+                        fallback = 'ru'
+                    self.missing_subtitles.append(f'{language} | subtitles | {sound.name} | {fallback}')
+                subtitles.append(sound.get_subtitle_content(root=root, translation=text))
+            content = SUBTITLES_TEMPLATE.format(
+                language=f' language="{language}"',
+                subtitles=SINGLE_DIVIDER.join(subtitles)
+            )
+            yield language, content.encode('utf-8')
+
     def write_script_sounds(self, build_folder, russian):
         data_folder = DataFolder(build_to_folder=build_folder)
         cutscene_sounds_ini_ru = []
         cutscene_sounds_ini_en = []
         subtitles_ru = []
         subtitles_en = []
+        subtitle_sounds = []
         ru_voice_ini = []
         en_voice_ini = []
         for mission in self.script_missions_list:
@@ -73,6 +99,7 @@ class ScriptManager(object):
                     cutscene_sounds_ini_ru.append(sound.get_cutscene_ini())
                     cutscene_sounds_ini_en.append(sound.get_cutscene_ini(russian=False))
                     if mission.SYNC_SUBS:
+                        subtitle_sounds.append((sound, ''))
                         subtitles_ru.append(sound.get_subtitle_content(russian=True))
                         subtitles_en.append(sound.get_subtitle_content(russian=False))
 
@@ -85,11 +112,9 @@ class ScriptManager(object):
             if mission.SYNC_SUBS:
                 for voice in ru_space_voices:
                     for sound in voice.get_sounds():
-                        # if sound.use_in_cinematic():
-                        subtitles_ru.append(sound.get_subtitle_content(
-                            russian=True,
-                            root=mission.get_voice_root_for_sound(sound, suffix='')
-                        ))
+                        root = mission.get_voice_root_for_sound(sound, suffix='')
+                        subtitle_sounds.append((sound, root))
+                        subtitles_ru.append(sound.get_subtitle_content(russian=True, root=root))
                 for voice in en_space_voices:
                     for sound in voice.get_sounds():
                         #if sound.use_in_cinematic():
@@ -125,13 +150,16 @@ class ScriptManager(object):
         )
 
         data_folder.sync_subtitles(
-            SUBTITLES_TEMPLATE.format(subtitles=SINGLE_DIVIDER.join(subtitles_ru)),
+            SUBTITLES_TEMPLATE.format(language='', subtitles=SINGLE_DIVIDER.join(subtitles_ru)),
             name='subtitles_ru.xml',
         )
         data_folder.sync_subtitles(
-            SUBTITLES_TEMPLATE.format(subtitles=SINGLE_DIVIDER.join(subtitles_en)),
+            SUBTITLES_TEMPLATE.format(language='', subtitles=SINGLE_DIVIDER.join(subtitles_en)),
             name='subtitles_en.xml',
         )
+
+        for language, content in self.get_localized_subtitles(subtitle_sounds):
+            data_folder.sync_localization(language, 'subtitles', content)
 
     def get_actors_meta(self):
         actors_lines = {}

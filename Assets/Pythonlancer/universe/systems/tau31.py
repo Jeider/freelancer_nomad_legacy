@@ -18,7 +18,7 @@ from universe import faction
 from universe.content import mineable
 from templates.nebula import tau31_nebula
 from templates.nebula import exclusion
-from templates.solar import gas_crystal
+from templates.solar import asteroid
 from templates.solar import hackable
 
 from templates.dockable import gas_miner
@@ -90,7 +90,7 @@ EDGE_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '110, 130, 110',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 EDGE_EXCLUSION_PARAMS_NEAR = {
@@ -98,7 +98,7 @@ EDGE_EXCLUSION_PARAMS_NEAR = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '110, 130, 110',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -135,11 +135,23 @@ class Tau31Station(Tau31Member, main_objects.GasMiningStation):
     INTERIOR_CLASS = interior.StationInterior
     DEALERS = dealers.LibertyCivilianDealers
 
+    TRADE_POINT_ORIENTS = [0]
+    TRADE_POINT_ADJUST_ROOT_ORIENT = True
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_Z = 450
+    TRADE_POINT_Y = -300
+
     RU_NAME = MS('Станция Колорадо', 'Colorado Station')
 
     NEBULA_EXCLUSION_ZONE_SIZE = 5000
     EXCLUSION_PARAMS = EDGE_EXCLUSION_PARAMS
     NEBULA_ZONES = [Tau31Nebula]
+
+    BASE_PROPS = meta.GasMiningStation(
+        objectives=[
+            meta.ProduceNormal(REAGENTS),
+        ]
+    )
 
 
 class Tau31Battleship(Tau31Member, main_objects.LibertyBattleship):
@@ -401,9 +413,9 @@ class Tau31GasMiner5(Tau31Member, Tau31BaseLibertyGasMiner):
     )
 
 
-class Tau31SimpleCrystalRewards(Tau31Member, mineable.DefaultGasCrystalRewardsGroup):
-    NAME = 'Tau31_gascryst_simple1'
-    SOLAR = gas_crystal.SimpleCrystalAsteroid
+class Tau31SimpleCrystalRewards(Tau31Member, mineable.AsteroidRewardsGroupUltra):
+    NAME = 'tau31_gascryst_simple1'
+    SOLAR = asteroid.AsteroidIceNormal
     REWARD_ITEM = 'comm_gas_balloons'
     ULTRA_REWARD_BASES = [
         Tau31GasMiner1,
@@ -423,7 +435,7 @@ class Tau31SimpleCrystalField(mineable.DefaultField):
     EMPTY_CHANCE = 0.3
 
 
-class Tau31BaseSimpleGasCrystalField(mineable.GasCrystalRewardField):
+class Tau31BaseSimpleGasCrystalField(mineable.AsteroidCrystalRewardField):
     FIELD_CLASS = Tau31SimpleCrystalField
     REWARDS_GROUP_CLASS = Tau31SimpleCrystalRewards
     MEDIUM_REWARD_CHANCE = 0.5
@@ -484,9 +496,9 @@ class Tau31AbandonedMiner2(Tau31Member, Tau31BaseAbandonedMiner):
     )
 
 
-class Tau31ComplexCrystalRewards(Tau31Member, mineable.DefaultGasCrystalRewardsGroup):
+class Tau31ComplexCrystalRewards(Tau31Member, mineable.AsteroidRewardsGroupUltra):
     NAME = 'Tau31_gascryst_complex1'
-    SOLAR = gas_crystal.ComplexCrystalAsteroid
+    SOLAR = asteroid.AsteroidIceInsane
     REWARD_ITEM = 'comm_gas_balloons'
     ULTRA_REWARD_BASES = [
         Tau31AbandonedMiner1,
@@ -500,9 +512,13 @@ class Tau31ComplexCrystalField(mineable.DefaultField):
     DRIFT_X = 0.3
     DRIFT_Y = 0.5
     DRIFT_Z = 0.3
+    ROTATE_X_MIN = 0
+    ROTATE_X_MAX = 0
+    ROTATE_Z_MIN = 0
+    ROTATE_Z_MAX = 0
 
 
-class Tau31BaseComplexGasCrystalField(mineable.ComplexGasCrystalRewardField):
+class Tau31BaseComplexGasCrystalField(mineable.AsteroidComplexCrystalRewardField):
     FIELD_CLASS = Tau31ComplexCrystalField
     REWARDS_GROUP_CLASS = Tau31ComplexCrystalRewards
     MEDIUM_REWARD_CHANCE = 0.5

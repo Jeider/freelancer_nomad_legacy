@@ -410,24 +410,366 @@ class Static:
         self.ru_name = ru_name
 
 
+# Freight dispatcher. Radio and captions use the same ten variants per cue.
+CARGO_DISPATCH = {
+    'collect': [
+        Static(239330, MS('Заберите контейнеры в точке «%s0».',
+                          'Collect the containers at %s0.')),
+        Static(239331, MS('Следуйте на погрузку. Пункт выдачи — %s0.',
+                          'Head to the pickup point, %s0.')),
+        Static(239332, MS('Пункт погрузки — %s0.',
+                          'Load the containers at %s0.')),
+        Static(239333, MS('За следующей партией направляйтесь к точке «%s0».',
+                          'Your next pickup is at %s0.')),
+        Static(239334, MS('Новые контейнеры ждут вас в точке «%s0».',
+                          'Containers are ready for pickup at %s0.')),
+        Static(239335, MS('Пора на погрузку. Ваш ориентир — %s0.',
+                          'Your loading point is %s0.')),
+        Static(239336, MS('Получите контейнеры в точке «%s0».',
+                          'Pick up the containers at %s0.')),
+        Static(239337, MS('Трент, следующий пункт погрузки — %s0.',
+                          'Trent, your next pickup point is %s0.')),
+        Static(239338, MS('Держите курс на пункт выдачи «%s0».',
+                          'Set course for the pickup point, %s0.')),
+        Static(239339, MS('Вас ждут на погрузку в точке «%s0».',
+                          'You are expected for loading at %s0.')),
+    ],
+    'deliver': [
+        Static(239340, MS('Следуйте к получателю. Следующая остановка — %s0.',
+                          'Proceed to the next delivery point, %s0.')),
+        Static(239341, MS('Трент, вас ждут в точке «%s0».',
+                          'Trent, they are expecting you at %s0.')),
+        Static(239342, MS('Доставьте контейнеры в пункт «%s0».',
+                          'Deliver the containers to %s0.')),
+        Static(239343, MS('Возьмите курс на точку «%s0».',
+                          'Set course for %s0.')),
+        Static(239344, MS('Отправляйтесь на разгрузку. Пункт приёма — %s0.',
+                          'Head to the unloading point, %s0.')),
+        Static(239345, MS('Вас ждут на разгрузку в точке «%s0».',
+                          'They are ready to unload at %s0.')),
+        Static(239346, MS('Пора в путь. Ваш следующий пункт — %s0.',
+                          'Time to depart. Your next stop is %s0.')),
+        Static(239347, MS('Следуйте к точке «%s0».',
+                          'Proceed to %s0.')),
+        Static(239348, MS('Сдайте контейнеры в точке «%s0».',
+                          'Drop off the containers at %s0.')),
+        Static(239349, MS('Трент, держите курс на пункт приёма «%s0».',
+                          'Trent, head for the delivery point, %s0.')),
+    ],
+    'license': [
+        Static(239350, MS('Диспетчерская. Подлетите к терминалу А на восемьсот метров. Нажмите «Связь» и выберите транспорт, затем контракт.',
+                          'Dispatch here. Get within eight hundred metres of terminal A. Hail it to select a ship, then a contract.')),
+        Static(239351, MS('Трент, лицензия оформлена. Вызовите терминал А. Выберите транспорт и подходящий рейс.',
+                          'Trent, your license is ready. Hail terminal A to choose a ship and a job.')),
+        Static(239352, MS('Подойдите к терминалу А на восемьсот метров. Откройте «Связь», затем «Выбор транспорта».',
+                          'Approach within eight hundred metres of terminal A. Click Hail, then Select transport.')),
+        Static(239353, MS('Вас допустили к перевозкам. По связи с терминалом А выберите корабль, затем контракт.',
+                          'Cleared for freight operations. Hail terminal A to choose a ship, then a contract.')),
+        Static(239354, MS('Транспорт выдаёт терминал А. Свяжитесь с ним и выберите корабль для рейса.',
+                          'Terminal A issues transports. Hail it to choose a ship for your run.')),
+        Static(239355, MS('Трент, начинайте с терминала А. Вызовите его и выберите транспорт. Затем оформите заказ.',
+                          'Trent, start at terminal A. Hail it and select a transport, then take a job.')),
+        Static(239356, MS('Свяжитесь с терминалом А в пределах восьмисот метров. Сначала выберите корабль, потом рейс.',
+                          'Hail terminal A within eight hundred metres. Choose your ship first, then your job.')),
+        Static(239357, MS('Мистер Трент, свяжитесь с терминалом А. После выбора транспорта откроется список рейсов.',
+                          'Mr. Trent, hail terminal A. Choose a transport to see the available jobs.')),
+        Static(239358, MS('Выберите терминал А. Нажмите «Связь» и запросите транспорт. Затем выберите контракт.',
+                          'Target terminal A. Click Hail to request a transport, then choose a contract.')),
+        Static(239359, MS('Торговое управление на связи. Вызовите терминал А для выбора транспорта и рейса.',
+                          'Trade authority here. Hail terminal A to choose your transport and route.')),
+    ],
+    'request_pickup': [
+        Static(239360, MS('Вы на месте. Нажмите «Связь» и выберите «Получить груз».',
+                          'You are in range. Click Hail and choose Collect cargo.')),
+        Static(239361, MS('Для выдачи свяжитесь с отправителем. Выберите «Получить груз».',
+                          'Hail the shipper and choose Collect cargo.')),
+        Static(239362, MS('Выберите отмеченный объект. В меню связи нажмите «Получить груз».',
+                          'Target the marked facility. Select Collect cargo from the Hail menu.')),
+        Static(239363, MS('Трент, запросите выдачу через связь. Команда «Получить груз».',
+                          'Trent, request pickup. Hail the facility and choose Collect cargo.')),
+        Static(239364, MS('Груз готов к выдаче. Вызовите отправителя и нажмите «Получить груз».',
+                          'Cargo ready. Hail the shipper and select Collect cargo.')),
+        Static(239365, MS('Вы в зоне погрузки. По связи запросите «Получить груз».',
+                          'You are in the loading area. Use Hail to request Collect cargo.')),
+        Static(239366, MS('Ожидаем запрос на выдачу. Нажмите «Получить груз» в меню связи.',
+                          'Awaiting your pickup request. Select Collect cargo in the Hail menu.')),
+        Static(239367, MS('Можно запросить погрузку. Вызовите объект и выберите «Получить груз».',
+                          'Ready for loading. Hail the facility and choose Collect cargo.')),
+        Static(239368, MS('Здесь нужно забрать партию. Через «Связь» выберите «Получить груз».',
+                          'This is your pickup. Click Hail and select Collect cargo.')),
+        Static(239369, MS('Подтвердите получение по связи. Нужна команда «Получить груз».',
+                          'Confirm pickup over comms. Use the Collect cargo command.')),
+    ],
+    'request_delivery': [
+        Static(239370, MS('Вы на месте. Нажмите «Связь» и выберите «Сдать груз».',
+                          'You are in range. Click Hail and choose Deliver cargo.')),
+        Static(239371, MS('Вызовите получателя. В меню связи выберите «Сдать груз».',
+                          'Hail the receiver and select Deliver cargo.')),
+        Static(239372, MS('Трент, запросите разгрузку. Через «Связь» нажмите «Сдать груз».',
+                          'Trent, request unloading. Click Hail, then Deliver cargo.')),
+        Static(239373, MS('Получатель на связи. Выберите «Сдать груз».',
+                          'The receiver is in range. Select Deliver cargo.')),
+        Static(239374, MS('Вы в зоне выгрузки. Запросите по связи «Сдать груз».',
+                          'You are in the unloading area. Use Hail and select Deliver cargo.')),
+        Static(239375, MS('Здесь ждут вашу поставку. Вызовите объект и нажмите «Сдать груз».',
+                          'Your shipment is expected here. Hail the facility and select Deliver cargo.')),
+        Static(239376, MS('Пора разгружаться. По связи выберите «Сдать груз».',
+                          'Time to unload. Open the Hail menu and choose Deliver cargo.')),
+        Static(239377, MS('Запросите разрешение на сдачу. В меню связи нажмите «Сдать груз».',
+                          'Request delivery clearance. Choose Deliver cargo in the Hail menu.')),
+        Static(239378, MS('Выберите отмеченную цель. Нажмите «Связь», затем «Сдать груз».',
+                          'Select the marked target. Click Hail, then Deliver cargo.')),
+        Static(239379, MS('Место приёмки рядом. Свяжитесь с получателем и выберите «Сдать груз».',
+                          'You are near the drop-off. Hail the receiver and select Deliver cargo.')),
+    ],
+    'leave': [
+        Static(239380, MS('Остановите транспорт и перейдите на личный корабль.',
+                          'Stop the transport and switch to your own ship.')),
+        Static(239381, MS('Покиньте транспорт для перегрузки контейнеров.',
+                          'Leave the transport to transfer the containers.')),
+        Static(239382, MS('Перейдите на личный корабль. Можете начинать.',
+                          'Switch to your own ship. You can begin.')),
+        Static(239383, MS('Трент, оставьте транспорт здесь и пересядьте на свой корабль.',
+                          'Trent, leave the transport here and switch to your own ship.')),
+        Static(239384, MS('Остановитесь и покиньте транспорт.',
+                          'Come to a stop and leave the transport.')),
+        Static(239385, MS('Запрос принят. Пересядьте на свой корабль.',
+                          'Request approved. Switch to your own ship.')),
+        Static(239386, MS('Оставьте транспорт у места перегрузки. Вылетайте на своём корабле.',
+                          'Leave the transport here and launch in your own ship.')),
+        Static(239387, MS('Переходите на свой корабль. Разрешение получено.',
+                          'Return to your own ship. You have clearance.')),
+        Static(239388, MS('Для перегрузки покиньте транспорт.',
+                          'Leave the transport to begin the transfer.')),
+        Static(239389, MS('Трент, переходите на личный корабль.',
+                          'Trent, switch to your own ship.')),
+    ],
+    'board': [
+        Static(239390, MS('Вернитесь на транспорт и продолжайте рейс.',
+                          'Board the transport and continue your run.')),
+        Static(239391, MS('Пересядьте на транспорт. Пора отправляться.',
+                          'Board the transport. Time to leave.')),
+        Static(239392, MS('Транспорт готов. Возвращайтесь на борт.',
+                          'Your transport is ready. Get back aboard.')),
+        Static(239393, MS('Трент, займите место за штурвалом транспорта.',
+                          'Trent, take the controls of your transport.')),
+        Static(239394, MS('Вернитесь на борт транспорта.',
+                          'Return to the transport.')),
+        Static(239395, MS('Садитесь на транспорт и выдвигайтесь.',
+                          'Board the transport and get underway.')),
+        Static(239396, MS('Пора в путь. Возвращайтесь на транспорт.',
+                          'Time to go. Return to your transport.')),
+        Static(239397, MS('Продолжайте рейс на транспорте.',
+                          'Continue the run aboard your transport.')),
+        Static(239398, MS('Возвращайтесь за штурвал транспорта.',
+                          'Take the controls of your transport again.')),
+        Static(239399, MS('Трент, возвращайтесь на борт для отправления.',
+                          'Trent, get back aboard for departure.')),
+    ],
+    'wrong': [
+        Static(239400, MS('Этот груз здесь не ждут. Верните его на крепление и снимите отмеченный контейнер.',
+                          'That load is for another stop. Put it back and take a marked container.')),
+        Static(239401, MS('Проверьте накладную. Здесь нужны контейнеры в зелёных рамках.',
+                          'Check the manifest. Deliver the containers marked in green here.')),
+        Static(239402, MS('Вы сняли другой груз. Закрепите его обратно и сверьтесь со списком справа.',
+                          'Wrong cargo. Put it back and check the list on the right.')),
+        Static(239403, MS('Этот контейнер везём дальше. Для сдачи выберите груз в зелёной рамке.',
+                          'That container stays aboard. Choose one marked in green for delivery.')),
+        Static(239404, MS('Трент, получатель ждёт другую партию. Список товаров справа вверху.',
+                          'Trent, the receiver expects a different shipment. Check the list at the top right.')),
+        Static(239405, MS('Отказ в приёмке. Сверьте груз с текущим заданием.',
+                          'Delivery refused. Check the cargo against your current task.')),
+        Static(239406, MS('Оставьте этот груз на борту. Снимите контейнер с зелёной отметкой.',
+                          'Keep this load aboard. Take a container with a green marker.')),
+        Static(239407, MS('Этот груз в заявку не входит. Верните контейнер на свободное крепление.',
+                          'This cargo is outside the order. Return it to a free mount.')),
+        Static(239408, MS('Проверьте маркировку. К сдаче принимают груз в зелёных рамках.',
+                          'Check the markings. Cargo for this stop is marked in green.')),
+        Static(239409, MS('Ошибка при разгрузке. Сверьтесь со списком и замените контейнер.',
+                          'Unloading error. Check the list and switch containers.')),
+    ],
+    'paid': [
+        Static(239410, MS('Все поставки приняты. Оплата перечислена. Спасибо за работу, Трент.',
+                          'All deliveries confirmed. Payment transferred. Good work, Trent.')),
+        Static(239411, MS('Рейс завершён. Деньги на вашем счёте.',
+                          'Run complete. Payment is in your account.')),
+        Static(239412, MS('Заказ выполнен. Перевод подтверждён.',
+                          'Order complete. Transfer confirmed.')),
+        Static(239413, MS('Груз принят полностью. Мистер Трент, оплата отправлена.',
+                          'Shipment received in full. Payment sent, Mr. Trent.')),
+        Static(239414, MS('Расчёт произведён. Спасибо за доставку.',
+                          'Payment complete. Thank you for the delivery.')),
+        Static(239415, MS('Последний контейнер приняли. Работа оплачена.',
+                          'Final container received. Payment issued.')),
+        Static(239416, MS('Контракт закрыт. Вознаграждение перечислено.',
+                          'Contract closed. Fee transferred.')),
+        Static(239417, MS('Доставка подтверждена. Проверьте поступление на счёт.',
+                          'Delivery confirmed. Check your account for payment.')),
+        Static(239418, MS('Всё по накладной. Оплату перевели.',
+                          'Manifest complete. Payment transferred.')),
+        Static(239419, MS('Поставка завершена. Трент, вы получили оплату за рейс.',
+                          'Shipment complete. Trent, you have been paid for the run.')),
+    ],
+    'failed': [
+        Static(239420, MS('Контракт прерван. Прекратите грузовые операции.',
+                          'Contract interrupted. Stop cargo operations.')),
+        Static(239421, MS('Рейс отменён. Заявка закрыта.',
+                          'Run cancelled. Order closed.')),
+        Static(239422, MS('Задание прекращено. Остановите перегрузку.',
+                          'Assignment terminated. Stop handling cargo.')),
+        Static(239423, MS('Доставка отменена. Дальнейших указаний по рейсу не будет.',
+                          'Delivery cancelled. No further orders for this run.')),
+        Static(239424, MS('Трент, заказ снят. Прервите доставку.',
+                          'Trent, the order has been withdrawn. Stop the delivery.')),
+        Static(239425, MS('Рейс закрыт без выполнения. Грузовые работы прекращены.',
+                          'Run closed without completion. Freight operations are over.')),
+        Static(239426, MS('Передача груза остановлена. Контракт аннулирован.',
+                          'Cargo transfer stopped. Contract cancelled.')),
+        Static(239427, MS('Диспетчерская. Поставка отменена.',
+                          'Dispatch here. Shipment cancelled.')),
+        Static(239428, MS('Мистер Трент, рейс прерван. Задание закрыто.',
+                          'Mr. Trent, the run has been interrupted. Assignment closed.')),
+        Static(239429, MS('Заявка на перевозку снята. Операции завершены.',
+                          'Freight order withdrawn. Operations ended.')),
+    ],
+    'magnet': [
+        Static(239430, MS('Загрузите контейнеры на транспорт.',
+                          'Load the containers onto your transport.')),
+        Static(239431, MS('Приступайте к погрузке контейнеров.',
+                          'Begin loading the containers.')),
+        Static(239432, MS('Заберите контейнеры и закрепите их на транспорте.',
+                          'Collect the containers and secure them on the transport.')),
+        Static(239433, MS('Погрузите выделенные контейнеры на борт.',
+                          'Load the marked containers.')),
+        Static(239434, MS('Разрешаю погрузку. Закрепите контейнеры на транспорте.',
+                          'Cleared to load. Secure the containers on your transport.')),
+        Static(239435, MS('Контейнеры готовы. Перенесите их на транспорт.',
+                          'The containers are ready. Move them onto your transport.')),
+        Static(239436, MS('Трент, можете загружать контейнеры.',
+                          'Trent, you can start loading.')),
+        Static(239437, MS('Забирайте контейнеры. Ждём окончания погрузки.',
+                          'Pick up the containers. We will stand by until loading is complete.')),
+        Static(239438, MS('Начинайте погрузку на транспорт.',
+                          'Start loading your transport.')),
+        Static(239439, MS('Погрузка разрешена. Заберите контейнеры.',
+                          'Loading approved. Collect the containers.')),
+    ],
+    'unload': [
+        Static(239440, MS('Выгрузите отмеченные контейнеры.',
+                          'Unload the marked containers.')),
+        Static(239441, MS('Перенесите сюда контейнеры с зелёной отметкой.',
+                          'Transfer the containers marked in green.')),
+        Static(239442, MS('Приступайте к разгрузке.',
+                          'Begin unloading.')),
+        Static(239443, MS('Сдайте отмеченные контейнеры.',
+                          'Deliver the marked containers.')),
+        Static(239444, MS('Разгрузка разрешена. Снимайте отмеченные контейнеры.',
+                          'Cleared to unload. Remove the marked containers.')),
+        Static(239445, MS('Трент, начинайте разгрузку.',
+                          'Trent, start unloading.')),
+        Static(239446, MS('Снимите с транспорта контейнеры для этой остановки.',
+                          'Unload the containers for this stop.')),
+        Static(239447, MS('Приём открыт. Передайте отмеченные контейнеры.',
+                          'Ready to receive. Transfer the marked containers.')),
+        Static(239448, MS('Разрешаю выгрузку контейнеров.',
+                          'You are cleared to unload the containers.')),
+        Static(239449, MS('Разгрузите транспорт по отметкам.',
+                          'Unload the containers shown in green.')),
+    ],
+    'destination': [
+        Static(239470, MS('Конечный пункт рейса — %s0.',
+                          'Your final destination is %s0.')),
+        Static(239471, MS('Рейс завершится в точке «%s0».',
+                          'Your run ends at %s0.')),
+        Static(239472, MS('Последняя остановка на маршруте — %s0.',
+                          'The last stop on your route is %s0.')),
+        Static(239473, MS('Конечная точка маршрута — %s0.',
+                          'The route ends at %s0.')),
+        Static(239474, MS('Трент, ваш конечный пункт — %s0.',
+                          'Trent, your final stop is %s0.')),
+        Static(239475, MS('Заказ принят. Конечный пункт — %s0.',
+                          'Contract accepted. Your final destination is %s0.')),
+        Static(239476, MS('Последний получатель ждёт вас в точке «%s0».',
+                          'Your last delivery is to %s0.')),
+        Static(239477, MS('Маршрут подтверждён. Конечная остановка — %s0.',
+                          'Route confirmed. Your final stop is %s0.')),
+        Static(239478, MS('Трент, завершите рейс в точке «%s0».',
+                          'Trent, finish your run at %s0.')),
+        Static(239479, MS('Рейс подтверждён. Конечная точка — %s0.',
+                          'Run confirmed. The last delivery point is %s0.')),
+    ],
+}
+
+CARGO_INTAKE = [
+    Static(239450, MS('Подведите контейнер к свободному пазу терминала.',
+                      'Guide it to a free slot on the terminal.')),
+    Static(239451, MS('Заведите контейнер в нишу рудокопа под потолок.',
+                      'Guide it under the ceiling of the miner’s bay.')),
+    Static(239452, MS('Заведите контейнер под потолок нижнего отсека, между выступами.',
+                      'Guide it under the ceiling of the lower bay, between the protrusions.')),
+    Static(239453, MS('Подведите контейнер к торцу барабана с любой стороны.',
+                      'Guide it to either end of the drum.')),
+    Static(239468, MS('Подведите контейнер к круглому проёму в центре веера.',
+                      'Guide the container to the circular opening at the center of the array.')),
+]
+
+CARGO_MAGNET_HINT = Static(239469, MS('В меню спецоборудования включите режим магнита.',
+                                     'Select magnet mode in the special equipment menu.'))
+
+CARGO_FORMATS = [
+    CARGO_MAGNET_HINT,
+    Static(239454, MS('%!0 %s0', '%!0 %s0')),
+    Static(239455, MS('%!0 — см. список справа вверху.', '%!0 — see the list at the top right.')),
+    Static(239460, MS('%!0 — %s0 × %d0.', '%!0 — %s0 × %d0.')),
+    Static(239461, MS('%!0 — %s0 × %d0, %s1 × %d1.', '%!0 — %s0 × %d0, %s1 × %d1.')),
+    Static(239462, MS('%!0 — %s0 × %d0, %s1 × %d1, %s2 × %d2.', '%!0 — %s0 × %d0, %s1 × %d1, %s2 × %d2.')),
+    Static(239463, MS('%!0 — %s0 × %d0, %s1 × %d1, %s2 × %d2, %s3 × %d3.', '%!0 — %s0 × %d0, %s1 × %d1, %s2 × %d2, %s3 × %d3.')),
+]
+
 STATIC_NAMES = [
+    # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
+    Static(238494, MS('Форма торгового кольца', 'Trade lane ring shape')),  # TradeLaneShape
+    Static(238495, MS('Горизонтальная', 'Horizontal')),  # TradeLaneHorizontal
+    Static(238496, MS('Вертикальная', 'Vertical')),  # TradeLaneVertical
+    Static(238497, MS('Классическая', 'Classic')),  # TradeLaneClassic
+    Static(238498, MS('После перезапуска игры', 'Restart required')),  # TradeLaneRestart
+
+    *CARGO_INTAKE,
+    *CARGO_FORMATS,
     # Cargo route contracts
-    Static(238441, MS('Снабжение Омеги-15', 'Omega-15 supply run')),
-    Static(238442, MS('Четыре секции, восемь контейнеров.\n\nЗаберите припасы на терминале Бисмарка. Билефельду: ширпотреб, вода и снаряды — по одному контейнеру. Лейпцигу: три контейнера ширпотреба, один с водой и один с оружием.\n\nЗатем заберите восемь контейнеров ниобия у Матильды и доставьте на Мангейм. По 1000 единиц в контейнере.\n\nДля грузовых операций подлетите к терминалу на расстояние до 500 м и запросите разрешение через связь.', 'Four wagon sections, eight containers.\n\nCollect supplies at Bismarck terminal. Bielefeld: one container each of consumer goods, water and ammunition. Leipzig: three consumer goods, one water and one weapons container.\n\nThen collect eight niobium containers from Matilda and deliver them to Mannheim. Each container carries 1,000 units.\n\nApproach within 500 m and hail the terminal to authorize cargo operations.')),
+    Static(238441, MS('Бисмарк — Омега-15 — Мангейм', 'Bismarck to Mannheim via Omega-15')),
+    Static(238442, MS(
+        'Бисмарк → Билефельд → Лейпциг → Матильда → Мангейм\n\n'
+        'С терминала А Бисмарка отправляйтесь в Омегу-15 с восемью контейнерами. Оставьте три на аванпосте Билефельд и пять на станции Лейпциг.\n\n'
+        'Заберите восемь контейнеров у рудокопа «Матильда». Завершите рейс на станции Мангейм в Штутгарте.',
+        'Bismarck → Bielefeld → Leipzig → Matilda → Mannheim\n\n'
+        'Depart Bismarck Terminal A with eight containers. In Omega-15, deliver three to Bielefeld Outpost and five to Leipzig Station.\n\n'
+        'Collect eight containers from the Matilda miner. Make the final delivery to Mannheim Station in Stuttgart.')),
     Static(238443, MS('Запросить швартовку', 'Request mooring')),
     Static(238444, MS('Отшвартоваться', 'Release moorings')),
     Static(238445, MS('Грузовые контракты', 'Cargo contracts')),
     Static(238446, MS('Получить груз', 'Collect cargo')),
     Static(238447, MS('Сдать груз', 'Deliver cargo')),
-    Static(238448, MS('Подлетите к грузовому терминалу на расстояние до 500 м.', 'Approach within 500 m of the cargo terminal.')),
+    Static(238448, MS('Подлетите к грузовому терминалу на расстояние до 800 м.', 'Approach within 800 m of the cargo terminal.')),
     Static(238449, MS('Швартовка и проверка состава...', 'Mooring and inspecting the train...')),
     Static(238450, MS('Состав пришвартован. Можно вылететь для грузовых операций.', 'Train moored. You may launch to handle cargo.')),
     Static(238451, MS('Грузовая операция разрешена', 'Cargo operation authorized')),
-    Static(238452, MS('Подлетите к терминалу и примите контракт', 'Approach the terminal and accept a contract first')),
+    Static(238452, MS('Грузовая операция сейчас недоступна.', 'Cargo handling is unavailable right now.')),
+    Static(239480, MS('Терминал А — выберите транспорт, затем контракт.', 'Terminal A — choose a ship, then a contract.')),
+    Static(239481, MS('Выбор транспорта', 'Select transport')),
+    Static(239482, MS('Транспорт', 'Transport')),
+    Static(239483, MS('Длинный транспорт', 'Large transport')),
+    Static(239484, MS('Поезд — %d0 ваг.', 'Train — %d0 cars')),
+    Static(239485, MS('Мест для контейнеров — %d0', 'Container slots — %d0')),
+    Static(239486, MS('Груз крепится под корпусом. После подтверждения откроются подходящие контракты. Чтобы сменить транспорт, верните его пустым к пункту выдачи и завершите текущий рейс.',
+                      'Cargo mounts under the hull. Confirm to see contracts that fit. To change ships, finish your current job and return the empty transport to the pickup point.')),
+    Static(239487, MS('По два контейнера на вагон. После подтверждения откроются подходящие контракты. Для обмена завершите рейс и верните локомотив со всеми пустыми вагонами к пункту выдачи.',
+                      'Each car carries two containers. Confirm to see contracts that fit. To change trains, finish your job and return the locomotive and all empty cars to the pickup point.')),
+    Static(239488, MS('Не удалось выдать транспорт.', 'Unable to issue this transport.')),
     Static(238453, MS('Контейнеров осталось: %u', 'Containers remaining: %u')),
     Static(238454, MS('Принять контракт', 'Accept contract')),
     Static(238455, MS('Закрыть', 'Close')),
-    Static(238456, MS('Следуйте к грузовому терминалу маршрута', 'Proceed to the next cargo terminal')),
+    Static(238456, MS('Следуйте к отмеченной точке маршрута.', 'Proceed to the marked stop.')),
     Static(238457, MS('Грузовой маршрут завершён. Оплата получена.', 'Cargo route complete. Payment received.')),
     Static(238458, MS('Грузовой контракт провален', 'Cargo contract failed')),
     Static(238459, MS('Не удалось восстановить грузовой контракт. Проверьте конфигурацию маршрута и загрузите исходное сохранение.', 'Unable to restore the cargo contract. Check the route configuration and reload the original save.')),
@@ -444,14 +786,60 @@ STATIC_NAMES = [
     Static(238470, MS('Подлетите ближе к транспорту для посадки.', 'Move closer to the transport to board.')),
     Static(238471, MS('Сейчас невозможно сесть в выбранный транспорт.', 'Cannot board the transport right now.')),
     Static(238472, MS('Бисмарк — Бремен', 'Bismarck to Bremen')),
-    Static(238473, MS('На терминале A Бисмарка запросите груз. Перенесите магнитом воду и ширпотреб в два крепления под транспортом.\n\nДоставьте оба контейнера на станцию Бремен. Подлетите к терминалу A на расстояние до 500 м и запросите сдачу груза. Вылетите на личном корабле и подведите каждый контейнер к свободному пазу.', 'Request cargo at Bismarck terminal A. Use your magnet to load the water and consumer goods into the two mounts underneath the transport.\n\nFly to Bremen Station. Hail terminal A within 500 m and request delivery. Launch in your personal ship and guide each container into a free bay.')),
+    Static(238473, MS(
+        'Бисмарк → Бремен\n\n'
+        'Местный рейс в системе Бисмарк. Заберите два контейнера на терминале А у планеты Бисмарк. Доставьте оба на грузовой терминал станции Бремен.',
+        'Bismarck → Bremen\n\n'
+        'Local delivery in the Bismarck system. Collect two containers at Terminal A near Planet Bismarck. Deliver both to the cargo terminal at Bremen Station.')),
     Static(238474, MS('Грузовой терминал Бремена', 'Bremen cargo terminal')),
-    Static(238475, MS('Ниобий с Матильды', 'Niobium from Matilda')),
-    Static(238476, MS('На терминале А Бисмарка выберите «Получить груз». Магнитом погрузите на поезд один контейнер ширпотреба.\n\nВ Омеге-15 подлетите к Матильде на 500 м и по связи выберите «Сдать груз». С личного корабля направьте контейнер магнитом в один из двух кормовых пазов.\n\nПосле приёма снова вызовите Матильду и выберите «Получить груз». Перенесите на поезд два отмеченных контейнера ниобия по 1000 единиц и сдайте их на терминале А Билефельда.', 'Hail Bismarck terminal A and select Collect cargo. Use the magnet to load one container of consumer goods onto the train.\n\nFly within 500 m of Matilda in Omega-15 and hail the miner to request delivery. From your personal ship, guide the container into either rear bay with the magnet.\n\nOnce the delivery is complete, hail Matilda again and request cargo. Load the two marked containers of niobium onto the train, 1,000 units each. Deliver both to Bielefeld terminal A.')),
-    Static(238477, MS('Газ с Эбербаха', 'Gas from Eberbach')),
-    Static(238478, MS('На терминале А Бисмарка выберите «Получить груз». Магнитом закрепите один контейнер ширпотреба под транспортом.\n\nЧерез Сигму-8 и Берлин летите в Сигму-13. В пределах 500 м от газодобытчика «Эбербах» запросите сдачу груза. Заведите контейнер в тоннель и поднимите его магнитом под потолок. Дальше станция втянет его сама.\n\nЗапросите груз у Эбербаха. Снимите с нижних креплений в тоннеле два отмеченных контейнера сжиженного газа по 1000 единиц и доставьте их на терминал А Фрипорта 3.', 'Select Collect cargo at Bismarck terminal A. Use the magnet to attach one container of consumer goods beneath the transport.\n\nFly through Sigma-8 and Berlin to Sigma-13. Hail the Eberbach gas miner within 500 m and request delivery. Guide the container into the tunnel and lift it to the ceiling with the magnet. The station will pull it in.\n\nRequest cargo from Eberbach. Take the two marked containers of liquefied gas from the mounts along the tunnel floor, 1,000 units each. Deliver both to Freeport 3 terminal A.')),
+    Static(238475, MS('Через Матильду на Билефельд', 'Bielefeld via Matilda')),
+    Static(238476, MS(
+        'Бисмарк → Матильда → Билефельд\n\n'
+        'От терминала А Бисмарка везите один контейнер в Омегу-15. Передайте его рудокопу «Матильда» и заберите там два контейнера.\n\n'
+        'Доставьте оба на аванпост Билефельд в той же системе.',
+        'Bismarck → Matilda → Bielefeld\n\n'
+        'Take one container from Bismarck Terminal A to the Matilda miner in Omega-15. Deliver it and collect two containers there.\n\n'
+        'Deliver both to Bielefeld Outpost in the same system.')),
+    Static(238477, MS('Через Эбербах на Фрипорт 3', 'Freeport 3 via Eberbach')),
+    Static(238478, MS(
+        'Бисмарк → Эбербах → Фрипорт 3\n\n'
+        'С терминала А Бисмарка доставьте один контейнер газодобытчику «Эбербах» в Сигме-13. Путь проходит через Сигму-8 и Берлин.\n\n'
+        'Заберите у «Эбербаха» два контейнера и доставьте их на Фрипорт 3 в Сигме-13.',
+        'Bismarck → Eberbach → Freeport 3\n\n'
+        'Take one container from Bismarck Terminal A to the Eberbach gas miner in Sigma-13. Travel via Sigma-8 and Berlin.\n\n'
+        'Collect two containers from Eberbach and deliver them to Freeport 3 in Sigma-13.')),
     Static(238479, MS('Газодобытчик Эбербах', 'Gas Miner Eberbach')),
     Static(238480, MS('Фрипорт 3', 'Freeport 3')),
+    Static(238481, MS('Через Вадерн на Бремен', 'Bremen via Wadern')),
+    Static(238482, MS(
+        'Бисмарк → Вадерн → Бремен\n\n'
+        'Рейс в пределах системы Бисмарк. Доставьте два контейнера с терминала А на плавильню Вадерн.\n\n'
+        'На плавильне заберите два контейнера для станции Бремен. Сдайте их на грузовом терминале станции.',
+        'Bismarck → Wadern → Bremen\n\n'
+        'Stay in the Bismarck system. Take two containers from Terminal A to Wadern Foundry.\n\n'
+        'Collect two containers at the foundry and deliver them to the cargo terminal at Bremen Station.')),
+    Static(238483, MS('База Вадерн', 'Wadern Base')),
+    Static(238484, MS('Через Марпинген на Мюнстер', 'Münster via Marpingen')),
+    Static(238485, MS(
+        'Бисмарк → Марпинген → Мюнстер\n\n'
+        'Рейс в пределах системы Бисмарк. Заберите два контейнера на терминале А и доставьте их на плавильню Марпинген.\n\n'
+        'Оттуда отвезите два контейнера на исследовательскую станцию Мюнстер.',
+        'Bismarck → Marpingen → Münster\n\n'
+        'Stay in the Bismarck system. Collect two containers at Terminal A and deliver them to Marpingen Foundry.\n\n'
+        'Take two containers from the foundry to Münster Research Station.')),
+    Static(238486, MS('\u0411\u0430\u0437\u0430 \u041c\u0430\u0440\u043f\u0438\u043d\u0433\u0435\u043d', 'Marpingen Base')),
+    Static(238487, MS('\u0421\u0442\u0430\u043d\u0446\u0438\u044f \u041c\u044e\u043d\u0441\u0442\u0435\u0440', 'M\u00fcnster Research Station')),
+
+    Static(239464, MS('Через Тюбинген в Баден-Баден', 'Baden-Baden via Tübingen')),
+    Static(239465, MS(
+        'Бисмарк → Тюбинген → Баден-Баден\n\n'
+        'Отправляйтесь с терминала А Бисмарка через Омегу-15 в Штутгарт. Доставьте три контейнера на солнечный генератор «Тюбинген».\n\n'
+        'Заберите там три контейнера и завершите рейс на грузовом терминале Баден-Бадена.',
+        'Bismarck → Tübingen → Baden-Baden\n\n'
+        'Depart Bismarck Terminal A and travel through Omega-15 to Stuttgart. Deliver three containers to the Tübingen Solar Plant.\n\n'
+        'Collect three containers there and deliver them to the Baden-Baden cargo terminal.')),
+    Static(239466, MS('Солнечный генератор Тюбинген', 'Tübingen Solar Plant')),
+    Static(239467, MS('Грузовой терминал Баден-Бадена', 'Baden-Baden Cargo Terminal')),
 
     Static(238440, MS('Свободный лимит этой операции исчерпан', 'No allowance remains for this operation')),  # CargoLoading
     Static(238439, MS('Грузовые операции сейчас недоступны', 'Cargo operations are currently unavailable')),  # CargoLoading
@@ -519,6 +907,75 @@ STATIC_NAMES = [
     Static(238491, MS('Субтитры в космосе', 'Space subtitles')),  # SpaceSubtitles
     Static(238492, MS('Под портретом', 'Below portrait')),  # SubtitlesBelowPortrait
     Static(238493, MS('Над радаром', 'Above radar')),  # SubtitlesAboveRadar
+    Static(238300, MS('Размер шрифта', 'Font size')),  # SubtitleSize
+    Static(238301, MS('Начертание', 'Font style')),  # SubtitleFont
+    Static(238302, MS('Цвет шрифта', 'Font color')),  # SubtitleColor
+    Static(238303, MS('Квадратное', 'Square')),  # SubtitleSquare
+    Static(238304, MS('Гладкое', 'Smooth')),  # SubtitleSmooth
+    Static(238305, MS('Белый', 'White')),  # SubtitleWhite
+    Static(238306, MS('Голубой', 'Light blue')),  # SubtitleBlue
+    Static(238307, MS('Жёлтый', 'Yellow')),  # SubtitleYellow
+    Static(238308, MS('Зелёный', 'Green')),  # SubtitleGreen
+    Static(238309, MS('Розовый', 'Pink')),  # SubtitlePink
+    Static(238310, MS('Субтитры', 'Subtitles')),  # SubtitlesTab
+    Static(238311, MS('Прозрачность', 'Transparency')),  # SubtitleTransparency
+    Static(238312, MS('Пример субтитров в катсцене', 'Sample cutscene subtitles')),  # CutscenePreview
+    Static(238313, MS('Пример субтитров в космосе', 'Sample subtitles in space')),  # SpacePreview
+    # The field combines this word in the interface and text languages. List entries stay fixed.
+    Static(238314, MS('Язык', 'Language')),  # TextLanguage
+    Static(238315, MS('Язык игры / Game language', 'Язык игры / Game language')),  # SubtitleGameLanguage
+    Static(238316, MS('Русский / Russian', 'Russian / Русский')),  # SubtitleRussian
+    Static(238317, MS('Английский / English', 'English / Английский')),  # SubtitleEnglish
+    Static(238318, MS('Немецкий / Deutsch', 'German / Deutsch')),  # SubtitleGerman
+    Static(238319, MS('Французский / Français', 'French / Français')),  # SubtitleFrench
+    Static(238320, MS('Китайский / 简体中文', 'Chinese / 简体中文')),  # SubtitleChinese
+    Static(238321, MS('Болгарский / Български', 'Bulgarian / Български')),  # SubtitleBulgarian
+
+    # The preview follows the subtitle language even when the interface uses another language.
+    Static(238322, MS('Пример субтитров в катсцене', 'Пример субтитров в катсцене')),  # CutscenePreviewRussian
+    Static(238323, MS('Пример субтитров в космосе', 'Пример субтитров в космосе')),  # SpacePreviewRussian
+    Static(238324, MS('Sample cutscene subtitles', 'Sample cutscene subtitles')),  # CutscenePreviewEnglish
+    Static(238325, MS('Sample subtitles in space', 'Sample subtitles in space')),  # SpacePreviewEnglish
+    Static(238326, MS('Beispiel für Untertitel in Zwischensequenzen', 'Beispiel für Untertitel in Zwischensequenzen')),  # CutscenePreviewGerman
+    Static(238327, MS('Beispiel für Untertitel im All', 'Beispiel für Untertitel im All')),  # SpacePreviewGerman
+    Static(238328, MS('Exemple de sous-titres de cinématique', 'Exemple de sous-titres de cinématique')),  # CutscenePreviewFrench
+    Static(238329, MS('Exemple de sous-titres dans l’espace', 'Exemple de sous-titres dans l’espace')),  # SpacePreviewFrench
+    Static(238330, MS('过场动画字幕示例', '过场动画字幕示例')),  # CutscenePreviewChinese
+    Static(238331, MS('太空对话字幕示例', '太空对话字幕示例')),  # SpacePreviewChinese
+    Static(238332, MS('Примерни субтитри в кинематична сцена', 'Примерни субтитри в кинематична сцена')),  # CutscenePreviewBulgarian
+    Static(238333, MS('Примерни субтитри в космоса', 'Примерни субтитри в космоса')),  # SpacePreviewBulgarian
+    Static(238334, MS('Польский / Polski', 'Polish / Polski')),  # SubtitlePolish
+    Static(238335, MS('Чешский / Čeština', 'Czech / Čeština')),  # SubtitleCzech
+    Static(238336, MS('Испанский / Español (España)', 'Spanish / Español (España)')),  # SubtitleSpanishSpain
+    Static(238337, MS('Przykładowe napisy w przerywniku filmowym', 'Przykładowe napisy w przerywniku filmowym')),  # CutscenePreviewPolish
+    Static(238338, MS('Przykładowe napisy w kosmosie', 'Przykładowe napisy w kosmosie')),  # SpacePreviewPolish
+    Static(238339, MS('Ukázka titulků ve filmové scéně', 'Ukázka titulků ve filmové scéně')),  # CutscenePreviewCzech
+    Static(238340, MS('Ukázka titulků ve vesmíru', 'Ukázka titulků ve vesmíru')),  # SpacePreviewCzech
+    Static(238341, MS('Ejemplo de subtítulos en una cinemática', 'Ejemplo de subtítulos en una cinemática')),  # CutscenePreviewSpanishSpain
+    Static(238342, MS('Ejemplo de subtítulos en el espacio', 'Ejemplo de subtítulos en el espacio')),  # SpacePreviewSpanishSpain
+    Static(238343, MS('Танцевать', 'Dance')),  # BaseEmoteDance
+    Static(238344, MS('Отдать честь', 'Salute')),  # BaseEmoteSalute
+    Static(238345, MS('Пьяная походка', 'Drunken walk')),  # BaseEmoteStagger
+    Static(238346, MS('Скрестить руки', 'Cross arms')),  # BaseEmoteCrossArms
+    Static(238347, MS('Поднять руки', 'Raise hands')),  # BaseEmoteRaiseHands
+    Static(238348, MS('Японский / 日本語', 'Japanese / 日本語')),  # SubtitleJapanese
+    Static(238349, MS('Корейский / 한국어', 'Korean / 한국어')),  # SubtitleKorean
+    Static(238350, MS('Португальский / Português (Brasil)', 'Portuguese / Português (Brasil)')),  # SubtitlePortugueseBrazil
+    Static(238351, MS('\u200eПерсидский / فارسی', '\u200ePersian / فارسی')),  # SubtitlePersian
+    Static(238352, MS('\u200eАрабский / العربية', '\u200eArabic / العربية')),  # SubtitleArabic
+    Static(238353, MS('ムービーの字幕例', 'ムービーの字幕例')),  # CutscenePreviewJapanese
+    Static(238354, MS('宇宙での字幕例', '宇宙での字幕例')),  # SpacePreviewJapanese
+    Static(238355, MS('컷신 자막 예시', '컷신 자막 예시')),  # CutscenePreviewKorean
+    Static(238356, MS('우주 대화 자막 예시', '우주 대화 자막 예시')),  # SpacePreviewKorean
+    Static(238357, MS('Exemplo de legenda em cena', 'Exemplo de legenda em cena')),  # CutscenePreviewPortugueseBrazil
+    Static(238358, MS('Exemplo de legenda no espaço', 'Exemplo de legenda no espaço')),  # SpacePreviewPortugueseBrazil
+    Static(238359, MS('نمونهٔ زیرنویس میان\u200cپرده', 'نمونهٔ زیرنویس میان\u200cپرده')),  # CutscenePreviewPersian
+    Static(238360, MS('نمونهٔ زیرنویس در فضا', 'نمونهٔ زیرنویس در فضا')),  # SpacePreviewPersian
+    Static(238361, MS('مثال لترجمة مشهد سينمائي', 'مثال لترجمة مشهد سينمائي')),  # CutscenePreviewArabic
+    Static(238362, MS('مثال للترجمة في الفضاء', 'مثال للترجمة في الفضاء')),  # SpacePreviewArabic
+    Static(238363, MS('Венгерский / Magyar', 'Hungarian / Magyar')),  # SubtitleHungarian
+    Static(238364, MS('Példafelirat az átvezető jelenetben', 'Példafelirat az átvezető jelenetben')),  # CutscenePreviewHungarian
+    Static(238365, MS('Példafelirat az űrben', 'Példafelirat az űrben')),  # SpacePreviewHungarian
 
     # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
     Static(238413, MS('Выкл всё', 'All off')),  # GraphicsAllOff
@@ -1307,3 +1764,6 @@ STATIC_NAMES = [
 
     # Static(238119, MS('Звезда', 'Star')),
 ]
+
+for variants in CARGO_DISPATCH.values():
+    STATIC_NAMES.extend(variants)

@@ -23,7 +23,7 @@ from templates.dockable import trade_storages
 
 from templates.nebula import exclusion
 from templates.nebula import sig13_blue_nebula
-from templates.solar import gas_crystal
+from templates.solar import asteroid
 
 from text.strings import MultiString as MS
 
@@ -96,7 +96,7 @@ CROW_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '255, 255, 200',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -105,7 +105,7 @@ GENERIC_EXCLUSION_PARAMS = {
     'shell_scalar': 1,
     'max_alpha': 0.6,
     'exclusion_tint': '20, 150, 255',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -114,7 +114,7 @@ ICE_EXCLUSION_PARAMS = {
     'shell_scalar': 1,
     'max_alpha': 0.8,
     'exclusion_tint': '20, 180, 255',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -164,9 +164,22 @@ class Sig13LibertyStation(Sig13Liberty, Sig13Member, main_objects.GasMiningStati
     DEALERS = dealers.LibertyCivilianDealers
     RU_NAME = MS('Станция Альбукерке', 'Albuquerque Station')
 
+    TRADE_POINT_ORIENTS = [0]
+    TRADE_POINT_ADJUST_ROOT_ORIENT = True
+    TRADE_POINTS_ORIENT_COUNT = 1
+    TRADE_POINT_Z = 450
+    TRADE_POINT_Y = -300
+
     NEBULA_EXCLUSION_ZONE_SIZE = 5000
     EXCLUSION_PARAMS = GENERIC_EXCLUSION_PARAMS
     NEBULA_ZONES = [Sig13Nebula]
+
+    BASE_PROPS = meta.GasMiningStation(
+        objectives=[
+            meta.ProduceCheap(REAGENTS),
+            meta.ProduceBest(LUBRICANTS),
+        ]
+    )
 
 
 class Sig13RheinlandStation(Sig13Member, Sig13Rheinland, main_objects.GasMiningStation):
@@ -182,6 +195,13 @@ class Sig13RheinlandStation(Sig13Member, Sig13Rheinland, main_objects.GasMiningS
     NEBULA_EXCLUSION_ZONE_SIZE = 3000
     EXCLUSION_PARAMS = GENERIC_EXCLUSION_PARAMS
     NEBULA_ZONES = [Sig13Nebula]
+
+    BASE_PROPS = meta.GasMiningStation(
+        objectives=[
+            meta.ProduceBest(INERT),
+            meta.ProduceBest(CARBON),
+        ]
+    )
 
 
 class Sig13Battleship(Sig13Member, Sig13Rheinland, main_objects.RheinlandBattleship):
@@ -481,6 +501,9 @@ class Sig13GasMiner1(Sig13Member, Sig13BaseRheinlandGasMiner):
 class Sig13GasMiner2(Sig13Member, Sig13BaseRheinlandGasMiner):
     INDEX = 2
     BASE_INDEX = 52
+    CARGO_MARKET = 'sig13_05_base'
+    CARGO_EXPORTS = [GAS_BALLOONS]
+    CARGO_IMPORTS = [BASIC_CONSUMER]
     RU_NAME = MS('Газодобытчик Эбербах', 'Gas Miner Eberbach')
     EQUIP_SET = markets.EquipSet(
         Q.SingleLauncher(CM, eq_classes=markets.CM2),
@@ -558,9 +581,9 @@ class Sig13GasMiner9(Sig13Member, Sig13BaseLibertyGasMiner):
     )
 
 
-class Sig13SimpleCrystalRewards(Sig13Member, mineable.DefaultGasCrystalRewardsGroup):
+class Sig13SimpleCrystalRewards(Sig13Member, mineable.AsteroidRewardsGroupUltra):
     NAME = 'sig13_gascryst_simple1'
-    SOLAR = gas_crystal.SimpleCrystalAsteroid
+    SOLAR = asteroid.AsteroidIceNormal
     REWARD_ITEM = 'comm_gas_balloons'
     ULTRA_REWARD_BASES = [
         Sig13GasMiner1,
@@ -584,7 +607,7 @@ class Sig13SimpleCrystalField(mineable.DefaultField):
     EMPTY_CHANCE = 0.3
 
 
-class Sig13BaseSimpleGasCrystalField(mineable.GasCrystalRewardField):
+class Sig13BaseSimpleGasCrystalField(mineable.AsteroidCrystalRewardField):
     FIELD_CLASS = Sig13SimpleCrystalField
     REWARDS_GROUP_CLASS = Sig13SimpleCrystalRewards
     MEDIUM_REWARD_CHANCE = 0.5
@@ -679,9 +702,9 @@ class Sig13AbandonedMiner3(Sig13Liberty, Sig13Member, Sig13BaseAbandonedMiner):
     )
 
 
-class Sig13ComplexCrystalRewards(Sig13Member, mineable.DefaultGasCrystalRewardsGroup):
+class Sig13ComplexCrystalRewards(Sig13Member, mineable.AsteroidRewardsGroupUltra):
     NAME = 'sig13_gascryst_complex1'
-    SOLAR = gas_crystal.ComplexCrystalAsteroid
+    SOLAR = asteroid.AsteroidIceInsane
     REWARD_ITEM = 'comm_gas_balloons'
     ULTRA_REWARD_BASES = [
         Sig13AbandonedMiner1,
@@ -696,9 +719,13 @@ class Sig13ComplexCrystalField(mineable.DefaultField):
     DRIFT_X = 0.3
     DRIFT_Y = 0.5
     DRIFT_Z = 0.3
+    ROTATE_X_MIN = 0
+    ROTATE_X_MAX = 0
+    ROTATE_Z_MIN = 0
+    ROTATE_Z_MAX = 0
 
 
-class Sig13BaseComplexGasCrystalField(mineable.ComplexGasCrystalRewardField):
+class Sig13BaseComplexGasCrystalField(mineable.AsteroidComplexCrystalRewardField):
     FIELD_CLASS = Sig13ComplexCrystalField
     REWARDS_GROUP_CLASS = Sig13ComplexCrystalRewards
     MEDIUM_REWARD_CHANCE = 0.5

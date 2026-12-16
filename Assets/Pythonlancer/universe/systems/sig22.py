@@ -125,7 +125,7 @@ BLUE_EXCLUSION_PARAMS = {
     'shell_scalar': 1.1,
     'max_alpha': 0.5,
     'exclusion_tint': '60, 60, 90',
-    'fog_far': 15000,
+    'fog_far': 7000,
 }
 
 
@@ -428,6 +428,8 @@ class Sig22Station(Sig22Member, Sig22Liberty, main_objects.TradingBase):
     BASE_PROPS = meta.TradingBase(
         objectives=[
             meta.HaveGreenhouse(),
+            meta.Consume(ORGANICS),
+            meta.Consume(PUMPS),
         ]
     )
 
