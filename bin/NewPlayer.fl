@@ -1,0 +1,863 @@
+[Player]
+name = Trent
+rank = 0
+Description = NewPlayer
+
+money = 2500
+
+voice = trent_voice
+costume = trent
+com_costume = trent
+
+
+system = the_intro_dark
+
+
+ship_archetype = ge_fighter
+
+pos = -5000, -5000, -5000
+
+equip = li_engine_01, HpDrive01, 1
+equip = li_power_01, HpPower01 , 1
+equip = scanner01, , 1
+equip = tractor01, , 1
+equip = LargeWhiteSpecialPlayer, HpHeadlight, 1
+equip = DockingLightRedSmall, HpDockLight01, 1
+equip = DockingLightRedSmall, HpDockLight02, 1
+
+; system = heavy_barrel2
+; pos = 49815.7,415.019,-4878.53
+; rotate = 176.026,-0.923776,-177.436
+
+; ship_archetype = or_elite_nmd
+
+; equip = or_engine_08_ELITE, HpDrive01, 1
+; equip = or_power_08_ELITE, HpPower01, 1
+; equip = scanner_npc
+; equip = tractor01
+; equip = or_shield_08_ELITE, HpShield01, 1
+; equip = LargeWhiteSpecialPlayer, HpHeadlight
+; equip = DockingLightRedSmall, HpDockLight01
+; equip = DockingLightRedSmall, HpDockLight02
+; equip = launch_extend
+; equip = or_lightgun08, HpWeapon01
+; equip = or_lightgun08, HpWeapon02
+; equip = or_lightgun08, HpWeapon03
+; equip = or_lightgun08, HpWeapon04
+; equip = or_lightgun08, HpWeapon05
+; equip = or_lightgun08, HpWeapon06
+; equip = or_afterburn_08, HpThruster01
+; equip = or_afterburn_08, HpThruster02
+; equip = player_contrail, HpContrail01
+; equip = player_contrail, HpContrail02
+; equip = player_contrail, HpContrail03
+; equip = player_contrail, HpContrail04
+; equip = SlowSmallPurple, HpRunningLight01
+; equip = SlowSmallPurple, HpRunningLight02
+; equip = SlowSmallPurple, HpRunningLight03
+; equip = SlowSmallPurple, HpRunningLight04
+; equip = SlowSmallPurple, HpRunningLight05
+; equip = SlowSmallPurple, HpRunningLight06
+; cargo = ge_s_repair_01, 2
+; cargo = ge_s_battery_01, 2
+
+
+
+wg = 0, HpWeapon01
+wg = 0, HpWeapon02
+wg = 0, HpWeapon03
+wg = 0, HpWeapon04
+wg = 0, HpWeapon05
+wg = 0, HpWeapon06
+
+
+
+
+house = 0.9, li_n_grp
+house = 0, li_lsf_grp
+house = 0, li_p_grp
+house = 0, br_n_grp
+house = 0, br_p_grp
+house = 0, ku_n_grp
+house = 0, ku_p_grp
+house = 0, rh_n_grp
+house = 0, rh_p_grp
+house = 0, co_alg_grp
+house = 0, co_be_grp
+house = 0, br_m_grp
+house = 0, co_nws_grp
+house = 0, co_hsp_grp
+house = 0, co_ic_grp
+house = 0, co_khc_grp
+house = 0, co_kt_grp
+house = 0, rh_m_grp
+house = 0, co_me_grp
+house = 0, co_ni_grp
+house = 0, co_os_grp
+house = 0, co_rs_grp
+house = 0, co_shi_grp
+house = 0, co_ss_grp
+house = 0, co_ti_grp
+house = 0, co_vr_grp
+house = 0, fc_bd_grp
+house = 0, fc_b_grp
+house = 0, fc_c_grp
+house = 0, fc_fa_grp
+house = 0, fc_g_grp
+house = 0, fc_gc_grp
+house = 0, fc_h_grp
+house = -0.65, fc_j_grp
+house = -0.8, fc_lh_grp
+house = -0.8, fc_lr_grp
+house = -0.8, fc_lwb_grp
+house = -0.8, fc_m_grp
+house = -0.8, fc_ou_grp
+house = -0.8, fc_rh_grp
+house = -0.8, fc_or_grp
+house = -0.8, fc_u_grp
+house = -0.8, fc_x_grp
+house = 0, gd_gm_grp
+house = 0, fc_uk_grp
+house = -0.7, fc_n_grp
+house = 0, fc_ln_grp
+house = 0, fc_kn_grp
+house = 0, fc_rn_grp
+house = 0, fc_ouk_grp
+house = 0, fc_q_grp
+house = 0, fc_f_grp
+house = 0, gd_im_grp
+house = 0, gd_z_grp
+house = 0, gd_bh_grp
+
+house = 0, rh_grp
+house = 0, rc_grp
+house = 0, tr_grp_rh
+house = 0, bh_grp_rh
+house = -0.65, pi_grp_rh
+house = -0.65, rx_grp
+house = -0.65, junk_grp
+house = 0, li_grp
+house = 0, asf_grp
+house = 0, lc_grp
+house = 0, tr_grp_li
+house = 0, bh_grp_li
+house = -0.65, pi_grp_li
+house = -0.65, lx_grp
+house = -0.65, sl_grp
+house = -0.65, hack_grp
+house = 0, br_grp
+house = 0, bc_grp
+house = 0, tr_grp_br
+house = 0, bh_grp_br
+house = -0.65, pi_grp_br
+house = -0.65, bx_grp
+house = -0.65, xenos_grp
+house = 0, ku_grp
+house = 0, kc_grp
+house = 0, tr_grp_ku
+house = 0, bh_grp_ku
+house = -0.65, pi_grp_ku
+house = -0.65, kx_grp
+house = -0.65, farm_grp
+house = 0, or_grp
+house = -0.65, co_grp
+house = 0, out_grp
+house = -0.65, cx_grp
+house = 0, dtr_grp
+house = -0.91, hbr_nmd1_grp
+house = -0.91, hbr_asf_ex_grp
+
+
+
+[StoryInfo]
+Mission = Mission_01a
+MissionNum = 1
+delta_worth = -1
+
+
+[mPlayer]
+;key_rh_mnh_61_base_unlock
+locked_gate = 2474272070
+
+;key_rh_mnh_62_base_unlock
+locked_gate = 3011123526
+
+;key_rh_mnh_63_base_unlock
+locked_gate = 2474249542
+
+;key_rh_mnh_64_base_unlock
+locked_gate = 3011174726
+
+;key_rh_mnh_65_base_unlock
+locked_gate = 2474308934
+
+;key_rh_mnh_jg_to_rh_kgb_unlock
+locked_gate = 2183863182
+
+;key_rh_mnh_51_base_unlock
+locked_gate = 2467718476
+
+;key_rh_mnh_52_base_unlock
+locked_gate = 3004569932
+
+;key_rh_biz_05_base_unlock
+locked_gate = 2879533897
+
+;key_rh_biz_61_base_unlock
+locked_gate = 2874843913
+
+;key_rh_biz_51_base_unlock
+locked_gate = 2872484611
+
+;key_rh_biz_52_base_unlock
+locked_gate = 2335629059
+
+;key_rh_biz_53_base_unlock
+locked_gate = 2872494851
+
+;key_rh_stut_51_base_unlock
+locked_gate = 2536981513
+
+;key_rh_stut_52_base_unlock
+locked_gate = 3073849353
+
+;key_rh_stut_61_base_unlock
+locked_gate = 2539340803
+
+;key_rh_stut_62_base_unlock
+locked_gate = 3076208643
+
+;key_rh_stut_63_base_unlock
+locked_gate = 2539334659
+
+;key_rh_stut_64_base_unlock
+locked_gate = 3076243459
+
+;key_rh_stut_65_base_unlock
+locked_gate = 2539377667
+
+;key_rh_ber_51_base_unlock
+locked_gate = 2335632457
+
+;key_rh_ber_52_base_unlock
+locked_gate = 2872479817
+
+;key_rh_ber_53_base_unlock
+locked_gate = 2335605833
+
+;key_sig8_51_base_unlock
+locked_gate = 2194059523
+
+;key_sig8_61_base_unlock
+locked_gate = 2192224521
+
+;key_sig8_62_base_unlock
+locked_gate = 2729102601
+
+;key_sig8_63_base_unlock
+locked_gate = 2192234761
+
+;key_om15_61_base_unlock
+locked_gate = 2576696525
+
+;key_om15_62_base_unlock
+locked_gate = 3113564365
+
+;key_om15_63_base_unlock
+locked_gate = 2576690381
+
+;key_om15_64_base_unlock
+locked_gate = 3113599181
+
+;key_om15_65_base_unlock
+locked_gate = 2576733389
+
+;key_om15_66_base_unlock
+locked_gate = 3113593037
+
+;key_om15_67_base_unlock
+locked_gate = 2576727245
+
+;key_om15_51_base_unlock
+locked_gate = 2583250119
+
+;key_om15_52_base_unlock
+locked_gate = 3120117959
+
+;key_sig13_51_base_unlock
+locked_gate = 2810677007
+
+;key_sig13_52_base_unlock
+locked_gate = 2273835791
+
+;key_sig13_53_base_unlock
+locked_gate = 2810703631
+
+;key_sig13_54_base_unlock
+locked_gate = 2273772303
+
+;key_sig13_55_base_unlock
+locked_gate = 2810648335
+
+;key_sig13_56_base_unlock
+locked_gate = 2273798927
+
+;key_sig13_57_base_unlock
+locked_gate = 2810674959
+
+;key_sig13_58_base_unlock
+locked_gate = 2273751823
+
+;key_sig13_59_base_unlock
+locked_gate = 2810619663
+
+;key_sig13_60_base_unlock
+locked_gate = 2280362757
+
+;key_sig13_61_base_unlock
+locked_gate = 2817230597
+
+;key_sig13_62_base_unlock
+locked_gate = 2280389381
+
+;key_li_cal_61_base_unlock
+locked_gate = 2297934797
+
+;key_li_cal_62_base_unlock
+locked_gate = 2834812877
+
+;key_li_cal_63_base_unlock
+locked_gate = 2297945037
+
+;key_li_cal_64_base_unlock
+locked_gate = 2834773965
+
+;key_li_cal_65_base_unlock
+locked_gate = 2297897933
+
+;key_li_cal_66_base_unlock
+locked_gate = 2834784205
+
+;key_li_cal_67_base_unlock
+locked_gate = 2297908173
+
+;key_li_cal_68_base_unlock
+locked_gate = 2834728909
+
+;key_li_cal_69_base_unlock
+locked_gate = 2297861069
+
+;key_li_cal_51_base_unlock
+locked_gate = 2291905479
+
+;key_li_cal_52_base_unlock
+locked_gate = 2828783559
+
+;key_sig22_61_base_unlock
+locked_gate = 3219358916
+
+;key_sig22_62_base_unlock
+locked_gate = 2682517700
+
+;key_sig22_63_base_unlock
+locked_gate = 3219385540
+
+;key_sig22_64_base_unlock
+locked_gate = 2682454212
+
+;key_sig22_65_base_unlock
+locked_gate = 3219330244
+
+;key_sig22_66_base_unlock
+locked_gate = 2682480836
+
+;key_sig22_67_base_unlock
+locked_gate = 3219356868
+
+;key_li_mnh_51_base_unlock
+locked_gate = 2968420109
+
+;key_li_mnh_52_base_unlock
+locked_gate = 2431517453
+
+;key_li_mnh_53_base_unlock
+locked_gate = 2968393485
+
+;key_li_mnh_54_base_unlock
+locked_gate = 2431580941
+
+;key_li_for_51_base_unlock
+locked_gate = 3101408898
+
+;key_li_for_52_base_unlock
+locked_gate = 2564539010
+
+;key_li_for_53_base_unlock
+locked_gate = 3101415042
+
+;key_li_for_54_base_unlock
+locked_gate = 2564504194
+
+;key_li_for_71_base_unlock
+locked_gate = 3098787458
+
+;key_sig17_51_base_unlock
+locked_gate = 2812774154
+
+;key_sig17_52_base_unlock
+locked_gate = 2275932938
+
+;key_sig17_53_base_unlock
+locked_gate = 2812800778
+
+;key_sig17_61_base_unlock
+locked_gate = 2815133440
+
+;key_sig17_62_base_unlock
+locked_gate = 2278292224
+
+;key_sig17_63_base_unlock
+locked_gate = 2815160064
+
+;key_li_col_51_base_unlock
+locked_gate = 3097230919
+
+;key_li_col_52_base_unlock
+locked_gate = 2560328263
+
+;key_li_col_53_base_unlock
+locked_gate = 3097204295
+
+;key_li_col_55_base_unlock
+locked_gate = 3097194055
+
+;key_li_col_62_base_unlock
+locked_gate = 2566357581
+
+;key_li_col_65_base_unlock
+locked_gate = 3103223373
+
+;key_li_col_71_base_unlock
+locked_gate = 3102998087
+
+;key_li_col_72_base_unlock
+locked_gate = 2566095431
+
+;key_tau31_51_base_unlock
+locked_gate = 3171536271
+
+;key_tau31_52_base_unlock
+locked_gate = 2634658191
+
+;key_tau31_53_base_unlock
+locked_gate = 3171526031
+
+;key_tau31_54_base_unlock
+locked_gate = 2634631567
+
+;key_tau31_55_base_unlock
+locked_gate = 3171507599
+
+;key_tau31_60_base_unlock
+locked_gate = 2640697733
+
+;key_tau31_61_base_unlock
+locked_gate = 3177565573
+
+;key_tau31_71_base_unlock
+locked_gate = 3177303439
+
+;key_tau31_72_base_unlock
+locked_gate = 2640425359
+
+;key_br_wrw_51_base_unlock
+locked_gate = 2985903819
+
+;key_br_wrw_52_base_unlock
+locked_gate = 2449029835
+
+;key_br_wrw_53_base_unlock
+locked_gate = 2985897675
+
+;key_br_wrw_54_base_unlock
+locked_gate = 2449064651
+
+;key_tau29_51_base_unlock
+locked_gate = 3037318277
+
+;key_tau29_52_base_unlock
+locked_gate = 2500440197
+
+;key_tau29_53_base_unlock
+locked_gate = 3037308037
+
+;key_tau29_61_base_unlock
+locked_gate = 3043347599
+
+;key_tau29_62_base_unlock
+locked_gate = 2506469519
+
+;key_tau29_63_base_unlock
+locked_gate = 3043337359
+
+;key_br_cam_51_base_unlock
+locked_gate = 2835927497
+
+;key_br_cam_52_base_unlock
+locked_gate = 2299047369
+
+;key_br_cam_53_base_unlock
+locked_gate = 2835921353
+
+;key_br_cam_65_base_unlock
+locked_gate = 2841919939
+
+;key_br_cam_66_base_unlock
+locked_gate = 2305048003
+
+;key_br_cam_67_base_unlock
+locked_gate = 2841913795
+
+;key_br_cam_61_base_unlock
+locked_gate = 2841956803
+
+;key_br_cam_71_base_unlock
+locked_gate = 2841694665
+
+;key_br_cam_72_base_unlock
+locked_gate = 2304814537
+
+;key_tau37_61_base_unlock
+locked_gate = 3176516994
+
+;key_tau37_62_base_unlock
+locked_gate = 2639638914
+
+;key_tau37_63_base_unlock
+locked_gate = 3176506754
+
+;key_tau37_64_base_unlock
+locked_gate = 2639612290
+
+;key_tau37_65_base_unlock
+locked_gate = 3176488322
+
+;key_tau37_66_base_unlock
+locked_gate = 2639602050
+
+;key_tau37_67_base_unlock
+locked_gate = 3176478082
+
+;key_tau37_51_base_unlock
+locked_gate = 3174681992
+
+;key_br_avl_51_base_unlock
+locked_gate = 2433401613
+
+;key_br_avl_52_base_unlock
+locked_gate = 2970271501
+
+;key_br_avl_61_base_unlock
+locked_gate = 2439430919
+
+;key_br_avl_62_base_unlock
+locked_gate = 2976300807
+
+;key_br_avl_63_base_unlock
+locked_gate = 2439424775
+
+;key_br_avl_64_base_unlock
+locked_gate = 2976270087
+
+;key_br_avl_65_base_unlock
+locked_gate = 2439402247
+
+;key_br_avl_58_base_unlock
+locked_gate = 2970351373
+
+;key_br_avl_59_base_unlock
+locked_gate = 2433475341
+
+;key_sig42_61_base_unlock
+locked_gate = 2414052164
+
+;key_sig42_62_base_unlock
+locked_gate = 2950954820
+
+;key_sig42_63_base_unlock
+locked_gate = 2414078788
+
+;key_sig42_64_base_unlock
+locked_gate = 2950891332
+
+;key_sig42_65_base_unlock
+locked_gate = 2414023492
+
+;key_jg_sirius_to_or_hq_unlock
+locked_gate = 2852262409
+
+;key_jg_sirius_to_asf_hq_unlock
+locked_gate = 3046140481
+
+;key_sig42_jh_to_ku_tgk_unlock
+locked_gate = 3214545152
+
+;key_tau23_51_base_unlock
+locked_gate = 3038366925
+
+;key_tau23_52_base_unlock
+locked_gate = 2501488845
+
+;key_tau23_53_base_unlock
+locked_gate = 3038356685
+
+;key_tau23_54_base_unlock
+locked_gate = 2501462221
+
+;key_tau23_55_base_unlock
+locked_gate = 3038338253
+
+;key_tau23_56_base_unlock
+locked_gate = 2501451981
+
+;key_tau23_57_base_unlock
+locked_gate = 3038328013
+
+;key_tau23_58_base_unlock
+locked_gate = 2501441741
+
+;key_tau23_59_base_unlock
+locked_gate = 3038309581
+
+;key_tau23_60_base_unlock
+locked_gate = 2507528391
+
+;key_tau23_61_base_unlock
+locked_gate = 3044396231
+
+;key_tau23_62_base_unlock
+locked_gate = 2507518151
+
+;key_tau23_63_base_unlock
+locked_gate = 3044385991
+
+;key_ku_ksu_51_base_unlock
+locked_gate = 2551616142
+
+;key_ku_ksu_52_base_unlock
+locked_gate = 3088510606
+
+;key_ku_ksu_53_base_unlock
+locked_gate = 2551642766
+
+;key_ku_ksu_61_base_unlock
+locked_gate = 2558169732
+
+;key_ku_ksu_62_base_unlock
+locked_gate = 3095064196
+
+;key_tau4_51_base_unlock
+locked_gate = 2288790092
+
+;key_tau4_52_base_unlock
+locked_gate = 2825672268
+
+;key_tau4_53_base_unlock
+locked_gate = 2288796236
+
+;key_tau4_61_base_unlock
+locked_gate = 2281712198
+
+;key_tau4_62_base_unlock
+locked_gate = 2818594374
+
+;key_ku_hns_51_base_unlock
+locked_gate = 2955512014
+
+;key_ku_hns_52_base_unlock
+locked_gate = 2418668750
+
+;key_ku_hns_53_base_unlock
+locked_gate = 2955534542
+
+;key_ku_hns_61_base_unlock
+locked_gate = 2957347012
+
+;key_ku_hns_62_base_unlock
+locked_gate = 2420503748
+
+;key_ku_hns_63_base_unlock
+locked_gate = 2957369540
+
+;key_ku_hns_64_base_unlock
+locked_gate = 2420444356
+
+;key_ku_hns_65_base_unlock
+locked_gate = 2957318340
+
+;key_ku_tgk_61_base_unlock
+locked_gate = 3102655300
+
+;key_ku_tgk_62_base_unlock
+locked_gate = 2565783364
+
+;key_ku_tgk_63_base_unlock
+locked_gate = 3102649156
+
+;key_ku_tgk_64_base_unlock
+locked_gate = 2565752644
+
+;key_ku_tgk_65_base_unlock
+locked_gate = 3102626628
+
+;key_ku_tgk_66_base_unlock
+locked_gate = 2565746500
+
+;key_ku_tgk_67_base_unlock
+locked_gate = 3102620484
+
+;key_ku_tgk_68_base_unlock
+locked_gate = 2565863236
+
+;key_ku_tgk_69_base_unlock
+locked_gate = 3102729028
+
+;key_ku_tgk_70_base_unlock
+locked_gate = 2565527374
+
+;key_ku_tgk_51_base_unlock
+locked_gate = 3095577422
+
+;key_ku_tgk_52_base_unlock
+locked_gate = 2558705486
+
+;key_ku_tgk_jh_to_sig42_unlock
+locked_gate = 2869510027
+
+;key_ku_hkd_51_base_unlock
+locked_gate = 2557578248
+
+;key_ku_hkd_52_base_unlock
+locked_gate = 3094474760
+
+;key_ku_hkd_53_base_unlock
+locked_gate = 2557600776
+
+;key_ku_hkd_54_base_unlock
+locked_gate = 3094415368
+
+;key_ku_hkd_61_base_unlock
+locked_gate = 2552073218
+
+;key_ku_hkd_71_base_unlock
+locked_gate = 2551811080
+
+;key_ku_hkd_72_base_unlock
+locked_gate = 3088707592
+
+;key_om7_71_base_unlock
+locked_gate = 2974344768
+
+;key_om7_51_base_unlock
+locked_gate = 2971723328
+
+;key_om7_52_base_unlock
+locked_gate = 2434832960
+
+;key_om7_53_base_unlock
+locked_gate = 2971700800
+
+;key_om7_54_base_unlock
+locked_gate = 2434818624
+
+;key_om7_55_base_unlock
+locked_gate = 2971694656
+
+;key_om7_56_base_unlock
+locked_gate = 2434796096
+
+;key_om7_57_base_unlock
+locked_gate = 2971672128
+
+;key_om7_58_base_unlock
+locked_gate = 2434912832
+
+;key_om7_59_base_unlock
+locked_gate = 2971780672
+
+;key_om7_61_base_unlock
+locked_gate = 2974606922
+
+;key_om7_62_base_unlock
+locked_gate = 2437716554
+
+;key_om7_63_base_unlock
+locked_gate = 2974584394
+
+;key_om7_72_base_unlock
+locked_gate = 2437454400
+
+;key_om7_73_base_unlock
+locked_gate = 2974322240
+
+;key_om7_74_base_unlock
+locked_gate = 2437440064
+
+;key_om7_75_base_unlock
+locked_gate = 2974316096
+
+;key_jg_om7_to_or_hq_unlock
+locked_gate = 3018689220
+
+;key_co_cur_61_base_unlock
+locked_gate = 2840327436
+
+;key_co_cur_62_base_unlock
+locked_gate = 2303428876
+
+;key_co_cur_51_base_unlock
+locked_gate = 2837968134
+
+;key_co_och_51_base_unlock
+locked_gate = 2567464516
+
+;key_co_och_52_base_unlock
+locked_gate = 3104315972
+
+;key_co_och_90_base_unlock
+locked_gate = 3099095684
+
+;key_co_och_91_base_unlock
+locked_gate = 2562221700
+
+;key_arch_dangeon_tlr_7_unlock
+locked_gate = 2341259210
+locked_gate = 2878147530
+
+;key_arch_dangeon_tlr_1_unlock
+locked_gate = 2341224394
+locked_gate = 2878096330
+
+;key_arch_dangeon_tlr_3_unlock
+locked_gate = 2341230538
+locked_gate = 2878127050
+
+;key_arch_dangeon_tlr_5_unlock
+locked_gate = 2341253066
+locked_gate = 2878133194
+
+;key_arch_01_base_unlock
+locked_gate = 3177388878
+
+;key_heavy_barrel1_01_base_unlock
+locked_gate = 2897193933
+
+;key_heavy_barrel2_01_base_unlock
+locked_gate = 2897718222
+
+;key_heavy_barrel2_dangeon_tlr_7_unlock
+locked_gate = 3115497475
+locked_gate = 2578674691
+
+;key_heavy_barrel2_02_base_unlock
+locked_gate = 2360858574

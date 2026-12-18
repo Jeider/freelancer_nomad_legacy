@@ -1,0 +1,838 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Subtitles>
+
+<Static AudioFile="MOD_ENG\m01\m01_intro_0010_trent.wav" TextArea="Cinematic">Good day, everyone.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0020_jameson.wav" TextArea="Cinematic">Hey, Trent. Here for a new assignment?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0030_trent.wav" TextArea="Cinematic">No, thanks. Mr. Jameson, I came to quit.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0040_jameson.wav" TextArea="Cinematic">How come? You get in another fight on site?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0050_trent.wav" TextArea="Cinematic">No. It's serious. Look.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0070_alaric.wav" TextArea="Cinematic">Hey, Trent, it's Alaric! I've got good news. I think we can sort out your money. Meet me on Magdeburg, in Sigma-13. See you!</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0080_jameson.wav" TextArea="Cinematic">Huh. That crook Alaric didn't even get himself killed in the Border Worlds?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0090_trent.wav" TextArea="Cinematic">Alive and well! So I'm done working for the boss. I'll go freelance, like my famous namesake. Why not?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0100_trent.wav" TextArea="Cinematic">I'll make more money than you've ever seen, even in your dreams!</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0110_jameson.wav" TextArea="Cinematic">Sure. And don't forget your Lone Star medal. Don't let it go to your head, star fighter.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0120_barman.wav" TextArea="Cinematic">Well, Trent. Congratulations on the new life, and on getting a ticket out of this swamp!</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0130_trent.wav" TextArea="Cinematic">Then why don't you fly out of this swamp yourself?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0140_barman.wav" TextArea="Cinematic">No, Trent. That's a young man's business. I'll keep helping the lost souls around here. Not everyone's as ambitious as you.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0150_trent.wav" TextArea="Cinematic">Yeah, friend. It'd be pretty dull here without you. Right, my transport's almost here. I should go.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_intro_0160_barman.wav" TextArea="Cinematic">Go on, Trent. Good luck!</Static>
+<Static AudioFile="MOD_ENG\m01\m01_cityscape_0010_stuard.wav" TextArea="Cinematic">Your ticket and documents, sir.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_cityscape_0020_stuard.wav" TextArea="Cinematic">Trent?.. And you are...</Static>
+<Static AudioFile="MOD_ENG\m01\m01_cityscape_0030_trent.wav" TextArea="Cinematic">No. Just the same name.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_cityscape_0040_trent.wav" TextArea="Cinematic">I'm sick of it. Your namesake saves the universe, and you break your back working for someone else, paying off debts.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0010_alaric.wav" TextArea="Cinematic">Hey, friend. Good to see you!</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0020_trent.wav" TextArea="Cinematic">Hi, Alaric.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0030_alaric.wav" TextArea="Cinematic">I heard you sorted everything out. No debts, no obligations now, right?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0040_trent.wav" TextArea="Cinematic">Yeah. And no money, and no ship. There's an upside, though. No luggage. Everything I own is on me.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0050_alaric.wav" TextArea="Cinematic">Good time to start with a clean slate, isn't it?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0060_alaric.wav" TextArea="Cinematic">I need a partner for a well-paid job.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0070_alaric.wav" TextArea="Cinematic">I'll give you a ship. It's old, sure, but it'll last a couple of runs until the next service.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0080_alaric.wav" TextArea="Cinematic">We need to escort a couple of Rheinland guys from Berlin to Bismark. They pay well.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0090_trent.wav" TextArea="Cinematic">Funny. Why would Rheinland guys hire an escort to fly from one of their own systems to another?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0100_trent.wav" TextArea="Cinematic">Anyway. A ship, you said? You didn't leave me a choice, Al!</Static>
+<Static AudioFile="MOD_ENG\m01\m01_offer_0110_alaric.wav" TextArea="Cinematic">Then it's a deal. The ship's waiting in the hangar. Check that it's all right. I'll wait for you in space.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_berlin_0010_alaric.wav" TextArea="Cinematic">Hello, gentlemen. This is Trent, the friend I told you about.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_berlin_0020_adelmar.wav" TextArea="Cinematic">Excellent. Glad to see you. We've had some trouble in the system. I hope it didn't bother you much.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_berlin_0030_trent.wav" TextArea="Cinematic">Not at all. I'm just glad I made it here.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_berlin_0040_luc.wav" TextArea="Cinematic">Good. If everyone's here, let's begin.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0010_adelmar.wav" TextArea="Cinematic">Thank you for the escort! The money is already in your accounts!</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0020_trent.wav" TextArea="Cinematic">Don't mention it.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0070_luc.wav" TextArea="Cinematic">And... Trent, a free piece of advice. Change that ship for something more modern, as soon as you can. No offense, but relics like that belong in a museum, not in flight.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0080_trent.wav" TextArea="Cinematic">I'll think about it.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0090_alaric.wav" TextArea="Cinematic">So, how's the new life, Trent?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0100_trent.wav" TextArea="Cinematic">Exciting. But... I've got my own ship now, and for that I'd fly down the devil's throat.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0110_alaric.wav" TextArea="Cinematic">Now you've got money to maintain it and refit it. Enough for a new one, if you think about it. Lutz is right, more or less.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0120_trent.wav" TextArea="Cinematic">Screw him. Maybe he's got the money to change ships once a year. I'm not a millionaire yet.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0125_alaric.wav" TextArea="Cinematic">Then think about upgrading what you've got.</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0130_alaric.wav" TextArea="Cinematic">In that fight, in the asteroids, you were clearly short on power at times. You should swap the generator for a stronger one. And look at the rest of the hardware. This hull takes upgrades well. Almost every module can be replaced with a better one...</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0140_alaric.wav" TextArea="Cinematic">Okay, Trent. I've got business that can't wait, so I'm off. You'll manage here without me?</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0150_trent.wav" TextArea="Cinematic">I'll try... Good luck, Alaric!</Static>
+<Static AudioFile="MOD_ENG\m01\m01_bizmark_0160_alaric.wav" TextArea="Cinematic">Bye!</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0010_trent.wav" TextArea="Cinematic">Wilhelm, I presume?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0020_wilham.wav" TextArea="Cinematic">That's right, Herr Trent. I'm glad you agreed to work with us.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0030_trent.wav" TextArea="Cinematic">Haven't agreed yet, but I'm definitely interested.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0040_wilham.wav" TextArea="Cinematic">Then have a seat. I'll bring you up to speed. But let's agree that no matter how this conversation ends, every detail of it stays between us. All right?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0050_trent.wav" TextArea="Cinematic">If they must, they will. You military types love to spook people...</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0060_wilham.wav" TextArea="Cinematic">Then let's get to business. Rheinland forces regularly monitor the situation in the Omega-15 system. One of our secret agents obtained important information and was supposed to deliver it to a police outpost in the miners' zone.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0070_wilham.wav" TextArea="Cinematic">But for a reason we don't understand, he never made it to the designated meeting place. Most likely he was intercepted and killed.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0080_trent.wav" TextArea="Cinematic">I'm sorry. But what does that have to do with me?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0090_wilham.wav" TextArea="Cinematic">Your job will be to find that ship and get the data we're interested in off it.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0100_wilham.wav" TextArea="Cinematic">Our outside agent will help you with that, an electronics enthusiast. He works in the local miners' community.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0110_wilham.wav" TextArea="Cinematic">There he helps the workers find asteroids with valuable ore, and he also has all the data on ship wrecks that might interest us.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0120_trent.wav" TextArea="Cinematic">That's all? Can I get started?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0210_wilham.wav" TextArea="Cinematic">Not "I can", but "we can", Herr Trent. On this assignment I'll be attached to you as a partner.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0220_trent.wav" TextArea="Cinematic">You'll be controlling my actions?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0230_wilham.wav" TextArea="Cinematic">No. I'll provide support and handle contact with the authorities. The strategy of the operation, and the tactics of carrying it out, are entirely up to you, Herr Trent.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0240_trent.wav" TextArea="Cinematic">Thanks for the trust... where do I sign?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_offer_0250_wilham.wav" TextArea="Cinematic">Ha-ha-ha. And why do we need these formalities? We'll meet in space, Herr Trent!</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0010_trent.wav" TextArea="Cinematic">Greetings!</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0020_jacobo.wav" TextArea="Cinematic">Likewise. To what do I owe this?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0030_trent.wav" TextArea="Cinematic">You owe it to Wilhelm.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0040_jacobo.wav" TextArea="Cinematic">It is what it is.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0045_jacobo.wav" TextArea="Cinematic">And what does Herr Wilhelm need this time?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0050_trent.wav" TextArea="Cinematic">Coordinates of one crashed ship.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0060_jacobo.wav" TextArea="Cinematic">Ah! Nothing to it. I'll send you all the incident points with damaged ships from the past month. Positioning accuracy plus or minus twenty millimeters. Pick what you need, filter by criteria, no need to say thanks.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0070_trent.wav" TextArea="Cinematic">We'll fly together.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0080_jacobo.wav" TextArea="Cinematic">And why's that?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0090_trent.wav" TextArea="Cinematic">Wilhelm said you're supposed to point me to the site of the incident we're after, and I'm supposed to find it. And how can I be sure you didn't feed me junk so you can vanish into the sunset in half an hour? The military have their quirks, and freelancers have theirs.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0100_jacobo.wav" TextArea="Cinematic">I've already cursed the day I agreed to help Wilhelm a hundred times.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0110_jacobo.wav" TextArea="Cinematic">And where is he himself right now? Sitting in a bar on the nearest trading post?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_miner_0120_jacobo.wav" TextArea="Cinematic">Whatever happens, he'll turn out to have nothing to do with it, and you and I will be the main ones implicated.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0010_reichman.wav" TextArea="Cinematic">And here's the famous Trent himself.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0020_trent.wav" TextArea="Cinematic">And what am I so famous for, mister, um...</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0030_reichman.wav" TextArea="Cinematic">Reichmann. Admiral Reichmann, if I may.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0040_trent.wav" TextArea="Cinematic">My respects, Admiral Reichmann! So what am I famous for?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0050_reichman.wav" TextArea="Cinematic">Oh, Mr. Trent, lately in certain circles you're all anyone talks about! I hope Herr Wilhelm pays you decently for your work?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0060_trent.wav" TextArea="Cinematic">No complaints.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0070_reichman.wav" TextArea="Cinematic">Modesty is a commendable virtue, Herr Trent, but virtue alone won't feed you, ha-ha. I'll see to it that your fee for the previous mission is doubled. All the best, Herr Trent!</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0080_reichman.wav" TextArea="Cinematic">So you believe he's the one we need?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0090_wilham.wav" TextArea="Cinematic">Undoubtedly, Herr Admiral. He's the one who will help us carry out all the tasks known to you.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0100_reichman.wav" TextArea="Cinematic">And you guarantee that?</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0110_wilham.wav" TextArea="Cinematic">Absolutely!</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0120_reichman.wav" TextArea="Cinematic">Good. We'll put your scenario into action.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0130_wilham.wav" TextArea="Cinematic">Thank you for the trust you've placed in me.</Static>
+<Static AudioFile="MOD_ENG\m02\m02_done_0140_reichman.wav" TextArea="Cinematic">We'll see what comes of this. I won't keep you, Herr Wilhelm.</Static>
+<Static AudioFile="echo_m02_en.utf|0x8169D54E" TextArea="Cinematic">Oh! And what's that moving on our territory?</Static>
+<Static AudioFile="echo_m02_en.utf|0xAD664F4E" TextArea="Cinematic">Some scrap metal...</Static>
+<Static AudioFile="echo_m02_en.utf|0x9967514E" TextArea="Cinematic">Well, sorting garbage again.</Static>
+<Static AudioFile="echo_m02_en.utf|0xAE6EA342" TextArea="Cinematic">What are you worrying about? It's five minutes' work.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0010_trent.wav" TextArea="Cinematic">Hey, gentlemen.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0020_wilham.wav" TextArea="Cinematic">And here's Herr Trent. Meet Herr Hassler. On this mission you will have to work closely together.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0030_trent.wav" TextArea="Cinematic">Herr Hassler, my respects.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0040_trent.wav" TextArea="Cinematic">And what will this mission consist of?</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0070_wilham.wav" TextArea="Cinematic">Our intelligence has pinpointed Dietrich's location. It's the former military base Königsberg.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0075_wilham.wav" TextArea="Cinematic">A strike fleet is being assembled right now to attack the base, but its defense systems will be ready for a frontal strike.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0077_wilham.wav" TextArea="Cinematic">So we're forming a mobile sabotage group that will inflict critical damage on Königsberg before the main forces arrive.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0080_trent.wav" TextArea="Cinematic">Meaning the ones who'll pull your chestnuts out of the fire.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0090_wilham.wav" TextArea="Cinematic">Exactly so, Herr Trent. By the way, Admiral Reichmann personally insisted on your participation in this mission.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0100_trent.wav" TextArea="Cinematic">Can I ask how an elite military base came to be left ownerless and ended up with rebels and Corsairs?</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0110_hassler.wav" TextArea="Cinematic">Herr Trent, Königsberg station was once part of the Munich defense perimeter. The Kusari military regarded that perimeter as nothing less than an awl up their ass.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0115_hassler.wav" TextArea="Cinematic">In the conflict with Kusari that broke out, we suffered a crushing defeat, and under the terms of the peace treaty construction of the perimeter was stopped, and the Munich system was completely demilitarized.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0120_hassler.wav" TextArea="Cinematic">Königsberg station was mothballed until now, when Dietrich, using the old keys and access codes, went and made the station his strongpoint.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0130_trent.wav" TextArea="Cinematic">I take it that asking foolish things, like whether I have a choice, is out of place in this situation.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0140_wilham.wav" TextArea="Cinematic">You're a smart man, Herr Trent.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0150_hassler.wav" TextArea="Cinematic">Herr Trent, you're being offered work that most local freelancers never even dreamed of.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_offer_0155_hassler.wav" TextArea="Cinematic">Why are you fussing like a high school girl at graduation? Let's fly. We'll meet in space.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_reward_0010_hassler.wav" TextArea="Cinematic">I asked the locals. They don't know a damn thing. Anyway, thanks, Trent, your work here is done. We'll look for the transport through our own channels.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_reward_0015_hassler.wav" TextArea="Cinematic">Unfortunately, because he and I screwed up, Reichmann cut the fee significantly.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_reward_0020_trent.wav" TextArea="Cinematic">Strange business. The base is destroyed, Dietrich's been taken out, and Reichmann lost it over some transport. I don't like this.</Static>
+<Static AudioFile="MOD_ENG\m03\m03_reward_0030_hassler.wav" TextArea="Cinematic">Me neither... The money's already in your account. See you soon.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0010_jacobo.wav" TextArea="Cinematic">Herr Trent, is that you?</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0020_jacobo.wav" TextArea="Cinematic">Herr Trent, thank you for agreeing to come. I'm in trouble. The Rheinland authorities are looking for me.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0030_trent.wav" TextArea="Cinematic">I already figured that out. And I've got that familiar feeling that someone really wants to drag me into trouble.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0040_jacobo.wav" TextArea="Cinematic">Herr Trent, you don't understand. This is a matter of exceptional importance. I need to deliver important documents to Liberty.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0050_trent.wav" TextArea="Cinematic">I've gone and gotten into spy games again... Jacobo, are you aware that right now I work for the very Rheinland authorities who are looking for you?</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0060_jacobo.wav" TextArea="Cinematic">Herr Trent, you're a freelancer. You didn't take any oaths. Once a job is done, nothing ties you to the client.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0062_jacobo.wav" TextArea="Cinematic">Herr Trent, if we can deliver these VERY important documents to Liberty, to the Forbes system, they'll pay us very big money, VERY big, you understand?</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0065_jacobo.wav" TextArea="Cinematic">On my own I most likely won't manage it, but if you help me...</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0067_jacobo.wav" TextArea="Cinematic">And if you don't help me, they'll most likely just kill me...</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0070_trent.wav" TextArea="Cinematic">I'm going to regret this... All right, what's the plan?</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0080_jacobo.wav" TextArea="Cinematic">Herr Trent, thank you, you won't regret it! Launch into space. With my friends' help I'll try to sneak onto the launch pad unnoticed. We'll meet in orbit.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_offer_0090_trent.wav" TextArea="Cinematic">Then, see you.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0010_hatcher.wav" TextArea="Cinematic">Miss Hatcher.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0020_trent.wav" TextArea="Cinematic">Miss Hatcher.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0030_alaric.wav" TextArea="Cinematic">Miss Hatcher, you have such beautiful, bottomless eyes that...</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0040_hatcher.wav" TextArea="Cinematic">That you'll stop talking this nonsense, or I'll get angry</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0045_hatcher.wav" TextArea="Cinematic">. To business. Everything was done at the highest level.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0050_hatcher.wav" TextArea="Cinematic">I won't even ask what it cost you to escape Rheinland with SUCH documents</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0055_hatcher.wav" TextArea="Cinematic">I'm an impressionable girl. I'm afraid I'll faint.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0060_trent.wav" TextArea="Cinematic">We did our best.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0070_hatcher.wav" TextArea="Cinematic">Heh, you had a stake in this too. By the way, we happen to need skilled, enterprising people like you for, shall we say, nonstandard jobs. You're not too busy in the near future?</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0080_alaric.wav" TextArea="Cinematic">For you, we're always...</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0090_trent.wav" TextArea="Cinematic">Shut up, Alaric. No. Ever since we became enemies of the Rheinland state, we've had less work.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0100_hatcher.wav" TextArea="Cinematic">So if we happen to have a couple of jobs in your line, for decent pay...</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0110_trent.wav" TextArea="Cinematic">Then we don't mind doing them, provided of course these jobs don't make us state criminals in Liberty too.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0120_hatcher.wav" TextArea="Cinematic">Oh, no, I don't think it'll come to that.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_reward_0130_trent.wav" TextArea="Cinematic">That's what I thought too...</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0010_alaric.wav" TextArea="Cinematic">Nice, Trent. You know how to find yourself clients and patrons.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0020_trent.wav" TextArea="Cinematic">And also enemies and killers.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0030_alaric.wav" TextArea="Cinematic">Come on. You've barely started working as a freelancer, and already you're getting government-level jobs with the pay to match.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0040_trent.wav" TextArea="Cinematic">Yeah, and one of those governments has already put a bounty on my head, and I doubt that government has a short memory.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0050_alaric.wav" TextArea="Cinematic">Come on, with cover like this the Rheinlanders will bust a gut before they ever get to us.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0060_trent.wav" TextArea="Cinematic">What cover is that? Come on, Alaric, what don't I know?</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0070_alaric.wav" TextArea="Cinematic">This Miss Hatcher, do you know who she is?</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0080_trent.wav" TextArea="Cinematic">Oh, of course I do. I've known her for a whole three hours, I do. Alaric, get to the point, damn it!</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0090_alaric.wav" TextArea="Cinematic">She's an officer in one of Liberty's intelligence services.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0100_trent.wav" TextArea="Cinematic">Oh God! No... Again...</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0110_alaric.wav" TextArea="Cinematic">You don't understand. This service is so serious that other intelligence services don't even suspect it exists.</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0120_trent.wav" TextArea="Cinematic">Alaric, then how do you know about this?</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0130_alaric.wav" TextArea="Cinematic">Ah... Uh...</Static>
+<Static AudioFile="MOD_ENG\m04\m04_final_0140_trent.wav" TextArea="Cinematic">Short version: I'm screwed. Got into it again.</Static>
+<Static AudioFile="echo_m04_en.utf|0xAAD01AC4" TextArea="Cinematic">This is Marcus Kreitmaier, commander of the Hessian Lion special group.</Static>
+<Static AudioFile="echo_m04_en.utf|0x96D304C4" TextArea="Cinematic">Shut down your weapon systems immediately and follow us under escort. If you resist, we are authorized to destroy you.</Static>
+<Static AudioFile="echo_m04_en.utf|0xA4056A06" TextArea="Cinematic">Herr Kreitmaier, this is Admiral Reichmann. Thank you for successfully completing the assignment.</Static>
+<Static AudioFile="echo_m04_en.utf|0xA5056A02" TextArea="Cinematic">Deliver the Dromedary-type transport to base for inspection. I order the ship that was escorting it destroyed.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0010_hatcher.wav" TextArea="Cinematic">How are you, Mr. Trent? Everything all right?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0020_trent.wav" TextArea="Cinematic">All good, Miss Hatcher. Only, you know, I rubbed my foot raw yesterday, and this morning, getting out of the shower, my lower back twinged.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0030_hatcher.wav" TextArea="Cinematic">Mr. Trent, let's not turn the usual exchange of pleasantries into a circus.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0040_trent.wav" TextArea="Cinematic">So maybe we skip the pleasantries and get straight to business?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0050_hatcher.wav" TextArea="Cinematic">You're not going to make this easy...</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0060_hatcher.wav" TextArea="Cinematic">We've analyzed the documents you brought. They're certainly of great value to us, but there's one problem.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0070_trent.wav" TextArea="Cinematic">There's always a problem.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0080_hatcher.wav" TextArea="Cinematic">Too many scientific calculations, and so advanced that our eggheads got into a fight because they couldn't agree on how to interpret the data.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0090_hatcher.wav" TextArea="Cinematic">You know, Mr. Trent, a fight between scientists looks pretty amusing from the outside.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0100_trent.wav" TextArea="Cinematic">Shame I missed it. What's my part? Not breaking up your scientists, I hope?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0110_hatcher.wav" TextArea="Cinematic">We need the opinion not just of a scientist, but of a genius, a leading light in his field, someone who could give a definitive reading of this data.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0120_hatcher.wav" TextArea="Cinematic">I know such a person. I know him personally. It's Professor Mandrake. He'll be able to make sense of all of it.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0130_trent.wav" TextArea="Cinematic">But you can't just call him and ask him to help you because...</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0140_hatcher.wav" TextArea="Cinematic">Because he works at Deep Space Engineering, and right now he's gone on a research expedition. Apparently a very important one, because their industrial counterespionage service is practically in an uproar.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0150_trent.wav" TextArea="Cinematic">And my assignment will consist of...</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0160_hatcher.wav" TextArea="Cinematic">Of flying... Mr. Trent, stop. You'll need to fly to Detroit station, to Deep Space headquarters, find out Professor Mandrake's location there, pick him up, and bring him to me.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0170_hatcher.wav" TextArea="Cinematic">I'll give you my card in case there's trouble with Deep Space security. Say you're acting on my behalf.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0180_trent.wav" TextArea="Cinematic">Alliance Security Service? Never heard of it.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0190_hatcher.wav" TextArea="Cinematic">That doesn't matter, Mr. Trent. The fee for completing the assignment will be very nice.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0200_trent.wav" TextArea="Cinematic">Okay. As you say.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_offer_0210_hatcher.wav" TextArea="Cinematic">Okay, freelancer, now we'll see what you're worth. You've learned to run your mouth. Let's see how well you've learned to use your head. And I'll be keeping an eye on you... From a distance.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0010_trent.wav" TextArea="Cinematic">Hey, bro! Got anything? I just got back from so far out, my brain's gone sour. Could use a chance to unwind...</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0020_smith.wav" TextArea="Cinematic">Nah, where from? I'm barely scraping by myself.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0030_trent.wav" TextArea="Cinematic">What assholes, all these suits from Deep Space. I did a job for them, and they wouldn't even let me land on Detroit. Like my face doesn't fit, no pass.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0040_trent.wav" TextArea="Cinematic">And I've got a prime stash there, enough to party for a month. Brought it from the Omicrons, pulled a little job out there.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0050_trent.wav" TextArea="Cinematic">And now, because of this goddamn combat readiness, I'm stuck here poisoning myself on the local swill... And who knows when this readiness is even going to end...</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0055_trent.wav" TextArea="Cinematic">Eh, if I could get a pass somewhere, I'd snag that chest of mine out of there, and we'd really live it up...</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0060_smith.wav" TextArea="Cinematic">Hey, uh, buddy... What's your name?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0070_trent.wav" TextArea="Cinematic">Trent. And you?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0080_smith.wav" TextArea="Cinematic">Smith. Mister Smith.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0090_trent.wav" TextArea="Cinematic">Nice to meet you. Mister Smith, you wanted to say something.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0100_smith.wav" TextArea="Cinematic">Yeah? Yeah. Oh, yeah! I know where you can get a pass.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0110_trent.wav" TextArea="Cinematic">You don't say! And where.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0120_smith.wav" TextArea="Cinematic">Look. There's a secret warehouse right around here. The guys there definitely have a couple for an emergency. I know. Try to make a deal with them. Only, uh... Don't tell anyone. The warehouse is secret!</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0130_trent.wav" TextArea="Cinematic">You got it, bro!</Static>
+<Static AudioFile="MOD_ENG\m05\m05_piratebar_0140_smith.wav" TextArea="Cinematic">Swing by with that chest...</Static>
+<Static AudioFile="MOD_ENG\m05\m05_detroit_0010_trent.wav" TextArea="Cinematic">Buddy, I'm looking for a professor here, last name Mandrake. Ever heard of one?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_detroit_0020_barman.wav" TextArea="Cinematic">Didn't see him, didn't hear of him, didn't talk to him.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_detroit_0030_trent.wav" TextArea="Cinematic">Aren't you a sweetheart. Take a look at this, buddy. I'm from the bartenders' union.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_detroit_0040_barman.wav" TextArea="Cinematic">Damn, you're one of those... Flash that thing at the camera over there, so I can cover myself later.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_detroit_0045_barman.wav" TextArea="Cinematic">Yeah, thanks. A research station in Sigma-17.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_detroit_0050_trent.wav" TextArea="Cinematic">Which station exactly?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_detroit_0060_barman.wav" TextArea="Cinematic">Re-se-arch. Comprende? Strange, your people are usually a bit sharper.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_detroit_0070_trent.wav" TextArea="Cinematic">Okay. Thanks for the info. See how easy it is to melt the ice and find some mutual understanding?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_detroit_0080_trent.wav" TextArea="Cinematic">That's what humanity is missing — mutual understanding.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0010_mandrake.wav" TextArea="Cinematic"> Hatcher, good to see you. You and the freelancer showed up just in time.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0020_hatcher.wav" TextArea="Cinematic">Professor, forgive us. You sat an extra hour in the capsule because of that idiot Tilton.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0030_mandrake.wav" TextArea="Cinematic">What's with Tilton this time? Trying to muscle the authority away from the ASF again and get access to your work?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0040_hatcher.wav" TextArea="Cinematic">Like hell he'll pull that off! I'll never allow it!</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0050_mandrake.wav" TextArea="Cinematic">Yes, I know. You never back down. But why did you need me?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0060_hatcher.wav" TextArea="Cinematic">We've received secret information on the Rheinland scientists' work. They're doing something in the Sphere. And they've made a lot of progress.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0070_mandrake.wav" TextArea="Cinematic"> How... how could you let this happen? Where's the fleet, the security? How?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0080_hatcher.wav" TextArea="Cinematic">Well... Tilton's been gaining allies. Our forces have thinned... so we need your help.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0090_mandrake.wav" TextArea="Cinematic">Of course, Hatcher! We need to act as soon as possible.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0100_trent.wav" TextArea="Cinematic">Ahem, ahem. Mind if I interrupt?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0110_hatcher.wav" TextArea="Cinematic">What is it, Trent?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0120_trent.wav" TextArea="Cinematic">I've got two questions. First, about the hard cash.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0130_hatcher.wav" TextArea="Cinematic">Oh, right. I'll transfer the money to your account now. What else?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0140_trent.wav" TextArea="Cinematic">Second, your ASF doesn't seem like much of a megastructure if Liberty pushes it around any way it likes.</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0150_hatcher.wav" TextArea="Cinematic">Look, Trent, if you don't like something, you can ask Tilton the same question. Or do you want me to cancel that call to the Griffin?</Static>
+<Static AudioFile="MOD_ENG\m05\m05_equip_0160_trent.wav" TextArea="Cinematic">No need. I get it. Talk later, then.</Static>
+<Static AudioFile="echo_m05_en.utf|0x87C69209" TextArea="Cinematic">Oh, shit, what the hell is this now?</Static>
+<Static AudioFile="echo_m05_en.utf|0xA7C752C9" TextArea="Cinematic">My good man, where did an ugly one like you turn up from? Lost, are you?</Static>
+<Static AudioFile="echo_m05_en.utf|0x87C47F48" TextArea="Cinematic">Goddamn... I'm killing that damn junkie today. He's smoked his brains out.</Static>
+<Static AudioFile="echo_m05_en.utf|0xA7C4FF08" TextArea="Cinematic">First we'll deal with this pioneer.</Static>
+<Static AudioFile="echo_m05_en.utf|0xB8D06E41" TextArea="Cinematic">Freelancer alpha-one, lock your weapon systems and proceed with us to the battleship Griffin.</Static>
+<Static AudioFile="echo_m05_en.utf|0xB8086841" TextArea="Cinematic">Freelancer alpha-one, I repeat, lock your weapon systems and proceed with us to the battleship Griffin. Order of Commander Tilton. If you resist, we open fire to kill.</Static>
+<Static AudioFile="echo_m05_en.utf|0x9DE4630B" TextArea="Cinematic">Hatcher, long time no see. Your agents of influence have given us plenty of grief, but now you've screwed up completely!</Static>
+<Static AudioFile="echo_m05_en.utf|0xBDE4F70E" TextArea="Cinematic">This freelancer is accused of destroying Clark research station! And I have the authority to do whatever I want with him!</Static>
+<Static AudioFile="echo_m05_en.utf|0xBC1CF90E" TextArea="Cinematic">Shut up, freelancer.</Static>
+<Static AudioFile="echo_m05_en.utf|0xB4838B4B" TextArea="Cinematic">Attention, hostile contacts on radar!</Static>
+<Static AudioFile="echo_m05_en.utf|0x8CCD2DC9" TextArea="Cinematic">What a meeting, Herr Trent! Do you know what Rheinland law prescribes for treason? That's right, the death penalty! Wing, to battle!</Static>
+<Static AudioFile="echo_m05_female_en.utf|0x8E3E0F8C" TextArea="Cinematic">Hey, boys! He's under my jurisdiction. Relax. This is our man, is that clear?!</Static>
+<Static AudioFile="echo_m05_female_en.utf|0xBE32F78C" TextArea="Cinematic">Be quiet, Trent.</Static>
+<Static AudioFile="echo_m05_player_en.utf|0xBB166EC9" TextArea="Cinematic">Hello, hosts, anyone home?</Static>
+<Static AudioFile="echo_m05_player_en.utf|0x9B1622CA" TextArea="Cinematic">A certain Mister Smith hinted that I could get a Detroit pass from you at a fair price.</Static>
+<Static AudioFile="echo_m05_player_en.utf|0x9BCE24CA" TextArea="Cinematic">What the... I was just flying to the jump gate to Forbes. What's the matter?</Static>
+<Static AudioFile="echo_m05_player_en.utf|0xBBCF48C1" TextArea="Cinematic">What do I have to do with this? The station was blown up from the inside. I was outside the whole time, waiting...</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0010_trent.wav" TextArea="Cinematic">Miss Hatcher. Alaric, I didn't expect you to be here already.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0020_alaric.wav" TextArea="Cinematic">As soon as you contacted me, I came straight to Miss Hatcher. Apparently I was closer than you.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0030_hatcher.wav" TextArea="Cinematic">And now, gentlemen, now that everyone's sorted out when, from where, and how we all got here, shall we get to business? ...</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0040_hatcher.wav" TextArea="Cinematic">Excellent! As you've already understood, there's a certain object, the Sphere. The Order discovered it in its time, but back then no one could understand what it was, what it was for, or how it worked. And the Sphere was forgotten.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0050_hatcher.wav" TextArea="Cinematic">And now we're learning that the Rheinlanders have managed to find a key to it, and they're conducting their research on it. There's good reason to think this won't end well. So this research needs to be, how to put it... closed.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0060_trent.wav" TextArea="Cinematic">Ha-ha-ha, perfect. If you couldn't find a key to the Sphere yourselves, then no one should. And if someone did, then we urgently need to eliminate either the key, or the Sphere, or the one who did it. Bravo! Then let no one have you.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0070_hatcher.wav" TextArea="Cinematic">I don't share your sarcasm, Mr. Trent. Last time, a similar situation happened when other Rheinland scientists found something in the Omicrons. Oh, these restless Rheinlanders.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0080_hatcher.wav" TextArea="Cinematic">And it all ended in that very crisis I told you about in Professor Mandrake's presence. Do you understand what I mean?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0090_trent.wav" TextArea="Cinematic">Yes, I understand. Best not to joke with Pandora's box.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0100_hatcher.wav" TextArea="Cinematic">Good. We've settled the moral basis of our actions. Now the material one. You'll receive a reward three times the usual, and credentials as non-staff ASF employees.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0110_alaric.wav" TextArea="Cinematic">Damn, I'm in! Where do I sign? I can do it in blood!</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0120_trent.wav" TextArea="Cinematic">Alaric, settle down. Miss Hatcher, what exactly needs to be done? Destroy the Sphere, destroy the scientists? I really don't like that. I'm not a hired killer, after all.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0130_hatcher.wav" TextArea="Cinematic">Are you sure? No, it's not as frightening and bloody as you've just described. In the documents we received, the professor found a way to make the Sphere unreceptive to outside influence, as the professor said, to "close".</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0140_hatcher.wav" TextArea="Cinematic">All further details, if you agree.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0150_trent.wav" TextArea="Cinematic">I'm having deja vu. Only last time I wasn't called "Mr. Trent", but "Herr Trent"... On the other hand, at times it was fun... All right, I'm in.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_offer_0160_hatcher.wav" TextArea="Cinematic">Then we'll meet in orbit and continue the conversation there.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0010_hatcher.wav" TextArea="Cinematic">So, gentlemen, the main task is to liquidate the Rheinland scientist, Professor Rotterman.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0020_trent.wav" TextArea="Cinematic">Damn, that's what I thought.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0030_hatcher.wav" TextArea="Cinematic">Don't interrupt, Trent! He thought. Maybe you also thought that for a fee like that you'd be assigned a sushi delivery?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0040_hatcher.wav" TextArea="Cinematic">Time to grow up, Mr. Trent.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0050_hatcher.wav" TextArea="Cinematic">So, you liquidate Professor Rotterman and take two artifacts, the Nomad crystal and the Proteus Tome. They should be either on the professor or near him.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0060_hatcher.wav" TextArea="Cinematic">In their time they were kept in one of the Order's caches, but in the so-called troubled times their trail was lost.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0070_hatcher.wav" TextArea="Cinematic">You take the artifacts, carry them away, and the Sphere closes.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0080_alaric.wav" TextArea="Cinematic">The Order? Troubled times?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0090_trent.wav" TextArea="Cinematic">Later, Alaric.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0100_hatcher.wav" TextArea="Cinematic">Enough, damn it, of interrupting me. We're discussing the most important mission right now!</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0110_trent.wav" TextArea="Cinematic">The most important of your life, Miss Hatcher? Don't forget that the ones actually doing it are us, and as the ones doing it we'd like the details of the stages before the professor's liquidation.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0120_hatcher.wav" TextArea="Cinematic">All right, Trent. So, getting inside the Sphere. It's guarded like nothing else. I doubt the Kaiser of Rheinland is guarded the way it is.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0130_hatcher.wav" TextArea="Cinematic">Next to the Sphere there's a military base, a shipyard able to take two battleships and four medium-tonnage ships at once. Do you understand what kind of force is deployed there? That's why a solution by force is impossible.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0140_hatcher.wav" TextArea="Cinematic">To get in, you'll need the devices in the containers I handed you before docking with Missouri. These devices make your ships invisible, both to the eye and to all radar systems.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0150_hatcher.wav" TextArea="Cinematic">They create a local warp of space around the ship, and your ships sort of stop being in our reality.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0160_hatcher.wav" TextArea="Cinematic">You'll mount them on your ships. You just install them somewhere inside the sealed hull, connect them to the power system, and run the control button out to a convenient spot on the instrument panel. There's only one button. You won't get it wrong.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0170_hatcher.wav" TextArea="Cinematic">Press once, and your ship is invisible. Press a second time, and it's visible again. The problem with the device is that it's single-use.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0180_hatcher.wav" TextArea="Cinematic">I'm not a scientist, so I'll put it simply. After you switch it off, something in there burns out, and it turns into a box of burnt plastic and charred metal.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0190_trent.wav" TextArea="Cinematic">Should we stock up on fire extinguishers?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0200_hatcher.wav" TextArea="Cinematic">No, it's all safe. It all happens inside the device. There won't even be an unpleasant smell.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0210_hatcher.wav" TextArea="Cinematic">As for operating time. Since the device is single-use, try to use it as effectively as possible. Our eggheads guarantee thirty minutes of operation. It might work for forty. More than that is unlikely.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0220_hatcher.wav" TextArea="Cinematic">If thirty minutes of operation isn't enough, you can try to stay invisible longer at your own risk. If the device burns out during operation, not when it's switched off, the local space warp collapses together with the ship.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0230_alaric.wav" TextArea="Cinematic">And where does the ship end up? Another dimension?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0240_hatcher.wav" TextArea="Cinematic">I have no idea. Want to find out, Mr. Alaric? I can see in your eyes that you don't. And yes, one more thing. With the device on, shooting is useless. Your shots won't leave the local zone of warped space.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0250_hatcher.wav" TextArea="Cinematic">Here's a three-dimensional plan of the Sphere, and all the data on it that we managed to collect.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0260_alaric.wav" TextArea="Cinematic">Now that's a hell of a thing...</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0270_hatcher.wav" TextArea="Cinematic">I'm glad it got through to you, Mr. Alaric. Load everything into your computer. During the operation you'll pass the needed data to Mr. Trent.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0280_hatcher.wav" TextArea="Cinematic">And last. After you arrive in Rheinland territory, no radio contact with me or with anyone else in Liberty territory. Their radar stations will get a fix on you, and the mission will end before it starts.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_briefing_0290_hatcher.wav" TextArea="Cinematic">Well, that's all. Mount up, gentlemen.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_mount_0010_trent.wav" TextArea="Cinematic">You have a rare talent for constantly getting into trouble, Alaric.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_mount_0020_alaric.wav" TextArea="Cinematic">What do you mean?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_mount_0030_trent.wav" TextArea="Cinematic">About what's going to happen to us in the near future.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_mount_0040_alaric.wav" TextArea="Cinematic">You mean our mission?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_mount_0050_trent.wav" TextArea="Cinematic">About our SUICIDAL mission.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_mount_0060_alaric.wav" TextArea="Cinematic">But think of the benefits if we succeed! Besides, you could have refused.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_mount_0070_trent.wav" TextArea="Cinematic">I'm afraid if I had refused, I'd already be flying in space without a suit.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_mount_0080_alaric.wav" TextArea="Cinematic">Trent, since we've signed on, we have to carry it out. Come on, Trent, let's fly. I promise, next time you'll choose the client.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_mount_0090_trent.wav" TextArea="Cinematic">If there is one, that next time.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_lab_land_0010_alaric.wav" TextArea="Cinematic">Trent, we don't have much time. I've already set explosives with a countdown timer.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_lab_land_0020_trent.wav" TextArea="Cinematic">We just wanted to close the sphere, didn't we?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_lab_land_0030_alaric.wav" TextArea="Cinematic">And that's how we'll close it. Hatcher decided to play it safe. We're going to destroy the laboratory.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_lab_land_0040_trent.wav" TextArea="Cinematic">I see.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_lab_room_0010_trent.wav" TextArea="Cinematic">Whoa...</Static>
+<Static AudioFile="MOD_ENG\m06\m06_lab_room_0020_alaric.wav" TextArea="Cinematic">Trent, let's run! You'll look later.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_torpedo_alert_0010_hatcher.wav" TextArea="Cinematic">Trent, we have a critical situation! The Rheinlanders have launched torpedo gunboats against Missouri.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_torpedo_alert_0020_hatcher.wav" TextArea="Cinematic">We won't have time to start the hyperdrive, and the battleship's air defenses won't be able to intercept all the torpedoes that were launched.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_torpedo_alert_0040_trent.wav" TextArea="Cinematic">But first we need to unload the artifacts.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_torpedo_alert_0050_hatcher.wav" TextArea="Cinematic">In this situation they're safer aboard your ship than on Missouri. Take off! Faster!</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_deck_0010_orderpilot.wav" TextArea="Cinematic">Captain Ceed, we've found the artifacts aboard this freelancer.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_deck_0020_syd.wav" TextArea="Cinematic">Excellent. Thanks for the work, guys. Artifacts to storage, prisoners to the wardroom.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0010_syd.wav" TextArea="Cinematic">At ease, private. Go to the dispatch room. Have them prepare a ship to deliver the prisoners to our base. And I'll start the interrogation in the meantime.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0020_guard.wav" TextArea="Cinematic">Sir, but what if...</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0030_syd.wav" TextArea="Cinematic">No ifs. They've got shockers on. Let them just try to make a move.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0040_guard.wav" TextArea="Cinematic">Yes, sir.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0050_syd.wav" TextArea="Cinematic">Easy, gentlemen, I don't bite. You got lucky that all this happened during my watch.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0060_syd.wav" TextArea="Cinematic">Forgot to introduce myself. Harry Ceed, Order captain, ASF lieutenant. I work here undercover.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0065_syd.wav" TextArea="Cinematic">We'll wait a while now, and then I'll help you leave the inhospitable deck of the Nebuchadnezzar.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0070_delta3.wav" TextArea="Cinematic">Seems to me, guys, this is another Order provocation, and this nice captain will lead us out to a line of fighters with assault rifles.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0080_delta1.wav" TextArea="Cinematic">And you, got any better ideas? In any case, better a line of fighters with rifles than an interrogation by Order specialists.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0090_trent.wav" TextArea="Cinematic">And what about the artifacts, captain?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0100_syd.wav" TextArea="Cinematic">They're flying to an Order base.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0110_delta1.wav" TextArea="Cinematic">And you allowed that?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0120_syd.wav" TextArea="Cinematic">And what do you think I was supposed to do? If I'd started putting a spoke in the Order's wheels, I'd be sitting here with you, only not with a cigarette in my hand, but with the same nice collar on my neck as you.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0130_trent.wav" TextArea="Cinematic">And how are you planning to help us escape?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0140_syd.wav" TextArea="Cinematic">For a start, you'll try this on...</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0145_syd.wav" TextArea="Cinematic">And then, calmly and casually, you'll proceed to the hangar, to Mr. Trent's ship.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0150_syd.wav" TextArea="Cinematic">Unfortunately, all the others are already being taken apart for parts. But Trent's ship is still in one piece. So, as they say, cramped, but no hard feelings.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0160_trent.wav" TextArea="Cinematic">And after our escape... How will that affect you? You won't be sitting here, not with a cigarette in your hand, but with a collar like ours on your neck?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0170_syd.wav" TextArea="Cinematic">Oh, no. You knocked me out. There'll be indisputable proof of that.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0180_syd.wav" TextArea="Cinematic">Besides, what's a prisoners' escape compared to me handing the Order the artifacts the entire Sirius sector is hunting for.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_order_prison_0190_trent.wav" TextArea="Cinematic">Sound. Can't argue with that.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_freeport_0010_delta1.wav" TextArea="Cinematic">Mr. Trent, we thank you for your work. We're to blame for you getting into trouble. And we'll try to fix the situation.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_freeport_0020_trent.wav" TextArea="Cinematic">That's all well and good, of course, but what am I actually supposed to do now?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_freeport_0030_delta1.wav" TextArea="Cinematic">Keep your head down. For now you can take contracts on the local bases, but under no circumstances go back to the lawful systems.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_freeport_0040_delta1.wav" TextArea="Cinematic">And I'll try to get in touch with ASF headquarters in the meantime and work out a further plan.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_freeport_0050_delta1.wav" TextArea="Cinematic">In thanks for your work, I'll transfer you five thousand credits now. The promised reward for the mission is still yours too, and will be paid later.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_freeport_0070_trent.wav" TextArea="Cinematic">And what about compensation for moral damages?</Static>
+<Static AudioFile="MOD_ENG\m06\m06_freeport_0080_delta1.wav" TextArea="Cinematic">Be a realist, Mr. Trent. Right now it's more a question of your life, not extra money.</Static>
+<Static AudioFile="MOD_ENG\m06\m06_freeport_0090_delta1.wav" TextArea="Cinematic">So... as soon as there's news, we'll contact you.</Static>
+<Static AudioFile="echo_m06_en.utf|0xB40B038D" TextArea="Cinematic">According to ASF data, this crystal was named the 'Nomad Seed'. If the Nomads notice you, more and more fighters will keep coming out of the Seed.</Static>
+<Static AudioFile="echo_m06_en.utf|0xB41F0287" TextArea="Cinematic">The exit should be nearby, but it was closed automatically after the Seed activated. For the security system to unlock the exit, you have to eliminate the threat in this hall, meaning destroy the Seed and all the Nomad ships.</Static>
+<Static AudioFile="echo_m06_en.utf|0xB5F30D8D" TextArea="Cinematic">The problem is, if you make too much noise, our Rheinland friends might get overexcited, so you have to act fast.</Static>
+<Static AudioFile="echo_m06_en.utf|0x8CE3460F" TextArea="Cinematic">Delta wing leader. Giving the coordinates of the jump hole to Sigma-17.</Static>
+<Static AudioFile="echo_m06_en.utf|0x8C0DEC04" TextArea="Cinematic">Captain Ceed, targets successfully intercepted.</Static>
+<Static AudioFile="echo_m06_en.utf|0xBC3C1443" TextArea="Cinematic">Secure them and deliver them aboard the Nebuchadnezzar.</Static>
+<Static AudioFile="echo_m06_player_en.utf|0x9B17460C" TextArea="Cinematic">Alaric, there's something unclear here. Some kind of crystal, with Nomad ships flying around it.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0010_barman.wav" TextArea="Cinematic">What can I pour you?</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0020_trent.wav" TextArea="Cinematic">Some kind of job, preferably with good pay.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0030_barman.wav" TextArea="Cinematic">Well, we don't seem short of our own freelancers here. You do understand what system you're in.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0040_trent.wav" TextArea="Cinematic">And I'll... give a good discount! Help me out, buddy, I'm completely broke.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0050_barman.wav" TextArea="Cinematic">Okay, mister...</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0060_trent.wav" TextArea="Cinematic"></Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0070_barman.wav" TextArea="Cinematic">Okay, Mr. Trent. There'll be a little job for you.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0080_barman.wav" TextArea="Cinematic">Some touring crews from Liberty have shown up. They call themselves the Starline gang.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0090_barman.wav" TextArea="Cinematic">Find them and kill Bill Ironside, their leader. I'll send you the coordinates of where they're likely to be.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0100_barman.wav" TextArea="Cinematic">But keep in mind, the fee will be lower than usual...</Static>
+<Static AudioFile="MOD_ENG\m07\m07_offer_0110_trent.wav" TextArea="Cinematic">Sounds tempting. I'm in.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_cadiz_0010_enemy1.wav" TextArea="Cinematic">Hey, countryman! Where's Rockford?</Static>
+<Static AudioFile="MOD_ENG\m07\m07_cadiz_0020_trent.wav" TextArea="Cinematic">I have no idea.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_cadiz_0030_enemy2.wav" TextArea="Cinematic">Hey, countryman, why so cocky? You were asked nicely. Where's Rockford?</Static>
+<Static AudioFile="MOD_ENG\m07\m07_cadiz_0040_enemy1.wav" TextArea="Cinematic">We'll get a dialogue going now .</Static>
+<Static AudioFile="MOD_ENG\m07\m07_cadiz_0050_enemy1.wav" TextArea="Cinematic">Where's Rockford, you prick?</Static>
+<Static AudioFile="MOD_ENG\m07\m07_cadiz_0060_rockford.wav" TextArea="Cinematic">I'm Rockford.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_cadiz_0065_rockford.wav" TextArea="Cinematic">Follow me! Fast!</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0010_trent.wav" TextArea="Cinematic">Damn, Rockford, I'm immobilized!</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0015_trent.wav" TextArea="Cinematic">Damn, Rockford, I'm immobilized!</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0020_rockford.wav" TextArea="Cinematic">I know.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0030_trent.wav" TextArea="Cinematic">Rockford, what's going on? You're an ASF agent, you're supposed to help me.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0035_trent.wav" TextArea="Cinematic">Rockford, what's going on? You're an ASF agent, you're supposed to help me.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0040_rockford.wav" TextArea="Cinematic">I'm not an ASF agent.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0050_trent.wav" TextArea="Cinematic">You'll destroy the artifacts.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0055_trent.wav" TextArea="Cinematic">You'll destroy the artifacts.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0060_rockford.wav" TextArea="Cinematic">The artifacts will survive the destruction of the ship.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_omega13_0100_trent.wav" TextArea="Cinematic">Come on, sta-rt, you o-ld tub.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0010_trent.wav" TextArea="Cinematic">I need help! It's a matter of state importance!</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0020_barman.wav" TextArea="Cinematic">Heh... State importance, is it. Then you want a representative of the state.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0030_barman.wav" TextArea="Cinematic">Officer Darcy is sitting right over there. The one and only.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0040_trent.wav" TextArea="Cinematic">My name is Trent. I work for a secret organization connected to the Order, and I urgently need to contact it.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0050_darcy.wav" TextArea="Cinematic">Another one... Hey, mister, you're already my third Order agent this week.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0070_darcy.wav" TextArea="Cinematic">They're sitting in a cell right now, waiting for their fate. Want to keep them company?</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0080_trent.wav" TextArea="Cinematic">I want to deliver an artifact of special importance to our organization's headquarters as quickly as possible.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0090_trent.wav" TextArea="Cinematic">Otherwise they'll skin me, and then maybe you too. Speaking of the artifacts.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0100_darcy.wav" TextArea="Cinematic">Oh my... Impressive.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0110_darcy.wav" TextArea="Cinematic">And how am I supposed to know this thing isn't from some souvenir shop for tourists?</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0120_trent.wav" TextArea="Cinematic">Damn it...</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0130_darcy.wav" TextArea="Cinematic">All right, I know a specialist in various rarities.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0140_darcy.wav" TextArea="Cinematic">Let him take a look at this thing, and if you're telling the truth, I'll try to help however I can.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_battleship_0150_darcy.wav" TextArea="Cinematic">But if it is a souvenir after all, you'll go to the cell with those guys from the Order!</Static>
+<Static AudioFile="MOD_ENG\m07\m07_check_artifact_0010_trent.wav" TextArea="Cinematic">Wow. Looks like this guy has very wide-ranging interests.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_check_artifact_0020_jabba.wav" TextArea="Cinematic">I'm interested in rare things that can be bought at a profit and sold at an even greater profit.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_check_artifact_0030_jabba.wav" TextArea="Cinematic">Hi, Darcy.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_check_artifact_0040_darcy.wav" TextArea="Cinematic">Hi, Jabba. I want you to take a look at a little item.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_check_artifact_0050_jabba.wav" TextArea="Cinematic">Whoa! Quite an interesting little item. Clearly of alien origin.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_check_artifact_0060_jabba.wav" TextArea="Cinematic">If you happen to be broke, I'm ready to give you ten thousand for it right now.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_check_artifact_0070_darcy.wav" TextArea="Cinematic">Well, shit... Had a beer at the bar, what can you say. All right, Trent, we're leaving.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_check_artifact_0080_darcy.wav" TextArea="Cinematic">Jabba, you're not a fool, right? You'll keep your mouth shut?</Static>
+<Static AudioFile="MOD_ENG\m07\m07_check_artifact_0090_jabba.wav" TextArea="Cinematic">Of course, Darcy, of course.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_reward_0010_darcy.wav" TextArea="Cinematic">Thank you, Trent. I know one good turn deserves another, but a little later, all right? Turns out this bastard didn't always "buy" his little things.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_reward_0020_darcy.wav" TextArea="Cinematic">With the especially stubborn buyers, he had help from those same guys we burned near the station. We need to sort all this out...</Static>
+<Static AudioFile="MOD_ENG\m07\m07_reward_0050_darcy.wav" TextArea="Cinematic">I'll pay a bonus for your work. See you soon, Trent.</Static>
+<Static AudioFile="MOD_ENG\m07\m07_reward_0060_trent.wav" TextArea="Cinematic">Try to be quicker, Darcy.</Static>
+<Static AudioFile="echo_m07_en.utf|0xB4F216CD" TextArea="Cinematic">Freelancer, you've got something we really need. Hand it over the nice way!</Static>
+<Static AudioFile="echo_m07_female_en.utf|0x864AFC06" TextArea="Cinematic">Boys, have you lost your minds? This is my beat. I'm the head cop here. Trent, let's take this rabble apart.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0040_brighton.wav" TextArea="Cinematic">And this is Miss Darcy, our beauty and our hope for a brighter future.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0050_kaitlyn.wav" TextArea="Cinematic">And this, if I've understood correctly, is the Order expert I've heard so much about.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0060_darcy.wav" TextArea="Cinematic">Yes, this is Mister Trent. Trent, this is Admiral Brighton and Princess Kaitlyn.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0070_brighton.wav" TextArea="Cinematic">And we have an extremely important matter for you, Mister Trent.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0080_trent.wav" TextArea="Cinematic">What, again?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0090_brighton.wav" TextArea="Cinematic">Mister Trent, let's be a little more serious. This is about the national security of Bretonia.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0100_trent.wav" TextArea="Cinematic">I'll try.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0110_brighton.wav" TextArea="Cinematic">We have a small assignment for you, Mister Trent, in your line of work.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0120_trent.wav" TextArea="Cinematic">My line of work?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0130_brighton.wav" TextArea="Cinematic">The Order, Mister Trent, the Order.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0140_trent.wav" TextArea="Cinematic">Ah... Ahhh...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0150_brighton.wav" TextArea="Cinematic">Mister Trent, allow me to assure you that this mission is being overseen by the highest-ranking officials of Bretonia.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0160_brighton.wav" TextArea="Cinematic">The mere fact that Princess Kaitlyn is present at this meeting with you should tell you a great deal.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0170_trent.wav" TextArea="Cinematic">Spare us, above all sorrows, a master's wrath and a master's love...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0180_brighton.wav" TextArea="Cinematic">I don't understand your skepticism, Mister Trent. Be a little more perceptive.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0190_brighton.wav" TextArea="Cinematic">You do us a favor, and we, when the occasion arises, will do you a favor.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0200_trent.wav" TextArea="Cinematic">All right. So what's the job?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0210_brighton.wav" TextArea="Cinematic">Now that's a serious conversation, Mister Trent. Princess?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0215_kaitlyn.wav" TextArea="Cinematic">Uh-huh...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0220_brighton.wav" TextArea="Cinematic">Mister Trent, some time ago the government of Bretonia made a certain agreement with the Order.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0230_brighton.wav" TextArea="Cinematic">It came down to Bretonia, hmm...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0235_brighton.wav" TextArea="Cinematic">Mister Trent, have you heard of the Nomad problem?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0240_trent.wav" TextArea="Cinematic">In general.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0250_brighton.wav" TextArea="Cinematic">Excellent. A little caution never hurts. You understand me, don't you?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0260_brighton.wav" TextArea="Cinematic">So, under this agreement, Bretonia gave up its interests in the sectors of the so-called "Nomad Legacy", the nomads, that is. Do you understand what I mean, Mister Trent?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0270_trent.wav" TextArea="Cinematic">A little.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0280_brighton.wav" TextArea="Cinematic">Ahem, good. In return, the Order undertook to restrict access to these systems for everyone. That is, restrict it completely. Do you understand me, Mister Trent?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0290_brighton.wav" TextArea="Cinematic">And we naively assumed that the ASF, as the direct successor of the Order, would stick to the agreements reached. And what do we see now?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0300_trent.wav" TextArea="Cinematic">What?...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0310_brighton.wav" TextArea="Cinematic">That these bastards from the IRA are settling Tau-44 at full speed.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0320_trent.wav" TextArea="Cinematic">What bastards. And who's Ira?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0330_brighton.wav" TextArea="Cinematic">Not "who" but "what". A group of fanatics, including religious ones, demanding Ireland's independence from the British Crown.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0340_trent.wav" TextArea="Cinematic">Rather amusing, considering there's neither an Ireland nor a British Crown in the Sirius sector.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0350_kaitlyn.wav" TextArea="Cinematic">Mister Trent...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0360_trent.wav" TextArea="Cinematic">What? There's no House of Ireland, as far as I know.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0370_kaitlyn.wav" TextArea="Cinematic">But the Irish, unfortunately, exist...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0380_brighton.wav" TextArea="Cinematic">Now do you understand, Mister Trent, how outrageous all this is?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0390_trent.wav" TextArea="Cinematic">All right. What do you need from me?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0400_brighton.wav" TextArea="Cinematic">Help us a little. As part of a strike team, fly to Tau-44 and clear the system of the IRA presence.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0410_brighton.wav" TextArea="Cinematic">Among other things, we suspect the ASF is directly involved in all of this. And this is where you'll be of use to us.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0420_trent.wav" TextArea="Cinematic">As who? The one who points at someone and says "he's from the ASF"? Doesn't sound very convincing.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0430_kaitlyn.wav" TextArea="Cinematic">Ahh...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0435_kaitlyn.wav" TextArea="Cinematic">And does fifty thousand sound convincing enough? You just take part in the swim. You don't have to be the winner.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0440_trent.wav" TextArea="Cinematic">The Olympic principle? For fifty thousand? Maybe I was too quick to say there's no British crown in the Sirius sector.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0450_kaitlyn.wav" TextArea="Cinematic">And smart enough to admit it. Direct command of the mission rests with Admiral Brighton. Discuss all the details with him...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0460_kaitlyn.wav" TextArea="Cinematic">Gentlemen...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0470_brighton.wav" TextArea="Cinematic">Mister Trent, the Prince of Wales, my battleship, is in orbit of the planet. Dock with it. I'll issue you all the necessary clearances and permits.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_offer_0480_darcy.wav" TextArea="Cinematic">Trent, see you on the Prince of Wales.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_prince_wales_0010_darcy.wav" TextArea="Cinematic">Trent, come on, get the ship ready. We're almost at the launch point.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_prince_wales_0020_trent.wav" TextArea="Cinematic">What, there's not going to be any briefing?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_prince_wales_0030_darcy.wav" TextArea="Cinematic">Conflicting data is coming in from Tau-44. We'll act as the situation requires.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_prince_wales_0040_trent.wav" TextArea="Cinematic">So we're improvising?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_prince_wales_0050_darcy.wav" TextArea="Cinematic">Exactly.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0010_hatcher.wav" TextArea="Cinematic">Majo... uh... Sorry, General King, Major Screw, Trent has been delivered.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0020_king.wav" TextArea="Cinematic">Thank you, Miss Hatcher.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0030_king.wav" TextArea="Cinematic">Mister Trent, I understand you've had a hard... ahem... few days...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0040_trent.wav" TextArea="Cinematic">Weeks...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0050_king.wav" TextArea="Cinematic">Even if it's months, there are some things that stand above our moral and physical state. And right now it is very important to locate the Proteus tome you know of, and the key.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0060_king.wav" TextArea="Cinematic">So please recount in detail everything that happened to you from the moment Miss Hatcher ordered you to head to Sigma-17 with Delta squad.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0070_trent.wav" TextArea="Cinematic">We were intercepted in Omicron Major. We never made it to Sigma-17.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0080_king.wav" TextArea="Cinematic">Who intercepted you?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0090_trent.wav" TextArea="Cinematic">Hell if I know. Some dashing types off a battleship called the "Nebuchadnezzar". And then Captain Sid helped us escape from it.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0100_king.wav" TextArea="Cinematic">Captain Sid...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0110_major.wav" TextArea="Cinematic">Captain Sid...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0120_trent.wav" TextArea="Cinematic">Then Agent Rockford made contact with me. Or I made contact with him...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0130_king.wav" TextArea="Cinematic">Rockford?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0140_trent.wav" TextArea="Cinematic">Rockford. And he helped me get the artifacts back. But later it turned out he wanted them for himself, and he tried to destroy me.  And he almost did.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0145_trent.wav" TextArea="Cinematic">In the end, at the last moment, I slipped away from him and saved this:</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0150_king.wav" TextArea="Cinematic">So Rockford knows.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0160_major.wav" TextArea="Cinematic">And in the game...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0170_king.wav" TextArea="Cinematic">And in the game... for now...  We need to fix that.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0180_major.wav" TextArea="Cinematic">Right now he's most likely somewhere on the New Order's staff. We need an agent in the New Order. An agent who will pinpoint his location.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0190_king.wav" TextArea="Cinematic">And you'll provide us with one?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0200_major.wav" TextArea="Cinematic">No, I won't. I've only got a handful of agents left in the Order. They're being shot down like partridges in there.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0210_king.wav" TextArea="Cinematic">Or perhaps...  Mister Trent could help us with this?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0220_hatcher.wav" TextArea="Cinematic">Trent pissed away two artifacts and a cover wing, and what are we offering him? To become our agent in the Order... General King, are you in your right mind???</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0230_major.wav" TextArea="Cinematic">Not to mention he's most likely an Order agent himself.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0240_king.wav" TextArea="Cinematic">And I believe in this kid. Trent, let's do it this way: you help us, and we clear your whole record with the ASF and pay you triple rate.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0250_trent.wav" TextArea="Cinematic">You know what, go fuck yourself, General King. Lately all I've been doing is trying to improve my reputation and make big money.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0260_trent.wav" TextArea="Cinematic">And it all ends with them hunting me and charging me with ever more serious crimes.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0270_major.wav" TextArea="Cinematic">General King, would you remind us what the agent we planted in the Order before Trent was called?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0280_king.wav" TextArea="Cinematic">What difference does it make? Contact with him is lost. He's most likely dead.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0290_major.wav" TextArea="Cinematic">Nevertheless, General.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0300_king.wav" TextArea="Cinematic">Alaric. Alaric, I think.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0310_trent.wav" TextArea="Cinematic">Bastards! What happened to Alaric, you scum?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0320_major.wav" TextArea="Cinematic">We don't know. Contact with him was lost somewhere in Kusari territory.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0330_hatcher.wav" TextArea="Cinematic">: He almost managed it. He was supposed to hand us a database, but he never made contact. We don't know who got their hands on Alaric and his information.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0340_king.wav" TextArea="Cinematic">: You can help both us and your friend. Find him, finish the information transfer your friend was supposed to finish, and you're free.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0345_king.wav" TextArea="Cinematic">And don't you dare get clever, pal. Don't you dare.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0350_trent.wav" TextArea="Cinematic">All right... you win...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0360_king.wav" TextArea="Cinematic">Miss Hatcher, pull all the data on Agent Alaric and place it at Mister Trent's disposal.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0370_king.wav" TextArea="Cinematic">Next, your assignment will be to escort the Proteus tome, together with Trent and Miss Darcy, to the research base.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_osiris_0380_hatcher.wav" TextArea="Cinematic">Copy!</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0010_mandrake.wav" TextArea="Cinematic">Glad to see you again, Mister Trent!</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0020_mandrake.wav" TextArea="Cinematic">It's good you managed to deliver at least the Proteus Tome to us. Now it will definitely be safe.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0030_trent.wav" TextArea="Cinematic">At your service, Professor. I'm glad to see you too.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0040_mandrake.wav" TextArea="Cinematic">By the way, Mister Trent, did the Order have any other artifacts?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0050_trent.wav" TextArea="Cinematic">Well, there was some crystal that I smashed. After that I found myself at the other end of Sirius, in Bretonia.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0060_mandrake.wav" TextArea="Cinematic"> Ah, so that's how it works!</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0070_trent.wav" TextArea="Cinematic">Is something wrong, Professor?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0080_mandrake.wav" TextArea="Cinematic">We ran several experiments, and this artifact simply evaporated. We tried it on people. And they evaporated along with the artifact...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0090_mandrake.wav" TextArea="Cinematic">You were lucky to end up in an inhabited system, and not in empty space a thousand light-years from civilized systems.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0100_trent.wav" TextArea="Cinematic">So I'm a very lucky guy. You could even say I was born lucky twice.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0110_hatcher.wav" TextArea="Cinematic">Damn, Trent, you really got out by a miracle.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0120_trent.wav" TextArea="Cinematic">What's next on the Order, Hatcher?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0130_hatcher.wav" TextArea="Cinematic">Nothing yet. I'll make inquiries. I'll let you know when everything's ready. Meanwhile, enjoy yourself. I'll give you a small compensation for moral damages.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0140_trent.wav" TextArea="Cinematic">And what about the promised two hundred and fifty thousand?</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0150_hatcher.wav" TextArea="Cinematic">We'll see how you manage to get the second artifact from Rockford. If everything goes well, I promise you an extra bonus on top.</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0160_trent.wav" TextArea="Cinematic">Promises again... And where will this lead everyone else...</Static>
+<Static AudioFile="MOD_ENG\m08\m08_sprague_0170_trent.wav" TextArea="Cinematic">All right, take care. I'll get to some real work. Waiting for the call.</Static>
+<Static AudioFile="echo_m08_en.utf|0xA5AB9403" TextArea="Cinematic">Small adjustments have been made to your assignment. New data has come in from our intelligence.</Static>
+<Static AudioFile="echo_m08_en.utf|0xA6AB940F" TextArea="Cinematic">The IRA base in Tau-44 has been destroyed, and there's a suspicion they left us a surprise in the wreckage.</Static>
+<Static AudioFile="echo_m08_en.utf|0xA7AB940B" TextArea="Cinematic">Given these circumstances, you and Darcy, as private individuals, are ordered to fly to the sector and find out what happened there.</Static>
+<Static AudioFile="echo_m08_en.utf|0x8AAB4781" TextArea="Cinematic">Trent??? And what are you doing here? And in the company of a Bretonian officer. I didn't invite you.</Static>
+<Static AudioFile="echo_m08_en.utf|0xA78C3981" TextArea="Cinematic">I'll tell you, Trent. Just don't make any sudden moves, or my guys will incinerate you and your Bretonian in a second.</Static>
+<Static AudioFile="echo_m08_en.utf|0xA7083C8B" TextArea="Cinematic">Yes, Darcy, listen to your sweetheart. You'll live longer. I've got more guns. Captain Warfish, are the cruiser's guns ready?</Static>
+<Static AudioFile="echo_m08_en.utf|0x8A557B46" TextArea="Cinematic">Capacitors charged to forty-three percent.</Static>
+<Static AudioFile="echo_m08_en.utf|0xA7403E8B" TextArea="Cinematic">We've got a couple of minutes, Trent. What is "here"? "Here" is the Nomad Lair. What brings me here? Orders from my government.</Static>
+<Static AudioFile="echo_m08_en.utf|0xA7543F81" TextArea="Cinematic">The Order betrayed us. The Liberty government backed the Order during its rise like no other, but as soon as the Order came into power, all of that was forgotten.</Static>
+<Static AudioFile="echo_m08_en.utf|0xA6B8308B" TextArea="Cinematic">All data on Nomad technology was seized and classified by the Order's top brass. After its split, our agents managed to gain access to the part of the ASF archive related to the Nomad Lair.</Static>
+<Static AudioFile="echo_m08_en.utf|0xA6AC3181" TextArea="Cinematic">This is a huge factory for producing Nomad fighter strike wings. If I can start it up, it will endlessly produce Nomad seeds.</Static>
+<Static AudioFile="echo_m08_en.utf|0xB399328B" TextArea="Cinematic">Each such seed, sent toward the enemy, opens into a swarm of fighters...</Static>
+<Static AudioFile="echo_m08_en.utf|0x9B511342" TextArea="Cinematic">Capacitors are charged.</Static>
+<Static AudioFile="echo_m08_en.utf|0xB3D1308B" TextArea="Cinematic">And you have the honor of being present at this historic moment.</Static>
+<Static AudioFile="echo_m08_en.utf|0xB31D3781" TextArea="Cinematic">Captain Warfish, fire.</Static>
+<Static AudioFile="echo_m08_en.utf|0xB7566542" TextArea="Cinematic">Uh... Commander Tilton, are you sure?</Static>
+<Static AudioFile="echo_m08_en.utf|0xB3553581" TextArea="Cinematic">Yes! Goddamn it, yes! And if you don't fire right now, Warfish, I swear I'll come up to your bridge and smash your head against the nearest bulkhead.</Static>
+<Static AudioFile="echo_m08_en.utf|0x9CC8EDC3" TextArea="Cinematic">Copy.</Static>
+<Static AudioFile="echo_m08_en.utf|0x99D7EF49" TextArea="Cinematic">Yes, sir!</Static>
+<Static AudioFile="echo_m08_female_en.utf|0xA681A8C8" TextArea="Cinematic">Attention, unidentified ships! This is...</Static>
+<Static AudioFile="echo_m08_female_en.utf|0x8659E2CB" TextArea="Cinematic">"Your Bretonian"? Who do you think you are...</Static>
+<Static AudioFile="echo_m08_female_en.utf|0xA64DE7C0" TextArea="Cinematic">Crazy bastard.</Static>
+<Static AudioFile="echo_m08_female_en.utf|0xA7E9A2C8" TextArea="Cinematic">Trent, Brighton was the only... The only person... The only worthwhile person among all these...</Static>
+<Static AudioFile="echo_m08_female_en.utf|0x9E98BBCE" TextArea="Cinematic">What you need to do is freeze in place and not even breathe.</Static>
+<Static AudioFile="echo_m08_female_en.utf|0xA69EC7CE" TextArea="Cinematic">Mister Trent. You haven't forgotten me?</Static>
+<Static AudioFile="echo_m08_female_en.utf|0x8E9CD3CE" TextArea="Cinematic">You little shit, Trent. Red One, keep this character in your sights. If he twitches, you're cleared to fire to kill. Your head's on the line for him...</Static>
+<Static AudioFile="echo_m08_female_en.utf|0x96923FCE" TextArea="Cinematic">So, what happened here? And, Trent, why is it that the moment I see some shit breaking through on the horizon, you're always right there? Are you a sewage worker? A plumber? WHO THE HELL ARE YOU???</Static>
+<Static AudioFile="echo_m08_female_en.utf|0x87FDA7C3" TextArea="Cinematic">Maybe I'd better tell it. One of yours, Commander Tilton, decided to start up a Nomad factory for producing combat fighters.</Static>
+<Static AudioFile="echo_m08_female_en.utf|0xA7FDA3C2" TextArea="Cinematic">But instead he overloaded it and let it run out of control. His cruiser was destroyed, the battleship "Prince of Wales" that came to our rescue, and a lot of people on both sides.</Static>
+<Static AudioFile="echo_m08_female_en.utf|0x8B99B1CA" TextArea="Cinematic">Tilton... A sick bastard with delusions of grandeur... I hope he suffered before he died.</Static>
+<Static AudioFile="echo_m08_female_en.utf|0x9F98BBCA" TextArea="Cinematic">Good. You will proceed with me to our base. Red One, you stay by the object's wreckage and start a cursory examination. I'll send you some eggheads from the base to help.</Static>
+<Static AudioFile="echo_m08_player_en.utf|0xBB4CCA80" TextArea="Cinematic">And who are these? Where did Liberty ships come from out here?</Static>
+<Static AudioFile="echo_m08_player_en.utf|0xBB94CC80" TextArea="Cinematic">Tilton. And what brings you here? And where is "here"?</Static>
+<Static AudioFile="echo_m08_player_en.utf|0x9B948083" TextArea="Cinematic">Darcy, not now.</Static>
+<Static AudioFile="echo_m08_player_en.utf|0xBB805D8E" TextArea="Cinematic">Tilton, are you sure that after the "startup" everything will be as you said? That nothing will explode? That the Nomad fighters in there won't start attacking us?</Static>
+<Static AudioFile="echo_m08_player_en.utf|0xBA248882" TextArea="Cinematic">I understand, Darcy, but we need to...</Static>
+<Static AudioFile="echo_m08_player_en.utf|0xBA245084" TextArea="Cinematic">Hatcher.</Static>
+<Static AudioFile="echo_m08_player_en.utf|0xBA241886" TextArea="Cinematic">Miss Hatcher, you are unforgettable.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_deck_0010_darcy.wav" TextArea="Cinematic">Well, Trent, ready?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_deck_0020_trent.wav" TextArea="Cinematic">For what?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_deck_0030_darcy.wav" TextArea="Cinematic">For the meeting with the informant! We have no idea how many New Order agents are here!</Static>
+<Static AudioFile="MOD_ENG\m09\m09_deck_0040_trent.wav" TextArea="Cinematic">But you're our cover! Or is the Bretonian Crown not so all-powerful in Kusari territory anymore?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_deck_0050_darcy.wav" TextArea="Cinematic">Hey, our crown is just fine! It just doesn't protect you from laser cannon fire! So be a bit more obliging!</Static>
+<Static AudioFile="MOD_ENG\m09\m09_deck_0060_trent.wav" TextArea="Cinematic">As you command, Miss Darcy!</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0010_trent.wav" TextArea="Cinematic">Honestly, I get nervous when everyone in the bar, including the bartender himself, is looking only at me.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0020_darcy.wav" TextArea="Cinematic">You noticed too, huh?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0030_trent.wav" TextArea="Cinematic">Hard not to notice. They're not just looking, they're burning holes with their eyes. Anyway, if this envoy doesn't show in half an hour, I'm out.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0040_darcy.wav" TextArea="Cinematic">I completely agree.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0050_hassler.wav" TextArea="Cinematic">Herr Trent, do you really believe you're immortal?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0060_trent.wav" TextArea="Cinematic">Herr Hassler? Good to see you. Out of uniform today?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0070_hassler.wav" TextArea="Cinematic">My service in Rheinland is over, Herr Trent. You were lucky enough to personally witness the sunset of my military career.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0080_hassler.wav" TextArea="Cinematic">But enough about me. In our parts you're a superstar. There's a very good reward on your head...</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0090_trent.wav" TextArea="Cinematic">Oh... And to what do I owe this?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0100_hassler.wav" TextArea="Cinematic"> And you don't even know. Ha-ha. Many think it was on purpose, but I think it was out of ignorance. You've crossed the New Order so many times that the leadership doesn't just have nervous tics, the convulsions have started.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0110_hassler.wav" TextArea="Cinematic">And what's characteristic is, every time you come out of the water dry. I'd even say not just dry from the water, but  carrying a beautiful lady in your arms against a nuclear mushroom cloud.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0120_trent.wav" TextArea="Cinematic">So that's why everyone's staring at me here?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0130_hassler.wav" TextArea="Cinematic">Of course. After all these feats, to just show up at New Order headquarters. However, at the moment you are completely safe, as you were promised.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0140_trent.wav" TextArea="Cinematic">Hassler, right now I need answers to a couple of questions. The first and main one is, where is Alaric, and what's happened to him?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0150_hassler.wav" TextArea="Cinematic">Then you'd better talk not to me, Herr Trent, but to the head of the New Order, Herr Yamamoto.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0160_trent.wav" TextArea="Cinematic">And you can arrange that?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0170_hassler.wav" TextArea="Cinematic">Exactly! And immediately!</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0180_darcy.wav" TextArea="Cinematic">Is this wise, Trent?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0190_hassler.wav" TextArea="Cinematic">You're already at New Order headquarters. You should have been afraid earlier. Yamamoto-san holds conservative views and has great respect for martial valor.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0200_hassler.wav" TextArea="Cinematic">I told him about our adventures together, and it seemed to me he came to respect you. I don't think anything threatens you.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_yokohama_0210_trent.wav" TextArea="Cinematic">All right, that'll do!</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0010_hassler.wav" TextArea="Cinematic">Herr Yamamoto. Meet Herr Trent and Frau Darcy.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0020_yamamoto.wav" TextArea="Cinematic"> Mister Trent, I thought that at my age I had already lost the ability to be surprised, but you have simply astonished me. One could write an adventure novel about your story. Or perhaps more than one novel.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0030_yamamoto.wav" TextArea="Cinematic">Yesterday you were nobody, then you work for one state's intelligence service, then you become an enemy of that state, but you waste no time and start working for another state's intelligence service, with which you then also run into serious trouble.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0040_yamamoto.wav" TextArea="Cinematic">In passing, you toss the long-term plans of a supra-governmental organization into the trash.  And now here you stand, peacefully sipping sake with its leader.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0050_yamamoto.wav" TextArea="Cinematic"> By the way, sake, Mister Trent? Miss Darcy?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0060_darcy.wav" TextArea="Cinematic"> Thank you, Yamamoto-sama.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0070_trent.wav" TextArea="Cinematic"> Thank you, Mister Yamamoto. I have business with you.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0080_yamamoto.wav" TextArea="Cinematic"> Otherwise you wouldn't be here.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0090_trent.wav" TextArea="Cinematic">I have to find Atticus Rockford.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0100_yamamoto.wav" TextArea="Cinematic"> And why?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0110_trent.wav" TextArea="Cinematic"> I have a personal score to settle with him.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0120_yamamoto.wav" TextArea="Cinematic"> General King, it seems, does too.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0130_yamamoto.wav" TextArea="Cinematic"> Don't be evasive, Mister Trent. I'm not a bartender people pour their hearts out to.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0140_yamamoto.wav" TextArea="Cinematic"> Besides, I have a feeling King doesn't have warm feelings toward you either.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0150_yamamoto.wav" TextArea="Cinematic">...If he sent you to commit suicide...</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0160_trent.wav" TextArea="Cinematic"> Suicide?!</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0170_yamamoto.wav" TextArea="Cinematic">One person is not enough to eliminate Rockford, not even one as lucky as you, Mister Trent.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0180_trent.wav" TextArea="Cinematic"> I don't give a damn about King, Mister Yamamoto, or, how should I address you, Yamamoto-sama? I have to finish this bastard and take back what he stole from me.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0190_yamamoto.wav" TextArea="Cinematic"> I envy you a little, Mister Trent. You're young, there's passion in you...</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0200_yamamoto.wav" TextArea="Cinematic"> I'm ready to help you. Rockford is, for us as well, how does it go, "a bone in the throat", correct?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0210_yamamoto.wav" TextArea="Cinematic">But if you want me to help you, do us one favor as well.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0220_trent.wav" TextArea="Cinematic">And what does it involve?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0230_yamamoto.wav" TextArea="Cinematic"> We need to place special scanners and keep them working long-term.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0240_trent.wav" TextArea="Cinematic"> Oof, interesting work... Can I have more detail?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0250_yamamoto.wav" TextArea="Cinematic">We're interested in the Enterprise system. And all the defensive measures the ASF carried out after the Order's collapse. We have the technical means to obtain the information we're interested in.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0260_yamamoto.wav" TextArea="Cinematic">They need to be placed and held in the Sirius system, which is patrolled by... </Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0270_trent.wav" TextArea="Cinematic"> The ASF...</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0280_yamamoto.wav" TextArea="Cinematic">So, Mister Trent, do you agree?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0290_trent.wav" TextArea="Cinematic"> Well, why not.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0320_yamamoto.wav" TextArea="Cinematic">In that case, you may launch into space. Lieutenant Kim will contact you. He will lead the operation.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0350_darcy.wav" TextArea="Cinematic">Trent, are you in your right mind? This operation is against the ASF.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_order_0360_trent.wav" TextArea="Cinematic"> For a long time now I've had the feeling I'm against everyone, Darcy. Only temporary allies left.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_reward_0010_kim.wav" TextArea="Cinematic"> This operation was reckless.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_reward_0020_hassler.wav" TextArea="Cinematic">Kim, cool off.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_reward_0030_kim.wav" TextArea="Cinematic"> Now do your part of the work, so our sacrifice wasn't in vain.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_reward_0040_hassler.wav" TextArea="Cinematic">So it will be. I guarantee it.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_reward_0100_trent.wav" TextArea="Cinematic">Hey, Hassler, is everyone here this unhinged?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_reward_0110_hassler.wav" TextArea="Cinematic">Not everyone, Herr Trent. But these people's determination really is inspiring.</Static>
+<Static AudioFile="MOD_ENG\m09\m09_reward_0120_trent.wav" TextArea="Cinematic">That's for sure. So what now?</Static>
+<Static AudioFile="MOD_ENG\m09\m09_reward_0130_hassler.wav" TextArea="Cinematic">For now you need to rest. Private cabins have been set aside for you and Frau Darcy on the battleship. You'll be shown to them.</Static>
+<Static AudioFile="echo_m09_en.utf|0x88E7BE88" TextArea="Cinematic">Matome, you idiot, stop!</Static>
+<Static AudioFile="echo_m09_en.utf|0x865D330D" TextArea="Cinematic">This is our only chance! Goodbye, friend!</Static>
+<Static AudioFile="echo_m09_en.utf|0xA65DA708" TextArea="Cinematic">Banzai!</Static>
+<Static AudioFile="echo_m09_en.utf|0x88ED3E8D" TextArea="Cinematic">Stop! No!</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0010_hassler.wav" TextArea="Cinematic">Herr Trent, Frau Darcy, are you ready for the next operation?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0020_darcy.wav" TextArea="Cinematic">You're going to send us to fight my allies again. Right, Hassler?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0030_hassler.wav" TextArea="Cinematic">Not this time. This operation will be more local.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0040_darcy.wav" TextArea="Cinematic">Then don't drag it out, Hassler. Get to the point.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0060_hassler.wav" TextArea="Cinematic">Good! So, our recent... hmmm... maneuvers, as well as the sharp increase in activity of Rheinland's armed forces, have changed the overall situation not for the better.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0070_trent.wav" TextArea="Cinematic"> Who could have thought that a local war with the ASF in one particular system would change the situation not for the better?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0080_hassler.wav" TextArea="Cinematic">It was necessary, Herr Trent... And now we must respond to the changed situation.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0090_trent.wav" TextArea="Cinematic">Who are we killing this time?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0100_hassler.wav" TextArea="Cinematic">No, Herr Trent, quite the opposite. We'll need to pull one good man out of a Xeno prison, a hero of the war with the nomads.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0110_trent.wav" TextArea="Cinematic">There was no war with the nomads, officially.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0120_hassler.wav" TextArea="Cinematic">That doesn't change the fact that it had its heroes.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0130_trent.wav" TextArea="Cinematic">Fine, but what's it got to do with me?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0140_hassler.wav" TextArea="Cinematic">You're not the first who tried to free the man we're interested in. The first was your friend Alaric.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0150_trent.wav" TextArea="Cinematic"> And Alaric screwed up...</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0160_hassler.wav" TextArea="Cinematic">Most regrettable, but so it is. Now he's being held in the same prison.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0170_trent.wav" TextArea="Cinematic">And you want me to repeat his feat, so there'll already be three of us in prison? Alaric won't be bored, and we can deal a three-handed game of preference.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0180_hassler.wav" TextArea="Cinematic">With all my respect for Herr Alaric, his abilities are significantly inferior to yours, Herr Trent.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0190_trent.wav" TextArea="Cinematic">All right... If that's what you think, Herr Hassler.  God, I'm so sick of this... Sick of it!</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0200_trent.wav" TextArea="Cinematic"> All right, what's the plan?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0210_hassler.wav" TextArea="Cinematic">The prison is in Omega-38. The system is mostly a dust cloud. The Musashi will move to the edge of the system so as not to attract the natives' attention.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0220_hassler.wav" TextArea="Cinematic">Herr Trent, you and Fräulein Darcy will lead the sabotage wing. Your ships will receive additional mimetic treatment so you can get to the prison unnoticed.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0230_hassler.wav" TextArea="Cinematic">You will have to suppress the prison's defense systems. Then our transport with the assault troops and a cover wing come into play.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0240_hassler.wav" TextArea="Cinematic">After the landing party does its job, everyone breaks back through to the Musashi, merrily and with fireworks.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0250_trent.wav" TextArea="Cinematic">Sounds tempting.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0260_darcy.wav" TextArea="Cinematic">We'll see how it actually turns out.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_offer_0270_hassler.wav" TextArea="Cinematic">Then you may prepare for launch. I'll be coordinating the operation from the Musashi's bridge.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0010_alaric.wav" TextArea="Cinematic">Am I glad to see you, buddy!!! You saved us. I already thought I'd die in this hole.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0020_trent.wav" TextArea="Cinematic"> Nobody else would agree to pull your ass out of the cultists' clutches, so I had to... Although I was already thinking of leaving you there as a lesson.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0030_alaric.wav" TextArea="Cinematic">Buddy, I met one good man in there. You're about to lose it. So... Mister Trent, meet Mister Trent.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0040_trent.wav" TextArea="Cinematic"> Pleased to meet you. It's not every day you get to just chat with a legend.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0050_edison.wav" TextArea="Cinematic">Pull the legend out of the mess it was stupid enough to drown in, head and all, you meant to say. I predict a brilliant future for you.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0060_trent.wav" TextArea="Cinematic">You mean I'll break into the government?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0070_edison.wav" TextArea="Cinematic">Don't make me laugh. Who needs these governments?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0080_hassler.wav" TextArea="Cinematic">Herr Trent, Frau Zane sends word that Lord Yamamoto urgently needs your help!</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0090_edison.wav" TextArea="Cinematic">If it's Frau Zane, then that's for me. Pleased to meet you, Mister Trent!</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0100_hassler.wav" TextArea="Cinematic">Herr Trent, Lieutenant Kim has found Rockford.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0110_trent.wav" TextArea="Cinematic">And if it's Lieutenant Kim, then that's apparently for me.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0120_darcy.wav" TextArea="Cinematic">Lately it's no wonder you get these Trents mixed up.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0130_trent.wav" TextArea="Cinematic">And where is Rockford?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0140_hassler.wav" TextArea="Cinematic">At Harajuku Station, Omega-7 system. We plan to blow up Herr Rockford's ship, but to carry out the mission we need you to draw Rockford onto yourself.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0150_trent.wav" TextArea="Cinematic">Hassler, do you call everyone "Herr"? Even assholes like Rockford.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0160_hassler.wav" TextArea="Cinematic">Unfortunately... Damn upbringing makes itself known.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_rescued_0170_trent.wav" TextArea="Cinematic">All right, I'm in.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0010_trent.wav" TextArea="Cinematic">So how are you, prisoner of the Château d'If, slave of honor?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0020_alaric.wav" TextArea="Cinematic">Now, fine. But there... I was already saying goodbye to life.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0030_trent.wav" TextArea="Cinematic">And why the hell did you get into all this?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0040_alaric.wav" TextArea="Cinematic">What else? You've got a tough friend who didn't give a damn about the intelligence services of several states at once, burned enemies in batches, and always came out dry.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0050_alaric.wav" TextArea="Cinematic">Had to measure up somehow... So I decided... When they came to me... To play secret agent too.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0060_trent.wav" TextArea="Cinematic">You fool, Alaric... Listen, I'm sick of all this. Maybe we slip out of here quietly?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0070_alaric.wav" TextArea="Cinematic">How's that?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0080_trent.wav" TextArea="Cinematic">We get in our ships and leave without a word, the English way. I don't think they'll start shooting us right after we undock.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0090_trent.wav" TextArea="Cinematic">And from there we'll run for the borderlands, take ordinary jobs for a pittance. Because this politics already makes me sick. I've lost track of who's against whom, and who I'm for right now!</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0100_alaric.wav" TextArea="Cinematic">It's too late to cut and run. You'll fly off to the borderlands, and a week later some Hassler will fly out after you and ever so politely finish you off.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0105_alaric.wav" TextArea="Cinematic">We're in way too deep in this, buddy. We know too much.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0110_trent.wav" TextArea="Cinematic">Yeah... And the main reason is, I really want to see how it all ends.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0120_alaric.wav" TextArea="Cinematic">Yeah...</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0130_trent.wav" TextArea="Cinematic">Come on, don't look at me like that. I'm not running off anywhere. Without me you'll just land in something again...</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0140_trent.wav" TextArea="Cinematic">We'll watch this little action movie through to the end.  Not clear yet whose end!</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0200_edison.wav" TextArea="Cinematic">And this guy is good. A capable fellow. What do you think?</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0210_juni.wav" TextArea="Cinematic">Just as reckless as you. Helping the local fanatics, when he'd be better off stopping them.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0220_edison.wav" TextArea="Cinematic">And who's going to stop them? You think I can talk Yamamoto around? He's more stubborn than Orillion and King put together.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0230_juni.wav" TextArea="Cinematic">Stubborn, greedy, and cunning. And Orillion is no longer around to stop him.</Static>
+<Static AudioFile="MOD_ENG\m10\m10_final_0240_edison.wav" TextArea="Cinematic">Yes. That's why I'm afraid to follow your plan A. But I have my own plan B...</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0010_trent.wav" TextArea="Cinematic">Rockford!</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0030_rockford.wav" TextArea="Cinematic">Trent?... Yes, of course, have a seat.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0040_trent.wav" TextArea="Cinematic">Rockford, hand over the Nomad key.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0050_rockford.wav" TextArea="Cinematic">Why? So you can hand it to the ASF? Or the Order? Or whoever you're working for now?</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0060_trent.wav" TextArea="Cinematic">These artifacts have far too much destructive power, and if they fall into the wrong hands...</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0070_trent.wav" TextArea="Cinematic">Some psycho named Tilton nearly caused a local apocalypse in Tau-44 not long ago. They need to be kept under the watch of organizations like the ASF or the Order.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0080_rockford.wav" TextArea="Cinematic">And what do you even know about the Order and the ASF? And from whom?</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0090_rockford.wav" TextArea="Cinematic">Artifact trading became a profitable business a long time ago. And not the most dangerous one, I should add.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0100_rockford.wav" TextArea="Cinematic">And with no external threat, these organizations started fighting for power.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0110_rockford.wav" TextArea="Cinematic">For global power, the kind that lets them disregard governments. And the Nomad key, the Proteus Tome, and the rest are nothing more than trump cards in this game.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0120_rockford.wav" TextArea="Cinematic">And if the need arises, neither the ASF nor the Order will hesitate to use them and bring about, as you put it, a local apocalypse, in the Forbes system, for example.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0130_trent.wav" TextArea="Cinematic">Wow... Rockford, you've just said more words than in all the time we've known each other.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0150_rockford.wav" TextArea="Cinematic">All these Rheinlanders, the ASF, are nothing more than children playing in a sandbox with a live grenade they found.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0160_rockford.wav" TextArea="Cinematic">And now they're already curious what happens if they pull that pin.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0170_rockford.wav" TextArea="Cinematic">And I know how to stop all of this. Now. Once and for all.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0180_rockford.wav" TextArea="Cinematic">In my future there will be no Nomads, and no legacy of theirs. Only humanity. Completely safe from all this dangerous junk.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0200_rockford.wav" TextArea="Cinematic">Don't you want to help me build a world like that?...</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0205_trent.wav" TextArea="Cinematic">I... I don't know... What are we even talking about?</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0210_rockford.wav" TextArea="Cinematic">They didn't even tell you... Amusing.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0220_rockford.wav" TextArea="Cinematic">At least stay out of my way, Trent. My regards.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0230_trent.wav" TextArea="Cinematic">What a load of bullshit this all is, what's the point...</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0250_trent.wav" TextArea="Cinematic">Damn... There was no message from Kim!</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0260_kim.wav" TextArea="Cinematic">Trent, Rockford's leaving, take off, now!</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0270_trent.wav" TextArea="Cinematic">And what about our people?</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0280_kim.wav" TextArea="Cinematic">They were killed...</Static>
+<Static AudioFile="MOD_ENG\m11\m11_ambush_0290_trent.wav" TextArea="Cinematic">Oh, damn...</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0010_trent.wav" TextArea="Cinematic">Kim, what happened with Yamamoto? Reichman was surrendering. Where's all this hatred coming from?</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0020_trent.wav" TextArea="Cinematic">And Babylon? Why was it guarded so poorly? Where were the battleships, the swarms of fighters?..</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0030_trent.wav" TextArea="Cinematic">Kim, can you answer me?!!</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0040_kim.wav" TextArea="Cinematic">I... No... Not yet.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0050_kim.wav" TextArea="Cinematic">You know what, cool off. There'll be a job soon. Breathe. I'll be in touch soon.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0060_trent.wav" TextArea="Cinematic">Fine, go on.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0110_edison.wav" TextArea="Cinematic">Bad day?</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0120_trent.wav" TextArea="Cinematic">Bad life.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0130_edison.wav" TextArea="Cinematic">Hm. The way I see it, you're incredibly lucky. And you almost pulled it off with Rockford.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0140_trent.wav" TextArea="Cinematic">I'm tired, no, seriously, I'm sick of all of it. You take a simple job, and along with the pay they stick you with someone you just have to help.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0150_trent.wav" TextArea="Cinematic">He promises you mountains of gold, and then, bam, you're in up to your ears in secret-service intrigue, with a pretty nice price on your head.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0160_trent.wav" TextArea="Cinematic">And you try to untangle yourself from all of it, but instead you get tangled even more.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0170_trent.wav" TextArea="Cinematic">And in the end, you no longer understand who you're for and who you're against, and most of all, what's it all for?</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0180_edison.wav" TextArea="Cinematic">That's always how it goes, namesake, you're a freelancer. Either you're shooting small-time thugs in the independent worlds, flying a rusty tub and getting pennies for it. Or it's like this...</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0190_edison.wav" TextArea="Cinematic">And count yourself lucky. Six zeros in your account? What are you flying? The newest thing, tuned just for you? A loadout of the newest weapons?</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0200_edison.wav" TextArea="Cinematic">And if you need to buy something else for the ship, you don't even look at the account. You already know it'll be enough, and some left over.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0210_edison.wav" TextArea="Cinematic">And, most important, enemies, sure, you're getting more and more of them, but you're getting friends too.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0220_edison.wav" TextArea="Cinematic">There aren't many of them, far fewer than enemies, but they're real, because they've been tested in battle, been through fire and water with you.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0230_edison.wav" TextArea="Cinematic">And you're sure that no matter what happens, you can count on them. And these friends are actually worth far more than a six-digit account or the newest ship with the best loadout.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0240_edison.wav" TextArea="Cinematic">That's how it is. And sometimes you really want to feel sorry for yourself, I know it myself. Just don't overdo it. Bad for your form.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0250_trent.wav" TextArea="Cinematic">And you won't let me, will you?</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0260_edison.wav" TextArea="Cinematic">I'm just laying out the situation. You decide...</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0270_trent.wav" TextArea="Cinematic">I'm listening carefully.</Static>
+<Static AudioFile="MOD_ENG\m11\m11_drink_0280_edison.wav" TextArea="Cinematic">Not here. We need to fly. I'll tell you everything on the way.</Static>
+<Static AudioFile="echo_m11_en.utf|0x89E5AA88" TextArea="Cinematic">He's stealing the power core!</Static>
+<Static AudioFile="echo_m11_en.utf|0xA602A781" TextArea="Cinematic">Stop him!</Static>
+<Static AudioFile="echo_m11_player_en.utf|0x9BC8A98D" TextArea="Cinematic">Damn, it's Rockford!</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0010_hatcher.wav" TextArea="Cinematic">So, Trent, I hope you called me here on important business.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0020_trent.wav" TextArea="Cinematic">Extremely important business.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0030_hatcher.wav" TextArea="Cinematic">Then kindly tell me what this is about. I noticed your stunts in the Sirius system. I have the authority to arrest you again now.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0040_alaric.wav" TextArea="Cinematic">Hey, Trent! What happened? Why so urgent?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0050_trent.wav" TextArea="Cinematic">Rockford has got the artifacts, he's heading for the Sphere, and he wants to destroy humanity. We have to stop him!</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0060_hatcher.wav" TextArea="Cinematic">What are you on about? How's he going to do that? Blow the Sphere up with dynamite? Trent, come up with something more interesting.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0070_trent.wav" TextArea="Cinematic">Rockford planned this operation when he worked for the united Order. There have to be some documents here, plans about this. Anything at all.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0080_hatcher.wav" TextArea="Cinematic">Nothing like that can exist. The ASF would never get involved in this nonsense!</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0090_mandrake.wav" TextArea="Cinematic">Actually...</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0100_hatcher.wav" TextArea="Cinematic">Professor? Do you know something about this?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0110_mandrake.wav" TextArea="Cinematic">Possibly. I saw similar documents in the archive, but they're classified.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0120_mandrake.wav" TextArea="Cinematic">It requires the maximum access level, which only two people have. King, and someone else I don't know.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0130_trent.wav" TextArea="Cinematic">I believe this access key should be enough.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0140_darcy.wav" TextArea="Cinematic">Holy shit.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0150_alaric.wav" TextArea="Cinematic">Is there something I don't know about you?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0160_hatcher.wav" TextArea="Cinematic">Alright, Trent. Suppose I believe you. But how do you plan to get into the Sphere? You don't have the key to it.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0170_trent.wav" TextArea="Cinematic">I've got a key to the Sphere too.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0180_darcy.wav" TextArea="Cinematic">Trent, spill it. Who'd they replace you with?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0190_alaric.wav" TextArea="Cinematic">What's this now?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0250_hatcher.wav" TextArea="Cinematic">ASF headquarters has been attacked. All ASF forces are ordered to report to headquarters.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0260_hatcher.wav" TextArea="Cinematic">Enemy forces are superior... Who is this?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0270_trent.wav" TextArea="Cinematic">Damn... Kim did mention a special operation... Son of a bitch... They went and did it.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0280_hatcher.wav" TextArea="Cinematic">Who did? Did what? What are you even talking about?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0290_trent.wav" TextArea="Cinematic">The Order decided to show who's in charge and eliminate a direct rival. The Order attacked the ASF, you understand?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0300_trent.wav" TextArea="Cinematic">To completely destroy the ASF and become the main force in the Sirius sector. And at the worst possible moment.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0310_trent.wav" TextArea="Cinematic">Fuck it. We don't need any Nomads. We'll tear each other's throats out ourselves. Just to satisfy ambition.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_sprague_0320_hatcher.wav" TextArea="Cinematic">I won't let them! We're taking off!</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0010_king.wav" TextArea="Cinematic">What's with Yamamoto?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0020_hatcher.wav" TextArea="Cinematic">We're conducting an inquiry. Would you like to be present?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0030_king.wav" TextArea="Cinematic">Ohhh, yes! This reckless samurai has outdone himself.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0040_king.wav" TextArea="Cinematic">I'd love to see what's going on in his brains, or better yet, preserve them in alcohol in a jar.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0050_trent.wav" TextArea="Cinematic">General King, we urgently need to stop Rockford!</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0060_king.wav" TextArea="Cinematic">You and this Rockford... If he makes a mess somewhere, our forces will clean it all up.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0070_king.wav" TextArea="Cinematic">And they'll run him down like a hare, far out into the borderlands. He'll come and surrender on his own, you'll see.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0080_hatcher.wav" TextArea="Cinematic">General King, a call from Professor Mandrake.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0090_king.wav" TextArea="Cinematic">Put it on the main screen.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0100_mandrake.wav" TextArea="Cinematic">General King, Mister Trent, Miss Hatcher. Oh, I see everyone's here.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0110_mandrake.wav" TextArea="Cinematic">I've reviewed Rockford's so-called plan. As a scientist, I can say it's good.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0120_mandrake.wav" TextArea="Cinematic">Rockford built a powerful emitter and boosted it with a Nomad power core.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0130_mandrake.wav" TextArea="Cinematic">He wants to aim the resulting beam at the Sphere to destroy it, and with it all the so-called Nomad legacy.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0140_trent.wav" TextArea="Cinematic">And how will that happen?</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0150_mandrake.wav" TextArea="Cinematic">In simple terms, the Sphere will cease to exist. As will... anywhere from half to two thirds of the Sirius sector.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0160_darcy.wav" TextArea="Cinematic">Quite a scale.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0170_trent.wav" TextArea="Cinematic">HE... MUST... BE STOPPED!!! Understand this, finally!</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0180_alaric.wav" TextArea="Cinematic">I'm with you, buddy!</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0190_darcy.wav" TextArea="Cinematic">Can't miss a show like this.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0200_king.wav" TextArea="Cinematic">My resources are at your disposal. I'll assign you our best special team.</Static>
+<Static AudioFile="MOD_ENG\m12\m12_captured_0210_hatcher.wav" TextArea="Cinematic">And I will lead it.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0010_darcy.wav" TextArea="Cinematic">Trent, hurry up! The briefing has already started!</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0020_king.wav" TextArea="Cinematic">Bad news is coming in from headquarters. The Nomads are starting an invasion in the colonies. The threat turned out much more serious than we thought.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0030_king.wav" TextArea="Cinematic">Mister Trent and Professor Mandrake are currently improving the power plant we'll send into the black hole, while it's not too late yet.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0050_king.wav" TextArea="Cinematic">Situation. The Nomads are already in Omega-13 and have filled most of the asteroid fields in the system.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0060_king.wav" TextArea="Cinematic">Plan of the operation. The main battle group, the battleship Osiris and its escort, will attack the Nomad fleet to draw their forces away from the zone next to the black hole.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0070_king.wav" TextArea="Cinematic">At the same time, a mobile sabotage group made up of both Mister Trents will head to the black hole through the zone with the old mines.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0080_king.wav" TextArea="Cinematic">Sensors show minimal Nomad activity in this location. The route is expected to be relatively safe.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0090_king.wav" TextArea="Cinematic">Any questions?</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0100_trent.wav" TextArea="Cinematic">And why is the path through the mines only relatively safe?</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0110_king.wav" TextArea="Cinematic">A cluster of Nomad seeds has been found in this zone. They're passive. If you're careful and don't stir up the seeds, no other obstacles have been noted on the way.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0120_king.wav" TextArea="Cinematic">Any more questions? No? Then we launch on the signal. Good luck to everyone.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0200_trent.wav" TextArea="Cinematic">So, Al, ready to save the world today?</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0210_alaric.wav" TextArea="Cinematic">Hey! I see you finally like working for the agencies!</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0220_trent.wav" TextArea="Cinematic">At least now I know what I'm fighting for.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0230_alaric.wav" TextArea="Cinematic">Just take care of yourself, friend. The stakes have never been this high.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0240_darcy.wav" TextArea="Cinematic">Yes, Trent. Even the toughest Nomad expert, like you, could use some luck today.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0250_trent.wav" TextArea="Cinematic">Enough already. All of us here have long been experts on the Dom'Kavash, the Nomads, the Krieg, and all the rest.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0260_alaric.wav" TextArea="Cinematic">Exactly. So let's use that expert experience and kick this alien scum's ass already.</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0270_darcy.wav" TextArea="Cinematic">Want to show them who's the top humanoid around here?</Static>
+<Static AudioFile="MOD_ENG\m13\m13_osiris_0280_trent.wav" TextArea="Cinematic">Good luck, friends. And now let's get to it!</Static>
+<Static AudioFile="echo_m13_en.utf|0x9ED97587" TextArea="Cinematic">But it seems we're saved? Nothing exploded? Everything's fine, right?</Static>
+<Static AudioFile="echo_m13_en.utf|0xB70E95C6" TextArea="Cinematic">Everyone, fall back to a safe distance, now!</Static>
+<Static AudioFile="echo_m13_en.utf|0x8A14788D" TextArea="Cinematic">Oh, man...</Static>
+<Static AudioFile="echo_m13_en.utf|0x8A5CA28B" TextArea="Cinematic">Too late!</Static>
+<Static AudioFile="echo_m13_en.utf|0xB3183BC4" TextArea="Cinematic">Everyone, attention! The Krieg has been spotted in the system!</Static>
+<Static AudioFile="echo_m13_female_en.utf|0x8610AA4D" TextArea="Cinematic">The laser hit the Krieg! We didn't make it in time!</Static>
+<Static AudioFile="echo_m13_female_en.utf|0x86115243" TextArea="Cinematic">What's happening?</Static>
+<Static AudioFile="echo_m13_female_en.utf|0xA6047740" TextArea="Cinematic">It's alive!</Static>
+<Static AudioFile="echo_m13_female_en.utf|0xBFFB1D8D" TextArea="Cinematic">Everyone, get ready! We don't know what this beast is capable of!</Static>
+<Static AudioFile="echo_m13_female_en.utf|0xBFA71E87" TextArea="Cinematic">Missouri is in the sights, execute an evasive maneuver!</Static>
+<Static AudioFile="echo_m13_female_en.utf|0xA27ADD83" TextArea="Cinematic">Ship engines do not function in black hole space.</Static>
+<Static AudioFile="echo_m13_female_en.utf|0xB27ADF03" TextArea="Cinematic">Suggest connecting the Nomad power core to the ship's power supply.</Static>
+<Static AudioFile="echo_m13_female_en.utf|0x927ADA03" TextArea="Cinematic">Connection in progress.</Static>
+<Static AudioFile="echo_m13_female_en.utf|0xA27A9783" TextArea="Cinematic">Connection in progress.</Static>
+<Static AudioFile="echo_m13_female_en.utf|0xAA7F9CC1" TextArea="Cinematic">Connected.</Static>
+<Static AudioFile="echo_m13_player_en.utf|0xAA6DFA8D" TextArea="Cinematic">Don't lose heart! Here's a way out, fly after me!</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x976EE489" TextArea="Cinematic">Oh, damn... seems today isn't my day.</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x8F108D0D" TextArea="Cinematic">What happened?</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x9726E689" TextArea="Cinematic">The seed's radiation... destroyed my ship... And how did you withstand it?</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x8F10C50F" TextArea="Cinematic">I don't know... and what do we do now.</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x96DEE889" TextArea="Cinematic">Okay, listen... I'll transfer the beacon to you. Deliver it yourself, alone.</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x8F113D01" TextArea="Cinematic">But my ship doesn't have a catapult!</Static>
+<Static AudioFile="echo_m13_player_en.utf|0xABFDFE89" TextArea="Cinematic">I know, I know... damn...</Static>
+<Static AudioFile="echo_m13_player_en.utf|0xAF4C5200" TextArea="Cinematic">Namesake, give me the beacon. No choice, I'll haul it myself.</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x93970202" TextArea="Cinematic">Hey, what's going on?</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x93974A00" TextArea="Cinematic">And why the hell did nobody tell me about this?</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x93979206" TextArea="Cinematic">Let's try...</Static>
+<Static AudioFile="echo_m13_player_en.utf|0xB3979607" TextArea="Cinematic">And make it quick!</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x9397DA04" TextArea="Cinematic">How much longer?</Static>
+<Static AudioFile="echo_m13_player_en.utf|0x9396220A" TextArea="Cinematic">Come on, faster!</Static>
+<Static AudioFile="echo_m13_player_en.utf|0xA3D62E8B" TextArea="Cinematic">Faster, damn you!</Static>
+
+</Subtitles>
