@@ -1300,7 +1300,11 @@
       },
       "resale": {
         "comm_power_solar_empty": 71
-      }
+      },
+      "name_ru": "Планета Норторф",
+      "name_en": "Planet Nortorf",
+      "ids_name": 68243,
+      "traders": "tr_grp_rh"
     },
     "rh_mnh_02_base": {
       "system": "rh_mnh",
@@ -1340,7 +1344,11 @@
         "comm_cabins": 273,
         "comm_ceramics": 155,
         "comm_glass": 163
-      }
+      },
+      "name_ru": "Торговая база Шлейзвиг",
+      "name_en": "Trading base Schleswig",
+      "ids_name": 68224,
+      "traders": "tr_grp_rh"
     },
     "rh_biz_01_base": {
       "system": "rh_biz",
@@ -1381,7 +1389,11 @@
         "comm_wafers": 208,
         "comm_glass": 157
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Бисмарк",
+      "name_en": "Planet Bismarck",
+      "ids_name": 68294,
+      "traders": "tr_grp_rh"
     },
     "rh_biz_02_base": {
       "system": "rh_biz",
@@ -1428,7 +1440,11 @@
         "comm_ceramics": 128,
         "comm_sensors": 204,
         "comm_glass": 157
-      }
+      },
+      "name_ru": "Станция Бремен",
+      "name_en": "Bremen Station",
+      "ids_name": 68258,
+      "traders": "tr_grp_rh"
     },
     "rh_biz_03_base": {
       "system": "rh_biz",
@@ -1451,7 +1467,11 @@
         "comm_mox_fuel": 277,
         "comm_munitions": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Шарнхорст",
+      "name_en": "Battleship Scharnhorst",
+      "ids_name": 68261,
+      "traders": "tr_grp_rh"
     },
     "rh_biz_04_base": {
       "system": "rh_biz",
@@ -1483,7 +1503,11 @@
         "comm_coolant": 70,
         "comm_glass": 157
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Исследовательская станция Мюнстер",
+      "name_en": "Münster Research Station",
+      "ids_name": 68264,
+      "traders": "tr_grp_rh"
     },
     "rh_biz_06_base": {
       "system": "rh_biz",
@@ -1513,7 +1537,11 @@
         "comm_wire": 140,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Киль",
+      "name_en": "Kiel Shipyard",
+      "ids_name": 68270,
+      "traders": "tr_grp_rh"
     },
     "rh_biz_07_base": {
       "system": "rh_biz",
@@ -1560,7 +1588,11 @@
         "comm_coolant": 66,
         "comm_carbon": 86
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Дортмунд",
+      "name_en": "Dortmund Station",
+      "ids_name": 68273,
+      "traders": "tr_grp_rh"
     },
     "rh_stut_01_base": {
       "system": "rh_stut",
@@ -1594,7 +1626,11 @@
         "comm_drives": 277,
         "comm_catalysts": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Штутгарт",
+      "name_en": "Planet Stuttgart",
+      "ids_name": 68351,
+      "traders": "tr_grp_rh"
     },
     "rh_stut_02_base": {
       "system": "rh_stut",
@@ -1615,7 +1651,11 @@
         "comm_station_panels": 200,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Цюрих",
+      "name_en": "Outpost Zürich",
+      "ids_name": 68330,
+      "traders": "tr_grp_rh"
     },
     "rh_stut_03_base": {
       "system": "rh_stut",
@@ -1645,7 +1685,11 @@
         "comm_wire": 140,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Росток",
+      "name_en": "Rostock Shipyard",
+      "ids_name": 68333,
+      "traders": "tr_grp_rh"
     },
     "rh_stut_04_base": {
       "system": "rh_stut",
@@ -1685,7 +1729,11 @@
         "comm_pumps": 246,
         "comm_drives": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Мангейм",
+      "name_en": "Mannheim Station",
+      "ids_name": 68336,
+      "traders": "tr_grp_rh"
     },
     "rh_stut_05_base": {
       "system": "rh_stut",
@@ -1719,7 +1767,11 @@
         "comm_polymers": 214,
         "comm_alloy_conductor": 141,
         "comm_cabins": 178
-      }
+      },
+      "name_ru": "Торговая база Франкфурт",
+      "name_en": "Trading base Frankfurt",
+      "ids_name": 68339,
+      "traders": "tr_grp_rh"
     },
     "rh_stut_06_base": {
       "system": "rh_stut",
@@ -1743,7 +1795,11 @@
       "resale": {
         "comm_basic_consumer": 37,
         "comm_power_solar_empty": 75
-      }
+      },
+      "name_ru": "Планета Баден-Баден",
+      "name_en": "Planet Baden-Baden",
+      "ids_name": 68353,
+      "traders": "tr_grp_rh"
     },
     "rh_ber_01_base": {
       "system": "rh_ber",
@@ -1784,7 +1840,11 @@
         "comm_alloy_conductor": 155,
         "comm_ceramics": 155
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Берлин",
+      "name_en": "Planet Berlin",
+      "ids_name": 68400,
+      "traders": "tr_grp_rh"
     },
     "rh_ber_02_base": {
       "system": "rh_ber",
@@ -1808,7 +1868,11 @@
         "comm_textiles": 94,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Тюрьма Шверин",
+      "name_en": "Schwerin Prison",
+      "ids_name": 68373,
+      "traders": "tr_grp_rh"
     },
     "rh_ber_04_base": {
       "system": "rh_ber",
@@ -1854,7 +1918,11 @@
         "comm_mech_return": 62,
         "comm_rare_earth": 330
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Потсдам",
+      "name_en": "Potsdam Station",
+      "ids_name": 68376,
+      "traders": "tr_grp_rh"
     },
     "rh_ber_06_base": {
       "system": "rh_ber",
@@ -1875,7 +1943,11 @@
         "comm_station_panels": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Бранденбург",
+      "name_en": "Outpost Brandenburg",
+      "ids_name": 68379,
+      "traders": "tr_grp_rh"
     },
     "rh_ber_03_base": {
       "system": "rh_ber",
@@ -1905,7 +1977,11 @@
         "comm_wire": 140,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Гамбург",
+      "name_en": "Hamburg Shipyard",
+      "ids_name": 68382,
+      "traders": "tr_grp_rh"
     },
     "rh_ber_09_base": {
       "system": "rh_ber",
@@ -1947,7 +2023,11 @@
         "comm_pumps": 158,
         "comm_drives": 178,
         "comm_wire": 125
-      }
+      },
+      "name_ru": "Торговая база Бонн",
+      "name_en": "Trading base Bonn",
+      "ids_name": 68385,
+      "traders": "tr_grp_rh"
     },
     "rh_ber_07_base": {
       "system": "rh_ber",
@@ -1994,7 +2074,11 @@
         "comm_reagents": 118,
         "comm_coolant": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Дрезден",
+      "name_en": "Dresden Station",
+      "ids_name": 68388,
+      "traders": "tr_grp_rh"
     },
     "sig8_01_base": {
       "system": "sig8",
@@ -2022,7 +2106,11 @@
         "comm_coolant": 70,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Штарке",
+      "name_en": "Starke Station",
+      "ids_name": 68412,
+      "traders": "tr_grp_rh"
     },
     "sig8_02_base": {
       "system": "sig8",
@@ -2056,7 +2144,11 @@
         "comm_hot_parts": 75,
         "comm_e_scrap": 54,
         "comm_filters": 70
-      }
+      },
+      "name_ru": "Фрипорт Гослар",
+      "name_en": "Freeport Goslar",
+      "ids_name": 68415,
+      "traders": "tr_grp_rh"
     },
     "sig8_03_base": {
       "system": "sig8",
@@ -2077,7 +2169,11 @@
         "comm_station_panels": 277,
         "comm_filters": 67
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Аугсбург",
+      "name_en": "Outpost Augsburg",
+      "ids_name": 68418,
+      "traders": "tr_grp_rh"
     },
     "om15_01_base": {
       "system": "om15",
@@ -2108,7 +2204,11 @@
         "comm_lubricants": 70,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Лейпциг",
+      "name_en": "Leipzig Station",
+      "ids_name": 68477,
+      "traders": "tr_grp_rh"
     },
     "om15_02_base": {
       "system": "om15",
@@ -2129,7 +2229,11 @@
         "comm_station_panels": 252,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Билефельд",
+      "name_en": "Outpost Bielefeld",
+      "ids_name": 68480,
+      "traders": "tr_grp_rh"
     },
     "om15_03_base": {
       "system": "om15",
@@ -2162,7 +2266,11 @@
         "comm_hot_parts": 71,
         "comm_e_scrap": 71,
         "comm_samples": 100
-      }
+      },
+      "name_ru": "Фрипорт Любек",
+      "name_en": "Freeport Lübeck",
+      "ids_name": 68483,
+      "traders": "tr_grp_rh"
     },
     "sig13_02_base": {
       "system": "sig13",
@@ -2194,7 +2302,11 @@
         "comm_coolant": 67,
         "comm_sensors": 219
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Альбукерке",
+      "name_en": "Albuquerque Station",
+      "ids_name": 68512,
+      "traders": "tr_grp_li"
     },
     "sig13_01_base": {
       "system": "sig13",
@@ -2227,7 +2339,11 @@
         "comm_coolant": 67,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Магдебург",
+      "name_en": "Magdeburg Station",
+      "ids_name": 68515,
+      "traders": "tr_grp_rh"
     },
     "sig13_04_base": {
       "system": "sig13",
@@ -2249,7 +2365,11 @@
         "comm_mox_fuel": 255,
         "comm_munitions": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Маркграф",
+      "name_en": "Battleship Markgraf",
+      "ids_name": 68518,
+      "traders": "tr_grp_rh"
     },
     "sig13_05_base": {
       "system": "sig13",
@@ -2286,7 +2406,11 @@
         "comm_reagents": 94,
         "comm_lubricants": 52,
         "comm_carbon": 70
-      }
+      },
+      "name_ru": "Фрипорт 3",
+      "name_en": "Freeport 3",
+      "ids_name": 68521,
+      "traders": "tr_grp_li"
     },
     "li_cal_01_base": {
       "system": "li_cal",
@@ -2326,7 +2450,11 @@
         "comm_phosphates": 104,
         "comm_catalysts": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Калифорния",
+      "name_en": "Planet California",
+      "ids_name": 68631,
+      "traders": "tr_grp_li"
     },
     "li_cal_02_base": {
       "system": "li_cal",
@@ -2356,7 +2484,11 @@
         "comm_lubricants": 50,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Сан-Франциско",
+      "name_en": "San-Francisco Station",
+      "ids_name": 68605,
+      "traders": "tr_grp_li"
     },
     "li_cal_03_base": {
       "system": "li_cal",
@@ -2377,7 +2509,11 @@
         "comm_station_panels": 277,
         "comm_filters": 52
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Сан-Диего",
+      "name_en": "Outpost San-Diego",
+      "ids_name": 68608,
+      "traders": "tr_grp_li"
     },
     "li_cal_04_base": {
       "system": "li_cal",
@@ -2399,7 +2535,11 @@
         "comm_mox_fuel": 277,
         "comm_munitions": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Нью-Мексико",
+      "name_en": "Battleship New Mexico",
+      "ids_name": 68611,
+      "traders": "tr_grp_li"
     },
     "li_cal_05_base": {
       "system": "li_cal",
@@ -2437,7 +2577,11 @@
         "comm_gasminer_parts": 277,
         "comm_med_kits": 223,
         "comm_sensors": 239
-      }
+      },
+      "name_ru": "Торговая база Лос-Анджелес",
+      "name_en": "Trading Base Los Angeles",
+      "ids_name": 68614,
+      "traders": "tr_grp_li"
     },
     "sig22_01_base": {
       "system": "sig22",
@@ -2460,7 +2604,11 @@
       },
       "resale": {
         "comm_power_solar_empty": 71
-      }
+      },
+      "name_ru": "Планета Гонолулу",
+      "name_en": "Planet Honolulu",
+      "ids_name": 68672,
+      "traders": "tr_grp_br"
     },
     "sig22_02_base": {
       "system": "sig22",
@@ -2513,7 +2661,11 @@
         "comm_catalysts": 237,
         "comm_wafers": 202,
         "comm_glass": 163
-      }
+      },
+      "name_ru": "Станция Констанца",
+      "name_en": "Constantsa Station",
+      "ids_name": 68666,
+      "traders": "tr_grp_li"
     },
     "sig22_03_base": {
       "system": "sig22",
@@ -2535,7 +2687,11 @@
         "comm_mox_fuel": 255,
         "comm_munitions": 270
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Аризона",
+      "name_en": "Battleship Arizona",
+      "ids_name": 68669,
+      "traders": "tr_grp_li"
     },
     "li_mnh_01_base": {
       "system": "li_mnh",
@@ -2593,7 +2749,11 @@
         "comm_samples": 150,
         "comm_cabins": 218,
         "comm_reagents": 118
-      }
+      },
+      "name_ru": "Планета Манхеттен",
+      "name_en": "Planet Manhattan",
+      "ids_name": 68725,
+      "traders": "tr_grp_li"
     },
     "li_mnh_02_base": {
       "system": "li_mnh",
@@ -2622,7 +2782,11 @@
         "comm_cabins": 218,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Питсбург",
+      "name_en": "Planet Pittsburgh",
+      "ids_name": 68727,
+      "traders": "tr_grp_li"
     },
     "li_mnh_03_base": {
       "system": "li_mnh",
@@ -2660,7 +2824,11 @@
         "comm_filters": 70,
         "comm_pumps": 246
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Норфолк",
+      "name_en": "Norfolk Shipyard",
+      "ids_name": 68704,
+      "traders": "tr_grp_li"
     },
     "li_mnh_04_base": {
       "system": "li_mnh",
@@ -2684,7 +2852,11 @@
         "comm_station_panels": 196,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Финикс",
+      "name_en": "Phoenix Station",
+      "ids_name": 68707,
+      "traders": "tr_grp_li"
     },
     "li_mnh_05_base": {
       "system": "li_mnh",
@@ -2706,7 +2878,11 @@
         "comm_station_panels": 218,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Вашингтон",
+      "name_en": "Washington Station",
+      "ids_name": 68710,
+      "traders": "tr_grp_li"
     },
     "li_mnh_06_base": {
       "system": "li_mnh",
@@ -2743,7 +2919,11 @@
         "comm_solarplant_parts": 274,
         "comm_light_alloy": 135,
         "comm_cabins": 196
-      }
+      },
+      "name_ru": "Торговая база Коннектикут",
+      "name_en": "Trading Base Connecticut",
+      "ids_name": 68713,
+      "traders": "tr_grp_li"
     },
     "li_mnh_07_base": {
       "system": "li_mnh",
@@ -2764,7 +2944,11 @@
         "comm_station_panels": 218,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Кливленд",
+      "name_en": "Outpost Cleveland",
+      "ids_name": 68716,
+      "traders": "tr_grp_li"
     },
     "li_mnh_08_base": {
       "system": "li_mnh",
@@ -2809,7 +2993,11 @@
         "comm_reagents": 118,
         "comm_coolant": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Бостон",
+      "name_en": "Boston Station",
+      "ids_name": 68719,
+      "traders": "tr_grp_li"
     },
     "li_mnh_09_base": {
       "system": "li_mnh",
@@ -2833,7 +3021,11 @@
         "comm_textiles": 94,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Тюрьма Спрингфилд",
+      "name_en": "Spriengfield Prison",
+      "ids_name": 68722,
+      "traders": "tr_grp_li"
     },
     "li_for_01_base": {
       "system": "li_for",
@@ -2874,7 +3066,11 @@
         "comm_rare_earth": 330,
         "comm_ceramics": 155
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Форбс",
+      "name_en": "Forbes Planet",
+      "ids_name": 68774,
+      "traders": "tr_grp_li"
     },
     "li_for_02_base": {
       "system": "li_for",
@@ -2904,7 +3100,11 @@
         "comm_wire": 140,
         "comm_lubricants": 62
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Филадельфия",
+      "name_en": "Philadelphia Shipyard",
+      "ids_name": 68759,
+      "traders": "tr_grp_li"
     },
     "li_for_03_base": {
       "system": "li_for",
@@ -2949,7 +3149,11 @@
         "comm_coolant": 70,
         "comm_carbon": 86
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Чикаго",
+      "name_en": "Chicago Station",
+      "ids_name": 68762,
+      "traders": "tr_grp_li"
     },
     "li_for_04_base": {
       "system": "li_for",
@@ -2970,7 +3174,11 @@
         "comm_station_panels": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Милуоки",
+      "name_en": "Outpost Milwaukee",
+      "ids_name": 68765,
+      "traders": "tr_grp_li"
     },
     "li_for_05_base": {
       "system": "li_for",
@@ -3009,7 +3217,11 @@
         "comm_mech_return": 61,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Детройт",
+      "name_en": "Detroit Station",
+      "ids_name": 68768,
+      "traders": "tr_grp_li"
     },
     "li_for_06_base": {
       "system": "li_for",
@@ -3041,7 +3253,11 @@
         "comm_coolant": 70,
         "comm_glass": 163
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Исследовательская станция Ок-Ридж",
+      "name_en": "Oak Ridge Research Station",
+      "ids_name": 68771,
+      "traders": "tr_grp_li"
     },
     "sig17_01_base": {
       "system": "sig17",
@@ -3075,7 +3291,11 @@
         "comm_organics": 37,
         "comm_hot_parts": 66,
         "comm_e_scrap": 71
-      }
+      },
+      "name_ru": "Фрипорт 8",
+      "name_en": "Freeport 8",
+      "ids_name": 68802,
+      "traders": "tr_grp_li"
     },
     "sig17_02_base": {
       "system": "sig17",
@@ -3097,7 +3317,11 @@
         "comm_mox_fuel": 277,
         "comm_munitions": 255
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Грифон",
+      "name_en": "Battleship Griffin",
+      "ids_name": 68805,
+      "traders": "tr_grp_li"
     },
     "sig17_03_base": {
       "system": "sig17",
@@ -3118,7 +3342,11 @@
         "comm_station_panels": 255,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Геттисберг",
+      "name_en": "Outpost Gettysburg",
+      "ids_name": 68808,
+      "traders": "tr_grp_li"
     },
     "sig17_04_base": {
       "system": "sig17",
@@ -3141,7 +3369,11 @@
         "comm_mox_fuel": 277,
         "comm_med_kits": 223
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Круизный лайнер Флостон",
+      "name_en": "Cruise Line Fhloston",
+      "ids_name": 68811,
+      "traders": "tr_grp_li"
     },
     "li_col_01_base": {
       "system": "li_col",
@@ -3176,7 +3408,11 @@
         "comm_filters": 70,
         "comm_pumps": 246
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Колумбия",
+      "name_en": "Planet Columbia",
+      "ids_name": 68878,
+      "traders": "tr_grp_li"
     },
     "li_col_02_base": {
       "system": "li_col",
@@ -3207,7 +3443,11 @@
         "comm_cabins": 277,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Хьюстон",
+      "name_en": "Planet Houston",
+      "ids_name": 68880,
+      "traders": "tr_grp_li"
     },
     "li_col_03_base": {
       "system": "li_col",
@@ -3237,7 +3477,11 @@
         "comm_wire": 115,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Портленд",
+      "name_en": "Portland Shipyard",
+      "ids_name": 68863,
+      "traders": "tr_grp_li"
     },
     "li_col_04_base": {
       "system": "li_col",
@@ -3261,7 +3505,11 @@
         "comm_textiles": 94,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Тюрьма Бомонт",
+      "name_en": "Beaumont Prison",
+      "ids_name": 68866,
+      "traders": "tr_grp_li"
     },
     "li_col_05_base": {
       "system": "li_col",
@@ -3282,7 +3530,11 @@
         "comm_station_panels": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Новый Орлеан",
+      "name_en": "Outpost New Orleans",
+      "ids_name": 68869,
+      "traders": "tr_grp_li"
     },
     "li_col_06_base": {
       "system": "li_col",
@@ -3334,7 +3586,11 @@
         "comm_reagents": 118,
         "comm_coolant": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Даллас",
+      "name_en": "Dallas Station",
+      "ids_name": 68872,
+      "traders": "tr_grp_li"
     },
     "li_col_07_base": {
       "system": "li_col",
@@ -3374,7 +3630,11 @@
         "comm_ceramics": 125,
         "comm_wafers": 147,
         "comm_glass": 119
-      }
+      },
+      "name_ru": "Торговая база Сиетл",
+      "name_en": "Trading Base Seattle",
+      "ids_name": 68875,
+      "traders": "tr_grp_li"
     },
     "tau31_01_base": {
       "system": "tau31",
@@ -3405,7 +3665,11 @@
         "comm_coolant": 70,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Колорадо",
+      "name_en": "Colorado Station",
+      "ids_name": 68903,
+      "traders": "tr_grp_li"
     },
     "tau31_02_base": {
       "system": "tau31",
@@ -3427,7 +3691,11 @@
         "comm_mox_fuel": 270,
         "comm_munitions": 270
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Луизиана",
+      "name_en": "Battleship Louisiana",
+      "ids_name": 68906,
+      "traders": "tr_grp_li"
     },
     "tau31_03_base": {
       "system": "tau31",
@@ -3458,7 +3726,11 @@
         "comm_munitions": 270,
         "comm_optical_chips": 277,
         "comm_cabins": 270
-      }
+      },
+      "name_ru": "Торговая база Флорида",
+      "name_en": "Trading base Florida",
+      "ids_name": 68909,
+      "traders": "tr_grp_li"
     },
     "br_wrw_01_base": {
       "system": "br_wrw",
@@ -3497,7 +3769,11 @@
         "comm_hot_parts": 50,
         "comm_ceramics": 155
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Уорик",
+      "name_en": "Warwick Planet",
+      "ids_name": 68985,
+      "traders": "tr_grp_br"
     },
     "br_wrw_02_base": {
       "system": "br_wrw",
@@ -3550,7 +3826,11 @@
         "comm_reagents": 118,
         "comm_coolant": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Лидс",
+      "name_en": "Station Leeds",
+      "ids_name": 68967,
+      "traders": "tr_grp_br"
     },
     "br_wrw_03_base": {
       "system": "br_wrw",
@@ -3594,7 +3874,11 @@
         "comm_reagents": 118,
         "comm_coolant": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Глазго",
+      "name_en": "Glasgow Station",
+      "ids_name": 68970,
+      "traders": "tr_grp_br"
     },
     "br_wrw_04_base": {
       "system": "br_wrw",
@@ -3615,7 +3899,11 @@
         "comm_station_panels": 277,
         "comm_filters": 61
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Ливерпуль",
+      "name_en": "Outpost Liverpool",
+      "ids_name": 68973,
+      "traders": "tr_grp_br"
     },
     "br_wrw_05_base": {
       "system": "br_wrw",
@@ -3645,7 +3933,11 @@
         "comm_wire": 140,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Бристоль",
+      "name_en": "Bristol Shipyard",
+      "ids_name": 68976,
+      "traders": "tr_grp_br"
     },
     "tau29_01_base": {
       "system": "tau29",
@@ -3706,7 +3998,11 @@
         "comm_cabins": 277,
         "comm_catalysts": 237,
         "comm_sensors": 232
-      }
+      },
+      "name_ru": "Станция Арендал",
+      "name_en": "Arendal Station",
+      "ids_name": 69016,
+      "traders": "tr_grp_br"
     },
     "tau29_02_base": {
       "system": "tau29",
@@ -3757,7 +4053,11 @@
         "comm_cabins": 277,
         "comm_catalysts": 237,
         "comm_sensors": 239
-      }
+      },
+      "name_ru": "Станция Кент",
+      "name_en": "Station Kent",
+      "ids_name": 69019,
+      "traders": "tr_grp_br"
     },
     "tau29_03_base": {
       "system": "tau29",
@@ -3778,7 +4078,11 @@
         "comm_station_panels": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Эссекс",
+      "name_en": "Outpost Essex",
+      "ids_name": 69022,
+      "traders": "tr_grp_br"
     },
     "br_cam_01_base": {
       "system": "br_cam",
@@ -3816,7 +4120,11 @@
         "comm_dead_cells": 61,
         "comm_glass": 163
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Кембридж",
+      "name_en": "Planet Cambridge",
+      "ids_name": 69091,
+      "traders": "tr_grp_br"
     },
     "br_cam_02_base": {
       "system": "br_cam",
@@ -3844,7 +4152,11 @@
         "comm_coolant": 50,
         "comm_sensors": 205
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Шеффилд",
+      "name_en": "Sheffield Station",
+      "ids_name": 69067,
+      "traders": "tr_grp_br"
     },
     "br_cam_03_base": {
       "system": "br_cam",
@@ -3881,7 +4193,11 @@
         "comm_med_kits": 161,
         "comm_light_alloy": 145,
         "comm_sensors": 188
-      }
+      },
+      "name_ru": "Станция Челтнэм",
+      "name_en": "Cheltenham Station",
+      "ids_name": 69070,
+      "traders": "tr_grp_br"
     },
     "br_cam_04_base": {
       "system": "br_cam",
@@ -3911,7 +4227,11 @@
         "comm_wire": 140,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Кардифф",
+      "name_en": "Cardiff Shipyard",
+      "ids_name": 69073,
+      "traders": "tr_grp_br"
     },
     "br_cam_05_base": {
       "system": "br_cam",
@@ -3932,7 +4252,11 @@
         "comm_station_panels": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Блекпул",
+      "name_en": "Blackpool Outpost",
+      "ids_name": 69076,
+      "traders": "tr_grp_br"
     },
     "br_cam_06_base": {
       "system": "br_cam",
@@ -3978,7 +4302,11 @@
         "comm_reagents": 118,
         "comm_coolant": 50
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Дерби",
+      "name_en": "Derby Station",
+      "ids_name": 69079,
+      "traders": "tr_grp_br"
     },
     "br_cam_07_base": {
       "system": "br_cam",
@@ -4017,7 +4345,11 @@
         "comm_coolant": 57,
         "comm_glass": 163
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Гринвич",
+      "name_en": "Greenwich Station",
+      "ids_name": 69082,
+      "traders": "tr_grp_br"
     },
     "tau37_01_base": {
       "system": "tau37",
@@ -4051,7 +4383,11 @@
         "comm_lubricants": 70,
         "comm_sensors": 232
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Гибралтар",
+      "name_en": "Gibraltar Station",
+      "ids_name": 69136,
+      "traders": "tr_grp_br"
     },
     "tau37_02_base": {
       "system": "tau37",
@@ -4089,7 +4425,11 @@
         "comm_samples": 100,
         "comm_reagents": 118,
         "comm_coolant": 67
-      }
+      },
+      "name_ru": "Фрипорт Плимут",
+      "name_en": "Freeport Plymouth",
+      "ids_name": 69139,
+      "traders": "tr_grp_br"
     },
     "tau37_03_base": {
       "system": "tau37",
@@ -4111,7 +4451,11 @@
         "comm_mox_fuel": 237,
         "comm_munitions": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Нептун",
+      "name_en": "Battleship Neptune",
+      "ids_name": 69142,
+      "traders": "tr_grp_br"
     },
     "br_avl_01_base": {
       "system": "br_avl",
@@ -4157,7 +4501,11 @@
         "comm_reagents": 118,
         "comm_wafers": 208
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Авалон",
+      "name_en": "Planet Avalon",
+      "ids_name": 69210,
+      "traders": "tr_grp_br"
     },
     "br_avl_02_base": {
       "system": "br_avl",
@@ -4190,7 +4538,11 @@
         "comm_wire": 140,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Саутгемптон",
+      "name_en": "Southampton Shipyard",
+      "ids_name": 69189,
+      "traders": "tr_grp_br"
     },
     "br_avl_03_base": {
       "system": "br_avl",
@@ -4211,7 +4563,11 @@
         "comm_station_panels": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Манчестер",
+      "name_en": "Outpost Manchester",
+      "ids_name": 69192,
+      "traders": "tr_grp_br"
     },
     "br_avl_04_base": {
       "system": "br_avl",
@@ -4242,7 +4598,11 @@
         "comm_electronics": 236,
         "comm_research_equip": 236,
         "comm_cabins": 214
-      }
+      },
+      "name_ru": "Торговая станция Бирмингем",
+      "name_en": "Trading station Birmingham",
+      "ids_name": 69195,
+      "traders": "tr_grp_br"
     },
     "br_avl_05_base": {
       "system": "br_avl",
@@ -4267,7 +4627,11 @@
         "comm_reactors": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Лондон",
+      "name_en": "London Station",
+      "ids_name": 69198,
+      "traders": "tr_grp_br"
     },
     "br_avl_06_base": {
       "system": "br_avl",
@@ -4291,7 +4655,11 @@
         "comm_textiles": 61,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Тюрьма Голспи",
+      "name_en": "Golspie Prison",
+      "ids_name": 69201,
+      "traders": "tr_grp_br"
     },
     "sig42_01_base": {
       "system": "sig42",
@@ -4323,7 +4691,11 @@
         "comm_cabins": 277,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Спрага",
+      "name_en": "Planet Sprague",
+      "ids_name": 69263,
+      "traders": "tr_grp_br"
     },
     "sig42_02_base": {
       "system": "sig42",
@@ -4355,7 +4727,11 @@
         "comm_coolant": 70,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Антарес",
+      "name_en": "Antares Station",
+      "ids_name": 69246,
+      "traders": "tr_grp_br"
     },
     "sig42_03_base": {
       "system": "sig42",
@@ -4392,7 +4768,11 @@
         "comm_coolant": 70,
         "comm_glass": 163
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Канис",
+      "name_en": "Kanis Station",
+      "ids_name": 69249,
+      "traders": "tr_grp_ku"
     },
     "sig42_04_base": {
       "system": "sig42",
@@ -4415,7 +4795,11 @@
         "comm_mox_fuel": 277,
         "comm_med_kits": 223
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Круизный лайнер Каникула",
+      "name_en": "Cruise liner Canicola",
+      "ids_name": 69252,
+      "traders": "tr_grp_br"
     },
     "tau23_01_base": {
       "system": "tau23",
@@ -4451,7 +4835,11 @@
         "comm_coolant": 70,
         "comm_sensors": 229
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Эдинбург",
+      "name_en": "Station Edinburgh",
+      "ids_name": 69278,
+      "traders": "tr_grp_br"
     },
     "tau23_02_base": {
       "system": "tau23",
@@ -4483,7 +4871,11 @@
         "comm_coolant": 70,
         "comm_sensors": 204
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Сибуя",
+      "name_en": "Shibuya Base",
+      "ids_name": 69281,
+      "traders": "tr_grp_ku"
     },
     "tau23_03_base": {
       "system": "tau23",
@@ -4505,7 +4897,11 @@
         "comm_mox_fuel": 270,
         "comm_munitions": 252
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Авангард",
+      "name_en": "Battleship Vanguard",
+      "ids_name": 69284,
+      "traders": "tr_grp_br"
     },
     "tau23_04_base": {
       "system": "tau23",
@@ -4527,7 +4923,11 @@
         "comm_mox_fuel": 277,
         "comm_munitions": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Кирисима",
+      "name_en": "Battleship Kirishima",
+      "ids_name": 69287,
+      "traders": "tr_grp_ku"
     },
     "tau23_05_base": {
       "system": "tau23",
@@ -4565,7 +4965,11 @@
         "comm_inert": 97,
         "comm_filters": 70,
         "comm_carbon": 61
-      }
+      },
+      "name_ru": "Фрипорт Кельтик",
+      "name_en": "Freeport Celtic",
+      "ids_name": 69290,
+      "traders": "tr_grp_br"
     },
     "ku_ksu_01_base": {
       "system": "ku_ksu",
@@ -4602,7 +5006,11 @@
         "comm_alloy_conductor": 163,
         "comm_e_scrap": 57
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Кусю",
+      "name_en": "Planet Kyushu",
+      "ids_name": 69381,
+      "traders": "tr_grp_ku"
     },
     "ku_ksu_02_base": {
       "system": "ku_ksu",
@@ -4632,7 +5040,11 @@
         "comm_cabins": 277,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Кумамото",
+      "name_en": "Planet Kumamoto",
+      "ids_name": 69383,
+      "traders": "tr_grp_ku"
     },
     "ku_ksu_03_base": {
       "system": "ku_ksu",
@@ -4671,7 +5083,11 @@
         "comm_mech_return": 66,
         "comm_platinum": 378
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Токио",
+      "name_en": "Tokyo Station",
+      "ids_name": 69363,
+      "traders": "tr_grp_ku"
     },
     "ku_ksu_04_base": {
       "system": "ku_ksu",
@@ -4701,7 +5117,11 @@
         "comm_wire": 140,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Нагоя",
+      "name_en": "Nagoya Shipyard",
+      "ids_name": 69366,
+      "traders": "tr_grp_ku"
     },
     "ku_ksu_05_base": {
       "system": "ku_ksu",
@@ -4736,7 +5156,11 @@
         "comm_pumps": 210,
         "comm_catalysts": 218,
         "comm_sensors": 154
-      }
+      },
+      "name_ru": "Станция Гифу",
+      "name_en": "Gifu Station",
+      "ids_name": 69369,
+      "traders": "tr_grp_ku"
     },
     "ku_ksu_06_base": {
       "system": "ku_ksu",
@@ -4772,7 +5196,11 @@
         "comm_coolant": 70,
         "comm_glass": 163
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Исследовательская станция Нансей",
+      "name_en": "Nansei Research Station",
+      "ids_name": 69372,
+      "traders": "tr_grp_ku"
     },
     "ku_ksu_07_base": {
       "system": "ku_ksu",
@@ -4793,7 +5221,11 @@
         "comm_station_panels": 196,
         "comm_filters": 50
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Тояма",
+      "name_en": "Outpost Toyama",
+      "ids_name": 69375,
+      "traders": "tr_grp_ku"
     },
     "ku_ksu_08_base": {
       "system": "ku_ksu",
@@ -4816,7 +5248,11 @@
         "comm_mox_fuel": 274,
         "comm_med_kits": 158
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Круизный лайнер Бирма",
+      "name_en": "Cruise Liner Burma",
+      "ids_name": 69378,
+      "traders": "tr_grp_ku"
     },
     "tau4_01_base": {
       "system": "tau4",
@@ -4848,7 +5284,11 @@
         "comm_coolant": 70,
         "comm_sensors": 204
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Осака",
+      "name_en": "Osaka Station",
+      "ids_name": 69406,
+      "traders": "tr_grp_ku"
     },
     "tau4_02_base": {
       "system": "tau4",
@@ -4880,7 +5320,11 @@
         "comm_dead_cells": 75,
         "comm_mech_return": 54,
         "comm_e_scrap": 54
-      }
+      },
+      "name_ru": "Фрипорт Окинава",
+      "name_en": "Freeport Okinawa",
+      "ids_name": 69409,
+      "traders": "tr_grp_ku"
     },
     "tau4_03_base": {
       "system": "tau4",
@@ -4902,7 +5346,11 @@
         "comm_mox_fuel": 277,
         "comm_munitions": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Ямасиро",
+      "name_en": "Battleship Yamashiro",
+      "ids_name": 69412,
+      "traders": "tr_grp_ku"
     },
     "ku_hns_01_base": {
       "system": "ku_hns",
@@ -4943,7 +5391,11 @@
         "comm_dead_cells": 71,
         "comm_light_alloy": 163
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Хонсю",
+      "name_en": "Planet Honshu",
+      "ids_name": 69480,
+      "traders": "tr_grp_ku"
     },
     "ku_hns_02_base": {
       "system": "ku_hns",
@@ -4969,7 +5421,11 @@
         "comm_munitions": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Тиеда",
+      "name_en": "Tieda Station",
+      "ids_name": 69465,
+      "traders": "tr_grp_ku"
     },
     "ku_hns_03_base": {
       "system": "ku_hns",
@@ -5002,7 +5458,11 @@
         "comm_wire": 140,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Окаяма",
+      "name_en": "Okajama Shipyard",
+      "ids_name": 69468,
+      "traders": "tr_grp_ku"
     },
     "ku_hns_04_base": {
       "system": "ku_hns",
@@ -5026,7 +5486,11 @@
         "comm_textiles": 67,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Тюрьма Вакаяма",
+      "name_en": "Wakajama Prison",
+      "ids_name": 69471,
+      "traders": "tr_grp_ku"
     },
     "ku_hns_05_base": {
       "system": "ku_hns",
@@ -5047,7 +5511,11 @@
         "comm_station_panels": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Нара",
+      "name_en": "Outpost Nara",
+      "ids_name": 69474,
+      "traders": "tr_grp_ku"
     },
     "ku_hns_06_base": {
       "system": "ku_hns",
@@ -5085,7 +5553,11 @@
         "comm_research_equip": 178,
         "comm_drives": 277,
         "comm_cabins": 236
-      }
+      },
+      "name_ru": "Торговая база Фунабаси",
+      "name_en": "Trading base Funabasi",
+      "ids_name": 69477,
+      "traders": "tr_grp_ku"
     },
     "ku_tgk_01_base": {
       "system": "ku_tgk",
@@ -5164,7 +5636,11 @@
         "comm_coolant": 70,
         "comm_wafers": 178,
         "comm_glass": 145
-      }
+      },
+      "name_ru": "Станция Йокогама",
+      "name_en": "Station Yokohama",
+      "ids_name": 69528,
+      "traders": "tr_grp_ku"
     },
     "ku_tgk_02_base": {
       "system": "ku_tgk",
@@ -5195,7 +5671,11 @@
         "comm_lubricants": 70,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Мацуэ",
+      "name_en": "Matsue Station",
+      "ids_name": 69531,
+      "traders": "tr_grp_ku"
     },
     "ku_tgk_03_base": {
       "system": "ku_tgk",
@@ -5230,7 +5710,11 @@
         "comm_e_scrap": 50,
         "comm_samples": 113,
         "comm_coolant": 70
-      }
+      },
+      "name_ru": "Фрипорт Фукуяма",
+      "name_en": "Freeport Fukujama",
+      "ids_name": 69534,
+      "traders": "tr_grp_ku"
     },
     "ku_hkd_01_base": {
       "system": "ku_hkd",
@@ -5271,7 +5755,11 @@
         "comm_platinum": 318,
         "comm_glass": 109
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Планета Хоккайдо",
+      "name_en": "Planet Hokkaido",
+      "ids_name": 69592,
+      "traders": "tr_grp_ku"
     },
     "ku_hkd_02_base": {
       "system": "ku_hkd",
@@ -5303,7 +5791,11 @@
         "comm_wire": 94,
         "comm_lubricants": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Верфь Имабари",
+      "name_en": "Imbari Shipyard",
+      "ids_name": 69577,
+      "traders": "tr_grp_ku"
     },
     "ku_hkd_03_base": {
       "system": "ku_hkd",
@@ -5354,7 +5846,11 @@
         "comm_coolant": 70,
         "comm_carbon": 86
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Саппоро",
+      "name_en": "Sapporo Station",
+      "ids_name": 69580,
+      "traders": "tr_grp_ku"
     },
     "ku_hkd_04_base": {
       "system": "ku_hkd",
@@ -5375,7 +5871,11 @@
         "comm_station_panels": 277,
         "comm_filters": 70
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Аванпост Синдзюку",
+      "name_en": "Sinjuku Outpost",
+      "ids_name": 69583,
+      "traders": "tr_grp_ku"
     },
     "ku_hkd_05_base": {
       "system": "ku_hkd",
@@ -5403,7 +5903,11 @@
         "comm_coolant": 70,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Ниигата",
+      "name_en": "Niigata Station",
+      "ids_name": 69586,
+      "traders": "tr_grp_ku"
     },
     "ku_hkd_06_base": {
       "system": "ku_hkd",
@@ -5445,7 +5949,11 @@
         "comm_ceramics": 128,
         "comm_wafers": 151,
         "comm_glass": 123
-      }
+      },
+      "name_ru": "Станция Сендай",
+      "name_en": "Sendai Station",
+      "ids_name": 69589,
+      "traders": "tr_grp_ku"
     },
     "om7_01_base": {
       "system": "om7",
@@ -5476,7 +5984,11 @@
         "comm_coolant": 70,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Харадзюку",
+      "name_en": "Harajuku Station",
+      "ids_name": 69616,
+      "traders": "tr_grp_ku"
     },
     "om7_02_base": {
       "system": "om7",
@@ -5507,7 +6019,11 @@
         "comm_coolant": 70,
         "comm_sensors": 239
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Станция Вольфсбург",
+      "name_en": "Wolfsburg Station",
+      "ids_name": 69619,
+      "traders": "tr_grp_rh"
     },
     "om7_03_base": {
       "system": "om7",
@@ -5529,7 +6045,11 @@
         "comm_mox_fuel": 277,
         "comm_munitions": 277
       },
-      "resale": {}
+      "resale": {},
+      "name_ru": "Линкор Остфрисланд",
+      "name_en": "Battleship Ostfriesland",
+      "ids_name": 69622,
+      "traders": "tr_grp_rh"
     },
     "om7_04_base": {
       "system": "om7",
@@ -5562,7 +6082,11 @@
         "comm_e_scrap": 75,
         "comm_inert": 89,
         "comm_lubricants": 54
-      }
+      },
+      "name_ru": "Фрипорт Рёдзюн",
+      "name_en": "Freeport Rejun",
+      "ids_name": 69625,
+      "traders": "tr_grp_ku"
     }
   },
   "sites": {
@@ -5590,7 +6114,12 @@
         "HpCargo06": "comm_scrap_metal",
         "HpCargo07": "comm_scrap_metal",
         "HpCargo08": "comm_scrap_metal"
-      }
+      },
+      "name_ru": "База Вадерн",
+      "name_en": "Wadern Base",
+      "ids_name": 68285,
+      "traders": "tr_grp_rh",
+      "profile": "foundry"
     },
     "rh_biz_52": {
       "system": "rh_biz",
@@ -5620,7 +6149,12 @@
         "HpCargo06": "comm_alloy_basic",
         "HpCargo07": "comm_alloy_basic",
         "HpCargo08": "comm_alloy_basic"
-      }
+      },
+      "name_ru": "База Марпинген",
+      "name_en": "Marpingen Base",
+      "ids_name": 68288,
+      "traders": "tr_grp_rh",
+      "profile": "foundry"
     },
     "rh_biz_53": {
       "system": "rh_biz",
@@ -5649,7 +6183,12 @@
         "HpCargo06": "comm_alloy_temperature",
         "HpCargo07": "comm_alloy_temperature",
         "HpCargo08": "comm_alloy_temperature"
-      }
+      },
+      "name_ru": "База Гернсхайм",
+      "name_en": "Gersheim Base",
+      "ids_name": 68291,
+      "traders": "tr_grp_rh",
+      "profile": "foundry"
     },
     "rh_stut_51": {
       "system": "rh_stut",
@@ -5677,7 +6216,12 @@
         "HpCargo06": "comm_station_panels",
         "HpCargo07": "comm_station_panels",
         "HpCargo08": "comm_station_panels"
-      }
+      },
+      "name_ru": "Плавильня Гейдельберг",
+      "name_en": "Heidelberg Smelter",
+      "ids_name": 68304,
+      "traders": "tr_grp_rh",
+      "profile": "foundry"
     },
     "rh_stut_52": {
       "system": "rh_stut",
@@ -5705,7 +6249,12 @@
         "HpCargo06": "comm_alloy_temperature",
         "HpCargo07": "comm_alloy_temperature",
         "HpCargo08": "comm_alloy_temperature"
-      }
+      },
+      "name_ru": "Плавильня Неандерталь",
+      "name_en": "Neanderthal Smelter",
+      "ids_name": 68307,
+      "traders": "tr_grp_rh",
+      "profile": "foundry"
     },
     "rh_stut_61": {
       "system": "rh_stut",
@@ -5722,7 +6271,17 @@
       "imports": [
         "comm_solarplant_parts",
         "comm_power_solar_empty"
-      ]
+      ],
+      "name_ru": "Солн.генератор Тюбинген",
+      "name_en": "Solar Plant Tübingen",
+      "ids_name": 68310,
+      "traders": "tr_grp_rh",
+      "profile": "solar",
+      "pods": {
+        "HpCargo01": "comm_power_solar",
+        "HpCargo02": "comm_power_solar",
+        "HpCargo03": "comm_power_solar"
+      }
     },
     "rh_stut_62": {
       "system": "rh_stut",
@@ -5739,7 +6298,17 @@
       "imports": [
         "comm_solarplant_parts",
         "comm_power_solar_empty"
-      ]
+      ],
+      "name_ru": "Солн.генератор Хейльбронн",
+      "name_en": "Solar Plant Heilbronn",
+      "ids_name": 68313,
+      "traders": "tr_grp_rh",
+      "profile": "solar",
+      "pods": {
+        "HpCargo01": "comm_power_solar",
+        "HpCargo02": "comm_power_solar",
+        "HpCargo03": "comm_power_solar"
+      }
     },
     "rh_stut_63": {
       "system": "rh_stut",
@@ -5756,7 +6325,17 @@
       "imports": [
         "comm_solarplant_parts",
         "comm_power_solar_empty"
-      ]
+      ],
+      "name_ru": "Солн.генератор Кобленц",
+      "name_en": "Solar Plant Koblenz",
+      "ids_name": 68316,
+      "traders": "tr_grp_rh",
+      "profile": "solar",
+      "pods": {
+        "HpCargo01": "comm_power_solar",
+        "HpCargo02": "comm_power_solar",
+        "HpCargo03": "comm_power_solar"
+      }
     },
     "rh_stut_64": {
       "system": "rh_stut",
@@ -5773,7 +6352,17 @@
       "imports": [
         "comm_solarplant_parts",
         "comm_power_solar_empty"
-      ]
+      ],
+      "name_ru": "Солн.генератор Хамм",
+      "name_en": "Solar Plant Hamm",
+      "ids_name": 68319,
+      "traders": "tr_grp_rh",
+      "profile": "solar",
+      "pods": {
+        "HpCargo01": "comm_power_solar",
+        "HpCargo02": "comm_power_solar",
+        "HpCargo03": "comm_power_solar"
+      }
     },
     "rh_stut_65": {
       "system": "rh_stut",
@@ -5790,7 +6379,17 @@
       "imports": [
         "comm_solarplant_parts",
         "comm_power_solar_empty"
-      ]
+      ],
+      "name_ru": "Солн.генератор Кассель",
+      "name_en": "Solar Plant Kassel",
+      "ids_name": 68322,
+      "traders": "tr_grp_rh",
+      "profile": "solar",
+      "pods": {
+        "HpCargo01": "comm_power_solar",
+        "HpCargo02": "comm_power_solar",
+        "HpCargo03": "comm_power_solar"
+      }
     },
     "rh_ber_51": {
       "system": "rh_ber",
@@ -5818,7 +6417,12 @@
         "HpCargo06": "comm_alloy_conductor",
         "HpCargo07": "comm_alloy_conductor",
         "HpCargo08": "comm_alloy_conductor"
-      }
+      },
+      "name_ru": "Плавильня Путлиц",
+      "name_en": "Putlitz Smelter",
+      "ids_name": 68359,
+      "traders": "tr_grp_rh",
+      "profile": "foundry"
     },
     "rh_ber_52": {
       "system": "rh_ber",
@@ -5846,7 +6450,12 @@
         "HpCargo06": "comm_shiphull_panels",
         "HpCargo07": "comm_shiphull_panels",
         "HpCargo08": "comm_shiphull_panels"
-      }
+      },
+      "name_ru": "Плавильня Рёбель",
+      "name_en": "Röbel Smelter",
+      "ids_name": 68362,
+      "traders": "tr_grp_rh",
+      "profile": "foundry"
     },
     "rh_ber_53": {
       "system": "rh_ber",
@@ -5874,7 +6483,12 @@
         "HpCargo06": "comm_alloy_radiation",
         "HpCargo07": "comm_alloy_radiation",
         "HpCargo08": "comm_alloy_radiation"
-      }
+      },
+      "name_ru": "Плавильня Лёц",
+      "name_en": "Loitz Smelter",
+      "ids_name": 68365,
+      "traders": "tr_grp_rh",
+      "profile": "foundry"
     },
     "om15_61": {
       "system": "om15",
@@ -5888,7 +6502,42 @@
       "exports": [
         "comm_roid_niobium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Калина",
+      "name_en": "Roid Miner Kalina",
+      "ids_name": 68454,
+      "traders": "tr_grp_rh",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_niobium",
+        "HpCargoA02": "comm_roid_niobium",
+        "HpCargoA03": "comm_roid_niobium",
+        "HpCargoA04": "comm_roid_niobium",
+        "HpCargoA05": "comm_roid_niobium",
+        "HpCargoA06": "comm_roid_niobium",
+        "HpCargoA07": "comm_roid_niobium",
+        "HpCargoA08": "comm_roid_niobium",
+        "HpCargoA09": "comm_roid_niobium",
+        "HpCargoA10": "comm_roid_niobium",
+        "HpCargoA11": "comm_roid_niobium",
+        "HpCargoA12": "comm_roid_niobium",
+        "HpCargoA13": "comm_roid_niobium",
+        "HpCargoA14": "comm_roid_niobium",
+        "HpCargoB01": "comm_roid_niobium",
+        "HpCargoB02": "comm_roid_niobium",
+        "HpCargoB03": "comm_roid_niobium",
+        "HpCargoB04": "comm_roid_niobium",
+        "HpCargoB05": "comm_roid_niobium",
+        "HpCargoB06": "comm_roid_niobium",
+        "HpCargoB07": "comm_roid_niobium",
+        "HpCargoB08": "comm_roid_niobium",
+        "HpCargoB09": "comm_roid_niobium",
+        "HpCargoB10": "comm_roid_niobium",
+        "HpCargoB11": "comm_roid_niobium",
+        "HpCargoB12": "comm_roid_niobium",
+        "HpCargoB13": "comm_roid_niobium",
+        "HpCargoB14": "comm_roid_niobium"
+      }
     },
     "om15_62": {
       "system": "om15",
@@ -5902,7 +6551,42 @@
       "exports": [
         "comm_roid_niobium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Каллиопа",
+      "name_en": "Roid Miner Calliope",
+      "ids_name": 68457,
+      "traders": "tr_grp_rh",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_niobium",
+        "HpCargoA02": "comm_roid_niobium",
+        "HpCargoA03": "comm_roid_niobium",
+        "HpCargoA04": "comm_roid_niobium",
+        "HpCargoA05": "comm_roid_niobium",
+        "HpCargoA06": "comm_roid_niobium",
+        "HpCargoA07": "comm_roid_niobium",
+        "HpCargoA08": "comm_roid_niobium",
+        "HpCargoA09": "comm_roid_niobium",
+        "HpCargoA10": "comm_roid_niobium",
+        "HpCargoA11": "comm_roid_niobium",
+        "HpCargoA12": "comm_roid_niobium",
+        "HpCargoA13": "comm_roid_niobium",
+        "HpCargoA14": "comm_roid_niobium",
+        "HpCargoB01": "comm_roid_niobium",
+        "HpCargoB02": "comm_roid_niobium",
+        "HpCargoB03": "comm_roid_niobium",
+        "HpCargoB04": "comm_roid_niobium",
+        "HpCargoB05": "comm_roid_niobium",
+        "HpCargoB06": "comm_roid_niobium",
+        "HpCargoB07": "comm_roid_niobium",
+        "HpCargoB08": "comm_roid_niobium",
+        "HpCargoB09": "comm_roid_niobium",
+        "HpCargoB10": "comm_roid_niobium",
+        "HpCargoB11": "comm_roid_niobium",
+        "HpCargoB12": "comm_roid_niobium",
+        "HpCargoB13": "comm_roid_niobium",
+        "HpCargoB14": "comm_roid_niobium"
+      }
     },
     "om15_63": {
       "system": "om15",
@@ -5916,7 +6600,42 @@
       "exports": [
         "comm_roid_niobium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Гигея",
+      "name_en": "Roid Miner Hygieia",
+      "ids_name": 68460,
+      "traders": "tr_grp_rh",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_niobium",
+        "HpCargoA02": "comm_roid_niobium",
+        "HpCargoA03": "comm_roid_niobium",
+        "HpCargoA04": "comm_roid_niobium",
+        "HpCargoA05": "comm_roid_niobium",
+        "HpCargoA06": "comm_roid_niobium",
+        "HpCargoA07": "comm_roid_niobium",
+        "HpCargoA08": "comm_roid_niobium",
+        "HpCargoA09": "comm_roid_niobium",
+        "HpCargoA10": "comm_roid_niobium",
+        "HpCargoA11": "comm_roid_niobium",
+        "HpCargoA12": "comm_roid_niobium",
+        "HpCargoA13": "comm_roid_niobium",
+        "HpCargoA14": "comm_roid_niobium",
+        "HpCargoB01": "comm_roid_niobium",
+        "HpCargoB02": "comm_roid_niobium",
+        "HpCargoB03": "comm_roid_niobium",
+        "HpCargoB04": "comm_roid_niobium",
+        "HpCargoB05": "comm_roid_niobium",
+        "HpCargoB06": "comm_roid_niobium",
+        "HpCargoB07": "comm_roid_niobium",
+        "HpCargoB08": "comm_roid_niobium",
+        "HpCargoB09": "comm_roid_niobium",
+        "HpCargoB10": "comm_roid_niobium",
+        "HpCargoB11": "comm_roid_niobium",
+        "HpCargoB12": "comm_roid_niobium",
+        "HpCargoB13": "comm_roid_niobium",
+        "HpCargoB14": "comm_roid_niobium"
+      }
     },
     "om15_64": {
       "system": "om15",
@@ -5931,7 +6650,42 @@
         "comm_roid_niobium",
         "comm_iron"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Веста",
+      "name_en": "Roid Miner Vesta",
+      "ids_name": 68463,
+      "traders": "tr_grp_rh",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_niobium",
+        "HpCargoA02": "comm_roid_niobium",
+        "HpCargoA03": "comm_roid_niobium",
+        "HpCargoA04": "comm_roid_niobium",
+        "HpCargoA05": "comm_roid_niobium",
+        "HpCargoA06": "comm_roid_niobium",
+        "HpCargoA07": "comm_roid_niobium",
+        "HpCargoA08": "comm_roid_niobium",
+        "HpCargoA09": "comm_roid_niobium",
+        "HpCargoA10": "comm_roid_niobium",
+        "HpCargoA11": "comm_roid_niobium",
+        "HpCargoA12": "comm_roid_niobium",
+        "HpCargoA13": "comm_roid_niobium",
+        "HpCargoA14": "comm_roid_niobium",
+        "HpCargoB01": "comm_roid_niobium",
+        "HpCargoB02": "comm_roid_niobium",
+        "HpCargoB03": "comm_roid_niobium",
+        "HpCargoB04": "comm_roid_niobium",
+        "HpCargoB05": "comm_roid_niobium",
+        "HpCargoB06": "comm_roid_niobium",
+        "HpCargoB07": "comm_roid_niobium",
+        "HpCargoB08": "comm_roid_niobium",
+        "HpCargoB09": "comm_roid_niobium",
+        "HpCargoB10": "comm_roid_niobium",
+        "HpCargoB11": "comm_roid_niobium",
+        "HpCargoB12": "comm_roid_niobium",
+        "HpCargoB13": "comm_roid_niobium",
+        "HpCargoB14": "comm_roid_niobium"
+      }
     },
     "om15_65": {
       "system": "om15",
@@ -5946,7 +6700,42 @@
         "comm_roid_niobium",
         "comm_titanium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Паллада",
+      "name_en": "Roid Miner Pallas",
+      "ids_name": 68466,
+      "traders": "tr_grp_rh",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_niobium",
+        "HpCargoA02": "comm_roid_niobium",
+        "HpCargoA03": "comm_roid_niobium",
+        "HpCargoA04": "comm_roid_niobium",
+        "HpCargoA05": "comm_roid_niobium",
+        "HpCargoA06": "comm_roid_niobium",
+        "HpCargoA07": "comm_roid_niobium",
+        "HpCargoA08": "comm_roid_niobium",
+        "HpCargoA09": "comm_roid_niobium",
+        "HpCargoA10": "comm_roid_niobium",
+        "HpCargoA11": "comm_roid_niobium",
+        "HpCargoA12": "comm_roid_niobium",
+        "HpCargoA13": "comm_roid_niobium",
+        "HpCargoA14": "comm_roid_niobium",
+        "HpCargoB01": "comm_roid_niobium",
+        "HpCargoB02": "comm_roid_niobium",
+        "HpCargoB03": "comm_roid_niobium",
+        "HpCargoB04": "comm_roid_niobium",
+        "HpCargoB05": "comm_roid_niobium",
+        "HpCargoB06": "comm_roid_niobium",
+        "HpCargoB07": "comm_roid_niobium",
+        "HpCargoB08": "comm_roid_niobium",
+        "HpCargoB09": "comm_roid_niobium",
+        "HpCargoB10": "comm_roid_niobium",
+        "HpCargoB11": "comm_roid_niobium",
+        "HpCargoB12": "comm_roid_niobium",
+        "HpCargoB13": "comm_roid_niobium",
+        "HpCargoB14": "comm_roid_niobium"
+      }
     },
     "om15_66": {
       "system": "om15",
@@ -5962,7 +6751,42 @@
       ],
       "imports": [
         "comm_basic_consumer"
-      ]
+      ],
+      "name_ru": "Рудокоп Матильда",
+      "name_en": "Roid Miner Matilda",
+      "ids_name": 68469,
+      "traders": "tr_grp_rh",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_niobium",
+        "HpCargoA02": "comm_roid_niobium",
+        "HpCargoA03": "comm_roid_niobium",
+        "HpCargoA04": "comm_roid_niobium",
+        "HpCargoA05": "comm_roid_niobium",
+        "HpCargoA06": "comm_roid_niobium",
+        "HpCargoA07": "comm_roid_niobium",
+        "HpCargoA08": "comm_roid_niobium",
+        "HpCargoA09": "comm_roid_niobium",
+        "HpCargoA10": "comm_roid_niobium",
+        "HpCargoA11": "comm_roid_niobium",
+        "HpCargoA12": "comm_roid_niobium",
+        "HpCargoA13": "comm_roid_niobium",
+        "HpCargoA14": "comm_roid_niobium",
+        "HpCargoB01": "comm_roid_niobium",
+        "HpCargoB02": "comm_roid_niobium",
+        "HpCargoB03": "comm_roid_niobium",
+        "HpCargoB04": "comm_roid_niobium",
+        "HpCargoB05": "comm_roid_niobium",
+        "HpCargoB06": "comm_roid_niobium",
+        "HpCargoB07": "comm_roid_niobium",
+        "HpCargoB08": "comm_roid_niobium",
+        "HpCargoB09": "comm_roid_niobium",
+        "HpCargoB10": "comm_roid_niobium",
+        "HpCargoB11": "comm_roid_niobium",
+        "HpCargoB12": "comm_roid_niobium",
+        "HpCargoB13": "comm_roid_niobium",
+        "HpCargoB14": "comm_roid_niobium"
+      }
     },
     "om15_67": {
       "system": "om15",
@@ -5976,7 +6800,42 @@
       "exports": [
         "comm_roid_niobium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Церера",
+      "name_en": "Roid Miner Ceres",
+      "ids_name": 68472,
+      "traders": "tr_grp_rh",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_niobium",
+        "HpCargoA02": "comm_roid_niobium",
+        "HpCargoA03": "comm_roid_niobium",
+        "HpCargoA04": "comm_roid_niobium",
+        "HpCargoA05": "comm_roid_niobium",
+        "HpCargoA06": "comm_roid_niobium",
+        "HpCargoA07": "comm_roid_niobium",
+        "HpCargoA08": "comm_roid_niobium",
+        "HpCargoA09": "comm_roid_niobium",
+        "HpCargoA10": "comm_roid_niobium",
+        "HpCargoA11": "comm_roid_niobium",
+        "HpCargoA12": "comm_roid_niobium",
+        "HpCargoA13": "comm_roid_niobium",
+        "HpCargoA14": "comm_roid_niobium",
+        "HpCargoB01": "comm_roid_niobium",
+        "HpCargoB02": "comm_roid_niobium",
+        "HpCargoB03": "comm_roid_niobium",
+        "HpCargoB04": "comm_roid_niobium",
+        "HpCargoB05": "comm_roid_niobium",
+        "HpCargoB06": "comm_roid_niobium",
+        "HpCargoB07": "comm_roid_niobium",
+        "HpCargoB08": "comm_roid_niobium",
+        "HpCargoB09": "comm_roid_niobium",
+        "HpCargoB10": "comm_roid_niobium",
+        "HpCargoB11": "comm_roid_niobium",
+        "HpCargoB12": "comm_roid_niobium",
+        "HpCargoB13": "comm_roid_niobium",
+        "HpCargoB14": "comm_roid_niobium"
+      }
     },
     "sig13_52": {
       "system": "sig13",
@@ -5992,7 +6851,29 @@
       ],
       "imports": [
         "comm_basic_consumer"
-      ]
+      ],
+      "name_ru": "Газодобытчик Эбербах",
+      "name_en": "Gas Miner Eberbach",
+      "ids_name": 68536,
+      "traders": "tr_grp_rh",
+      "profile": "gas",
+      "pods": {
+        "HpCargo01": "comm_gas_balloons",
+        "HpCargo02": "comm_gas_balloons",
+        "HpCargo03": "comm_gas_balloons",
+        "HpCargo04": "comm_gas_balloons",
+        "HpCargo05": "comm_gas_balloons",
+        "HpCargo06": "comm_gas_balloons",
+        "HpCargo07": "comm_gas_balloons",
+        "HpCargo08": "comm_gas_balloons",
+        "HpCargo09": "comm_gas_balloons",
+        "HpCargo10": "comm_gas_balloons",
+        "HpCargo11": "comm_gas_balloons",
+        "HpCargo12": "comm_gas_balloons",
+        "HpCargo13": "comm_gas_balloons",
+        "HpCargo14": "comm_gas_balloons",
+        "HpCargo15": "comm_gas_balloons"
+      }
     },
     "li_cal_61": {
       "system": "li_cal",
@@ -6007,7 +6888,42 @@
         "comm_roid_berilium",
         "comm_bauxite"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Астория",
+      "name_en": "Astoria Roid Miner",
+      "ids_name": 68571,
+      "traders": "tr_grp_li",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_berilium",
+        "HpCargoA02": "comm_roid_berilium",
+        "HpCargoA03": "comm_roid_berilium",
+        "HpCargoA04": "comm_roid_berilium",
+        "HpCargoA05": "comm_roid_berilium",
+        "HpCargoA06": "comm_roid_berilium",
+        "HpCargoA07": "comm_roid_berilium",
+        "HpCargoA08": "comm_roid_berilium",
+        "HpCargoA09": "comm_roid_berilium",
+        "HpCargoA10": "comm_roid_berilium",
+        "HpCargoA11": "comm_roid_berilium",
+        "HpCargoA12": "comm_roid_berilium",
+        "HpCargoA13": "comm_roid_berilium",
+        "HpCargoA14": "comm_roid_berilium",
+        "HpCargoB01": "comm_roid_berilium",
+        "HpCargoB02": "comm_roid_berilium",
+        "HpCargoB03": "comm_roid_berilium",
+        "HpCargoB04": "comm_roid_berilium",
+        "HpCargoB05": "comm_roid_berilium",
+        "HpCargoB06": "comm_roid_berilium",
+        "HpCargoB07": "comm_roid_berilium",
+        "HpCargoB08": "comm_roid_berilium",
+        "HpCargoB09": "comm_roid_berilium",
+        "HpCargoB10": "comm_roid_berilium",
+        "HpCargoB11": "comm_roid_berilium",
+        "HpCargoB12": "comm_roid_berilium",
+        "HpCargoB13": "comm_roid_berilium",
+        "HpCargoB14": "comm_roid_berilium"
+      }
     },
     "li_cal_62": {
       "system": "li_cal",
@@ -6021,7 +6937,42 @@
       "exports": [
         "comm_roid_berilium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Якима",
+      "name_en": "Roid Miner Yakima",
+      "ids_name": 68574,
+      "traders": "tr_grp_li",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_berilium",
+        "HpCargoA02": "comm_roid_berilium",
+        "HpCargoA03": "comm_roid_berilium",
+        "HpCargoA04": "comm_roid_berilium",
+        "HpCargoA05": "comm_roid_berilium",
+        "HpCargoA06": "comm_roid_berilium",
+        "HpCargoA07": "comm_roid_berilium",
+        "HpCargoA08": "comm_roid_berilium",
+        "HpCargoA09": "comm_roid_berilium",
+        "HpCargoA10": "comm_roid_berilium",
+        "HpCargoA11": "comm_roid_berilium",
+        "HpCargoA12": "comm_roid_berilium",
+        "HpCargoA13": "comm_roid_berilium",
+        "HpCargoA14": "comm_roid_berilium",
+        "HpCargoB01": "comm_roid_berilium",
+        "HpCargoB02": "comm_roid_berilium",
+        "HpCargoB03": "comm_roid_berilium",
+        "HpCargoB04": "comm_roid_berilium",
+        "HpCargoB05": "comm_roid_berilium",
+        "HpCargoB06": "comm_roid_berilium",
+        "HpCargoB07": "comm_roid_berilium",
+        "HpCargoB08": "comm_roid_berilium",
+        "HpCargoB09": "comm_roid_berilium",
+        "HpCargoB10": "comm_roid_berilium",
+        "HpCargoB11": "comm_roid_berilium",
+        "HpCargoB12": "comm_roid_berilium",
+        "HpCargoB13": "comm_roid_berilium",
+        "HpCargoB14": "comm_roid_berilium"
+      }
     },
     "li_cal_63": {
       "system": "li_cal",
@@ -6035,7 +6986,42 @@
       "exports": [
         "comm_roid_berilium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Сейлем",
+      "name_en": "Roid Miner Salem",
+      "ids_name": 68577,
+      "traders": "tr_grp_li",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_berilium",
+        "HpCargoA02": "comm_roid_berilium",
+        "HpCargoA03": "comm_roid_berilium",
+        "HpCargoA04": "comm_roid_berilium",
+        "HpCargoA05": "comm_roid_berilium",
+        "HpCargoA06": "comm_roid_berilium",
+        "HpCargoA07": "comm_roid_berilium",
+        "HpCargoA08": "comm_roid_berilium",
+        "HpCargoA09": "comm_roid_berilium",
+        "HpCargoA10": "comm_roid_berilium",
+        "HpCargoA11": "comm_roid_berilium",
+        "HpCargoA12": "comm_roid_berilium",
+        "HpCargoA13": "comm_roid_berilium",
+        "HpCargoA14": "comm_roid_berilium",
+        "HpCargoB01": "comm_roid_berilium",
+        "HpCargoB02": "comm_roid_berilium",
+        "HpCargoB03": "comm_roid_berilium",
+        "HpCargoB04": "comm_roid_berilium",
+        "HpCargoB05": "comm_roid_berilium",
+        "HpCargoB06": "comm_roid_berilium",
+        "HpCargoB07": "comm_roid_berilium",
+        "HpCargoB08": "comm_roid_berilium",
+        "HpCargoB09": "comm_roid_berilium",
+        "HpCargoB10": "comm_roid_berilium",
+        "HpCargoB11": "comm_roid_berilium",
+        "HpCargoB12": "comm_roid_berilium",
+        "HpCargoB13": "comm_roid_berilium",
+        "HpCargoB14": "comm_roid_berilium"
+      }
     },
     "li_cal_64": {
       "system": "li_cal",
@@ -6049,7 +7035,42 @@
       "exports": [
         "comm_roid_berilium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Бернс",
+      "name_en": "Roid Miner Burns",
+      "ids_name": 68580,
+      "traders": "tr_grp_li",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_berilium",
+        "HpCargoA02": "comm_roid_berilium",
+        "HpCargoA03": "comm_roid_berilium",
+        "HpCargoA04": "comm_roid_berilium",
+        "HpCargoA05": "comm_roid_berilium",
+        "HpCargoA06": "comm_roid_berilium",
+        "HpCargoA07": "comm_roid_berilium",
+        "HpCargoA08": "comm_roid_berilium",
+        "HpCargoA09": "comm_roid_berilium",
+        "HpCargoA10": "comm_roid_berilium",
+        "HpCargoA11": "comm_roid_berilium",
+        "HpCargoA12": "comm_roid_berilium",
+        "HpCargoA13": "comm_roid_berilium",
+        "HpCargoA14": "comm_roid_berilium",
+        "HpCargoB01": "comm_roid_berilium",
+        "HpCargoB02": "comm_roid_berilium",
+        "HpCargoB03": "comm_roid_berilium",
+        "HpCargoB04": "comm_roid_berilium",
+        "HpCargoB05": "comm_roid_berilium",
+        "HpCargoB06": "comm_roid_berilium",
+        "HpCargoB07": "comm_roid_berilium",
+        "HpCargoB08": "comm_roid_berilium",
+        "HpCargoB09": "comm_roid_berilium",
+        "HpCargoB10": "comm_roid_berilium",
+        "HpCargoB11": "comm_roid_berilium",
+        "HpCargoB12": "comm_roid_berilium",
+        "HpCargoB13": "comm_roid_berilium",
+        "HpCargoB14": "comm_roid_berilium"
+      }
     },
     "li_cal_65": {
       "system": "li_cal",
@@ -6063,7 +7084,42 @@
       "exports": [
         "comm_roid_berilium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Бенд",
+      "name_en": "Roid Miner Band",
+      "ids_name": 68583,
+      "traders": "tr_grp_li",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_berilium",
+        "HpCargoA02": "comm_roid_berilium",
+        "HpCargoA03": "comm_roid_berilium",
+        "HpCargoA04": "comm_roid_berilium",
+        "HpCargoA05": "comm_roid_berilium",
+        "HpCargoA06": "comm_roid_berilium",
+        "HpCargoA07": "comm_roid_berilium",
+        "HpCargoA08": "comm_roid_berilium",
+        "HpCargoA09": "comm_roid_berilium",
+        "HpCargoA10": "comm_roid_berilium",
+        "HpCargoA11": "comm_roid_berilium",
+        "HpCargoA12": "comm_roid_berilium",
+        "HpCargoA13": "comm_roid_berilium",
+        "HpCargoA14": "comm_roid_berilium",
+        "HpCargoB01": "comm_roid_berilium",
+        "HpCargoB02": "comm_roid_berilium",
+        "HpCargoB03": "comm_roid_berilium",
+        "HpCargoB04": "comm_roid_berilium",
+        "HpCargoB05": "comm_roid_berilium",
+        "HpCargoB06": "comm_roid_berilium",
+        "HpCargoB07": "comm_roid_berilium",
+        "HpCargoB08": "comm_roid_berilium",
+        "HpCargoB09": "comm_roid_berilium",
+        "HpCargoB10": "comm_roid_berilium",
+        "HpCargoB11": "comm_roid_berilium",
+        "HpCargoB12": "comm_roid_berilium",
+        "HpCargoB13": "comm_roid_berilium",
+        "HpCargoB14": "comm_roid_berilium"
+      }
     },
     "li_cal_66": {
       "system": "li_cal",
@@ -6077,7 +7133,42 @@
       "exports": [
         "comm_roid_berilium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Медфорд",
+      "name_en": "Roid Miner Medford",
+      "ids_name": 68586,
+      "traders": "tr_grp_li",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_berilium",
+        "HpCargoA02": "comm_roid_berilium",
+        "HpCargoA03": "comm_roid_berilium",
+        "HpCargoA04": "comm_roid_berilium",
+        "HpCargoA05": "comm_roid_berilium",
+        "HpCargoA06": "comm_roid_berilium",
+        "HpCargoA07": "comm_roid_berilium",
+        "HpCargoA08": "comm_roid_berilium",
+        "HpCargoA09": "comm_roid_berilium",
+        "HpCargoA10": "comm_roid_berilium",
+        "HpCargoA11": "comm_roid_berilium",
+        "HpCargoA12": "comm_roid_berilium",
+        "HpCargoA13": "comm_roid_berilium",
+        "HpCargoA14": "comm_roid_berilium",
+        "HpCargoB01": "comm_roid_berilium",
+        "HpCargoB02": "comm_roid_berilium",
+        "HpCargoB03": "comm_roid_berilium",
+        "HpCargoB04": "comm_roid_berilium",
+        "HpCargoB05": "comm_roid_berilium",
+        "HpCargoB06": "comm_roid_berilium",
+        "HpCargoB07": "comm_roid_berilium",
+        "HpCargoB08": "comm_roid_berilium",
+        "HpCargoB09": "comm_roid_berilium",
+        "HpCargoB10": "comm_roid_berilium",
+        "HpCargoB11": "comm_roid_berilium",
+        "HpCargoB12": "comm_roid_berilium",
+        "HpCargoB13": "comm_roid_berilium",
+        "HpCargoB14": "comm_roid_berilium"
+      }
     },
     "li_cal_67": {
       "system": "li_cal",
@@ -6091,7 +7182,42 @@
       "exports": [
         "comm_roid_berilium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Рино",
+      "name_en": "Roid Miner Rhino",
+      "ids_name": 68589,
+      "traders": "tr_grp_li",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_berilium",
+        "HpCargoA02": "comm_roid_berilium",
+        "HpCargoA03": "comm_roid_berilium",
+        "HpCargoA04": "comm_roid_berilium",
+        "HpCargoA05": "comm_roid_berilium",
+        "HpCargoA06": "comm_roid_berilium",
+        "HpCargoA07": "comm_roid_berilium",
+        "HpCargoA08": "comm_roid_berilium",
+        "HpCargoA09": "comm_roid_berilium",
+        "HpCargoA10": "comm_roid_berilium",
+        "HpCargoA11": "comm_roid_berilium",
+        "HpCargoA12": "comm_roid_berilium",
+        "HpCargoA13": "comm_roid_berilium",
+        "HpCargoA14": "comm_roid_berilium",
+        "HpCargoB01": "comm_roid_berilium",
+        "HpCargoB02": "comm_roid_berilium",
+        "HpCargoB03": "comm_roid_berilium",
+        "HpCargoB04": "comm_roid_berilium",
+        "HpCargoB05": "comm_roid_berilium",
+        "HpCargoB06": "comm_roid_berilium",
+        "HpCargoB07": "comm_roid_berilium",
+        "HpCargoB08": "comm_roid_berilium",
+        "HpCargoB09": "comm_roid_berilium",
+        "HpCargoB10": "comm_roid_berilium",
+        "HpCargoB11": "comm_roid_berilium",
+        "HpCargoB12": "comm_roid_berilium",
+        "HpCargoB13": "comm_roid_berilium",
+        "HpCargoB14": "comm_roid_berilium"
+      }
     },
     "li_cal_68": {
       "system": "li_cal",
@@ -6106,7 +7232,42 @@
         "comm_roid_berilium",
         "comm_rare_earth"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Эврика",
+      "name_en": "Roid Miner Eureka",
+      "ids_name": 68592,
+      "traders": "tr_grp_li",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_berilium",
+        "HpCargoA02": "comm_roid_berilium",
+        "HpCargoA03": "comm_roid_berilium",
+        "HpCargoA04": "comm_roid_berilium",
+        "HpCargoA05": "comm_roid_berilium",
+        "HpCargoA06": "comm_roid_berilium",
+        "HpCargoA07": "comm_roid_berilium",
+        "HpCargoA08": "comm_roid_berilium",
+        "HpCargoA09": "comm_roid_berilium",
+        "HpCargoA10": "comm_roid_berilium",
+        "HpCargoA11": "comm_roid_berilium",
+        "HpCargoA12": "comm_roid_berilium",
+        "HpCargoA13": "comm_roid_berilium",
+        "HpCargoA14": "comm_roid_berilium",
+        "HpCargoB01": "comm_roid_berilium",
+        "HpCargoB02": "comm_roid_berilium",
+        "HpCargoB03": "comm_roid_berilium",
+        "HpCargoB04": "comm_roid_berilium",
+        "HpCargoB05": "comm_roid_berilium",
+        "HpCargoB06": "comm_roid_berilium",
+        "HpCargoB07": "comm_roid_berilium",
+        "HpCargoB08": "comm_roid_berilium",
+        "HpCargoB09": "comm_roid_berilium",
+        "HpCargoB10": "comm_roid_berilium",
+        "HpCargoB11": "comm_roid_berilium",
+        "HpCargoB12": "comm_roid_berilium",
+        "HpCargoB13": "comm_roid_berilium",
+        "HpCargoB14": "comm_roid_berilium"
+      }
     },
     "li_cal_69": {
       "system": "li_cal",
@@ -6120,7 +7281,42 @@
       "exports": [
         "comm_roid_berilium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Санта-Роза",
+      "name_en": "Roid Miner Santa Rosa",
+      "ids_name": 68595,
+      "traders": "tr_grp_li",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_berilium",
+        "HpCargoA02": "comm_roid_berilium",
+        "HpCargoA03": "comm_roid_berilium",
+        "HpCargoA04": "comm_roid_berilium",
+        "HpCargoA05": "comm_roid_berilium",
+        "HpCargoA06": "comm_roid_berilium",
+        "HpCargoA07": "comm_roid_berilium",
+        "HpCargoA08": "comm_roid_berilium",
+        "HpCargoA09": "comm_roid_berilium",
+        "HpCargoA10": "comm_roid_berilium",
+        "HpCargoA11": "comm_roid_berilium",
+        "HpCargoA12": "comm_roid_berilium",
+        "HpCargoA13": "comm_roid_berilium",
+        "HpCargoA14": "comm_roid_berilium",
+        "HpCargoB01": "comm_roid_berilium",
+        "HpCargoB02": "comm_roid_berilium",
+        "HpCargoB03": "comm_roid_berilium",
+        "HpCargoB04": "comm_roid_berilium",
+        "HpCargoB05": "comm_roid_berilium",
+        "HpCargoB06": "comm_roid_berilium",
+        "HpCargoB07": "comm_roid_berilium",
+        "HpCargoB08": "comm_roid_berilium",
+        "HpCargoB09": "comm_roid_berilium",
+        "HpCargoB10": "comm_roid_berilium",
+        "HpCargoB11": "comm_roid_berilium",
+        "HpCargoB12": "comm_roid_berilium",
+        "HpCargoB13": "comm_roid_berilium",
+        "HpCargoB14": "comm_roid_berilium"
+      }
     },
     "li_mnh_51": {
       "system": "li_mnh",
@@ -6148,7 +7344,12 @@
         "HpCargo06": "comm_shiphull_panels",
         "HpCargo07": "comm_shiphull_panels",
         "HpCargo08": "comm_shiphull_panels"
-      }
+      },
+      "name_ru": "Плавильня Атланта",
+      "name_en": "Atlanta Smelter",
+      "ids_name": 68684,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_mnh_52": {
       "system": "li_mnh",
@@ -6176,7 +7377,12 @@
         "HpCargo06": "comm_alloy_heavy",
         "HpCargo07": "comm_alloy_heavy",
         "HpCargo08": "comm_alloy_heavy"
-      }
+      },
+      "name_ru": "Плавильня Нешвилл",
+      "name_en": "Nashville Smelter",
+      "ids_name": 68687,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_mnh_53": {
       "system": "li_mnh",
@@ -6204,7 +7410,12 @@
         "HpCargo06": "comm_alloy_radiation",
         "HpCargo07": "comm_alloy_radiation",
         "HpCargo08": "comm_alloy_radiation"
-      }
+      },
+      "name_ru": "Плавильня Лиусвилл",
+      "name_en": "Louisville Smelter",
+      "ids_name": 68690,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_mnh_54": {
       "system": "li_mnh",
@@ -6232,7 +7443,12 @@
         "HpCargo06": "comm_solarplant_parts",
         "HpCargo07": "comm_solarplant_parts",
         "HpCargo08": "comm_solarplant_parts"
-      }
+      },
+      "name_ru": "Плавильня Джексон",
+      "name_en": "Jackson Smelter",
+      "ids_name": 68693,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_for_51": {
       "system": "li_for",
@@ -6259,7 +7475,12 @@
         "HpCargo06": "comm_alloy_heavy",
         "HpCargo07": "comm_alloy_heavy",
         "HpCargo08": "comm_alloy_heavy"
-      }
+      },
+      "name_ru": "Плавильня Канзас",
+      "name_en": "Kansas Smelter",
+      "ids_name": 68741,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_for_52": {
       "system": "li_for",
@@ -6286,7 +7507,12 @@
         "HpCargo06": "comm_shiphull_panels",
         "HpCargo07": "comm_shiphull_panels",
         "HpCargo08": "comm_shiphull_panels"
-      }
+      },
+      "name_ru": "Плавильня Конуэй",
+      "name_en": "Conway Smelter",
+      "ids_name": 68744,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_for_53": {
       "system": "li_for",
@@ -6313,7 +7539,12 @@
         "HpCargo06": "comm_alloy_conductor",
         "HpCargo07": "comm_alloy_conductor",
         "HpCargo08": "comm_alloy_conductor"
-      }
+      },
+      "name_ru": "Плавильня Норман",
+      "name_en": "Norman Smelter",
+      "ids_name": 68747,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_for_54": {
       "system": "li_for",
@@ -6340,7 +7571,12 @@
         "HpCargo06": "comm_gas_balloons",
         "HpCargo07": "comm_gas_balloons",
         "HpCargo08": "comm_gas_balloons"
-      }
+      },
+      "name_ru": "Плавильня Мемфис",
+      "name_en": "Memphis Smelter",
+      "ids_name": 68750,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_col_51": {
       "system": "li_col",
@@ -6368,7 +7604,12 @@
         "HpCargo06": "comm_shiphull_panels",
         "HpCargo07": "comm_shiphull_panels",
         "HpCargo08": "comm_shiphull_panels"
-      }
+      },
+      "name_ru": "Плавильня Команчи",
+      "name_en": "Comanche Smelter",
+      "ids_name": 68837,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_col_52": {
       "system": "li_col",
@@ -6396,7 +7637,12 @@
         "HpCargo06": "comm_glass",
         "HpCargo07": "comm_glass",
         "HpCargo08": "comm_glass"
-      }
+      },
+      "name_ru": "Плавильня Гейтсвилл",
+      "name_en": "Gatesville Smelter",
+      "ids_name": 68840,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "li_col_53": {
       "system": "li_col",
@@ -6425,7 +7671,12 @@
         "HpCargo06": "comm_wire",
         "HpCargo07": "comm_wire",
         "HpCargo08": "comm_wire"
-      }
+      },
+      "name_ru": "Плавильня Олни",
+      "name_en": "Olney Smelter",
+      "ids_name": 68843,
+      "traders": "tr_grp_li",
+      "profile": "foundry"
     },
     "br_wrw_51": {
       "system": "br_wrw",
@@ -6453,7 +7704,12 @@
         "HpCargo06": "comm_alloy_heavy",
         "HpCargo07": "comm_alloy_heavy",
         "HpCargo08": "comm_alloy_heavy"
-      }
+      },
+      "name_ru": "Плавильня Ротбери",
+      "name_en": "Rothbury Smelter",
+      "ids_name": 68949,
+      "traders": "tr_grp_br",
+      "profile": "foundry"
     },
     "br_wrw_52": {
       "system": "br_wrw",
@@ -6481,7 +7737,12 @@
         "HpCargo06": "comm_alloy_conductor",
         "HpCargo07": "comm_alloy_conductor",
         "HpCargo08": "comm_alloy_conductor"
-      }
+      },
+      "name_ru": "Плавильня Тиркс",
+      "name_en": "Tirks Smelter",
+      "ids_name": 68952,
+      "traders": "tr_grp_br",
+      "profile": "foundry"
     },
     "br_wrw_53": {
       "system": "br_wrw",
@@ -6509,7 +7770,12 @@
         "HpCargo06": "comm_gas_balloons",
         "HpCargo07": "comm_gas_balloons",
         "HpCargo08": "comm_gas_balloons"
-      }
+      },
+      "name_ru": "Плавильня Галифакс",
+      "name_en": "Halafacs Smelter",
+      "ids_name": 68955,
+      "traders": "tr_grp_br",
+      "profile": "foundry"
     },
     "br_wrw_54": {
       "system": "br_wrw",
@@ -6537,7 +7803,12 @@
         "HpCargo06": "comm_alloy_temperature",
         "HpCargo07": "comm_alloy_temperature",
         "HpCargo08": "comm_alloy_temperature"
-      }
+      },
+      "name_ru": "Плавильня Блекпул",
+      "name_en": "Blackpool Smelter",
+      "ids_name": 68958,
+      "traders": "tr_grp_br",
+      "profile": "foundry"
     },
     "br_cam_51": {
       "system": "br_cam",
@@ -6565,7 +7836,12 @@
         "HpCargo06": "comm_shiphull_panels",
         "HpCargo07": "comm_shiphull_panels",
         "HpCargo08": "comm_shiphull_panels"
-      }
+      },
+      "name_ru": "Плавильня Ботри",
+      "name_en": "Bawtry Smelter",
+      "ids_name": 69041,
+      "traders": "tr_grp_br",
+      "profile": "foundry"
     },
     "br_cam_52": {
       "system": "br_cam",
@@ -6593,7 +7869,12 @@
         "HpCargo06": "comm_alloy_heavy",
         "HpCargo07": "comm_alloy_heavy",
         "HpCargo08": "comm_alloy_heavy"
-      }
+      },
+      "name_ru": "Плавильня Кеттон",
+      "name_en": "Ketton Smelter",
+      "ids_name": 69044,
+      "traders": "tr_grp_br",
+      "profile": "foundry"
     },
     "br_cam_53": {
       "system": "br_cam",
@@ -6621,7 +7902,12 @@
         "HpCargo06": "comm_alloy_radiation",
         "HpCargo07": "comm_alloy_radiation",
         "HpCargo08": "comm_alloy_radiation"
-      }
+      },
+      "name_ru": "Плавильня Анкастер",
+      "name_en": "Ancaster Smelter",
+      "ids_name": 69047,
+      "traders": "tr_grp_br",
+      "profile": "foundry"
     },
     "tau37_61": {
       "system": "tau37",
@@ -6635,7 +7921,42 @@
       "exports": [
         "comm_roid_uranium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Нефин",
+      "name_en": "Roid Miner Nefyn",
+      "ids_name": 69109,
+      "traders": "tr_grp_br",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_uranium",
+        "HpCargoA02": "comm_roid_uranium",
+        "HpCargoA03": "comm_roid_uranium",
+        "HpCargoA04": "comm_roid_uranium",
+        "HpCargoA05": "comm_roid_uranium",
+        "HpCargoA06": "comm_roid_uranium",
+        "HpCargoA07": "comm_roid_uranium",
+        "HpCargoA08": "comm_roid_uranium",
+        "HpCargoA09": "comm_roid_uranium",
+        "HpCargoA10": "comm_roid_uranium",
+        "HpCargoA11": "comm_roid_uranium",
+        "HpCargoA12": "comm_roid_uranium",
+        "HpCargoA13": "comm_roid_uranium",
+        "HpCargoA14": "comm_roid_uranium",
+        "HpCargoB01": "comm_roid_uranium",
+        "HpCargoB02": "comm_roid_uranium",
+        "HpCargoB03": "comm_roid_uranium",
+        "HpCargoB04": "comm_roid_uranium",
+        "HpCargoB05": "comm_roid_uranium",
+        "HpCargoB06": "comm_roid_uranium",
+        "HpCargoB07": "comm_roid_uranium",
+        "HpCargoB08": "comm_roid_uranium",
+        "HpCargoB09": "comm_roid_uranium",
+        "HpCargoB10": "comm_roid_uranium",
+        "HpCargoB11": "comm_roid_uranium",
+        "HpCargoB12": "comm_roid_uranium",
+        "HpCargoB13": "comm_roid_uranium",
+        "HpCargoB14": "comm_roid_uranium"
+      }
     },
     "tau37_62": {
       "system": "tau37",
@@ -6649,7 +7970,42 @@
       "exports": [
         "comm_roid_uranium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Бангор",
+      "name_en": "Roid Miner Bangor",
+      "ids_name": 69112,
+      "traders": "tr_grp_br",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_uranium",
+        "HpCargoA02": "comm_roid_uranium",
+        "HpCargoA03": "comm_roid_uranium",
+        "HpCargoA04": "comm_roid_uranium",
+        "HpCargoA05": "comm_roid_uranium",
+        "HpCargoA06": "comm_roid_uranium",
+        "HpCargoA07": "comm_roid_uranium",
+        "HpCargoA08": "comm_roid_uranium",
+        "HpCargoA09": "comm_roid_uranium",
+        "HpCargoA10": "comm_roid_uranium",
+        "HpCargoA11": "comm_roid_uranium",
+        "HpCargoA12": "comm_roid_uranium",
+        "HpCargoA13": "comm_roid_uranium",
+        "HpCargoA14": "comm_roid_uranium",
+        "HpCargoB01": "comm_roid_uranium",
+        "HpCargoB02": "comm_roid_uranium",
+        "HpCargoB03": "comm_roid_uranium",
+        "HpCargoB04": "comm_roid_uranium",
+        "HpCargoB05": "comm_roid_uranium",
+        "HpCargoB06": "comm_roid_uranium",
+        "HpCargoB07": "comm_roid_uranium",
+        "HpCargoB08": "comm_roid_uranium",
+        "HpCargoB09": "comm_roid_uranium",
+        "HpCargoB10": "comm_roid_uranium",
+        "HpCargoB11": "comm_roid_uranium",
+        "HpCargoB12": "comm_roid_uranium",
+        "HpCargoB13": "comm_roid_uranium",
+        "HpCargoB14": "comm_roid_uranium"
+      }
     },
     "tau37_63": {
       "system": "tau37",
@@ -6663,7 +8019,42 @@
       "exports": [
         "comm_roid_uranium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Грисби",
+      "name_en": "Roid Miner Griesbie",
+      "ids_name": 69115,
+      "traders": "tr_grp_br",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_uranium",
+        "HpCargoA02": "comm_roid_uranium",
+        "HpCargoA03": "comm_roid_uranium",
+        "HpCargoA04": "comm_roid_uranium",
+        "HpCargoA05": "comm_roid_uranium",
+        "HpCargoA06": "comm_roid_uranium",
+        "HpCargoA07": "comm_roid_uranium",
+        "HpCargoA08": "comm_roid_uranium",
+        "HpCargoA09": "comm_roid_uranium",
+        "HpCargoA10": "comm_roid_uranium",
+        "HpCargoA11": "comm_roid_uranium",
+        "HpCargoA12": "comm_roid_uranium",
+        "HpCargoA13": "comm_roid_uranium",
+        "HpCargoA14": "comm_roid_uranium",
+        "HpCargoB01": "comm_roid_uranium",
+        "HpCargoB02": "comm_roid_uranium",
+        "HpCargoB03": "comm_roid_uranium",
+        "HpCargoB04": "comm_roid_uranium",
+        "HpCargoB05": "comm_roid_uranium",
+        "HpCargoB06": "comm_roid_uranium",
+        "HpCargoB07": "comm_roid_uranium",
+        "HpCargoB08": "comm_roid_uranium",
+        "HpCargoB09": "comm_roid_uranium",
+        "HpCargoB10": "comm_roid_uranium",
+        "HpCargoB11": "comm_roid_uranium",
+        "HpCargoB12": "comm_roid_uranium",
+        "HpCargoB13": "comm_roid_uranium",
+        "HpCargoB14": "comm_roid_uranium"
+      }
     },
     "tau37_64": {
       "system": "tau37",
@@ -6677,7 +8068,42 @@
       "exports": [
         "comm_roid_uranium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Барбридж",
+      "name_en": "Roid Miner Burbridge",
+      "ids_name": 69118,
+      "traders": "tr_grp_br",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_uranium",
+        "HpCargoA02": "comm_roid_uranium",
+        "HpCargoA03": "comm_roid_uranium",
+        "HpCargoA04": "comm_roid_uranium",
+        "HpCargoA05": "comm_roid_uranium",
+        "HpCargoA06": "comm_roid_uranium",
+        "HpCargoA07": "comm_roid_uranium",
+        "HpCargoA08": "comm_roid_uranium",
+        "HpCargoA09": "comm_roid_uranium",
+        "HpCargoA10": "comm_roid_uranium",
+        "HpCargoA11": "comm_roid_uranium",
+        "HpCargoA12": "comm_roid_uranium",
+        "HpCargoA13": "comm_roid_uranium",
+        "HpCargoA14": "comm_roid_uranium",
+        "HpCargoB01": "comm_roid_uranium",
+        "HpCargoB02": "comm_roid_uranium",
+        "HpCargoB03": "comm_roid_uranium",
+        "HpCargoB04": "comm_roid_uranium",
+        "HpCargoB05": "comm_roid_uranium",
+        "HpCargoB06": "comm_roid_uranium",
+        "HpCargoB07": "comm_roid_uranium",
+        "HpCargoB08": "comm_roid_uranium",
+        "HpCargoB09": "comm_roid_uranium",
+        "HpCargoB10": "comm_roid_uranium",
+        "HpCargoB11": "comm_roid_uranium",
+        "HpCargoB12": "comm_roid_uranium",
+        "HpCargoB13": "comm_roid_uranium",
+        "HpCargoB14": "comm_roid_uranium"
+      }
     },
     "tau37_65": {
       "system": "tau37",
@@ -6692,7 +8118,42 @@
         "comm_roid_uranium",
         "comm_platinum"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Грантем",
+      "name_en": "Roid Miner Grantham",
+      "ids_name": 69121,
+      "traders": "tr_grp_br",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_uranium",
+        "HpCargoA02": "comm_roid_uranium",
+        "HpCargoA03": "comm_roid_uranium",
+        "HpCargoA04": "comm_roid_uranium",
+        "HpCargoA05": "comm_roid_uranium",
+        "HpCargoA06": "comm_roid_uranium",
+        "HpCargoA07": "comm_roid_uranium",
+        "HpCargoA08": "comm_roid_uranium",
+        "HpCargoA09": "comm_roid_uranium",
+        "HpCargoA10": "comm_roid_uranium",
+        "HpCargoA11": "comm_roid_uranium",
+        "HpCargoA12": "comm_roid_uranium",
+        "HpCargoA13": "comm_roid_uranium",
+        "HpCargoA14": "comm_roid_uranium",
+        "HpCargoB01": "comm_roid_uranium",
+        "HpCargoB02": "comm_roid_uranium",
+        "HpCargoB03": "comm_roid_uranium",
+        "HpCargoB04": "comm_roid_uranium",
+        "HpCargoB05": "comm_roid_uranium",
+        "HpCargoB06": "comm_roid_uranium",
+        "HpCargoB07": "comm_roid_uranium",
+        "HpCargoB08": "comm_roid_uranium",
+        "HpCargoB09": "comm_roid_uranium",
+        "HpCargoB10": "comm_roid_uranium",
+        "HpCargoB11": "comm_roid_uranium",
+        "HpCargoB12": "comm_roid_uranium",
+        "HpCargoB13": "comm_roid_uranium",
+        "HpCargoB14": "comm_roid_uranium"
+      }
     },
     "tau37_66": {
       "system": "tau37",
@@ -6706,7 +8167,42 @@
       "exports": [
         "comm_roid_uranium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Кроуленд",
+      "name_en": "Roid Miner Crowland",
+      "ids_name": 69124,
+      "traders": "tr_grp_br",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_uranium",
+        "HpCargoA02": "comm_roid_uranium",
+        "HpCargoA03": "comm_roid_uranium",
+        "HpCargoA04": "comm_roid_uranium",
+        "HpCargoA05": "comm_roid_uranium",
+        "HpCargoA06": "comm_roid_uranium",
+        "HpCargoA07": "comm_roid_uranium",
+        "HpCargoA08": "comm_roid_uranium",
+        "HpCargoA09": "comm_roid_uranium",
+        "HpCargoA10": "comm_roid_uranium",
+        "HpCargoA11": "comm_roid_uranium",
+        "HpCargoA12": "comm_roid_uranium",
+        "HpCargoA13": "comm_roid_uranium",
+        "HpCargoA14": "comm_roid_uranium",
+        "HpCargoB01": "comm_roid_uranium",
+        "HpCargoB02": "comm_roid_uranium",
+        "HpCargoB03": "comm_roid_uranium",
+        "HpCargoB04": "comm_roid_uranium",
+        "HpCargoB05": "comm_roid_uranium",
+        "HpCargoB06": "comm_roid_uranium",
+        "HpCargoB07": "comm_roid_uranium",
+        "HpCargoB08": "comm_roid_uranium",
+        "HpCargoB09": "comm_roid_uranium",
+        "HpCargoB10": "comm_roid_uranium",
+        "HpCargoB11": "comm_roid_uranium",
+        "HpCargoB12": "comm_roid_uranium",
+        "HpCargoB13": "comm_roid_uranium",
+        "HpCargoB14": "comm_roid_uranium"
+      }
     },
     "tau37_67": {
       "system": "tau37",
@@ -6720,7 +8216,42 @@
       "exports": [
         "comm_roid_uranium"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Окен",
+      "name_en": "Roid Miner Oken",
+      "ids_name": 69127,
+      "traders": "tr_grp_br",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_uranium",
+        "HpCargoA02": "comm_roid_uranium",
+        "HpCargoA03": "comm_roid_uranium",
+        "HpCargoA04": "comm_roid_uranium",
+        "HpCargoA05": "comm_roid_uranium",
+        "HpCargoA06": "comm_roid_uranium",
+        "HpCargoA07": "comm_roid_uranium",
+        "HpCargoA08": "comm_roid_uranium",
+        "HpCargoA09": "comm_roid_uranium",
+        "HpCargoA10": "comm_roid_uranium",
+        "HpCargoA11": "comm_roid_uranium",
+        "HpCargoA12": "comm_roid_uranium",
+        "HpCargoA13": "comm_roid_uranium",
+        "HpCargoA14": "comm_roid_uranium",
+        "HpCargoB01": "comm_roid_uranium",
+        "HpCargoB02": "comm_roid_uranium",
+        "HpCargoB03": "comm_roid_uranium",
+        "HpCargoB04": "comm_roid_uranium",
+        "HpCargoB05": "comm_roid_uranium",
+        "HpCargoB06": "comm_roid_uranium",
+        "HpCargoB07": "comm_roid_uranium",
+        "HpCargoB08": "comm_roid_uranium",
+        "HpCargoB09": "comm_roid_uranium",
+        "HpCargoB10": "comm_roid_uranium",
+        "HpCargoB11": "comm_roid_uranium",
+        "HpCargoB12": "comm_roid_uranium",
+        "HpCargoB13": "comm_roid_uranium",
+        "HpCargoB14": "comm_roid_uranium"
+      }
     },
     "br_avl_51": {
       "system": "br_avl",
@@ -6749,7 +8280,12 @@
         "HpCargo06": "comm_wafers",
         "HpCargo07": "comm_wafers",
         "HpCargo08": "comm_wafers"
-      }
+      },
+      "name_ru": "Плавильня Стокпорт",
+      "name_en": "Stockport Smelter",
+      "ids_name": 69157,
+      "traders": "tr_grp_br",
+      "profile": "foundry"
     },
     "br_avl_52": {
       "system": "br_avl",
@@ -6777,7 +8313,12 @@
         "HpCargo06": "comm_alloy_radiation",
         "HpCargo07": "comm_alloy_radiation",
         "HpCargo08": "comm_alloy_radiation"
-      }
+      },
+      "name_ru": "Плавильня Олдем",
+      "name_en": "Oldham Smelter",
+      "ids_name": 69160,
+      "traders": "tr_grp_br",
+      "profile": "foundry"
     },
     "ku_ksu_51": {
       "system": "ku_ksu",
@@ -6805,7 +8346,12 @@
         "HpCargo06": "comm_alloy_basic",
         "HpCargo07": "comm_alloy_basic",
         "HpCargo08": "comm_alloy_basic"
-      }
+      },
+      "name_ru": "Плавильня Амакуса",
+      "name_en": "Amakusa Smelter",
+      "ids_name": 69340,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     },
     "ku_ksu_52": {
       "system": "ku_ksu",
@@ -6833,7 +8379,12 @@
         "HpCargo06": "comm_alloy_heavy",
         "HpCargo07": "comm_alloy_heavy",
         "HpCargo08": "comm_alloy_heavy"
-      }
+      },
+      "name_ru": "Плавильня Оита",
+      "name_en": "Oita Smelter",
+      "ids_name": 69343,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     },
     "ku_ksu_53": {
       "system": "ku_ksu",
@@ -6861,7 +8412,12 @@
         "HpCargo06": "comm_catalysts",
         "HpCargo07": "comm_catalysts",
         "HpCargo08": "comm_catalysts"
-      }
+      },
+      "name_ru": "Плавильня Вакаяма",
+      "name_en": "Wakayama Smelter",
+      "ids_name": 69346,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     },
     "ku_hns_51": {
       "system": "ku_hns",
@@ -6889,7 +8445,12 @@
         "HpCargo06": "comm_shiphull_panels",
         "HpCargo07": "comm_shiphull_panels",
         "HpCargo08": "comm_shiphull_panels"
-      }
+      },
+      "name_ru": "Плавильня Гобо",
+      "name_en": "Gobo Smelter",
+      "ids_name": 69435,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     },
     "ku_hns_52": {
       "system": "ku_hns",
@@ -6917,7 +8478,12 @@
         "HpCargo06": "comm_alloy_basic",
         "HpCargo07": "comm_alloy_basic",
         "HpCargo08": "comm_alloy_basic"
-      }
+      },
+      "name_ru": "Плавильня Сирахама",
+      "name_en": "Sirahama Smelter",
+      "ids_name": 69438,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     },
     "ku_hns_53": {
       "system": "ku_hns",
@@ -6945,7 +8511,12 @@
         "HpCargo06": "comm_drives",
         "HpCargo07": "comm_drives",
         "HpCargo08": "comm_drives"
-      }
+      },
+      "name_ru": "Плавильня Сусами",
+      "name_en": "Susami Smelter",
+      "ids_name": 69441,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     },
     "ku_tgk_61": {
       "system": "ku_tgk",
@@ -6960,7 +8531,42 @@
         "comm_roid_gold",
         "comm_copper"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Нагато",
+      "name_en": "Roid Miner Nagato",
+      "ids_name": 69496,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_tgk_62": {
       "system": "ku_tgk",
@@ -6974,7 +8580,42 @@
       "exports": [
         "comm_roid_gold"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Хаги",
+      "name_en": "Roid Miner Hagi",
+      "ids_name": 69499,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_tgk_63": {
       "system": "ku_tgk",
@@ -6988,7 +8629,42 @@
       "exports": [
         "comm_roid_gold"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Хофу",
+      "name_en": "Roid Miner Hofu",
+      "ids_name": 69502,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_tgk_64": {
       "system": "ku_tgk",
@@ -7002,7 +8678,42 @@
       "exports": [
         "comm_roid_gold"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Масуда",
+      "name_en": "Roid Miner Masuda",
+      "ids_name": 69505,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_tgk_65": {
       "system": "ku_tgk",
@@ -7016,7 +8727,42 @@
       "exports": [
         "comm_roid_gold"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Хамада",
+      "name_en": "Roid Miner Hamada",
+      "ids_name": 69508,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_tgk_66": {
       "system": "ku_tgk",
@@ -7030,7 +8776,42 @@
       "exports": [
         "comm_roid_gold"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Ода",
+      "name_en": "Roid Miner Oda",
+      "ids_name": 69511,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_tgk_67": {
       "system": "ku_tgk",
@@ -7045,7 +8826,42 @@
         "comm_roid_gold",
         "comm_platinum"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Идзумо",
+      "name_en": "Roid Miner Ijumo",
+      "ids_name": 69514,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_tgk_68": {
       "system": "ku_tgk",
@@ -7059,7 +8875,42 @@
       "exports": [
         "comm_roid_gold"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Сакаиманато",
+      "name_en": "Roid Miner Sakaimanato",
+      "ids_name": 69517,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_tgk_69": {
       "system": "ku_tgk",
@@ -7073,7 +8924,42 @@
       "exports": [
         "comm_roid_gold"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Йонаго",
+      "name_en": "Roid Miner Yonago",
+      "ids_name": 69520,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_tgk_70": {
       "system": "ku_tgk",
@@ -7087,7 +8973,42 @@
       "exports": [
         "comm_roid_gold"
       ],
-      "imports": []
+      "imports": [],
+      "name_ru": "Рудокоп Нитинан",
+      "name_en": "Roid Miner Nitinanan",
+      "ids_name": 69523,
+      "traders": "tr_grp_ku",
+      "profile": "miner",
+      "pods": {
+        "HpCargoA01": "comm_roid_gold",
+        "HpCargoA02": "comm_roid_gold",
+        "HpCargoA03": "comm_roid_gold",
+        "HpCargoA04": "comm_roid_gold",
+        "HpCargoA05": "comm_roid_gold",
+        "HpCargoA06": "comm_roid_gold",
+        "HpCargoA07": "comm_roid_gold",
+        "HpCargoA08": "comm_roid_gold",
+        "HpCargoA09": "comm_roid_gold",
+        "HpCargoA10": "comm_roid_gold",
+        "HpCargoA11": "comm_roid_gold",
+        "HpCargoA12": "comm_roid_gold",
+        "HpCargoA13": "comm_roid_gold",
+        "HpCargoA14": "comm_roid_gold",
+        "HpCargoB01": "comm_roid_gold",
+        "HpCargoB02": "comm_roid_gold",
+        "HpCargoB03": "comm_roid_gold",
+        "HpCargoB04": "comm_roid_gold",
+        "HpCargoB05": "comm_roid_gold",
+        "HpCargoB06": "comm_roid_gold",
+        "HpCargoB07": "comm_roid_gold",
+        "HpCargoB08": "comm_roid_gold",
+        "HpCargoB09": "comm_roid_gold",
+        "HpCargoB10": "comm_roid_gold",
+        "HpCargoB11": "comm_roid_gold",
+        "HpCargoB12": "comm_roid_gold",
+        "HpCargoB13": "comm_roid_gold",
+        "HpCargoB14": "comm_roid_gold"
+      }
     },
     "ku_hkd_51": {
       "system": "ku_hkd",
@@ -7115,7 +9036,12 @@
         "HpCargo06": "comm_alloy_conductor",
         "HpCargo07": "comm_alloy_conductor",
         "HpCargo08": "comm_alloy_conductor"
-      }
+      },
+      "name_ru": "Плавильня Кусиро",
+      "name_en": "Kushiro Smelter",
+      "ids_name": 69556,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     },
     "ku_hkd_52": {
       "system": "ku_hkd",
@@ -7143,7 +9069,12 @@
         "HpCargo06": "comm_glass",
         "HpCargo07": "comm_glass",
         "HpCargo08": "comm_glass"
-      }
+      },
+      "name_ru": "Плавильня Отару",
+      "name_en": "Otaru Smelter",
+      "ids_name": 69559,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     },
     "ku_hkd_53": {
       "system": "ku_hkd",
@@ -7171,7 +9102,12 @@
         "HpCargo06": "comm_alloy_temperature",
         "HpCargo07": "comm_alloy_temperature",
         "HpCargo08": "comm_alloy_temperature"
-      }
+      },
+      "name_ru": "Плавильня Тоётоми",
+      "name_en": "Toyotomi Smelter",
+      "ids_name": 69562,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     },
     "ku_hkd_54": {
       "system": "ku_hkd",
@@ -7199,7 +9135,12 @@
         "HpCargo06": "comm_solarplant_parts",
         "HpCargo07": "comm_solarplant_parts",
         "HpCargo08": "comm_solarplant_parts"
-      }
+      },
+      "name_ru": "Плавильня Немуро",
+      "name_en": "Nemuro Smelter",
+      "ids_name": 69565,
+      "traders": "tr_grp_ku",
+      "profile": "foundry"
     }
   },
   "fields": {

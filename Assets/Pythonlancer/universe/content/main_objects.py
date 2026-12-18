@@ -1068,6 +1068,7 @@ class GenericSphere(StaticObject):
     DAMAGE_ZONE_SORT = 99.5
 
     DRAG_MODIFIER = 1
+    CRUISE_SPEED_LIMIT = None
 
     def get_sphere_radius(self):
         if not self.SPHERE_RADIUS:
@@ -1097,6 +1098,7 @@ class GenericSphere(StaticObject):
             size=self.get_drag_zone_size(),
             interference=self.DRAG_ZONE_INTERFERENCE,
             drag_modifier=self.DRAG_MODIFIER,
+            cruise_speed_limit=self.CRUISE_SPEED_LIMIT,
             spacedust=self.ATMOSPHERE_SPACEDUST,
             spacedust_maxparticles=self.ATMOSPHERE_SPACEDUST_MAXPARTICLES,
             sort=self.DAMAGE_ZONE_SORT,
@@ -2279,8 +2281,8 @@ class SolarPlant(Station):
     CARGO_IMPORTS = [SOLAR_PLANT_PARTS, POWER_SOLAR_EMPTY]
     CARGO_EXPORTS = [POWER_SOLAR]
 
-    GENS_COUNT = 6
-    EMPTY_GENS = 2
+    GENS_COUNT = 8
+    EMPTY_GENS = 4
 
     GEN_ARCHETYPE_NORMAL = 'solar_satellite_core'
     GEN_ARCHETYPE_ULTRA = 'solar_satellite_core_ultra'
@@ -2292,8 +2294,9 @@ class SolarPlant(Station):
         'solar_plant_activator03',
     ]
     GEN_ORIENT_DRIFT = 5
-    GEN_RADIUS_DRIFT = 100
-    GEN_RADIUS = 800
+    GEN_RADIUS_DRIFT = 150
+    GEN_RADIUS = 1000
+    GEN_HEIGHT_DRIFT = 100
     GEN_SINGLE_EQUIP = 'solar_satellite_generator'
     GEN_HARDPOINTS = ['HpGen01', 'HpGen02', 'HpGen03']
 
@@ -2327,7 +2330,7 @@ class SolarPlant(Station):
         winner.set_loadout(self.get_ultra_loadout_name())
 
         for item in random.choices(items, k=self.EMPTY_GENS):
-            if item.have_archetype():
+            if item.have_loadout():
                 continue
             item.set_loadout(self.GEN_LOADOUT_EMPTY)
 
@@ -2352,7 +2355,7 @@ class SolarPlant(Station):
 
             gen_pos = [
                 root_pos[0] + gen_pos[0],
-                root_pos[1] + gen_pos[1],
+                root_pos[1] + gen_pos[1] + random.randint(-self.GEN_HEIGHT_DRIFT, self.GEN_HEIGHT_DRIFT),
                 root_pos[2] + gen_pos[2]
             ]
 

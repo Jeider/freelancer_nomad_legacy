@@ -65,13 +65,14 @@ def assign_registry(project, rows):
             region = row['faction'][:2]
             if region not in ('rh','li','br','ku'):
                 raise ValueError('Define a civilian costume for '+base)
-            entry = dict(row, group=group, voice_group='rm0001',
+            entry = dict(row, group=group,
                          actor='loco_'+base.removesuffix('_base'),
                          appearance={'head':GENERIC_HEADS[len(result) % len(GENERIC_HEADS)],
                                      'body':region+'_commtrader_body'})
+        # All traders share the freight dialogue. Each bar keeps its own actor and session.
+        entry['voice_group'] = 'rm0216'
         if base == 'rh_biz_01_base':
             entry['actor'] = 'rpg_biz_contact'
-            entry['voice_group'] = 'rm0216'
             entry['appearance'] = {'head':'br_brighton_head','body':'rh_commtrader_body'}
         result.append(entry)
     if len({r['base'] for r in result}) != len(result) or len({r['group'] for r in result}) != len(result):
@@ -307,7 +308,7 @@ def build_dialogues(project, folder, registry, catalog, output, dry_run):
     if not any(row['voice_group'] == 'rm0216' for row in registry['bases']):
         return plan(project, folder, registry, catalog)
 
-    # Bismarck has its own dialogue. Build both languages from the source WAVs
+    # Build both languages of the shared dialogue once from the source WAVs
     # before connecting the contact, including on the very first build.
     script = RpgScript.load(project / 'story/rpg/rm0216.json')
     languages = ('ru', 'en')

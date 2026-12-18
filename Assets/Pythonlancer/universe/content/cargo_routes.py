@@ -5,6 +5,8 @@ from dataclasses import dataclass, replace
 BREMEN_TEMPLATE = '''[Route]
 nickname = rh_bremen_delivery
 revision = 1
+cargo_type = 239520
+work_type = 239526
 employer = tr_grp_rh
 base = rh_biz_01_base
 vehicle = ge_transport_player
@@ -19,6 +21,8 @@ step = 1, bremen
 ROUTE_TEMPLATE = '''[Route]
 nickname = rh_supply_route
 revision = 1
+cargo_type = 239521
+work_type = 239529
 employer = tr_grp_rh
 base = rh_biz_01_base
 vehicle = ge_train_test_player
@@ -30,6 +34,7 @@ description = 238442
 step = 0, bismarck
 step = 1, bielefeld
 step = 1, leipzig
+step = 1, matilda
 step = 0, matilda
 step = 1, mannheim
 '''
@@ -37,6 +42,8 @@ step = 1, mannheim
 MATILDA_TEMPLATE = '''[Route]
 nickname = om15_matilda_delivery
 revision = 1
+cargo_type = 239521
+work_type = 239529
 employer = tr_grp_rh
 base = rh_biz_01_base
 vehicle = ge_train_test_player
@@ -54,6 +61,9 @@ step = 1, bielefeld
 EBERBACH_TEMPLATE = '''[Route]
 nickname = sig13_eberbach_delivery
 revision = 1
+cargo_type = 239522
+work_type = 239529
+retired = 1
 employer = tr_grp_rh
 base = rh_biz_01_base
 vehicle = ge_transport_player
@@ -70,6 +80,8 @@ step = 1, freeport
 WADERN_TEMPLATE = '''[Route]
 nickname = rh_wadern_delivery
 revision = 1
+cargo_type = 239525
+work_type = 239529
 employer = tr_grp_rh
 base = rh_biz_01_base
 vehicle = ge_transport_player
@@ -86,6 +98,8 @@ step = 1, bremen
 MARPINGEN_TEMPLATE = '''[Route]
 nickname = rh_marpingen_delivery
 revision = 1
+cargo_type = 239525
+work_type = 239530
 employer = tr_grp_rh
 base = rh_biz_01_base
 vehicle = ge_transport_player
@@ -102,6 +116,8 @@ step = 1, muenster
 TUEBINGEN_TEMPLATE = '''[Route]
 nickname = rh_tuebingen_delivery
 revision = 1
+cargo_type = 239523
+work_type = 239529
 employer = tr_grp_rh
 base = rh_biz_01_base
 vehicle = ge_train_test_player
@@ -231,7 +247,7 @@ MATILDA = Port('matilda', 'om15', 'om15_66', 238465, (19000, 0, 15000),
 
 
 class TerminalRoute:
-    def terminal(self, terminals, base_name, nickname, name_id):
+    def terminal(self, terminals, base_name, nickname, name_id, terminal_index=0):
         base = terminals['bases'][base_name]
         if not base['terminals']:
             raise ValueError(f'{base_name} has no generated trade terminal')
@@ -242,19 +258,35 @@ class TerminalRoute:
             for index in range(1, 7):
                 receive = f'HpReceive{index + offset:02}'
                 slots.append((f'HpCargo{side}{7 - index:02}', receive + '_bottom', receive + '_hidden'))
-        point = base['terminals'][0]
+        point = base['terminals'][terminal_index]
         return Port(nickname, base['system'], point['nickname'], name_id, tuple(point['position']),
                     voice_name=base.get('voice_name', ''),
                     terminal_slots=tuple(slots), travel_seconds=2.5, lift_seconds=2.5)
 
-    def foundry(self, nickname, object_name, name_id, position):
-        return Port(nickname, 'rh_biz', object_name, name_id, position,
-                    intake=FOUNDRY_INTAKE, source_hardpoints=('HpCargo01', 'HpCargo05'),
+    def foundry(self, nickname, object_name, name_id, position, system='rh_biz', mounts=('HpCargo01', 'HpCargo05')):
+        return Port(nickname, system, object_name, name_id, position,
+                    intake=FOUNDRY_INTAKE, source_hardpoints=mounts,
                     terminal_slots=(
                         ('HpFoundry01', 'HpFoundry01_inside', 'HpFoundry01_hidden'),
                         ('HpFoundry02', 'HpFoundry02_inside', 'HpFoundry02_hidden'),
                     ),
                     travel_seconds=1.1, lift_seconds=2.2)
+
+    def solar_plant(self, nickname, system, object_name, name_id, position, mounts):
+        return Port(nickname, system, object_name, name_id, position,
+                    intake=SOLAR_INTAKE, source_hardpoints=mounts,
+                    terminal_slots=(('HpFreight01', 'HpFreight01_inside', 'HpFreight01_hidden'),),
+                    travel_seconds=1.5, lift_seconds=1.5)
+
+    def gas_miner(self, nickname, system, object_name, name_id, position, mounts):
+        slots = []
+        for index in range(1, 5):
+            entry = f'HpFreight{index:02}'
+            slots.append((entry, entry + '_inside', entry + '_hidden'))
+
+        return Port(nickname, system, object_name, name_id, position,
+                    intake=GAS_MINER_INTAKE, source_hardpoints=mounts, terminal_slots=tuple(slots),
+                    travel_seconds=2, lift_seconds=4)
 
     def bismarck(self, terminals, berth=(0, 0, 0)):
         terminal = self.terminal(terminals, 'rh_biz_01_base', 'bismarck', 238462)
@@ -286,7 +318,8 @@ class RheinlandSupplyRoute(TerminalRoute):
         Lot('comm_basic_consumer', 'bismarck', 'bielefeld', 1),
         Lot('comm_basic_water', 'bismarck', 'bielefeld', 1),
         Lot('comm_munitions', 'bismarck', 'bielefeld', 1),
-        Lot('comm_basic_consumer', 'bismarck', 'leipzig', 3),
+        Lot('comm_basic_consumer', 'bismarck', 'leipzig', 2),
+        Lot('comm_basic_consumer', 'bismarck', 'matilda', 1),
         Lot('comm_basic_water', 'bismarck', 'leipzig', 1),
         Lot('comm_basic_weapons', 'bismarck', 'leipzig', 1),
         Lot('comm_roid_niobium', 'matilda', 'mannheim', 8),
@@ -301,7 +334,7 @@ class RheinlandSupplyRoute(TerminalRoute):
             replace(bismarck, terminal_slots=old_order),
             self.terminal(terminals, 'om15_02_base', 'bielefeld', 238463),
             self.terminal(terminals, 'om15_01_base', 'leipzig', 238464),
-            MATILDA,
+            replace(MATILDA, intake=MINER_INTAKE),
             self.terminal(terminals, 'rh_stut_04_base', 'mannheim', 238466),
         )
 
@@ -329,18 +362,11 @@ class EberbachDelivery(TerminalRoute):
     )
 
     def __init__(self, terminals):
-        slots = []
-        for index in range(1, 5):
-            entry = f'HpFreight{index:02}'
-            slots.append((entry, entry + '_inside', entry + '_hidden'))
-
-        eberbach = Port('eberbach', 'sig13', 'sig13_52', 238479, (42000, 0, 25000),
-                        via=('sig8', 'rh_ber'), intake=GAS_MINER_INTAKE,
-                        source_hardpoints=('HpCargo01', 'HpCargo02'), terminal_slots=tuple(slots),
-                        travel_seconds=2, lift_seconds=4)
+        eberbach = self.gas_miner('eberbach', 'sig13', 'sig13_52', 238479, (42000, 0, 25000),
+                                  ('HpCargo01', 'HpCargo02'))
         self.ports = (
             self.bismarck(terminals, berth=(0, 60, 0)),
-            eberbach,
+            replace(eberbach, via=('sig8', 'rh_ber')),
             self.terminal(terminals, 'sig13_05_base', 'freeport', 238480),
         )
 
@@ -370,14 +396,11 @@ class TuebingenDelivery(TerminalRoute):
 
     def __init__(self, terminals, commodities):
         site = commodities['sites']['rh_stut_61']
-        plant = Port('tuebingen', 'rh_stut', 'rh_stut_61', 239466, tuple(site['position']),
-                     via=('om15',), intake=SOLAR_INTAKE,
-                     source_hardpoints=('HpCargo01', 'HpCargo02', 'HpCargo03'),
-                     terminal_slots=(('HpFreight01', 'HpFreight01_inside', 'HpFreight01_hidden'),),
-                     travel_seconds=1.5, lift_seconds=1.5)
+        plant = self.solar_plant('tuebingen', 'rh_stut', 'rh_stut_61', 239466, tuple(site['position']),
+                                 ('HpCargo01', 'HpCargo02', 'HpCargo03'))
         self.ports = (
             self.bismarck(terminals),
-            plant,
+            replace(plant, via=('om15',)),
             self.terminal(terminals, 'rh_stut_06_base', 'baden', 239467),
         )
 

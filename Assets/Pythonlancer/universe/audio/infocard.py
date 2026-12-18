@@ -44,8 +44,15 @@ INFO_RU = {
 INFO_2_RU = {
     'nn_hacked_can_loot': 'Вы успешно взломали панель и можете подобрать ключ.',
     'nn_solar_gen_invalid': 'Это нерабочий генератор.',
-    'nn_solar_gen_correct': 'Этот генератор работает.',
-    'nn_solar_gen_success': 'Генератор включился и вы можете забрать ключ.',
+    'nn_solar_gen_correct': 'Этот генератор рабочий. Установите аккумуляторы и запустите генератор ещё раз.',
+    'nn_solar_gen_success': 'Генератор запущен. Вы можете забрать ключ.',
     'nn_solar_gen_got_key': 'Получен ключ от солнечного генератора.',
+}
 
+INFO_2_EN = {
+    'nn_hacked_can_loot': 'Panel successfully hacked. You can now collect the key.',
+    'nn_solar_gen_invalid': 'This generator is out of order.',
+    'nn_solar_gen_correct': 'This generator is functional. Install the batteries and try starting it again.',
+    'nn_solar_gen_success': 'The generator is online. You can now collect the key.',
+    'nn_solar_gen_got_key': 'Solar generator key acquired.',
 }

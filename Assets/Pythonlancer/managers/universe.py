@@ -307,9 +307,19 @@ class UniverseManager:
             BremenDelivery, EberbachDelivery, MarpingenDelivery, MatildaDelivery, RheinlandSupplyRoute,
             TuebingenDelivery, WadernDelivery
         )
+        from universe.content.cargo_markets import init_contract_markets
+        from universe.content.cargo_contracts import ContractBoard
+
         terminals = get_terminal_map(self)
-        data_folder.sync_data_file('MISSIONS/CargoRoute/terminals.json', json.dumps(terminals, indent=2))
         commodities = get_commodity_map(self)
+        loadouts = DataFolder().data_path('SOLAR/loadouts.ini').read_bytes()
+        connections = init_contract_markets(self, commodities, loadouts)
+        board = ContractBoard(terminals, commodities, connections, self.core.ids.generic_misc)
+        board.generate()
+
+        data_folder.sync_data_file('MISSIONS/CargoRoute/contracts.ini', board.get_content())
+        data_folder.sync_data_file('MISSIONS/CargoRoute/contracts.json', json.dumps(board.get_report(), ensure_ascii=False, indent=2))
+        data_folder.sync_data_file('MISSIONS/CargoRoute/terminals.json', json.dumps(terminals, indent=2))
         data_folder.sync_data_file('MISSIONS/CargoRoute/commodities.json', json.dumps(commodities, ensure_ascii=False, indent=2))
         data_folder.sync_data_file('MISSIONS/CargoRoute/route.ini', BremenDelivery(terminals).get_content())
         data_folder.sync_data_file('MISSIONS/CargoRoute/legacy.ini', RheinlandSupplyRoute(terminals).get_content())

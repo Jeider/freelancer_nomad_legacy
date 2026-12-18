@@ -739,12 +739,8 @@ STATIC_NAMES = [
     # Cargo route contracts
     Static(238441, MS('Бисмарк — Омега-15 — Мангейм', 'Bismarck to Mannheim via Omega-15')),
     Static(238442, MS(
-        'Бисмарк → Билефельд → Лейпциг → Матильда → Мангейм\n\n'
-        'С терминала А Бисмарка отправляйтесь в Омегу-15 с восемью контейнерами. Оставьте три на аванпосте Билефельд и пять на станции Лейпциг.\n\n'
-        'Заберите восемь контейнеров у рудокопа «Матильда». Завершите рейс на станции Мангейм в Штутгарте.',
-        'Bismarck → Bielefeld → Leipzig → Matilda → Mannheim\n\n'
-        'Depart Bismarck Terminal A with eight containers. In Omega-15, deliver three to Bielefeld Outpost and five to Leipzig Station.\n\n'
-        'Collect eight containers from the Matilda miner. Make the final delivery to Mannheim Station in Stuttgart.')),
+        'Бисмарк → Билефельд → Лейпциг → Матильда → Мангейм\n\nЭкспедиция «Меридиан»\nПока два гарнизона делят снабжение, на «Матильде» заканчивают выемку ниобия. Возьмите на Бисмарке восемь контейнеров. Билефельду оставьте по одному с водой, ширпотребом и снарядами. Лейпцигу сдайте два с ширпотребом, один с водой и один с оружием. Последний контейнер ширпотреба передайте на «Матильду» и заберите восемь контейнеров ниобия для Мангейма.',
+        'Bismarck → Bielefeld → Leipzig → Matilda → Mannheim\n\nMeridian Freight\nMatilda is finishing a niobium cut while two garrisons split a supply run. Take eight containers from Bismarck. Leave one each of water, consumer goods and munitions at Bielefeld. Leave two containers of consumer goods, one of water and one of small arms at Leipzig. Deliver the last container of consumer goods to Matilda and collect eight containers of niobium for Mannheim.')),
     Static(238443, MS('Запросить швартовку', 'Request mooring')),
     Static(238444, MS('Отшвартоваться', 'Release moorings')),
     Static(238445, MS('Грузовые контракты', 'Cargo contracts')),
@@ -766,6 +762,39 @@ STATIC_NAMES = [
     Static(239487, MS('По два контейнера на вагон. После подтверждения откроются подходящие контракты. Для обмена завершите рейс и верните локомотив со всеми пустыми вагонами к пункту выдачи.',
                       'Each car carries two containers. Confirm to see contracts that fit. To change trains, finish your job and return the locomotive and all empty cars to the pickup point.')),
     Static(239488, MS('Не удалось выдать транспорт.', 'Unable to issue this transport.')),
+    Static(239500, MS('Поиск…', 'Search…')),
+    Static(239501, MS('Дальность', 'Distance')),
+    Static(239502, MS('В системе', 'Local')),
+    Static(239503, MS('1 переход', '1 jump')),
+    Static(239504, MS('2–3 перехода', '2–3 jumps')),
+    Static(239505, MS('4+ перехода', '4+ jumps')),
+    Static(239506, MS('Все грузы', 'All cargo')),
+    Static(239507, MS('Все рейсы', 'All jobs')),
+    Static(239508, MS('Полный трюм', 'Full load')),
+    Static(239509, MS('4+ остановки', '4+ stops')),
+    Static(239510, MS('Сортировка', 'Sort by')),
+    Static(239511, MS('Ближе', 'Nearest first')),
+    Static(239512, MS('Выше оплата', 'Highest pay')),
+    Static(239513, MS('Больше груза', 'Largest load')),
+    Static(239514, MS('Меньше точек', 'Fewest stops')),
+    Static(239515, MS('Заказов по этим условиям нет. Измените фильтры или очистите поиск.', 'No jobs match. Change the filters or clear your search.')),
+    Static(239516, MS('Сбросить фильтры', 'Reset filters')),
+    Static(239517, MS('Переходов %d0 · точек %d1', 'Jumps %d0 · stops %d1')),
+    Static(239518, MS('Оплата за точку', 'Pay per stop')),
+    Static(239519, MS('Поиск по товару, станции или компании', 'Search cargo, stations or companies')),
+    Static(239520, MS('Снабжение', 'Supplies')),
+    Static(239521, MS('Руда', 'Ore')),
+    Static(239522, MS('Газ', 'Gas')),
+    Static(239523, MS('Энергия', 'Power')),
+    Static(239524, MS('Роскошь', 'Luxury')),
+    Static(239525, MS('Производство', 'Industry')),
+    Static(239526, MS('Прямая доставка', 'Direct delivery')),
+    Static(239527, MS('Развозка', 'Multiple drops')),
+    Static(239528, MS('Сбор партий', 'Collection run')),
+    Static(239529, MS('С догрузкой', 'Reload en route')),
+    Static(239530, MS('Для цеха', 'Factory run')),
+    Static(239531, MS('×', '×')),
+    Static(239532, MS('С возвратом', 'Return trip')),
     Static(238453, MS('Контейнеров осталось: %u', 'Containers remaining: %u')),
     Static(238454, MS('Принять контракт', 'Accept contract')),
     Static(238455, MS('Закрыть', 'Close')),
@@ -787,19 +816,13 @@ STATIC_NAMES = [
     Static(238471, MS('Сейчас невозможно сесть в выбранный транспорт.', 'Cannot board the transport right now.')),
     Static(238472, MS('Бисмарк — Бремен', 'Bismarck to Bremen')),
     Static(238473, MS(
-        'Бисмарк → Бремен\n\n'
-        'Местный рейс в системе Бисмарк. Заберите два контейнера на терминале А у планеты Бисмарк. Доставьте оба на грузовой терминал станции Бремен.',
-        'Bismarck → Bremen\n\n'
-        'Local delivery in the Bismarck system. Collect two containers at Terminal A near Planet Bismarck. Deliver both to the cargo terminal at Bremen Station.')),
+        'Бисмарк → Бремен\n\nТорговый дом «Кильватер»\nПеред выходом каравана на Бремене пополняют питьевые баки. Вахтенные попросили заодно захватить их покупки. Заберите по контейнеру воды и ширпотреба на терминале A Бисмарка и сдайте оба на Бремене.',
+        'Bismarck → Bremen\n\nFairwake Trading\nA convoy is topping up its drinking tanks at Bremen. Its crews asked us to bring their shopping along. Collect one container each of water and consumer goods at Bismarck terminal A and deliver both to Bremen.')),
     Static(238474, MS('Грузовой терминал Бремена', 'Bremen cargo terminal')),
     Static(238475, MS('Через Матильду на Билефельд', 'Bielefeld via Matilda')),
     Static(238476, MS(
-        'Бисмарк → Матильда → Билефельд\n\n'
-        'От терминала А Бисмарка везите один контейнер в Омегу-15. Передайте его рудокопу «Матильда» и заберите там два контейнера.\n\n'
-        'Доставьте оба на аванпост Билефельд в той же системе.',
-        'Bismarck → Matilda → Bielefeld\n\n'
-        'Take one container from Bismarck Terminal A to the Matilda miner in Omega-15. Deliver it and collect two containers there.\n\n'
-        'Deliver both to Bielefeld Outpost in the same system.')),
+        'Бисмарк → Матильда → Билефельд\n\nАртель «Попутчик»\nСменщики на «Матильде» заказали всё, от бритв до кофейных фильтров. Передайте им один контейнер ширпотреба с Бисмарка. Займите оба крепления двумя контейнерами ниобия для Билефельда.',
+        'Bismarck → Matilda → Bielefeld\n\nWayfarer Co-operative\nThe Matilda crew ordered everything from razors to coffee filters. Bring them one container of consumer goods from Bismarck. Fill both mounts with niobium for Bielefeld.')),
     Static(238477, MS('Через Эбербах на Фрипорт 3', 'Freeport 3 via Eberbach')),
     Static(238478, MS(
         'Бисмарк → Эбербах → Фрипорт 3\n\n'
@@ -812,32 +835,20 @@ STATIC_NAMES = [
     Static(238480, MS('Фрипорт 3', 'Freeport 3')),
     Static(238481, MS('Через Вадерн на Бремен', 'Bremen via Wadern')),
     Static(238482, MS(
-        'Бисмарк → Вадерн → Бремен\n\n'
-        'Рейс в пределах системы Бисмарк. Доставьте два контейнера с терминала А на плавильню Вадерн.\n\n'
-        'На плавильне заберите два контейнера для станции Бремен. Сдайте их на грузовом терминале станции.',
-        'Bismarck → Wadern → Bremen\n\n'
-        'Stay in the Bismarck system. Take two containers from Terminal A to Wadern Foundry.\n\n'
-        'Collect two containers at the foundry and deliver them to the cargo terminal at Bremen Station.')),
+        'Бисмарк → Вадерн → Бремен\n\nВезерские склады\nНа Вадерне доливают воду в контур охлаждения печи. Привезите два контейнера воды с Бисмарка. Заберите два контейнера металлолома и довезите их до Бремена.',
+        'Bismarck → Wadern → Bremen\n\nWeser Warehouses\nWadern is refilling the furnace cooling loop. Bring two containers of water from Bismarck, then take two containers of scrap to Bremen.')),
     Static(238483, MS('База Вадерн', 'Wadern Base')),
     Static(238484, MS('Через Марпинген на Мюнстер', 'Münster via Marpingen')),
     Static(238485, MS(
-        'Бисмарк → Марпинген → Мюнстер\n\n'
-        'Рейс в пределах системы Бисмарк. Заберите два контейнера на терминале А и доставьте их на плавильню Марпинген.\n\n'
-        'Оттуда отвезите два контейнера на исследовательскую станцию Мюнстер.',
-        'Bismarck → Marpingen → Münster\n\n'
-        'Stay in the Bismarck system. Collect two containers at Terminal A and deliver them to Marpingen Foundry.\n\n'
-        'Take two containers from the foundry to Münster Research Station.')),
+        'Бисмарк → Марпинген → Мюнстер\n\nТорговый дом «Кильватер»\nУ Мюнстера готова новая оптическая скамья. На Марпингене для неё отложили стекло и сплав. Сначала привезите с Бисмарка детали плавильной установки и ширпотреб. В обе стороны идёт по одному контейнеру каждого товара.',
+        'Bismarck → Marpingen → Münster\n\nFairwake Trading\nMuenster has a new optical bench. Marpingen set aside glass and alloy for it. First deliver smelter parts and consumer goods from Bismarck. Carry one container of each item on each leg.')),
     Static(238486, MS('\u0411\u0430\u0437\u0430 \u041c\u0430\u0440\u043f\u0438\u043d\u0433\u0435\u043d', 'Marpingen Base')),
     Static(238487, MS('\u0421\u0442\u0430\u043d\u0446\u0438\u044f \u041c\u044e\u043d\u0441\u0442\u0435\u0440', 'M\u00fcnster Research Station')),
 
     Static(239464, MS('Через Тюбинген в Баден-Баден', 'Baden-Baden via Tübingen')),
     Static(239465, MS(
-        'Бисмарк → Тюбинген → Баден-Баден\n\n'
-        'Отправляйтесь с терминала А Бисмарка через Омегу-15 в Штутгарт. Доставьте три контейнера на солнечный генератор «Тюбинген».\n\n'
-        'Заберите там три контейнера и завершите рейс на грузовом терминале Баден-Бадена.',
-        'Bismarck → Tübingen → Baden-Baden\n\n'
-        'Depart Bismarck Terminal A and travel through Omega-15 to Stuttgart. Deliver three containers to the Tübingen Solar Plant.\n\n'
-        'Collect three containers there and deliver them to the Baden-Baden cargo terminal.')),
+        'Бисмарк → Тюбинген → Баден-Баден\n\nКорпорация «Интерспейс»\nСолнечные батареи Тюбингена ждут ремонта. Привезите с Бисмарка три контейнера деталей. Со станции заберите три контейнера заряженных генераторов и отправляйтесь на Баден-Баден.',
+        'Bismarck → Tübingen → Baden-Baden\n\nInterspace Corporation\nThe Tuebingen arrays are due for repairs. Bring three containers of parts from Bismarck. Collect three containers of charged power cells at the plant and take them to Baden-Baden.')),
     Static(239466, MS('Солнечный генератор Тюбинген', 'Tübingen Solar Plant')),
     Static(239467, MS('Грузовой терминал Баден-Бадена', 'Baden-Baden Cargo Terminal')),
 

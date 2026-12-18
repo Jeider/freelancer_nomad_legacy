@@ -194,10 +194,29 @@ class AudioFolder:
                 VoiceApi.generate_en_voice(file_destination=file_destination, sound=sound, default_actor=default_actor)
 
     @classmethod
-    def generate_simple_sound(cls, file_destination, actor, line):
+    def generate_simple_sound(cls, file_destination, actor, line, russian=True):
         file_destination = output_path(file_destination)
         alternate = file_destination.with_suffix('.mp3' if file_destination.suffix == '.wav' else '.wav')
         if file_destination.exists() or alternate.exists():
             return
 
-        VoiceApi.generate_ru_voice_simple(file_destination=file_destination, text=line, actor=actor)
+        if russian:
+            VoiceApi.generate_ru_voice_simple(file_destination=file_destination, text=line, actor=actor)
+        else:
+            VoiceApi.generate_en_voice_simple(file_destination=file_destination, text=line, actor=actor)
+
+    @staticmethod
+    def chorus2(source, file_destination=None):
+        """Apply GoldWave Chorus 2 to an existing voice recording.
+
+        from tools.audio_folder import AudioFolder
+
+        result = AudioFolder.chorus2('results/help_en/nn_solar_gen_success.wav')
+        # results/help_en/nn_solar_gen_success_chorus2.wav
+        """
+        from audio.effects import chorus2_wav
+
+        source = pathlib.Path(source)
+        if file_destination is None:
+            file_destination = source.with_name(f'{source.stem}_chorus2.wav')
+        return chorus2_wav(source, file_destination)

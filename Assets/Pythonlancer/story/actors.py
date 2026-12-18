@@ -422,7 +422,8 @@ class Neuralnet(Actor):
     COMM_APPEARANCE = 'null, robot_body_E'
     STEOS_ID = 219
     ATTENUATION = 0
-    VOICE_DELIVERY = HIGH_PITCH_FAST
+    # VOICE_DELIVERY = HIGH_PITCH_FAST  # EN!
+    VOICE_DELIVERY = HIGH_PITCH
 
 
 class Adelmar(Actor):

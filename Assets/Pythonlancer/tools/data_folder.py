@@ -280,6 +280,33 @@ class DataFolder:
     def get_audio(self):
         return get_and_create(self.get_data() / 'AUDIO')
 
+    def move_ru_gen_audio(self, source, target_name):
+        folder = get_and_create(self.get_data() / 'AUDIO' / 'MOD' / 'GENERATED')
+        target = folder / target_name
+
+        if target.exists():
+            return None
+
+        shutil.copy(
+            source,
+            folder / target_name
+        )
+
+        return target
+
+    def move_en_gen_audio(self, source, target_name):
+        folder = get_and_create(self.get_data() / 'AUDIO' / 'MOD_ENG' / 'GENERATED')
+        target = folder / target_name
+
+        if target.exists():
+            return None
+
+        shutil.copy(
+            source,
+            folder / target_name
+        )
+        return target
+
     def get_equip(self):
         return get_and_create(self.get_data() / 'EQUIPMENT')
 
@@ -346,11 +373,18 @@ class DataFolder:
         equip_file = get_and_create(self.get_fx() / 'GENERATED') / 'gen_ale.ini'
         equip_file.write_text(content, encoding='utf-8')
 
-    def sync_sound(self, content):
+    def sync_sound(self, content, file):
         if self.build_to_folder:
             return
 
-        equip_file = self.get_audio() / 'sounds_gen.ini'
+        equip_file = self.get_audio() / f'{file}.ini'
+        equip_file.write_text(content, encoding='utf-8')
+
+    def sync_gen_sound_ru(self, content, file):
+        if self.build_to_folder:
+            return
+
+        equip_file = self.get_audio() / f'{file}.ini'
         equip_file.write_text(content, encoding='utf-8')
 
     def sync_solar_gen_loadouts(self, content):

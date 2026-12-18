@@ -21,7 +21,7 @@
     "schema": 1,
     "id": "rm0216",
     "status": "authored",
-    "scenario": "bismarck_cargo_trader",
+    "scenario": "cargo_trader",
     "start": "greeting",
     "binding": {
       "vendor": "rpg_biz_contact",
@@ -33,7 +33,7 @@
     },
     "rules": {
       "reputation": {
-        "enabled": true,
+        "enabled": false,
         "faction": "contact.affiliation",
         "minimum": 0,
         "strict": true
@@ -51,11 +51,11 @@
         "en": "Hi, Trent. I've got freight jobs available. Want a run, or should I show you how it works first?"
       },
       {
-        "id": "rm0216_frag0044",
+        "id": "rm0216_frag0048",
         "role": "vendor",
         "pool": "issued",
-        "ru": "После взлёта вызови терминал А над Бисмарком. Нажми «Выбор транспорта». Когда выберешь корабль, увидишь подходящие рейсы.",
-        "en": "After launch, hail terminal A above Bismarck. Click Select transport. Choose a ship to see the jobs it can handle."
+        "ru": "Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны. Нажми «Выбор транспорта».",
+        "en": "Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left. Click Select transport."
       },
       {
         "id": "rm0216_frag0004",
@@ -168,13 +168,6 @@
         "pool": "resume",
         "ru": "Что ещё хочешь узнать, Трент?",
         "en": "What else would you like to know, Trent?"
-      },
-      {
-        "id": "rm0216_frag0045",
-        "role": "vendor",
-        "pool": "bad_reputation",
-        "ru": "Чтобы получить работу, нужна положительная репутация у Рейнланда. А про погрузку могу рассказать уже сейчас.",
-        "en": "You'll need a positive reputation with Rheinland to get a job. I can still walk you through loading."
       },
       {
         "id": "rm0216_frag0021",
@@ -331,7 +324,7 @@
       },
       "issued": {
         "pool": "issued",
-        "choices": "help"
+        "choices": "issued"
       },
       "hail": {
         "pool": "hail",
@@ -411,10 +404,6 @@
       "resume": {
         "pool": "resume",
         "choices": "main"
-      },
-      "bad_reputation": {
-        "pool": "bad_reputation",
-        "choices": "help"
       },
       "busy": {
         "pool": "busy",
@@ -519,6 +508,12 @@
         "pickup",
         "magnet",
         "back"
+      ],
+      "issued": [
+        "contracts",
+        "magnet",
+        "delivery",
+        "leave"
       ]
     },
     "choices": {
@@ -530,7 +525,6 @@
         "first_wagons": 0,
         "outcomes": {
           "started": "issued",
-          "bad_reputation": "bad_reputation",
           "busy": "busy",
           "failed": "failed"
         }
@@ -655,18 +649,18 @@
       "text": "Привет, Трент. Есть работа по перевозке грузов. Хочешь взять рейс или сначала рассказать, как всё устроено?"
     },
     {
-      "id": "rm0216_frag0044",
+      "id": "rm0216_frag0048",
       "role": "vendor",
       "pool": "issued",
-      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0044.thn",
-      "sha256": "1539900a0de2e589d47bd3a9cd4b3881de62907739b7320891ae09f3713f7a1b",
-      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0044_l001_vendor.wav",
-      "audio_sha256": "0f58bcb368573baea4f09c8e114290387fc77415234ff5bc8478c6efc61725c3",
-      "sound": "DX_rm0216_frag0044_l001_vendor_ru",
-      "speech_seconds": 6.653666666666667,
-      "scene_seconds": 8.103666666666667,
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0048.thn",
+      "sha256": "7f967f053d0b43c41dde73f21b59dca27afaa30ca97a348e2c0f96fec9dc9c65",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0048_l001_vendor.wav",
+      "audio_sha256": "d216837a821dbad678cbc6da73b94aaa0ec1b30df5ce1844b61dba19f3bddc53",
+      "sound": "DX_rm0216_frag0048_l001_vendor_ru",
+      "speech_seconds": 7.963666666666667,
+      "scene_seconds": 9.413666666666668,
       "facial_timing": "Character.facial(auto_lip=True)",
-      "text": "После взлёта вызови терминал А над Бисмарком. Нажми «Выбор транспорта». Когда выберешь корабль, увидишь подходящие рейсы."
+      "text": "Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны. Нажми «Выбор транспорта»."
     },
     {
       "id": "rm0216_frag0004",
@@ -891,20 +885,6 @@
       "scene_seconds": 3.10625,
       "facial_timing": "Character.facial(auto_lip=True)",
       "text": "Что ещё хочешь узнать, Трент?"
-    },
-    {
-      "id": "rm0216_frag0045",
-      "role": "vendor",
-      "pool": "bad_reputation",
-      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0045.thn",
-      "sha256": "7ba7b52897b44a9423ad71dadb7336fdfbf5b16c844a83d711f40d5f358ab7db",
-      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0045_l001_vendor.wav",
-      "audio_sha256": "c1cb6c7d925a369b20352876250687b469836c2455728564a4ad6e66fedc682a",
-      "sound": "DX_rm0216_frag0045_l001_vendor_ru",
-      "speech_seconds": 5.811583333333333,
-      "scene_seconds": 7.261583333333333,
-      "facial_timing": "Character.facial(auto_lip=True)",
-      "text": "Чтобы получить работу, нужна положительная репутация у Рейнланда. А про погрузку могу рассказать уже сейчас."
     },
     {
       "id": "rm0216_frag0021",

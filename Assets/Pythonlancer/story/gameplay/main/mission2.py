@@ -31,7 +31,7 @@ NPCSHIPS = '''
 nickname = ms2_junker_fighter
 loadout = ms2_junker_fighter
 level = d5
-ship_archetype = bw_fighter
+ship_archetype = bw_fighter_pir
 pilot = mod_fighter_version_a
 state_graph = FIGHTER
 npc_class = unlawful, FIGHTER
@@ -40,7 +40,7 @@ npc_class = unlawful, FIGHTER
 nickname = ms2_junker_elite
 loadout = ms2_junker_elite
 level = d5
-ship_archetype = bw_elite
+ship_archetype = bw_elite_pir
 pilot = mod_fighter_version_a_lowgun
 state_graph = FIGHTER
 npc_class = unlawful, FIGHTER
@@ -419,7 +419,7 @@ class Misson02(ingame_mission.IngameMission):
                 relative_range=1000,
                 npc=NPC(
                     faction=faction.Junkers,
-                    ship=ship.Startracker,
+                    ship=ship.PirateDagger,
                     level=NPC.D2,
                     equip_map=EqMap(base_level=2),
                 )
@@ -434,7 +434,7 @@ class Misson02(ingame_mission.IngameMission):
                 relative_range=1500,
                 npc=NPC(
                     faction=faction.Junkers,
-                    ship=ship.Starblazer,
+                    ship=ship.PirateStiletto,
                     level=NPC.D2,
                     equip_map=EqMap(base_level=2),
                 )

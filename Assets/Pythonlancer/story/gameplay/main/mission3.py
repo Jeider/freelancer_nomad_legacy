@@ -349,7 +349,7 @@ class Misson03(ingame_mission.IngameMission):
                 ],
                 npc=NPC(
                     faction=faction.DeidrichPeople,
-                    ship=ship.Banshee,
+                    ship=ship.PirateBanshee,
                     level=NPC.D3,
                     equip_map=EqMap(base_level=3),
                 )
@@ -368,7 +368,7 @@ class Misson03(ingame_mission.IngameMission):
                 ],
                 npc=NPC(
                     faction=faction.DeidrichPeople,
-                    ship=ship.Banshee,
+                    ship=ship.PirateBanshee,
                     level=NPC.D3,
                     equip_map=EqMap(base_level=3),
                 )
@@ -406,7 +406,7 @@ class Misson03(ingame_mission.IngameMission):
                 ],
                 npc=NPC(
                     faction=faction.DeidrichPeople,
-                    ship=ship.Banshee,
+                    ship=ship.PirateBanshee,
                     level=NPC.D3,
                     equip_map=EqMap(shield=2, base_level=3),
                 )
@@ -444,7 +444,7 @@ class Misson03(ingame_mission.IngameMission):
                 ],
                 npc=NPC(
                     faction=faction.DeidrichPeople,
-                    ship=ship.Banshee,
+                    ship=ship.PirateBanshee,
                     level=NPC.D3,
                     equip_map=EqMap(base_level=3),
                 )
@@ -551,7 +551,7 @@ class Misson03(ingame_mission.IngameMission):
                 actor=actors.Dietrich,
                 npc=NPC(
                     faction=faction.DeidrichPeople,
-                    ship=ship.Valkyrie,
+                    ship=ship.PirateValkyrie,
                     level=NPC.D12,
                     equip_map=EqMap(base_level=5, engine=4),
                     gen_armor=False,
@@ -576,7 +576,7 @@ class Misson03(ingame_mission.IngameMission):
                 ],
                 npc=NPC(
                     faction=faction.DeidrichPeople,
-                    ship=ship.Humpback,
+                    ship=ship.PirateHumpback,
                     level=NPC.D3,
                     equip_map=EqMap(power=9, shield=9, base_level=3),
                 )
@@ -593,7 +593,7 @@ class Misson03(ingame_mission.IngameMission):
                 ],
                 npc=NPC(
                     faction=faction.DeidrichPeople,
-                    ship=ship.Valkyrie,
+                    ship=ship.PirateValkyrie,
                     level=NPC.D3,
                     equip_map=EqMap(base_level=3),
                 )

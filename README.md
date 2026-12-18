@@ -26,6 +26,10 @@ Windows 10 и новее, 64 бит (запустить на других вер
 
 Если лончер запустился, но завис или пустой, то скорее всего в вашей Windows не установлен компонент WebView: Microsoft Edge WebView2. Вы можете найти его на сайте Microsoft. Например: https://developer.microsoft.com/ru-ru/microsoft-edge/webview2/
 
+Стартовый ZIP включает собранные EXE, DLL и модули из списка BUILDS/bin_dependencies.txt. Для сборки из Git эти файлы нужно скомпилировать или получить отдельно. В Git остаются конфигурации INI. После пересборки изменённые бинарники из списка попадают в DIFF. Внешняя nvngx_dlssnr.dll поставляется только в стартовом ZIP.
+
+Для режима DLSS 5 Neural Rendering используется NVIDIA nvngx_dlssnr.dll (x64), ориентир по версии 310.8.0.0. Путь от корня игры — bin\neural\host64\nvngx_dlssnr.dll. При подготовке комплекта используйте файл с действительной цифровой подписью NVIDIA. Без этой библиотеки игра использует штатный рендерер.
+
 ## Дополнительно
 
 Некоторые файлы могут считать вирусом как вредоносные. Их нужно добавить в исключения. Причина этого: большинство расширений к движку Freelancer работает по той же схеме, что и вирусы. И система может их неверно определять как вирусные файлы.
@@ -113,6 +117,10 @@ Write rules inside FL folder (for example - do not place game inside Program Fil
 Activated DirectPlay: you can install it manually or just run DirectPlay_Activate.cmd in root directory of project.
 
 If launcher working, but freezed or empty - that mean you don't have WebView component in your Windows, named Microsoft Edge WebView2. You should download it from Microsoft site. For example: https://developer.microsoft.com/ru-ru/microsoft-edge/webview2/
+
+The starter ZIP includes the executables, libraries and add-ons listed in BUILDS/bin_dependencies.txt. When building from Git, compile or supply these files separately. INI files stay in Git. Launcher updates include listed binaries when their contents change. The external nvngx_dlssnr.dll runtime ships only in the starter ZIP.
+
+DLSS 5 Neural Rendering uses NVIDIA nvngx_dlssnr.dll (x64), reference version 310.8.0.0. The expected path under the game folder is bin\neural\host64\nvngx_dlssnr.dll. Use a file with a valid NVIDIA digital signature when preparing the starter ZIP. Without it, the game uses the standard renderer.
 
 ## Additional
 

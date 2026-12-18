@@ -465,7 +465,7 @@ class Misson06(ingame_mission.IngameMission):
             ),
             Solar(
                 self, S.sphere, 'sphere_kernel_bottom_lockeddoor',
-                archetype='lair_locked_door',
+                archetype='dyson_locked_door',
                 ru_name=MS('Дверь', 'Door'),
             ),
         ]

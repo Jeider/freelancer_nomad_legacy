@@ -9,7 +9,7 @@
       "name_ru": "Планета Авалон",
       "name_en": "Planet Avalon",
       "group": "rm0200",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_br_avl_01",
       "appearance": {
         "head": "ge_male1_head",
@@ -26,7 +26,7 @@
       "name_ru": "Планета Кембридж",
       "name_en": "Planet Cambridge",
       "group": "rm0201",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_br_cam_01",
       "appearance": {
         "head": "ge_male2_head",
@@ -43,7 +43,7 @@
       "name_ru": "Планета Уорик",
       "name_en": "Warwick Planet",
       "group": "rm0202",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_br_wrw_01",
       "appearance": {
         "head": "ge_male3_head",
@@ -60,7 +60,7 @@
       "name_ru": "Станция Лидс",
       "name_en": "Station Leeds",
       "group": "rm0203",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_br_wrw_02",
       "appearance": {
         "head": "ge_male4_head",
@@ -77,7 +77,7 @@
       "name_ru": "Планета Хоккайдо",
       "name_en": "Planet Hokkaido",
       "group": "rm0204",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_ku_hkd_01",
       "appearance": {
         "head": "ge_male6_head",
@@ -94,7 +94,7 @@
       "name_ru": "Планета Хонсю",
       "name_en": "Planet Honshu",
       "group": "rm0205",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_ku_hns_01",
       "appearance": {
         "head": "ge_male7_head",
@@ -111,7 +111,7 @@
       "name_ru": "Планета Кусю",
       "name_en": "Planet Kyushu",
       "group": "rm0206",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_ku_ksu_01",
       "appearance": {
         "head": "pl_male1_head",
@@ -128,7 +128,7 @@
       "name_ru": "Станция Токио",
       "name_en": "Tokyo Station",
       "group": "rm0207",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_ku_ksu_03",
       "appearance": {
         "head": "pl_male2_head",
@@ -145,7 +145,7 @@
       "name_ru": "Станция Йокогама",
       "name_en": "Station Yokohama",
       "group": "rm0208",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_ku_tgk_01",
       "appearance": {
         "head": "pl_male3_head",
@@ -162,7 +162,7 @@
       "name_ru": "Планета Калифорния",
       "name_en": "Planet California",
       "group": "rm0209",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_li_cal_01",
       "appearance": {
         "head": "pl_male4_head",
@@ -179,7 +179,7 @@
       "name_ru": "Планета Колумбия",
       "name_en": "Planet Columbia",
       "group": "rm0210",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_li_col_01",
       "appearance": {
         "head": "pl_male5_head",
@@ -196,7 +196,7 @@
       "name_ru": "Планета Форбс",
       "name_en": "Forbes Planet",
       "group": "rm0211",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_li_for_01",
       "appearance": {
         "head": "pl_male6_head",
@@ -213,7 +213,7 @@
       "name_ru": "Планета Манхеттен",
       "name_en": "Planet Manhattan",
       "group": "rm0212",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_li_mnh_01",
       "appearance": {
         "head": "ge_male1_head",
@@ -230,7 +230,7 @@
       "name_ru": "Верфь Норфолк",
       "name_en": "Norfolk Shipyard",
       "group": "rm0213",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_li_mnh_03",
       "appearance": {
         "head": "ge_male2_head",
@@ -247,7 +247,7 @@
       "name_ru": "Планета Берлин",
       "name_en": "Planet Berlin",
       "group": "rm0214",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_rh_ber_01",
       "appearance": {
         "head": "ge_male3_head",
@@ -264,7 +264,7 @@
       "name_ru": "Станция Потсдам",
       "name_en": "Potsdam Station",
       "group": "rm0215",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_rh_ber_04",
       "appearance": {
         "head": "ge_male4_head",
@@ -298,7 +298,7 @@
       "name_ru": "Планета Штутгарт",
       "name_en": "Planet Stuttgart",
       "group": "rm0217",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_rh_stut_01",
       "appearance": {
         "head": "ge_male7_head",
@@ -315,7 +315,7 @@
       "name_ru": "Станция Мангейм",
       "name_en": "Mannheim Station",
       "group": "rm0218",
-      "voice_group": "rm0001",
+      "voice_group": "rm0216",
       "actor": "loco_rh_stut_04",
       "appearance": {
         "head": "pl_male1_head",

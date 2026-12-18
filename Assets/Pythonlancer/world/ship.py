@@ -2195,7 +2195,7 @@ class PirateValkyrie(Valkyrie):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 8
 
-    RU_NAME = MS('Валькирия', 'Valkyrie')
+    RU_NAME = MS('Берсерк', 'Berserker')
     RU_NAME_FULL = MS('Рейнландский тяжелый истребитель', 'Rheinland heavy fighter')
     RU_INFO = MS(RU.RH_E, EN.RH_E)
 
@@ -2209,7 +2209,7 @@ class PirateDagger(Dagger):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 4
 
-    RU_NAME = MS('Кинжал', 'Dagger')
+    RU_NAME = MS('Кайман', 'Caiman')
     RU_NAME_FULL = MS('Лёгкий истребитель пограничья', 'Border world light fighter')
     RU_INFO = MS(RU.BW_F, EN.BW_F)
 
@@ -2224,7 +2224,7 @@ class PirateBanshee(Banshee):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 8
 
-    RU_NAME = MS('Баньши', 'Banshee')
+    RU_NAME = MS('Драугр', 'Draugr')
     RU_NAME_FULL = MS('Рейнландский лёгкий истребитель', 'Rheinland light fighter')
     RU_INFO = MS(RU.RH_F, EN.RH_F)
 
@@ -2238,7 +2238,7 @@ class PirateStiletto(Stiletto):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 5
 
-    RU_NAME = MS('Стилет', 'Stiletto')
+    RU_NAME = MS('Крокодил', 'Crocodile')
     RU_NAME_FULL = MS('Тяжелый истребитель пограничья', 'Border world heavy fighter')
     RU_INFO = MS(RU.BW_E, EN.BW_E)
 
@@ -2252,7 +2252,7 @@ class PirateSabre(Sabre):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 9
 
-    RU_NAME = MS('Сабля', 'Sabre')
+    RU_NAME = MS('Аллигатор', 'Alligator')
     RU_NAME_FULL = MS('Тяжелый истребитель пограничья', 'Border world heavy fighter')
     RU_INFO = MS(RU.BW_E2, EN.BW_E2)
 
@@ -2266,7 +2266,7 @@ class PirateHumpback(Humpback):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 8
 
-    RU_NAME = MS('Горбун', 'Humpback')
+    RU_NAME = MS('Квазимодо', 'Quasimodo')
     RU_NAME_FULL = MS('Рейнландский грузовик', 'Rheinland freighter')
     RU_INFO = MS(RU.RH_FR, EN.RH_FR)
 
@@ -2280,7 +2280,7 @@ class PiratePiranha(Piranha):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 5
 
-    RU_NAME = MS('Пиранья', 'Piranha')
+    RU_NAME = MS('Щука', 'Pike')
     RU_NAME_FULL = MS('Лёгкий истребитель Либерти', 'Liberty light fighter')
     RU_INFO = MS(RU.BH_F, EN.BH_F)
 
@@ -2293,7 +2293,7 @@ class PiratePatriot(Patriot):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 6
 
-    RU_NAME = MS('Патриот', 'Patriot')
+    RU_NAME = MS('Скаут', 'Scout')
     RU_NAME_FULL = MS('Лёгкий истребитель Либерти', 'Liberty light fighter')
     RU_INFO = MS(RU.LI_F, EN.LI_F)
 
@@ -2306,7 +2306,7 @@ class PirateBarracuda(Barracuda):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 5
 
-    RU_NAME = MS('Барракуда', 'Barracuda')
+    RU_NAME = MS('Удильщик', 'Angler')
     RU_NAME_FULL = MS('Тяжелый истребитель Либерти', 'Liberty heavy fighter')
     RU_INFO = MS(RU.BH_E, EN.BH_E)
 
@@ -2319,7 +2319,7 @@ class PirateHammerhead(Hammerhead):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 8
 
-    RU_NAME = MS('Рыба-молот', 'Hammerhead')
+    RU_NAME = MS('Мегалодон', 'Megalodon')
     RU_NAME_FULL = MS('Тяжелый истребитель Либерти', 'Liberty heavy fighter')
     RU_INFO = MS(RU.BH_E2, EN.BH_E2)
 
@@ -2333,7 +2333,7 @@ class PirateDefender(Defender):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 6
 
-    RU_NAME = MS('Защитник', 'Defender')
+    RU_NAME = MS('Повстанец', 'Rebel')
     RU_NAME_FULL = MS('Тяжелый истребитель Либерти', 'Liberty heavy fighter')
     RU_INFO = MS(RU.LI_E, EN.LI_E)
 
@@ -2360,7 +2360,7 @@ class PirateRhino(Rhino):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 5
 
-    RU_NAME = MS('Носорог', 'Rhino')
+    RU_NAME = MS('Мамонт', 'Mammoth')
     RU_NAME_FULL = MS('Грузовик Либерти', 'Liberty freighter')
     RU_INFO = MS(RU.LI_FR, EN.LI_FR)
 
@@ -2595,7 +2595,7 @@ class PirateDromader(Dromader):
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 4
 
-    RU_NAME = MS('Дромадер', 'Dromader')
+    RU_NAME = MS('Бактриан', 'Bactrian')
     RU_NAME_FULL = MS('Грузовик пограничья', 'Border world freighter')
     RU_INFO = MS(RU.BW_FR, EN.BW_FR)
 

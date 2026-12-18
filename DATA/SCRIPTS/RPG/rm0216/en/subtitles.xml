@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Subtitles>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0043_l001_vendor.wav" TextArea="Cinematic">Hi, Trent. I've got freight jobs available. Want a run, or should I show you how it works first?</Static>
-<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0044_l001_vendor.wav" TextArea="Cinematic">After launch, hail terminal A above Bismarck. Click Select transport. Choose a ship to see the jobs it can handle.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0048_l001_vendor.wav" TextArea="Cinematic">Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left. Click Select transport.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0004_l001_vendor.wav" TextArea="Cinematic">Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0005_l001_vendor.wav" TextArea="Cinematic">Choose your transport first. Cargo contracts lists jobs that fit your ship. Check the route and pay, then click Confirm.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0006_l001_vendor.wav" TextArea="Cinematic">Choose Collect cargo in the Hail menu. Wait for the terminal to slide the containers out. You'll move them one at a time.</Static>
@@ -18,7 +18,6 @@
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0017_l001_vendor.wav" TextArea="Cinematic">Finish unloading here first. If you also have a pickup here, target the same facility, click Hail and choose Collect cargo.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0018_l001_vendor.wav" TextArea="Cinematic">If the beam is on but the cargo won't budge, check your clearance through Hail. Keep the tip on the container. A quick touch won't do.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0019_l001_vendor.wav" TextArea="Cinematic">What else would you like to know, Trent?</Static>
-<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0045_l001_vendor.wav" TextArea="Cinematic">You'll need a positive reputation with Rheinland to get a job. I can still walk you through loading.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0021_l001_vendor.wav" TextArea="Cinematic">You've already got an assignment. I can still explain how to hail a terminal or move containers.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0046_l001_vendor.wav" TextArea="Cinematic">I can't get you a transport right now. Come back later. Any questions about handling freight?</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0023_l001_vendor.wav" TextArea="Cinematic">Safe travels, Trent.</Static>

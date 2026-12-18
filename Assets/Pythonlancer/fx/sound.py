@@ -124,15 +124,16 @@ class AutoSoundFX:
         'nn_hbr_planet_loot',
         'nn_hbr_planet_exploded',
 
-
+        'nn_hacked_can_loot',
+        'nn_solar_gen_invalid',
+        'nn_solar_gen_correct',
+        'nn_solar_gen_success',
+        'nn_solar_gen_got_key',
     ]
     EFFECT_TYPE = 'EFT_EXPLOSION_LARGE'
     PARTICLE_FX = 'ku_laser_01_impact'
 
     subclasses = []
-
-    def __init__(self, russian=True):
-        self.russian = russian
 
     def __init_subclass__(cls, **kwargs):
         super().__init_subclass__(**kwargs)
@@ -156,8 +157,8 @@ class AutoSoundFX:
 
         return SINGLE_DIVIDER.join(items)
 
-    def get_sound(self, member):
-        folder = 'mod' if self.russian else 'mod_eng'
+    def get_sound(self, member, russian=True):
+        folder = 'mod' if russian else 'mod_eng'
 
         items = [
             '[Sound]',
@@ -209,8 +210,8 @@ time_to_lock = 0
 seeker_range = 7000
 seeker_fov_deg = 360
 max_angular_velocity = 1
-DA_archetype = equipment\models\weapons\li_rad_missile.3db
-material_library = equipment\models\li_equip.mat
+DA_archetype = equipment\\models\\weapons\\li_rad_missile.3db
+material_library = equipment\\models\\li_equip.mat
 mass = 10
 volume = 0.000000
 owner_safe_time = 0.02

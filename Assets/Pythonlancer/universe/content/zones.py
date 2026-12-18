@@ -93,6 +93,7 @@ class DynamicZone(NamedDynamicSystemObject, Zone):
         self.edge_fraction = kwargs.get('edge_fraction')
         self.merged_params = kwargs.get('merged_params')
         self.drag_modifier = kwargs.get('drag_modifier')
+        self.cruise_speed_limit = kwargs.get('cruise_speed_limit')
         super().__init__(*args, **kwargs)
 
     def get_zone_nickame(self):
@@ -122,6 +123,8 @@ class DynamicZone(NamedDynamicSystemObject, Zone):
             params['edge_fraction'] = self.edge_fraction
         if self.drag_modifier:
             params['drag_modifier'] = self.drag_modifier
+        if self.cruise_speed_limit:
+            params['cruise_speed_limit'] = self.cruise_speed_limit
         return params
 
     def get_zone_merged_params(self):
@@ -166,6 +169,7 @@ class PropertyZone(Zone):
 
     INTERFERENCE = None
     DRAG_MODIFIER = None
+    CRUISE_SPEED_LIMIT = None
 
     def get_zone_base_alias(self):
         return '{system_name}_{alias}_{zone_field_type}'.format(
@@ -196,6 +200,8 @@ class PropertyZone(Zone):
             params['interference'] = self.INTERFERENCE
         if self.DRAG_MODIFIER:
             params['drag_modifier'] = self.DRAG_MODIFIER
+        if self.CRUISE_SPEED_LIMIT:
+            params['cruise_speed_limit'] = self.CRUISE_SPEED_LIMIT
         return params
 
 

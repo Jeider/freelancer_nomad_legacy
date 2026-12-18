@@ -2,7 +2,7 @@
   "schema": 1,
   "id": "rm0216",
   "status": "authored",
-  "scenario": "bismarck_cargo_trader",
+  "scenario": "cargo_trader",
   "start": "greeting",
   "binding": {
     "vendor": "rpg_biz_contact",
@@ -14,7 +14,7 @@
   },
   "rules": {
     "reputation": {
-      "enabled": true,
+      "enabled": false,
       "faction": "contact.affiliation",
       "minimum": 0,
       "strict": true
@@ -32,11 +32,11 @@
       "en": "Hi, Trent. I've got freight jobs available. Want a run, or should I show you how it works first?"
     },
     {
-      "id": "rm0216_frag0044",
+      "id": "rm0216_frag0048",
       "role": "vendor",
       "pool": "issued",
-      "ru": "После взлёта вызови терминал А над Бисмарком. Нажми «Выбор транспорта». Когда выберешь корабль, увидишь подходящие рейсы.",
-      "en": "After launch, hail terminal A above Bismarck. Click Select transport. Choose a ship to see the jobs it can handle."
+      "ru": "Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны. Нажми «Выбор транспорта».",
+      "en": "Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left. Click Select transport."
     },
     {
       "id": "rm0216_frag0004",
@@ -149,13 +149,6 @@
       "pool": "resume",
       "ru": "Что ещё хочешь узнать, Трент?",
       "en": "What else would you like to know, Trent?"
-    },
-    {
-      "id": "rm0216_frag0045",
-      "role": "vendor",
-      "pool": "bad_reputation",
-      "ru": "Чтобы получить работу, нужна положительная репутация у Рейнланда. А про погрузку могу рассказать уже сейчас.",
-      "en": "You'll need a positive reputation with Rheinland to get a job. I can still walk you through loading."
     },
     {
       "id": "rm0216_frag0021",
@@ -312,7 +305,7 @@
     },
     "issued": {
       "pool": "issued",
-      "choices": "help"
+      "choices": "issued"
     },
     "hail": {
       "pool": "hail",
@@ -392,10 +385,6 @@
     "resume": {
       "pool": "resume",
       "choices": "main"
-    },
-    "bad_reputation": {
-      "pool": "bad_reputation",
-      "choices": "help"
     },
     "busy": {
       "pool": "busy",
@@ -500,6 +489,12 @@
       "pickup",
       "magnet",
       "back"
+    ],
+    "issued": [
+      "contracts",
+      "magnet",
+      "delivery",
+      "leave"
     ]
   },
   "choices": {
@@ -511,7 +506,6 @@
       "first_wagons": 0,
       "outcomes": {
         "started": "issued",
-        "bad_reputation": "bad_reputation",
         "busy": "busy",
         "failed": "failed"
       }

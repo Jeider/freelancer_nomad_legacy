@@ -559,17 +559,35 @@ class KingHigh(actors.King):
 
 def sound_direct():
     # items = HELP_LINES.items()
-
+    #
+    russian = True
     source = infocard.INFO_2_RU
     actor = actors.Neuralnet
 
-    output_folder = FileWriter.get_subfolder('help')
+    #
+    # russian = False
+    # source = infocard.INFO_2_EN
+    # actor = actors.Neuralnet
+
+
+    data_root = data_folder.DataFolder()
+    lang_code = 'ru' if russian else 'en'
+    output_folder = FileWriter.get_subfolder(f'help_{lang_code}')
+
     for key, line in source.items():
         # file_name = f"{index:03d}.mp3"
-        file_name = output_path(f"{key}.mp3").name
-        line = line.replace(',,', ',')
-        if not (output_folder / file_name).exists():
-            audio_folder.AudioFolder.generate_simple_sound(output_folder / file_name, actor, line)
+        file_name = output_path(f"{key}.wav").name
+        # line = line.replace(',,', ',')
+
+        source_target = output_folder / file_name
+        if not source_target.exists():
+            audio_folder.AudioFolder.generate_simple_sound(source_target, actor, line, russian=russian)
+
+            if russian:
+                data_root.move_ru_gen_audio(source_target, file_name)
+            else:
+                data_root.move_en_gen_audio(source_target, file_name)
+
             print(file_name)
 
     # text = 'Проклятие!'
