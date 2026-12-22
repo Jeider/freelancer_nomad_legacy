@@ -136,6 +136,33 @@ def compile_pilots_audio():
     PilotManager().compile_pilots_audio()
 
 
+def generate_pilot_story():
+    from tools.voice_api import VOICE_BACKEND
+
+    if len(sys.argv) != 3:
+        raise ValueError('Specify one pilot folder, e.g. python single.py generate_pilot_story pilot01')
+
+    folder = sys.argv[2]
+    for pilot_class in pilot.ShipVoice.subclasses + pilot_en.EnglishShipVoice.subclasses:
+        if pilot_class.FOLDER != folder:
+            continue
+
+        # Сюжетные реплики не зависят от баз, систем и товаров.
+        voice = pilot_class(core=None)
+        lines = voice.get_story_lines()
+        if not lines:
+            raise ValueError(f'No story lines for {folder}')
+        if VOICE_BACKEND == 'steos' and not voice.STEOS_ID:
+            raise ValueError(f'No Steos voice for {folder}. Use VoiceStudio.')
+
+        TempPilot.prepare_temp_folders(voice)
+        TempPilot.fill_audio(voice, skip=True, lines=lines)
+        TempPilot.fill_files_for_xml(voice, russian=voice.SOURCE_LANG == 'ru', lines=lines)
+        return
+
+    raise ValueError(f'Unknown pilot folder {folder}')
+
+
 def test_hacker_colors():
     x = hacker_panel.HackerPanelManager()
 
@@ -266,8 +293,8 @@ def test_steos():
     #
     # return
 
-    the_pilot = nnvoice_eng.NNVoiceEng(core)
-    # the_pilot = nnvoice.NNVoice(core)
+    # the_pilot = nnvoice_eng.NNVoiceEng(core)
+    the_pilot = nnvoice.NNVoice(core)
 
     TempPilot.prepare_temp_folders(the_pilot)
     TempPilot.fill_audio(the_pilot, skip=True)
@@ -484,14 +511,14 @@ def scene():
     # mission_index = 99
     # scene_name = 'debug'
 
-    mission_index = 1
-    scene_name = 'offer'
+    mission_index = 6
+    scene_name = 'briefing'
 
 
 
     msn = script_manager.get_mission_by_index(mission_index)
     cutscene = msn.get_cutscene_by_code(scene_name)
-    # cutscene.get_thorn(tpl_manager, russian).sync_content()
+    cutscene.get_thorn(tpl_manager, russian).sync_content()
     if decision := cutscene.get_decision_thorn(tpl_manager, russian, skip=True):
         decision.sync_content()
     #
@@ -847,6 +874,7 @@ ACTIONS = {
     'dump_story_system': dump_story_system,
     'compile_pilots_ini': compile_pilots_ini,
     'compile_pilots_audio': compile_pilots_audio,
+    'generate_pilot_story': generate_pilot_story,
     'generate_story_voices': generate_story_voices,
     'generate_cutscene_voices': generate_cutscene_voices,
     'generate_field': generate_field,

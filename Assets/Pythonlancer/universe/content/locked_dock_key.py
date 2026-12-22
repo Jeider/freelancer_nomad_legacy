@@ -25,7 +25,7 @@ mass = 10
 explosion_arch = {tractored_explosion}
 tractored_explosion = {tractored_explosion}
 
-[Munition]
+[DoorKey]
 nickname = {key_equip}
 loot_appearance = loot_{key_equip}
 units_per_container = 16

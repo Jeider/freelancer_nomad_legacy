@@ -42,7 +42,6 @@ class Tau4StaticText(Tau4Member, main_objects.RawText):
 name = tau4
 space_color = 50, 35, 20
 local_faction = ku_grp
-space_farclip = 50000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

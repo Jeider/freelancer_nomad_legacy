@@ -179,8 +179,8 @@ class Misson09(ingame_mission.IngameMission):
                     'Рекомендуется повредить пилоны как можно большего числа эсминцев. Эсминцев будет много. Чем '
                     'меньше эсминцев сможет запускать торпеды, тем меньшее число торпед вам потребуется перехватить.',
 
-                    'Если вы не справляетесь с миссией, то можете переключить сложность на лёгкую через лончер. В этом случае вам нужно будет уничтожить меньше торпед, чтобы '
-                    'защитить Хризантему от уничтожения.'
+                    'Дальность вашего радара будет увеличена. Используйте радар, чтобы обнаружить вражеские эсминцы и их торпеды.'
+
                 ],[
                     'Destroyers is moving to firing position. You must hurt them before they will launch first torpedoes',
 
@@ -194,8 +194,8 @@ class Misson09(ingame_mission.IngameMission):
                     "A lot destroyers will arrive to this mission, so you should prevent all possible torpedo launches. "
                     "Less torpedo launches - less torpedoes you must intercept in space."
                     
-                    "If you can't handle this mission: you always can switch difficulty to easy by your launcher. "
-                    "In this case you need destroy less amount of torpedoes to keep Chrysantemum operational."
+                    "Your radar range will be increased. Use the radar to detect enemy destroyers and their torpedoes.",
+
                 ]),
             ),
         ]

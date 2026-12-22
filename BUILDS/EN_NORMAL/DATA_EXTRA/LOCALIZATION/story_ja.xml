@@ -1,0 +1,2790 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Strings language="ja">
+  <String id="33501">バーでアラリックと話せ</String>
+  <String id="33502">宇宙へ出航せよ</String>
+  <String id="33503">指定のトレードレーンを使え</String>
+  <String id="33504">指定のジャンプゲートを通過せよ</String>
+  <String id="33505">指定のトレードレーンを使え</String>
+  <String id="33506">検査が終わるまで待機せよ</String>
+  <String id="33507">コルセアを撃破せよ</String>
+  <String id="33508">指定のトレードレーンを使え</String>
+  <String id="33509">惑星に着陸せよ</String>
+  <String id="33510">ミッション 1</String>
+  <String id="33511">任務目標:
+ラインラントの商船団を護衛する。
+
+難易度:
+簡単
+
+報酬:
+5,000クレジットです。</String>
+  <String id="33512">作者より</String>
+  <String id="33513">『The Nomad Legacy』へようこそ！
+
+「はい」でキャンペーンを開始します。
+
+「いいえ」でクレジットをスキップしてキャンペーンを開始します。</String>
+  <String id="33514">作者より</String>
+  <String id="33515">『The Nomad Legacy』へようこそ！
+
+Freelancer が初めてでも操作は簡単です。主にマウスを使います。W で加速、X で後退、Tab でアフターバーナーを使います。A と D で横移動、Q と E でロール。Z でエンジンを切り慣性飛行へ、Shift+W で巡航飛行に入ります。
+
+自動操縦は上部パネルかキーで操作します。F2 で目標へ移動、F3 で目標にドッキング、F4 で目標と編隊を組みます。
+
+よい旅を！</String>
+  <String id="33516">アラリック</String>
+  <String id="33517">アデルマール</String>
+  <String id="33518">宇宙へ出航せよ</String>
+  <String id="33519">アデルマールのもとへ向かえ</String>
+  <String id="33520">敵艦を撃破せよ</String>
+  <String id="33521">アデルマールと一緒に、その構造の中に入ってください。</String>
+  <String id="33522">アデルマールに続け</String>
+  <String id="33523">惑星に着陸せよ</String>
+  <String id="33524">ミッション 1</String>
+  <String id="33525">任務目標:
+ラインラントの商船団を護衛する。
+
+難易度:
+簡単
+
+報酬:
+5,000クレジットです。</String>
+  <String id="33526">ルツ</String>
+  <String id="33527">アラリック</String>
+  <String id="33528">アデルマール</String>
+  <String id="33529">シャルンホルスト号のバーで、ヴィルヘルムを見つけてください。</String>
+  <String id="33530">宇宙へ出航せよ</String>
+  <String id="33531">指定のトレードレーンを使え</String>
+  <String id="33532">指定のジャンプゲートを通過せよ</String>
+  <String id="33533">指定のトレードレーンを使え</String>
+  <String id="33534">アクセスを得て、マティルダ号という採集船に乗り込みましょう。</String>
+  <String id="33535">ウェイポイントへ向かえ</String>
+  <String id="33536">ウェイポイントへ向かえ</String>
+  <String id="33537">対象をスキャンせよ</String>
+  <String id="33538">ジャンカーを撃破せよ</String>
+  <String id="33539">黒い箱を取り出してください。</String>
+  <String id="33540">黒い箱を選んでください。</String>
+  <String id="33541">指定のトレードレーンを使え</String>
+  <String id="33542">ブラックボックスからの情報の処理が完了するのを待ってください。</String>
+  <String id="33543">ウェイポイントへ向かえ</String>
+  <String id="33544">ウェイポイントへ向かえ</String>
+  <String id="33545">その兵器のプラットフォームを破壊しなさい。</String>
+  <String id="33546">コルセアを撃破せよ</String>
+  <String id="33547">指定のジャンプゲートへ向かえ</String>
+  <String id="33548">指定のジャンプゲートを通過せよ</String>
+  <String id="33549">指定のトレードレーンを使え</String>
+  <String id="33550">戦艦と接続を行ってください。</String>
+  <String id="33551">ミッション 2</String>
+  <String id="33552">任務目標:
+難破船を発見し、有用な情報を回収してヴィルヘルムに届ける。
+
+難易度:
+低い
+
+報酬:
+5,000クレジットです。</String>
+  <String id="33553">ヴィルヘルム</String>
+  <String id="33554">こんにちは、トレントさん。私の名前はヴィルヘルムです。私はラインラントの軍隊の一員です。私たちは、あなたが短い期間でラインラントの地で成し遂げた功績に感心しました。そのため、あなたに仕事を提供したいと思っています。先に予告しておきますが、この作業にはある程度の秘密性が伴います。もし、この提案に興味がある場合は、私たちが直接、ビスマルクシステム内のシャルンホルストという名前の艦船で会うことができます。</String>
+  <String id="33555">小惑星の採掘</String>
+  <String id="33556">鉱夫にアクセスするためには、どの小惑星からでも鍵を入手する必要があります。
+
+これは、単なるミッションの課題に過ぎないわけではありません。これは、遊びのような活動でもあります。このようなオブジェクトを開く際には、同じ方法で行う必要があります。ヒントを得るためには、開くオブジェクトの説明を確認することができます。今回は、鉱夫のオブジェクトです。学習を開始したいですか？</String>
+  <String id="33557">ジャコボ</String>
+  <String id="33558">ヴィルヘルム</String>
+  <String id="33559">パニッシャー 1</String>
+  <String id="33560">パニッシャー 2</String>
+  <String id="33561">パニッシャー 3</String>
+  <String id="33562">パニッシャー 4</String>
+  <String id="33563">パニッシャー 5</String>
+  <String id="33564">ケーニヒスベルク</String>
+  <String id="33565">ジェネレーター</String>
+  <String id="33566">ジェネレーター</String>
+  <String id="33567">充電装置</String>
+  <String id="33568">充電装置</String>
+  <String id="33569">ドッキングポート 1</String>
+  <String id="33570">ドッキングポート 2</String>
+  <String id="33571">シュタルケ駅のバーで、ヴィルヘルムと会いましょう。</String>
+  <String id="33572">宇宙へ出航せよ</String>
+  <String id="33573">コルセアを撃破せよ</String>
+  <String id="33574">敵艦を撃破せよ</String>
+  <String id="33575">ウェイポイントへ向かえ</String>
+  <String id="33576">指定のジャンプホールへ向かえ</String>
+  <String id="33577">ジャンプホールが開くまで待て</String>
+  <String id="33578">指定のジャンプホールを通過せよ</String>
+  <String id="33579">ウェイポイントへ向かえ</String>
+  <String id="33580">ウェイポイントへ向かえ</String>
+  <String id="33581">ジェネレーターの方に向かってください。</String>
+  <String id="33582">そのジェネレーターを破壊しなさい。</String>
+  <String id="33583">ウェイポイントへ向かえ</String>
+  <String id="33584">ウェイポイントへ向かえ</String>
+  <String id="33585">ジェネレーターの方に向かってください。</String>
+  <String id="33586">そのジェネレーターを破壊しなさい。</String>
+  <String id="33587">ディートリヒを追いかけてください。</String>
+  <String id="33588">ディートリヒを追いかけてください。</String>
+  <String id="33589">ディートリヒを追いかけてください。</String>
+  <String id="33590">ディートリヒを追いかけてください。</String>
+  <String id="33591">ディートリヒを追いかけてください。</String>
+  <String id="33592">ディートリヒを追いかけてください。</String>
+  <String id="33593">ディートリヒを追いかけてください。</String>
+  <String id="33594">ディートリヒを追いかけてください。</String>
+  <String id="33595">ディートリヒを破壊し尽くせ。</String>
+  <String id="33596">貨物船に続け</String>
+  <String id="33597">指定のジャンプゲートへ向かえ</String>
+  <String id="33598">指定のジャンプゲートを通過せよ</String>
+  <String id="33599">ウェイポイントへ向かえ</String>
+  <String id="33600">ViGoのベースと接続を行ってください。</String>
+  <String id="33601">ミッション 3</String>
+  <String id="33602">任務目標:
+ディートリヒ将軍の前哨基地を破壊する作戦に参加する。
+
+難易度:
+困難
+
+報酬:
+25,000クレジットです。</String>
+  <String id="33603">ヴィルヘルム</String>
+  <String id="33604">ハスラー</String>
+  <String id="33605">パニッシャー 1</String>
+  <String id="33606">パニッシャー 2</String>
+  <String id="33607">パニッシャー 3</String>
+  <String id="33608">パニッシャー 4</String>
+  <String id="33609">マローダー 1</String>
+  <String id="33610">マローダー 2</String>
+  <String id="33611">マローダー 3</String>
+  <String id="33612">マローダー 4</String>
+  <String id="33613">ベルクト 1</String>
+  <String id="33614">ディートリヒ</String>
+  <String id="33615">戦艦ヴォータン</String>
+  <String id="33616">戦艦の原子炉</String>
+  <String id="33617">ラインラント巡洋艦</String>
+  <String id="33618">ラインラント巡洋艦</String>
+  <String id="33619">ラインラント砲艦</String>
+  <String id="33620">ラインラント砲艦</String>
+  <String id="33621">ラインラント巡洋艦</String>
+  <String id="33622">ノートルフ星のバーで、ジャコボと会いましょう。</String>
+  <String id="33623">宇宙へ出航せよ</String>
+  <String id="33624">指定のトレードレーンを使え</String>
+  <String id="33625">指定のトレードレーンを使え</String>
+  <String id="33626">指定のジャンプゲートを通過せよ</String>
+  <String id="33627">将軍の指示に従ってください。</String>
+  <String id="33628">戦いなさい！</String>
+  <String id="33629">原子炉の側面パネルを破壊してください。</String>
+  <String id="33630">指定のジャンプホールへ向かえ</String>
+  <String id="33631">指定のジャンプホールを通過せよ</String>
+  <String id="33632">その巡洋艦を破壊しなさい。</String>
+  <String id="33633">敵の戦闘機を破壊しなさい。</String>
+  <String id="33634">ウェイポイントへ向かえ</String>
+  <String id="33635">ウェイポイントへ向かえ</String>
+  <String id="33636">ウェイポイントへ向かえ</String>
+  <String id="33637">コルセアを撃破せよ</String>
+  <String id="33638">指定のジャンプホールへ向かえ</String>
+  <String id="33639">指定のジャンプホールを通過せよ</String>
+  <String id="33640">ドルフィーの起動を期待してください。</String>
+  <String id="33641">最も近い基地に到達しましょう。</String>
+  <String id="33642">指定のトレードレーンを使え</String>
+  <String id="33643">惑星に着陸せよ</String>
+  <String id="33644">ミッション 4</String>
+  <String id="33645">任務目標:
+ジャコボをフォーブス星系まで護衛する。
+
+難易度:
+不明
+
+報酬:
+不明（高額の見込み）</String>
+  <String id="33646">脆弱性ポイント</String>
+  <String id="33647">敵の巡洋艦を、正面から攻撃して破壊することは非常に困難です。しかし、彼の弱点を攻撃することで、彼を破壊することができます！
+
+脆弱なポイントは、別の色で示されています。脆弱なポイントを破壊すると、クレセントにさらなる損傷を与えることになります。
+
+敵の艦船の各要素を、自分のインターフェースを使って選び出してください。そうすることで、敵の艦船の目標点に照準を合わせることができます。また、自分のミサイルも、敵の艦船の目標点に向かって飛行します。</String>
+  <String id="33648">ジャコボ</String>
+  <String id="33649">ハスラー</String>
+  <String id="33650">アラリック</String>
+  <String id="33651">クレイトマイヤー</String>
+  <String id="33652">ラインラント巡洋艦</String>
+  <String id="33653">ラインラント巡洋艦</String>
+  <String id="33654">ラインラント砲艦</String>
+  <String id="33655">ラインラント砲艦</String>
+  <String id="33656">ラインラント巡洋艦</String>
+  <String id="33657">密輸品の内容</String>
+  <String id="33658">クラーク研究所</String>
+  <String id="33659">オメガ-9の輸送</String>
+  <String id="33660">フォーブス星のバーで、ハッチャーと会いましょう。</String>
+  <String id="33661">宇宙へ出航せよ</String>
+  <String id="33662">指定のトレードレーンを使え</String>
+  <String id="33663">指定のトレードレーンを使え</String>
+  <String id="33664">指定のトレードレーンを使え</String>
+  <String id="33665">指定のトレードレーンを使え</String>
+  <String id="33666">デトロイトにドッキングせよ</String>
+  <String id="33667">その海賊の拠点に向かってください。</String>
+  <String id="33668">海賊基地にドッキングせよ</String>
+  <String id="33669">密輸倉庫に向かってください。</String>
+  <String id="33670">密輸業者を滅ぼしなさい。</String>
+  <String id="33671">密輸品を保管している倉庫や、その中の商品をすべて破壊しなさい。</String>
+  <String id="33672">鍵を返してください。</String>
+  <String id="33673">再びデトロイトに戻りましょう。</String>
+  <String id="33674">デトロイトにドッキングせよ</String>
+  <String id="33675">指定のジャンプゲートを通過せよ</String>
+  <String id="33676">指定のトレードレーンを使え</String>
+  <String id="33677">指定のトレードレーンを使え</String>
+  <String id="33678">研究ステーションに到着しましょう。</String>
+  <String id="33679">研究ステーションにドッキングせよ</String>
+  <String id="33680">ウェイポイントへ向かえ</String>
+  <String id="33681">海賊を破壊し尽くしなさい。</String>
+  <String id="33682">輸送手段を持つ構造体に入ってください。</String>
+  <String id="33683">輸送の際には、必ず同行してください。</String>
+  <String id="33684">着陸許可が下りるのをお待ちください。</String>
+  <String id="33685">ステーションの破片から、マンドレイクを救い出してください。</String>
+  <String id="33686">どうか、すべての科学者たちを救い出そう！</String>
+  <String id="33687">再び、交易路に戻りましょう。</String>
+  <String id="33688">ラインラントの戦闘機を破壊し尽くせ。</String>
+  <String id="33689">指定のジャンプゲートを通過せよ</String>
+  <String id="33690">惑星に着陸せよ</String>
+  <String id="33691">ミッション 5</String>
+  <String id="33692">任務目標:
+マンドレイク博士を捜し出し、惑星フォーブスへ送り届ける。
+
+難易度:
+普通
+
+報酬:
+12,500クレジットです。</String>
+  <String id="33693">脆弱なポイントを持つ基盤</String>
+  <String id="33694">その基地を破壊するためには、内部に侵入して、その基地の核心部分を破壊する必要があります。
+
+インターフェース上で青色で表示されている施設を攻撃し、基地のドアを解放しましょう。
+
+その後、トンネルの中に入り、核を攻撃しましょう。
+
+将来的には、バーで受け取ることができる、このような拠点に出会うことになるでしょう。</String>
+  <String id="33695">科学者たちの救出</String>
+  <String id="33696">救助カプセルが、まだ作動しない状態です！
+
+駅の破片を破壊して、救助カプセルを解放し、科学者たちを救出しましょう。
+
+急いでください！サポートシステムがもう機能しなくなるかもしれません！</String>
+  <String id="33697">賞品</String>
+  <String id="33698">カプセル・マンドレイク</String>
+  <String id="33699">科学者が入ったカプセル</String>
+  <String id="33700">マンドレイクから出土した破片</String>
+  <String id="33701">駅の残骸</String>
+  <String id="33702">駅の残骸</String>
+  <String id="33703">駅の残骸</String>
+  <String id="33704">駅の残骸</String>
+  <String id="33705">駅の残骸</String>
+  <String id="33706">駅の残骸</String>
+  <String id="33707">駅の残骸</String>
+  <String id="33708">駅の残骸</String>
+  <String id="33709">駅の残骸</String>
+  <String id="33710">駅の残骸</String>
+  <String id="33711">駅の残骸</String>
+  <String id="33712">ハッチャー</String>
+  <String id="33713">オメガ-9の輸送</String>
+  <String id="33714">戦艦ミズーリ</String>
+  <String id="33715">戦艦ミズーリ</String>
+  <String id="33716">戦艦ミズーリ</String>
+  <String id="33717">戦艦ミズーリ</String>
+  <String id="33718">ラボ</String>
+  <String id="33719">ジャンプホール・ボリショイ・オミクロン</String>
+  <String id="33720">フリポート・トリニダット</String>
+  <String id="33721">望遠鏡</String>
+  <String id="33722">望遠鏡</String>
+  <String id="33723">望遠鏡</String>
+  <String id="33724">望遠鏡</String>
+  <String id="33725">ノーマッドの種子</String>
+  <String id="33726">ジェネレーター</String>
+  <String id="33727">放射器</String>
+  <String id="33728">ドア</String>
+  <String id="33729">ラボ</String>
+  <String id="33730">シールド生成器</String>
+  <String id="33731">シールド生成器</String>
+  <String id="33732">ブロックポスト</String>
+  <String id="33733">成分/内容</String>
+  <String id="33734">ハッキング</String>
+  <String id="33735">ハッキング</String>
+  <String id="33736">ハッキング</String>
+  <String id="33737">ハッキング</String>
+  <String id="33738">ハッキング</String>
+  <String id="33739">ハッキング</String>
+  <String id="33740">ハッキング</String>
+  <String id="33741">ハッキング</String>
+  <String id="33742">ラインラント巡洋艦</String>
+  <String id="33743">ラインラント巡洋艦</String>
+  <String id="33744">ラインラント砲艦</String>
+  <String id="33745">ラインラント砲艦</String>
+  <String id="33746">ラインラント砲艦</String>
+  <String id="33747">ピッツバーグという星のバーで、ハッチャーに会いましょう。</String>
+  <String id="33748">宇宙へ出航せよ</String>
+  <String id="33749">ミズーリ州に向かって進んでください。</String>
+  <String id="33750">上記の装置を選んでください。</String>
+  <String id="33751">遮蔽装置を取り付けて出航せよ</String>
+  <String id="33752">ウェイポイントへ向かえ</String>
+  <String id="33753">ウェイポイントへ向かえ</String>
+  <String id="33754">ウェイポイントへ向かえ</String>
+  <String id="33755">目に見えない状態のままで、望遠鏡に物理的な衝撃を与えてください。</String>
+  <String id="33756">ウェイポイントへ向かえ</String>
+  <String id="33757">ウェイポイントへ向かえ</String>
+  <String id="33758">ラインラントの駅に到着しましょう。</String>
+  <String id="33759">スフィアの内部に入り込んでください。</String>
+  <String id="33760">水門に到達しましょう。</String>
+  <String id="33761">水門を飛び越えてください。</String>
+  <String id="33762">次のゲートに向かって進んでください。</String>
+  <String id="33763">ウェイポイントへ向かえ</String>
+  <String id="33764">ウェイポイントへ向かえ</String>
+  <String id="33765">ウェイポイントへ向かえ</String>
+  <String id="33766">ウェイポイントへ向かえ</String>
+  <String id="33767">ウェイポイントへ向かえ</String>
+  <String id="33768">第二の水門を通過してください。</String>
+  <String id="33769">そこに向かって進んでください。</String>
+  <String id="33770">水門を飛び越えてください。</String>
+  <String id="33771">次のゲートに向かって進んでください。</String>
+  <String id="33772">ウェイポイントへ向かえ</String>
+  <String id="33773">ウェイポイントへ向かえ</String>
+  <String id="33774">ウェイポイントへ向かえ</String>
+  <String id="33775">ウェイポイントへ向かえ</String>
+  <String id="33776">ウェイポイントへ向かえ</String>
+  <String id="33777">ウェイポイントへ向かえ</String>
+  <String id="33778">指定されたオブジェクトを破壊してください。</String>
+  <String id="33779">急いで、現在位置から離れてください。</String>
+  <String id="33780">レーザーの影響を受けない範囲に出てください。</String>
+  <String id="33781">ノーマッドの種子を破壊せよ</String>
+  <String id="33782">ナイトメイド型の戦闘機を破壊し尽くせ。</String>
+  <String id="33783">スフィアのコアに侵入せよ</String>
+  <String id="33784">そこに向かって進んでください。</String>
+  <String id="33785">水門を飛び越えてください。</String>
+  <String id="33786">スフィアのコアへ向かえ</String>
+  <String id="33787">そこに向かって進んでください。</String>
+  <String id="33788">スフィアのコアに侵入せよ</String>
+  <String id="33789">ウェイポイントへ向かえ</String>
+  <String id="33790">ウェイポイントへ向かえ</String>
+  <String id="33791">ウェイポイントへ向かえ</String>
+  <String id="33792">ウェイポイントへ向かえ</String>
+  <String id="33793">基地のドアを壊してしまいましょう。</String>
+  <String id="33794">ウェイポイントへ向かえ</String>
+  <String id="33795">ウェイポイントへ向かえ</String>
+  <String id="33796">ウェイポイントへ向かえ</String>
+  <String id="33797">基地のドアを壊してしまいましょう。</String>
+  <String id="33798">ウェイポイントへ向かえ</String>
+  <String id="33799">ウェイポイントへ向かえ</String>
+  <String id="33800">ライターマンに向かってください。</String>
+  <String id="33801">ライターマンを殺してしまいなさい。</String>
+  <String id="33802">そのアシスタントを捕まえて、殺してしまいなさい。</String>
+  <String id="33803">そこに向かって進んでください。</String>
+  <String id="33804">ウェイポイントへ向かえ</String>
+  <String id="33805">ウェイポイントへ向かえ</String>
+  <String id="33806">ウェイポイントへ向かえ</String>
+  <String id="33807">ウェイポイントへ向かえ</String>
+  <String id="33808">そこに向かって進んでください。</String>
+  <String id="33809">水門を飛び越えてください。</String>
+  <String id="33810">実験室の方へ向かってください。</String>
+  <String id="33811">研究所のシールド用のジェネレーターを破壊しなさい。</String>
+  <String id="33812">研究室と接続を行ってください。</String>
+  <String id="33813">スフィアを離れてください。</String>
+  <String id="33814">ウェイポイントへ向かえ</String>
+  <String id="33815">そこに向かって進んでください。</String>
+  <String id="33816">水門を飛び越えてください。</String>
+  <String id="33817">ウェイポイントへ向かえ</String>
+  <String id="33818">ミズーリにドッキングせよ</String>
+  <String id="33819">戦闘が行われている場所に向かってください。</String>
+  <String id="33820">魚雷を破壊しなさい。</String>
+  <String id="33821">ボリショイ・オミクロンにあるジャンプホールに向かって進みます。</String>
+  <String id="33822">ジャンプホールをボリショイ・オミクロンで使用してください。</String>
+  <String id="33823">フリポート・トリニダトに向かってください。</String>
+  <String id="33824">自由港トリニダードにドッキングせよ</String>
+  <String id="33825">ミッション 6</String>
+  <String id="33826">任務目標:
+機密施設で進むラインラントの研究を中断させる。
+
+難易度:
+危険
+
+報酬:
+250,000クレジットです。</String>
+  <String id="33827">アイドル機能の設定方法</String>
+  <String id="33828">ハッチャーは、あなたに隠形装置を渡しました。その装置を、あなたの防御装置の場所に設置しなければなりません。
+
+もし、ウルトラブーツを装着せずに出撃した場合、そのミッションは失敗に終わってしまいます。</String>
+  <String id="33829">遮蔽装置</String>
+  <String id="33830">隠れ機能が有効になっています。どうしても、一定の時間が経過するまでその機能をオフにしてはいけません。そうでないと、ミッションは失敗に終わってしまいます。</String>
+  <String id="33831">パトロール隊</String>
+  <String id="33832">あなたは、敵のパトロール隊が見つける可能性のある地域に入っています。敵のトラックの動きに注意深く注意しましょう。それらは、あなたを発見することができる唯一の船です。もし敵のトラックが近づいてきたら、警告システムが作動します。
+
+アナリストたちによる、パトロールがある地域に関する報告書：
+
+基地の周囲には、望遠鏡が設置されている。このサブスペース内にいる間も、物理的なダメージを与えることは可能だ。もし望遠鏡を破壊すれば、敵のパトロールを引きつけることができ、そうすれば安心してスフィアに入ることができる。
+
+作戦をニューラルネットに読み込みますか？</String>
+  <String id="33833">ノーマッドがあるゾーン</String>
+  <String id="33834">戦闘に参加するためには、隠れている状態を解除する必要があります。デフォルトのキーの組み合わせは、Ctrl+Wです。
+
+この組み合わせは、設定で変更できます。そのためには、「マグナル・ルーチン」イベント用の2番目のボタンを、「見えない」に変更する必要があります。この組み合わせには、Ctrlキーも含まれている必要があります。
+
+アナリストたちによる、ノーマッドの存在する領域に関する報告書：
+
+下には、エネルギー室へと続く穴があります。もし発電機を壊してしまったら、緊急時にエネルギーが放出され、ノーマッドの種子を破壊したり、少なくとも損傷させたりする可能性があります。重要なのは、このエネルギーによって、あなたの船も損傷する可能性があるということです。ですから、エネルギー室から離れ、そのエネルギー光から逃れる必要があります。
+
+作戦をニューラルネットに読み込みますか？</String>
+  <String id="33835">スフィアのコア</String>
+  <String id="33836">あなたは核の近くに近づいています。レインランドの科学者が核内にいるかどうかについては、データがありません。いずれにせよ、誰も核から出て行かないようにしなければなりません。そうでなければ、任務は失敗に終わってしまいます。
+
+もし、あなたがその任務を遂行できない場合は、その難易度を低くして、簡単な任務に変えることができます。そうすれば、あなたが発見されたときに、目標がスフィアから離れるのも遅くなります。
+
+分析者たちによる、スフィアの核心についての報告書：
+
+核の周辺には、小さな実験室があります。そこにライターマンが隠れている可能性があります。事前に、その実験室のドアを破壊して、ロックをかけておくことをお勧めします。科学者の船のセンサーはあまり効力がないので、彼らの近くを飛び、気づかれないようにすることができます。近くの拠点には、センサーが設置されているので、最後にそこを破壊しましょう。そうしないと、すぐにあなたの存在が発覚してしまいます。その後、すぐにライターマンを攻撃しましょう。
+
+作戦をニューラルネットに読み込みますか？</String>
+  <String id="33837">ハッキング</String>
+  <String id="33838">パネルを破壊するためには、必要な色のブロックをすべて破壊する必要があります。
+
+さまざまなブロックを狙い、求める色を見つけ出しましょう。各ブロックは、求める色までの距離に応じて、さまざまな音を発します。その音のレベルは、最大、非常に高い、高い、平均的、低い、非常に低い、最小というものです。
+
+「最大値」と記されている色を見つけてください。そして、その色で表されているすべてのブロックを破壊してください。</String>
+  <String id="33839">魚雷</String>
+  <String id="33840">敵の艦船が、重い魚雷を使ってミズーリ号を攻撃しています。
+
+これらの魚雷を、あなたの砲兵で破壊しなければなりません。また、クルーズミサイルなど、どんなロケットでも使用することができます。魚雷は、そうしたロケットによって爆発する可能性があります。
+
+自分の盾で魚雷を撃ち落とそうとしてはいけません。そうすると、あなたは即座に破壊されてしまいます！</String>
+  <String id="33841">ハッチャー</String>
+  <String id="33842">アラリック</String>
+  <String id="33843">アラリック</String>
+  <String id="33844">ライターマン</String>
+  <String id="33845">フィン</String>
+  <String id="33846">デルタ 1</String>
+  <String id="33847">ラインラント巡洋艦</String>
+  <String id="33848">ラインラント巡洋艦</String>
+  <String id="33849">ラインラント砲艦</String>
+  <String id="33850">ラインラント砲艦</String>
+  <String id="33851">ラインラント砲艦</String>
+  <String id="33852">_</String>
+  <String id="33853">_</String>
+  <String id="33854">_</String>
+  <String id="33855">_</String>
+  <String id="33856">_</String>
+  <String id="33857">_</String>
+  <String id="33858">コミュニケーター</String>
+  <String id="33859">修理作業員</String>
+  <String id="33860">修理作業員</String>
+  <String id="33861">輸送</String>
+  <String id="33862">輸送</String>
+  <String id="33863">_</String>
+  <String id="33864">戦艦プリンス・オブ・ウェールズ</String>
+  <String id="33865">予約済みの輸送手段</String>
+  <String id="33866">宇宙へ出航せよ</String>
+  <String id="33867">ウェイポイントへ向かえ</String>
+  <String id="33868">ウェイポイントへ向かえ</String>
+  <String id="33869">スターラインの一味の船を破壊し尽くしなさい。</String>
+  <String id="33870">ビル・アイロンサイドを殺してしまえ。</String>
+  <String id="33871">ウェイポイントへ向かえ</String>
+  <String id="33872">指定のトレードレーンを使え</String>
+  <String id="33873">指定のトレードレーンを使え</String>
+  <String id="33874">オーダーの戦闘機を撃破せよ</String>
+  <String id="33875">指定のトレードレーンを使え</String>
+  <String id="33876">指定のトレードレーンを使え</String>
+  <String id="33877">指定のジャンプゲートを通過せよ</String>
+  <String id="33878">ウェイポイントへ向かえ</String>
+  <String id="33879">爆弾を適切なサイズに調整してください。</String>
+  <String id="33880">通信機に到達しましょう。</String>
+  <String id="33881">通信機のコアを破壊し、爆弾を投下してそれを爆発させることです。（注意し、適切な距離を保って行動してください。）</String>
+  <String id="33882">トルトゥグを離れてください。</String>
+  <String id="33883">待ち伏せ地点に到達しましょう。</String>
+  <String id="33884">交差する場所に到達しましょう。</String>
+  <String id="33885">装甲輸送車を攻撃しよう。</String>
+  <String id="33886">送電装置に近づき、その上に電力を転送してください。</String>
+  <String id="33887">その装甲輸送車を破壊しなさい。</String>
+  <String id="33888">アーティファクトを適切なものに選びましょう。</String>
+  <String id="33889">指定のジャンプホールへ向かえ</String>
+  <String id="33890">指定のジャンプホールを通過せよ</String>
+  <String id="33891">ウェイポイントへ向かえ</String>
+  <String id="33892">戦艦と接続を行ってください。</String>
+  <String id="33893">自分の宇宙船を改良し、宇宙へ飛び立ちましょう。</String>
+  <String id="33894">指定のトレードレーンを使え</String>
+  <String id="33895">惑星に着陸せよ</String>
+  <String id="33896">その暴徒たちを滅ぼしなさい。</String>
+  <String id="33897">ミッション 7</String>
+  <String id="33898">任務目標:
+ASFとの通信を回復する方法を見つけ、遺物を取り戻す。
+
+難易度:
+危険
+
+報酬:
+約束の250,000クレジット</String>
+  <String id="33899">超重量級の爆弾</String>
+  <String id="33900">自分の貨物室に、適切な爆弾を配置してください。
+
+爆弾は、あなたのエリア内の「弾薬」セクションに配置されます。
+
+コミュニケーターの近くに近づき、トランクから爆弾を投下してください。爆弾を投下する際は注意が必要です。爆弾が他の物体に触れると、爆発する可能性があります。
+
+爆弾を爆発させるためには、安全な距離まで離れてから、自軍の砲兵で爆弾を撃つ必要があります。爆弾は非常に広範囲にわたって爆発する性質を持っています。したがって、砲兵の最大射程距離で爆発させるか、ミサイルで爆発させるのが最適です。
+
+爆弾を選ぶ際は注意が必要です。どんなに小さな接触でも、爆弾が爆発する可能性があります。</String>
+  <String id="33901">作者より</String>
+  <String id="33902">その戦車には、あまりにも強力な防護シールドが装備されている。お前たちの砲では、そのシールドを突破することはできないだろう。
+
+もし、輸送機が電磁砲を頻繁に使用しすぎて、発電機が過熱してしまった場合、そのシールドは機能を停止することがあります。
+
+できるだけ、装甲車に近い位置にいることが大切です。そうすれば、装甲車がEMPを使って攻撃してくるのを防ぐことができます。
+
+常に、EMPの攻撃範囲内にいる必要があります。もしEMPの攻撃範囲を離れると、輸送用のジェネレーターが正常に機能しなくなります。</String>
+  <String id="33903">ロックフォード</String>
+  <String id="33904">ビル・アイロンサイド</String>
+  <String id="33905">ダーシー</String>
+  <String id="33906">バンディット 1</String>
+  <String id="33907">予約済みの輸送手段</String>
+  <String id="33908">戦艦プリンス・オブ・ウェールズ</String>
+  <String id="33909">戦艦プリンス・オブ・ウェールズ</String>
+  <String id="33910">戦艦プリンス・オブ・ウェールズ</String>
+  <String id="33911">水門の隔壁</String>
+  <String id="33912">起爆装置</String>
+  <String id="33913">起爆装置</String>
+  <String id="33914">起爆装置</String>
+  <String id="33915">起爆装置</String>
+  <String id="33916">起爆装置</String>
+  <String id="33917">起爆装置</String>
+  <String id="33918">起爆装置</String>
+  <String id="33919">起爆装置</String>
+  <String id="33920">起爆装置</String>
+  <String id="33921">起爆装置</String>
+  <String id="33922">起爆装置</String>
+  <String id="33923">起爆装置</String>
+  <String id="33924">エネルギー流</String>
+  <String id="33925">エネルギー流</String>
+  <String id="33926">エネルギー流</String>
+  <String id="33927">エネルギー流</String>
+  <String id="33928">エネルギー流</String>
+  <String id="33929">エネルギー流</String>
+  <String id="33930">エネルギー流</String>
+  <String id="33931">エネルギー流</String>
+  <String id="33932">フォート・ブッシュ</String>
+  <String id="33933">ジェファーソン要塞</String>
+  <String id="33934">アラモ要塞</String>
+  <String id="33935">フォート・スターマー</String>
+  <String id="33936">フォート・ロス</String>
+  <String id="33937">フォート・ノックス</String>
+  <String id="33938">戦艦オシリス</String>
+  <String id="33939">戦艦ミシシッピ</String>
+  <String id="33940">戦艦オシリス</String>
+  <String id="33941">リバティ巡洋艦</String>
+  <String id="33942">リバティ巡洋艦</String>
+  <String id="33943">リバティ巡洋艦</String>
+  <String id="33944">リバティ巡洋艦</String>
+  <String id="33945">リバティ巡洋艦</String>
+  <String id="33946">アバロン星のバーで、ダーシーと会いましょう。</String>
+  <String id="33947">宇宙へ出航せよ</String>
+  <String id="33948">戦艦プリンス・オブ・ウェールズにドッキングせよ</String>
+  <String id="33949">ミッションに備えて、すぐに飛び立ちましょう。</String>
+  <String id="33950">その場所を調査してみてください。</String>
+  <String id="33951">ウェイポイントへ向かえ</String>
+  <String id="33952">ウェイポイントへ向かえ</String>
+  <String id="33953">ウェイポイントへ向かえ</String>
+  <String id="33954">ウェイポイントへ向かえ</String>
+  <String id="33955">ウェイポイントへ向かえ</String>
+  <String id="33956">ウェイポイントへ向かえ</String>
+  <String id="33957">敵の戦闘機を破壊しなさい。</String>
+  <String id="33958">ウェイポイントへ向かえ</String>
+  <String id="33959">ウェイポイントへ向かえ</String>
+  <String id="33960">ウェイポイントへ向かえ</String>
+  <String id="33961">ウェイポイントへ向かえ</String>
+  <String id="33962">ウェイポイントへ向かえ</String>
+  <String id="33963">ウェイポイントへ向かえ</String>
+  <String id="33964">ウェイポイントへ向かえ</String>
+  <String id="33965">ウェイポイントへ向かえ</String>
+  <String id="33966">ウェイポイントへ向かえ</String>
+  <String id="33967">ウェイポイントへ向かえ</String>
+  <String id="33968">ウェイポイントへ向かえ</String>
+  <String id="33969">水門の隔壁を破壊してください。</String>
+  <String id="33970">ウェイポイントへ向かえ</String>
+  <String id="33971">ウェイポイントへ向かえ</String>
+  <String id="33972">ウェイポイントへ向かえ</String>
+  <String id="33973">ウェイポイントへ向かえ</String>
+  <String id="33974">ウェイポイントへ向かえ</String>
+  <String id="33975">ウェイポイントへ向かえ</String>
+  <String id="33976">ウェイポイントへ向かえ</String>
+  <String id="33977">ウェイポイントへ向かえ</String>
+  <String id="33978">ウェイポイントへ向かえ</String>
+  <String id="33979">ウェイポイントへ向かえ</String>
+  <String id="33980">ウェイポイントへ向かえ</String>
+  <String id="33981">ウェイポイントへ向かえ</String>
+  <String id="33982">ウェイポイントへ向かえ</String>
+  <String id="33983">ウェイポイントへ向かえ</String>
+  <String id="33984">トンネルを飛び抜けてください。</String>
+  <String id="33985">ウェイポイントへ向かえ</String>
+  <String id="33986">ウェイポイントへ向かえ</String>
+  <String id="33987">ウェイポイントへ向かえ</String>
+  <String id="33988">ウェイポイントへ向かえ</String>
+  <String id="33989">ウェイポイントへ向かえ</String>
+  <String id="33990">ウェイポイントへ向かえ</String>
+  <String id="33991">ウェイポイントへ向かえ</String>
+  <String id="33992">ウェイポイントへ向かえ</String>
+  <String id="33993">ウェイポイントへ向かえ</String>
+  <String id="33994">ウェイポイントへ向かえ</String>
+  <String id="33995">ウェイポイントへ向かえ</String>
+  <String id="33996">ウェイポイントへ向かえ</String>
+  <String id="33997">戦いに参加しましょう。</String>
+  <String id="33998">そのエネルギー源を破壊してしまいなさい。</String>
+  <String id="33999">ウェイポイントへ向かえ</String>
+  <String id="34000">ハッチャーの指示に従ってください。</String>
+  <String id="34001">ウェイポイントへ向かえ</String>
+  <String id="34002">惑星スプレイグに着陸せよ</String>
+  <String id="34003">ミッション 8</String>
+  <String id="34004">任務目標:
+ASF支配地域にあるIRA前哨基地の状況を調査する。
+
+難易度:
+普通
+
+報酬:
+50,000クレジット</String>
+  <String id="34005">戦艦は、すでにその場所に到着しています。</String>
+  <String id="34006">戦艦は、すでに任務の場所に到着しています。あなたも、自分の船を準備し、準備が整ったらすぐに出発できます。</String>
+  <String id="34007">エネルギーコラム</String>
+  <String id="34008">エネルギーコラムを攻撃しよう。それらは、ノーマッドの巣の赤道の周りに配置されている。</String>
+  <String id="34009">ミッションは完了しました。</String>
+  <String id="34010">このアーテフィクトは、うまく科学機関に送信されました。ミッションは完了しました。ハッチャーからの連絡を期待しています。</String>
+  <String id="34011">ダーシー</String>
+  <String id="34012">ハッチャー</String>
+  <String id="34013">リバティ巡洋艦</String>
+  <String id="34014">リバティ巡洋艦</String>
+  <String id="34015">リバティ巡洋艦</String>
+  <String id="34016">リバティ巡洋艦</String>
+  <String id="34017">リバティ巡洋艦</String>
+  <String id="34018">キク科の植物</String>
+  <String id="34019">センサー</String>
+  <String id="34020">戦艦武蔵</String>
+  <String id="34021">駆逐艦サラセン</String>
+  <String id="34022">駆逐艦モホーク</String>
+  <String id="34023">駆逐艦キプリング</String>
+  <String id="34024">駆逐艦マオリ</String>
+  <String id="34025">駆逐艦ヌビアン</String>
+  <String id="34026">駆逐艦キンバリー</String>
+  <String id="34027">駆逐艦ヴァイキング</String>
+  <String id="34028">駆逐艦ジュピター</String>
+  <String id="34029">駆逐艦ネプチューン</String>
+  <String id="34030">駆逐艦ウラヌス</String>
+  <String id="34031">駆逐艦マーズ</String>
+  <String id="34032">駆逐艦ヴィーナス</String>
+  <String id="34033">駆逐艦プルート</String>
+  <String id="34034">駆逐艦マーキュリー</String>
+  <String id="34035">駆逐艦サターン</String>
+  <String id="34036">駆逐艦モントローズ</String>
+  <String id="34037">駆逐艦マッケイ</String>
+  <String id="34038">駆逐艦ハヴォック</String>
+  <String id="34039">ブレトニア砲艦</String>
+  <String id="34040">ブレトニア砲艦</String>
+  <String id="34041">ブレトニア砲艦</String>
+  <String id="34042">ブレトニア砲艦</String>
+  <String id="34043">ブレトニア砲艦</String>
+  <String id="34044">ブレトニア砲艦</String>
+  <String id="34045">ブレトニア砲艦</String>
+  <String id="34046">ブレトニア砲艦</String>
+  <String id="34047">ブレトニア砲艦</String>
+  <String id="34048">ヨコハマ駅で情報提供者と会いましょう。オメガ-3にあります。</String>
+  <String id="34049">宇宙へ出航せよ</String>
+  <String id="34050">指定のトレードレーンを使え</String>
+  <String id="34051">指定のトレードレーンを使え</String>
+  <String id="34052">指定のジャンプホールへ向かえ</String>
+  <String id="34053">指定のジャンプホールを通過せよ</String>
+  <String id="34054">ウェイポイントへ向かえ</String>
+  <String id="34055">電車で到着するフォーミュレーションを入力してください。</String>
+  <String id="34056">列車の後をついて行きましょう。</String>
+  <String id="34057">センサーに到達しましょう。</String>
+  <String id="34058">できるだけ、センサーに近い位置にいるようにしてください。</String>
+  <String id="34059">敵のパトロールを阻止しなさい。</String>
+  <String id="34060">敵のパトロール部隊を破壊しろ。</String>
+  <String id="34061">ASF型砲艦を阻止してください。</String>
+  <String id="34062">ASF艦を撃破せよ</String>
+  <String id="34063">ASF型エスミンを阻止してください。</String>
+  <String id="34064">敵のエスミン艦を破壊しよう。</String>
+  <String id="34065">魚雷を阻止してください。</String>
+  <String id="34066">キクシードを入れたカプセルを手に入れてください。</String>
+  <String id="34067">ウェイポイントへ向かえ</String>
+  <String id="34068">戦艦武蔵にドッキングせよ</String>
+  <String id="34069">ミッション 9</String>
+  <String id="34070">任務目標:
+オーダーがASFの重要情報を入手するのを手伝う。
+
+難易度:
+困難
+
+報酬:
+オーダーによる約束の履行</String>
+  <String id="34071">エスミング級軍艦</String>
+  <String id="34072">エスミン級駆逐艦は、魚雷発射の準備をしています。彼らが発射する前に、あなたが彼らを破壊する必要があります。
+
+エスミン級戦艦の第一列のエンジンを破壊することができます。もし、そのエンジンが発射地点に到達できなければ、戦闘に参加することはできません。
+
+エスメインが戦闘位置に移動した後は、もはやそのエスメインのエンジンを攻撃することはできません。しかし、魚雷発射装置の取り付け部を損傷させることで、エスメインを戦闘から撤退させることは可能です。ただし、エスメインを完全に破壊することはできません。
+
+できるだけ多くのエスメイン級戦艦のピロンを破壊することが推奨されます。エスメイン級戦艦は多数存在します。エスメイン級戦艦が発射できる魚雷の数が少なくなれば、阻止しなければならない魚雷の数も少なくなります。
+
+もし、そのミッションを遂行することができない場合は、ロンセルを使って難易度を低くすることができます。その場合、クリサントムを破壊するために、より少ない魚雷を破壊する必要があります。</String>
+  <String id="34073">キム</String>
+  <String id="34074">マトメ</String>
+  <String id="34075">ダーシー</String>
+  <String id="34076">キク科の植物</String>
+  <String id="34077">ハイブリッド・リフト</String>
+  <String id="34078">キクの植え付け用機械</String>
+  <String id="34079">桜 1</String>
+  <String id="34080">桜 2</String>
+  <String id="34081">桜 3</String>
+  <String id="34082">桜 4</String>
+  <String id="34083">桜 5</String>
+  <String id="34084">鈴木 1</String>
+  <String id="34085">鈴木 2</String>
+  <String id="34086">鈴木 3</String>
+  <String id="34087">鈴木 4</String>
+  <String id="34088">鈴木 5</String>
+  <String id="34089">鈴木 1</String>
+  <String id="34090">鈴木 2</String>
+  <String id="34091">鈴木 3</String>
+  <String id="34092">鈴木 4</String>
+  <String id="34093">鈴木 5</String>
+  <String id="34094">柳 1</String>
+  <String id="34095">柳 2</String>
+  <String id="34096">柳 3</String>
+  <String id="34097">柳 4</String>
+  <String id="34098">柳 5</String>
+  <String id="34099">柳 1</String>
+  <String id="34100">柳 2</String>
+  <String id="34101">柳 3</String>
+  <String id="34102">柳 4</String>
+  <String id="34103">柳 5</String>
+  <String id="34104">駆逐艦サラセン</String>
+  <String id="34105">駆逐艦モホーク</String>
+  <String id="34106">駆逐艦キプリング</String>
+  <String id="34107">駆逐艦マオリ</String>
+  <String id="34108">駆逐艦ヌビアン</String>
+  <String id="34109">駆逐艦キンバリー</String>
+  <String id="34110">駆逐艦ヴァイキング</String>
+  <String id="34111">駆逐艦ジュピター</String>
+  <String id="34112">駆逐艦ネプチューン</String>
+  <String id="34113">駆逐艦ウラヌス</String>
+  <String id="34114">駆逐艦マーズ</String>
+  <String id="34115">駆逐艦ヴィーナス</String>
+  <String id="34116">駆逐艦プルート</String>
+  <String id="34117">駆逐艦マーキュリー</String>
+  <String id="34118">駆逐艦サターン</String>
+  <String id="34119">駆逐艦モントローズ</String>
+  <String id="34120">駆逐艦マッケイ</String>
+  <String id="34121">駆逐艦ハヴォック</String>
+  <String id="34122">ブレトニア砲艦</String>
+  <String id="34123">ブレトニア砲艦</String>
+  <String id="34124">ブレトニア砲艦</String>
+  <String id="34125">ブレトニア砲艦</String>
+  <String id="34126">ブレトニア砲艦</String>
+  <String id="34127">ブレトニア砲艦</String>
+  <String id="34128">ブレトニア砲艦</String>
+  <String id="34129">ブレトニア砲艦</String>
+  <String id="34130">ブレトニア砲艦</String>
+  <String id="34131">ドア</String>
+  <String id="34132">ハッキング</String>
+  <String id="34133">ハッキング</String>
+  <String id="34134">ハッキング</String>
+  <String id="34135">ハッキング</String>
+  <String id="34136">戦艦武蔵</String>
+  <String id="34137">戦艦武蔵</String>
+  <String id="34138">工具用プラットフォーム</String>
+  <String id="34139">工具用プラットフォーム</String>
+  <String id="34140">工具用プラットフォーム</String>
+  <String id="34141">工具用プラットフォーム</String>
+  <String id="34142">工具用プラットフォーム</String>
+  <String id="34143">工具用プラットフォーム</String>
+  <String id="34144">予約済みの輸送手段</String>
+  <String id="34145">予約済みの輸送手段</String>
+  <String id="34146">宇宙へ出航せよ</String>
+  <String id="34147">ウェイポイントへ向かえ</String>
+  <String id="34148">大きな雲のところまで到達しましょう。パトロールを避けて進みましょう。</String>
+  <String id="34149">ウェイポイントへ向かえ</String>
+  <String id="34150">そのドアを破壊してしまいなさい。</String>
+  <String id="34151">コントロールパネルを破壊してしまいましょう。</String>
+  <String id="34152">ダーシーとロキの仲間との待ち合わせ場所に到着しましょう。</String>
+  <String id="34153">クセノソスの拠点に向かってください。</String>
+  <String id="34154">その兵器のプラットフォームを破壊しなさい。</String>
+  <String id="34155">輸送手段の接続を確保してください。</String>
+  <String id="34156">輸送が来るのを待ちましょう。</String>
+  <String id="34157">輸送手段が戦闘地域を離れる際には、必ず保護措置を講じてください。</String>
+  <String id="34158">ウェイポイントへ向かえ</String>
+  <String id="34159">ウェイポイントへ向かえ</String>
+  <String id="34160">戦艦武蔵にドッキングせよ</String>
+  <String id="34161">ミッション 10</String>
+  <String id="34162">任務目標:
+ゼノス基地の刑務所から囚人を救出する。
+
+難易度:
+困難
+
+報酬:
+アラリックの解放と契約の履行。</String>
+  <String id="34163">ダーシー</String>
+  <String id="34164">ロキ 1</String>
+  <String id="34165">ロキ 2</String>
+  <String id="34166">ロキ 3</String>
+  <String id="34167">ロキ 4</String>
+  <String id="34168">オーディン 1</String>
+  <String id="34169">オーディン 2</String>
+  <String id="34170">オーディン 3</String>
+  <String id="34171">オーディン 4</String>
+  <String id="34172">オーディン 5</String>
+  <String id="34173">オーディン 6</String>
+  <String id="34174">予約済みの輸送手段</String>
+  <String id="34175">予約済みの輸送手段</String>
+  <String id="34176">戦艦武蔵</String>
+  <String id="34177">戦艦グナイゼナウ</String>
+  <String id="34178">戦艦武蔵</String>
+  <String id="34179">ジャンプゲート、ウィーンで</String>
+  <String id="34180">ジャンプゲート・ヴィ・シリウス</String>
+  <String id="34181">戦艦武蔵</String>
+  <String id="34182">研究用の容器</String>
+  <String id="34183">研究用の容器</String>
+  <String id="34184">研究用の容器</String>
+  <String id="34185">研究用の容器</String>
+  <String id="34186">研究用の容器</String>
+  <String id="34187">研究用の容器</String>
+  <String id="34188">研究用の容器</String>
+  <String id="34189">研究用の容器</String>
+  <String id="34190">研究用の容器</String>
+  <String id="34191">研究用の容器</String>
+  <String id="34192">研究用の容器</String>
+  <String id="34193">研究用の容器</String>
+  <String id="34194">研究用の容器</String>
+  <String id="34195">研究用の容器</String>
+  <String id="34196">研究用の容器</String>
+  <String id="34197">研究用の容器</String>
+  <String id="34198">エネルギー核 ノーマッド</String>
+  <String id="34199">ラインラント巡洋艦</String>
+  <String id="34200">ラインラント巡洋艦</String>
+  <String id="34201">ラインラント巡洋艦</String>
+  <String id="34202">ラインラント巡洋艦</String>
+  <String id="34203">クサリ駆逐艦</String>
+  <String id="34204">クサリ駆逐艦</String>
+  <String id="34205">クサリ駆逐艦</String>
+  <String id="34206">クサリ駆逐艦</String>
+  <String id="34207">ラインラント巡洋艦</String>
+  <String id="34208">ラインラント巡洋艦</String>
+  <String id="34209">ラインラント巡洋艦</String>
+  <String id="34210">クサリ駆逐艦</String>
+  <String id="34211">クサリ駆逐艦</String>
+  <String id="34212">ロックフォード</String>
+  <String id="34213">ヴィルヘルム</String>
+  <String id="34214">戦艦グナイゼナウ</String>
+  <String id="34215">宇宙へ出航せよ</String>
+  <String id="34216">指定のトレードレーンを使え</String>
+  <String id="34217">原宿にドッキングせよ</String>
+  <String id="34218">ロックフォードを追いかけてください。</String>
+  <String id="34219">ロックフォードを追いかけてください。</String>
+  <String id="34220">ロックフォードを追いかけてください。</String>
+  <String id="34221">ロックフォードを追いかけてください。</String>
+  <String id="34222">指定のジャンプゲートへ向かえ</String>
+  <String id="34223">指定のジャンプゲートを通過せよ</String>
+  <String id="34224">ウェイポイントへ向かえ</String>
+  <String id="34225">ウェイポイントへ向かえ</String>
+  <String id="34226">ウェイポイントへ向かえ</String>
+  <String id="34227">ラインラントの船を破壊し尽くせ。</String>
+  <String id="34228">ウェイポイントへ向かえ</String>
+  <String id="34229">ウェイポイントへ向かえ</String>
+  <String id="34230">指定のジャンプゲートを通過せよ</String>
+  <String id="34231">ウェイポイントへ向かえ</String>
+  <String id="34232">研究用の容器を破壊してしまいましょう。</String>
+  <String id="34233">ラインラントの旗を破壊し尽くせ。</String>
+  <String id="34234">戦艦武蔵にドッキングせよ</String>
+  <String id="34235">このアーティファクトを適切なものに選びましょう。</String>
+  <String id="34236">ウェイポイントへ向かえ</String>
+  <String id="34237">ウェイポイントへ向かえ</String>
+  <String id="34238">指定のジャンプゲートを通過せよ</String>
+  <String id="34239">指定のトレードレーンを使え</String>
+  <String id="34240">惑星スプレイグに着陸せよ</String>
+  <String id="34241">ミッション 11</String>
+  <String id="34242">任務目標:
+オーダーのロックフォード排除作戦に協力する。
+
+難易度:
+危険
+
+報酬:
+汚名の完全な返上</String>
+  <String id="34243">キム</String>
+  <String id="34244">ラムダ 1</String>
+  <String id="34245">ラムダ 2</String>
+  <String id="34246">ラムダ 3</String>
+  <String id="34247">エディソン・トレント</String>
+  <String id="34248">ラインラント巡洋艦</String>
+  <String id="34249">ラインラント巡洋艦</String>
+  <String id="34250">ラインラント巡洋艦</String>
+  <String id="34251">ラインラント巡洋艦</String>
+  <String id="34252">クサリ駆逐艦</String>
+  <String id="34253">クサリ駆逐艦</String>
+  <String id="34254">クサリ駆逐艦</String>
+  <String id="34255">クサリ駆逐艦</String>
+  <String id="34256">ラインラント巡洋艦</String>
+  <String id="34257">ラインラント巡洋艦</String>
+  <String id="34258">ラインラント巡洋艦</String>
+  <String id="34259">クサリ駆逐艦</String>
+  <String id="34260">クサリ駆逐艦</String>
+  <String id="34261">ロックフォード</String>
+  <String id="34262">ヴィルヘルム</String>
+  <String id="34263">戦艦グナイゼナウ</String>
+  <String id="34264">遊牧民の鍵</String>
+  <String id="34265">コハヤ号という技術的な船です。</String>
+  <String id="34266">シウンセンという技術的な船</String>
+  <String id="34267">ウラルという名前の技術船</String>
+  <String id="34268">フォート・ブッシュ</String>
+  <String id="34269">ジェファーソン要塞</String>
+  <String id="34270">アラモ要塞</String>
+  <String id="34271">フォート・スターマー</String>
+  <String id="34272">フォート・ロス</String>
+  <String id="34273">フォート・ノックス</String>
+  <String id="34274">カウンター</String>
+  <String id="34275">カウンター</String>
+  <String id="34276">オシリスのEMI</String>
+  <String id="34277">戦艦ロゴス</String>
+  <String id="34278">戦艦オシリス</String>
+  <String id="34279">ロゴスの盾を生成する装置</String>
+  <String id="34280">ロゴスの盾を生成する装置</String>
+  <String id="34281">ロゴスの伐採</String>
+  <String id="34282">ロゴスの伐採</String>
+  <String id="34283">ロゴス原子炉</String>
+  <String id="34284">戦艦陸奥</String>
+  <String id="34285">戦艦コネチカット</String>
+  <String id="34286">駆逐艦天城</String>
+  <String id="34287">駆逐艦金剛</String>
+  <String id="34288">巡洋艦オマハ</String>
+  <String id="34289">巡洋艦デラウェア</String>
+  <String id="34290">巡洋艦ユタ</String>
+  <String id="34291">戦艦長門</String>
+  <String id="34292">戦艦河内</String>
+  <String id="34293">戦艦バーモント</String>
+  <String id="34294">戦艦大和</String>
+  <String id="34295">戦艦土佐</String>
+  <String id="34296">戦艦伊勢</String>
+  <String id="34297">駆逐艦香取</String>
+  <String id="34298">駆逐艦敷島</String>
+  <String id="34299">駆逐艦富士</String>
+  <String id="34300">駆逐艦鎮遠</String>
+  <String id="34301">巡洋艦テネシー</String>
+  <String id="34302">巡洋艦モンタナ</String>
+  <String id="34303">戦艦オシリス</String>
+  <String id="34304">戦艦ネブカドネザル</String>
+  <String id="34305">戦艦ブラフマー</String>
+  <String id="34306">戦艦カドゥケウス</String>
+  <String id="34307">戦艦ヴィジラント</String>
+  <String id="34308">戦艦ガネーシャ</String>
+  <String id="34309">戦艦イカルス</String>
+  <String id="34310">戦艦アルタクセルクセス</String>
+  <String id="34311">戦艦ハンマー</String>
+  <String id="34312">戦艦オレゴン</String>
+  <String id="34313">戦艦ケンタッキー</String>
+  <String id="34314">戦艦シンシナティ</String>
+  <String id="34315">戦艦リオグランデ</String>
+  <String id="34316">予約済みの輸送手段</String>
+  <String id="34317">予約済みの輸送手段</String>
+  <String id="34318">宇宙へ出航せよ</String>
+  <String id="34319">指定のジャンプゲートへ向かえ</String>
+  <String id="34320">指定のジャンプゲートを通過せよ</String>
+  <String id="34321">ウェイポイントへ向かえ</String>
+  <String id="34322">ウェイポイントへ向かえ</String>
+  <String id="34323">その技術的な船を破壊し尽くしなさい。</String>
+  <String id="34324">ウェイポイントへ向かえ</String>
+  <String id="34325">ウェイポイントへ向かえ</String>
+  <String id="34326">ウェイポイントへ向かえ</String>
+  <String id="34327">ウェイポイントへ向かえ</String>
+  <String id="34328">ウェイポイントへ向かえ</String>
+  <String id="34329">ウェイポイントへ向かえ</String>
+  <String id="34330">クサリ戦艦のエンジンを破壊しなさい。</String>
+  <String id="34331">エンタープライズステーションの領域の中に入ってください。</String>
+  <String id="34332">ウェイポイントへ向かえ</String>
+  <String id="34333">ウェイポイントへ向かえ</String>
+  <String id="34334">ウェイポイントへ向かえ</String>
+  <String id="34335">ロゴスに到達しましょう。</String>
+  <String id="34336">オシリスという戦艦の到着をお待ちください。</String>
+  <String id="34337">ロゴスの盾の生成器を破壊しなさい。</String>
+  <String id="34338">ロゴスの指揮室を破壊し尽くせ。</String>
+  <String id="34339">ロゴスの原子炉を破壊しなさい。</String>
+  <String id="34340">輸送船の安全性を確保してください。</String>
+  <String id="34341">山本が捕らえられることを期待しています。</String>
+  <String id="34342">山本の配送がオシリスに到着するのをお待ちください。</String>
+  <String id="34343">戦艦オシリスにドッキングせよ</String>
+  <String id="34344">ミッション 12</String>
+  <String id="34345">任務目標:
+エンタープライズステーションとASF本部の破壊を阻止する。
+
+難易度:
+人類を救う。
+
+報酬:
+生き残ること</String>
+  <String id="34346">ハッチャー</String>
+  <String id="34347">ダーシー</String>
+  <String id="34348">アラリック</String>
+  <String id="34349">戦艦陸奥</String>
+  <String id="34350">戦艦コネチカット</String>
+  <String id="34351">駆逐艦天城</String>
+  <String id="34352">駆逐艦金剛</String>
+  <String id="34353">巡洋艦オマハ</String>
+  <String id="34354">巡洋艦デラウェア</String>
+  <String id="34355">巡洋艦ユタ</String>
+  <String id="34356">戦艦長門</String>
+  <String id="34357">戦艦河内</String>
+  <String id="34358">戦艦バーモント</String>
+  <String id="34359">戦艦大和</String>
+  <String id="34360">戦艦土佐</String>
+  <String id="34361">戦艦伊勢</String>
+  <String id="34362">駆逐艦香取</String>
+  <String id="34363">駆逐艦敷島</String>
+  <String id="34364">駆逐艦富士</String>
+  <String id="34365">駆逐艦鎮遠</String>
+  <String id="34366">巡洋艦テネシー</String>
+  <String id="34367">巡洋艦モンタナ</String>
+  <String id="34368">戦艦オシリス</String>
+  <String id="34369">戦艦ネブカドネザル</String>
+  <String id="34370">戦艦ブラフマー</String>
+  <String id="34371">戦艦カドゥケウス</String>
+  <String id="34372">戦艦ヴィジラント</String>
+  <String id="34373">戦艦ガネーシャ</String>
+  <String id="34374">戦艦イカルス</String>
+  <String id="34375">戦艦アルタクセルクセス</String>
+  <String id="34376">戦艦ハンマー</String>
+  <String id="34377">戦艦オレゴン</String>
+  <String id="34378">戦艦ケンタッキー</String>
+  <String id="34379">戦艦シンシナティ</String>
+  <String id="34380">戦艦リオグランデ</String>
+  <String id="34381">予約済みの輸送手段</String>
+  <String id="34382">予約済みの輸送手段</String>
+  <String id="34383">test</String>
+  <String id="34384">test</String>
+  <String id="34385">test</String>
+  <String id="34386">test</String>
+  <String id="34387">test</String>
+  <String id="34388">test</String>
+  <String id="34389">test</String>
+  <String id="34390">test</String>
+  <String id="34391">test</String>
+  <String id="34392">ジェネレーター</String>
+  <String id="34393">ジェネレーター</String>
+  <String id="34394">ジェネレーター</String>
+  <String id="34395">ジェネレーター</String>
+  <String id="34396">ジェネレーター</String>
+  <String id="34397">ジェネレーター</String>
+  <String id="34398">ジェネレーター</String>
+  <String id="34399">ジェネレーター</String>
+  <String id="34400">ジェネレーター</String>
+  <String id="34401">ジェネレーター</String>
+  <String id="34402">ジェネレーター</String>
+  <String id="34403">ジェネレーター</String>
+  <String id="34404">ジェネレーター</String>
+  <String id="34405">ジェネレーター</String>
+  <String id="34406">ジェネレーター</String>
+  <String id="34407">ジェネレーター</String>
+  <String id="34408">ジェネレーター</String>
+  <String id="34409">ジェネレーター</String>
+  <String id="34410">ジェネレーター</String>
+  <String id="34411">ジェネレーター</String>
+  <String id="34412">ジェネレーター</String>
+  <String id="34413">ジェネレーター</String>
+  <String id="34414">出口</String>
+  <String id="34415">クリーク</String>
+  <String id="34416">クリーク</String>
+  <String id="34417">クリーク</String>
+  <String id="34418">クリーク</String>
+  <String id="34419">クリーク</String>
+  <String id="34420">攻撃！</String>
+  <String id="34421">ジェネレーター</String>
+  <String id="34422">ジェネレーター</String>
+  <String id="34423">ジェネレーター</String>
+  <String id="34424">工具用プラットフォーム</String>
+  <String id="34425">工具用プラットフォーム</String>
+  <String id="34426">工具用プラットフォーム</String>
+  <String id="34427">工具用プラットフォーム</String>
+  <String id="34428">工具用プラットフォーム</String>
+  <String id="34429">工具用プラットフォーム</String>
+  <String id="34430">工具用プラットフォーム</String>
+  <String id="34431">工具用プラットフォーム</String>
+  <String id="34432">工具用プラットフォーム</String>
+  <String id="34433">工具用プラットフォーム</String>
+  <String id="34434">工具用プラットフォーム</String>
+  <String id="34435">工具用プラットフォーム</String>
+  <String id="34436">工具用プラットフォーム</String>
+  <String id="34437">工具用プラットフォーム</String>
+  <String id="34438">工具用プラットフォーム</String>
+  <String id="34439">工具用プラットフォーム</String>
+  <String id="34440">工具用プラットフォーム</String>
+  <String id="34441">工具用プラットフォーム</String>
+  <String id="34442">工具用プラットフォーム</String>
+  <String id="34443">工具用プラットフォーム</String>
+  <String id="34444">工具用プラットフォーム</String>
+  <String id="34445">工具用プラットフォーム</String>
+  <String id="34446">工具用プラットフォーム</String>
+  <String id="34447">工具用プラットフォーム</String>
+  <String id="34448">工具用プラットフォーム</String>
+  <String id="34449">工具用プラットフォーム</String>
+  <String id="34450">工具用プラットフォーム</String>
+  <String id="34451">工具用プラットフォーム</String>
+  <String id="34452">工具用プラットフォーム</String>
+  <String id="34453">工具用プラットフォーム</String>
+  <String id="34454">工具用プラットフォーム</String>
+  <String id="34455">戦艦オシリス</String>
+  <String id="34456">戦艦オシリス</String>
+  <String id="34457">スフィアのエネルギーの流れ</String>
+  <String id="34458">スフィアのエネルギーの流れ</String>
+  <String id="34459">ノーマッド戦艦</String>
+  <String id="34460">ノーマッド戦艦</String>
+  <String id="34461">ノーマッド戦艦</String>
+  <String id="34462">ノーマッド戦艦</String>
+  <String id="34463">ノーマッド戦艦</String>
+  <String id="34464">エネルギー源を内蔵した容器</String>
+  <String id="34465">スフィアの壁</String>
+  <String id="34466">スフィアの壁</String>
+  <String id="34467">スフィアの壁</String>
+  <String id="34468">スフィアの壁</String>
+  <String id="34469">戦艦オシリス</String>
+  <String id="34470">ノーマッドの種子</String>
+  <String id="34471">ノーマッドの種子</String>
+  <String id="34472">ノーマッドの種子</String>
+  <String id="34473">ノーマッドの種子</String>
+  <String id="34474">ノーマッドの種子</String>
+  <String id="34475">ノーマッドの種子</String>
+  <String id="34476">ノーマッドの種子</String>
+  <String id="34477">ノーマッドの種子</String>
+  <String id="34478">ノーマッドの種子</String>
+  <String id="34479">ノーマッドの種子</String>
+  <String id="34480">ノーマッドの種子</String>
+  <String id="34481">ノーマッドの種子</String>
+  <String id="34482">ノーマッドの種子</String>
+  <String id="34483">ノーマッドの種子</String>
+  <String id="34484">ノーマッドの種子</String>
+  <String id="34485">ノーマッドの種子</String>
+  <String id="34486">ノーマッドの種子</String>
+  <String id="34487">ノーマッドの種子</String>
+  <String id="34488">ノーマッドの種子</String>
+  <String id="34489">ノーマッドの種子</String>
+  <String id="34490">ノーマッドの種子</String>
+  <String id="34491">ノーマッドの種子</String>
+  <String id="34492">ノーマッドの種子</String>
+  <String id="34493">ノーマッドの種子</String>
+  <String id="34494">ノーマッドの種子</String>
+  <String id="34495">ノーマッドの種子</String>
+  <String id="34496">ノーマッドの種子</String>
+  <String id="34497">ノーマッドの種子</String>
+  <String id="34498">ノーマッドの種子</String>
+  <String id="34499">ノーマッドの種子</String>
+  <String id="34500">ノーマッドの種子</String>
+  <String id="34501">ノーマッドの種子</String>
+  <String id="34502">ノーマッドの種子</String>
+  <String id="34503">ノーマッドの種子</String>
+  <String id="34504">ノーマッドの種子</String>
+  <String id="34505">ノーマッドの種子</String>
+  <String id="34506">ノーマッドの種子</String>
+  <String id="34507">ノーマッドの種子</String>
+  <String id="34508">ノーマッドの種子</String>
+  <String id="34509">ノーマッドの種子</String>
+  <String id="34510">ノーマッドの種子</String>
+  <String id="34511">ノーマッドの種子</String>
+  <String id="34512">ノーマッドの種子</String>
+  <String id="34513">ノーマッドの種子</String>
+  <String id="34514">ノーマッドの種子</String>
+  <String id="34515">ノーマッドの種子</String>
+  <String id="34516">ノーマッドの種子</String>
+  <String id="34517">ノーマッドの種子</String>
+  <String id="34518">ノーマッドの種子</String>
+  <String id="34519">ノーマッドの種子</String>
+  <String id="34520">ノーマッドの種子</String>
+  <String id="34521">ノーマッドの種子</String>
+  <String id="34522">ノーマッドの種子</String>
+  <String id="34523">ノーマッドの種子</String>
+  <String id="34524">ノーマッドの種子</String>
+  <String id="34525">ノーマッドの種子</String>
+  <String id="34526">ノーマッドの種子</String>
+  <String id="34527">ノーマッドの種子</String>
+  <String id="34528">ノーマッドの種子</String>
+  <String id="34529">ノーマッドの種子</String>
+  <String id="34530">ノーマッドの種子</String>
+  <String id="34531">ノーマッドの種子</String>
+  <String id="34532">ノーマッドの種子</String>
+  <String id="34533">ノーマッドの種子</String>
+  <String id="34534">ノーマッドの種子</String>
+  <String id="34535">ノーマッドの種子</String>
+  <String id="34536">ノーマッドの種子</String>
+  <String id="34537">ノーマッドの種子</String>
+  <String id="34538">ノーマッドの種子</String>
+  <String id="34539">ノーマッドの種子</String>
+  <String id="34540">トンネルの隔壁</String>
+  <String id="34541">トンネルの隔壁</String>
+  <String id="34542">トンネルの隔壁</String>
+  <String id="34543">トンネルの隔壁</String>
+  <String id="34544">トンネルの隔壁</String>
+  <String id="34545">トンネルの隔壁</String>
+  <String id="34546">トンネルの隔壁</String>
+  <String id="34547">トンネルの隔壁</String>
+  <String id="34548">小惑星</String>
+  <String id="34549">小惑星</String>
+  <String id="34550">クリーク</String>
+  <String id="34551">ノーマッド戦艦</String>
+  <String id="34552">ノーマッド戦艦</String>
+  <String id="34553">ノーマッド戦艦</String>
+  <String id="34554">ノーマッド戦艦</String>
+  <String id="34555">ノーマッド戦艦</String>
+  <String id="34556">ノーマッド戦艦</String>
+  <String id="34557">ノーマッド戦艦</String>
+  <String id="34558">ノーマッド戦艦</String>
+  <String id="34559">ノーマッド戦艦</String>
+  <String id="34560">ブラックホール</String>
+  <String id="34561">ルートボックス</String>
+  <String id="34562">遊牧的な増殖体</String>
+  <String id="34563">遊牧的な増殖体</String>
+  <String id="34564">遊牧的な増殖体</String>
+  <String id="34565">ジェネレーター</String>
+  <String id="34566">ジェネレーター</String>
+  <String id="34567">ジェネレーター</String>
+  <String id="34568">ジェネレーター</String>
+  <String id="34569">ジェネレーター</String>
+  <String id="34570">ジェネレーター</String>
+  <String id="34571">ジェネレーター</String>
+  <String id="34572">工具用プラットフォーム</String>
+  <String id="34573">工具用プラットフォーム</String>
+  <String id="34574">工具用プラットフォーム</String>
+  <String id="34575">工具用プラットフォーム</String>
+  <String id="34576">工具用プラットフォーム</String>
+  <String id="34577">工具用プラットフォーム</String>
+  <String id="34578">工具用プラットフォーム</String>
+  <String id="34579">工具用プラットフォーム</String>
+  <String id="34580">工具用プラットフォーム</String>
+  <String id="34581">工具用プラットフォーム</String>
+  <String id="34582">工具用プラットフォーム</String>
+  <String id="34583">工具用プラットフォーム</String>
+  <String id="34584">戦艦ミズーリ</String>
+  <String id="34585">発砲</String>
+  <String id="34586">戦艦オシリス</String>
+  <String id="34587">宇宙へ出航せよ</String>
+  <String id="34588">ウェイポイントへ向かえ</String>
+  <String id="34589">ウェイポイントへ向かえ</String>
+  <String id="34590">レーザー装置の発電機を破壊しなさい。</String>
+  <String id="34591">ウェイポイントへ向かえ</String>
+  <String id="34592">ウェイポイントへ向かえ</String>
+  <String id="34593">ウェイポイントへ向かえ</String>
+  <String id="34594">ウェイポイントへ向かえ</String>
+  <String id="34595">ウェイポイントへ向かえ</String>
+  <String id="34596">ウェイポイントへ向かえ</String>
+  <String id="34597">ウェイポイントへ向かえ</String>
+  <String id="34598">ウェイポイントへ向かえ</String>
+  <String id="34599">ウェイポイントへ向かえ</String>
+  <String id="34600">ウェイポイントへ向かえ</String>
+  <String id="34601">そのエネルギー流を破壊しなさい。</String>
+  <String id="34602">そのエネルギー流を破壊しなさい。</String>
+  <String id="34603">ウェイポイントへ向かえ</String>
+  <String id="34604">ウェイポイントへ向かえ</String>
+  <String id="34605">エネルギーコンテナを破壊しなさい。</String>
+  <String id="34606">エネルギー核を選んでください。</String>
+  <String id="34607">ウェイポイントへ向かえ</String>
+  <String id="34608">ウェイポイントへ向かえ</String>
+  <String id="34609">オシリスにドッキングせよ</String>
+  <String id="34610">ウェイポイントへ向かえ</String>
+  <String id="34611">ウェイポイントへ向かえ</String>
+  <String id="34612">ウェイポイントへ向かえ</String>
+  <String id="34613">ウェイポイントへ向かえ</String>
+  <String id="34614">ウェイポイントへ向かえ</String>
+  <String id="34615">ウェイポイントへ向かえ</String>
+  <String id="34616">ウェイポイントへ向かえ</String>
+  <String id="34617">ウェイポイントへ向かえ</String>
+  <String id="34618">ウェイポイントへ向かえ</String>
+  <String id="34619">ウェイポイントへ向かえ</String>
+  <String id="34620">ウェイポイントへ向かえ</String>
+  <String id="34621">ウェイポイントへ向かえ</String>
+  <String id="34622">ウェイポイントへ向かえ</String>
+  <String id="34623">ウェイポイントへ向かえ</String>
+  <String id="34624">ウェイポイントへ向かえ</String>
+  <String id="34625">ウェイポイントへ向かえ</String>
+  <String id="34626">ウェイポイントへ向かえ</String>
+  <String id="34627">ウェイポイントへ向かえ</String>
+  <String id="34628">ウェイポイントへ向かえ</String>
+  <String id="34629">ウェイポイントへ向かえ</String>
+  <String id="34630">ウェイポイントへ向かえ</String>
+  <String id="34631">ウェイポイントへ向かえ</String>
+  <String id="34632">ウェイポイントへ向かえ</String>
+  <String id="34633">ウェイポイントへ向かえ</String>
+  <String id="34634">ウェイポイントへ向かえ</String>
+  <String id="34635">ウェイポイントへ向かえ</String>
+  <String id="34636">ウェイポイントへ向かえ</String>
+  <String id="34637">その仕切りを破壊してしまいましょう。</String>
+  <String id="34638">その仕切りを破壊してしまいましょう。</String>
+  <String id="34639">コアを破壊せよ</String>
+  <String id="34640">その仕切りを破壊してしまいましょう。</String>
+  <String id="34641">その仕切りを破壊してしまいましょう。</String>
+  <String id="34642">その仕切りを破壊してしまいましょう。</String>
+  <String id="34643">その仕切りを破壊してしまいましょう。</String>
+  <String id="34644">その仕切りを破壊してしまいましょう。</String>
+  <String id="34645">その仕切りを破壊してしまいましょう。</String>
+  <String id="34646">ナイトメイド型の戦闘機を破壊し尽くせ。</String>
+  <String id="34647">種子を破壊せよ</String>
+  <String id="34648">エネルギー核を選んでください。</String>
+  <String id="34649">ブラックホールの方へ向かってください。</String>
+  <String id="34650">この地域で、適切なナノボットやシールド用のバッテリーを選びましょう。</String>
+  <String id="34651">クリークへ向かえ</String>
+  <String id="34652">自分を守ってください！</String>
+  <String id="34653">ブラックホールからエネルギーを得てください。</String>
+  <String id="34654">クリーク上の、遊牧的な植生を破壊しなさい。</String>
+  <String id="34655">クリークの中を離れてください。</String>
+  <String id="34656">ミッション 13</String>
+  <String id="34657">任務目標:
+スフィアでロックフォードの計画を阻止する。
+
+難易度:
+人類を救う。
+
+報酬:
+生き残ること</String>
+  <String id="34658">ミッションは完了しました。</String>
+  <String id="34659">あなたは、『ナスレディア・ノーマッド』の主要なキャンペーンを成功裏に終えました！しかし、それであなたの使命は終わったわけではありません。これから何が起こるかは、まだわかりません！
+
+主人公は、謎めいた救世主に引き寄せられました。そして、将来、彼はブラックホールの中にいた間に、世界で何が起こったかについて、多くのことを知ることになります。実際、多くのことが起こりました。なぜなら、プレイヤーはミラー星のような効果を得て、ブラックホールに入ってから10年後に未来へと送り込まれたからです！
+
+この主人公がこれからどうなるのか、またどんな冒険に巻き込まれるのかを知りたいですか？それなら、サイトやプロジェクトの説明書に記載されている方法で、このプロジェクトを支援してください。ご存知の通り、このプロジェクトの作業の大部分は一人の人間によって行われています。それは大変な努力です。ですから、作者は、皆さんがこのプロジェクトを続けるためのモチベーションを与えてくれることを願っています。
+
+現在は、シリウスの主要な世界で飛行を続けることができます。ただし、外部の世界や遊牧民が住む世界は、現在は利用できません。それらの世界はまだ改善中であり、そこでは退屈な状況になるでしょう。ですから、主要な世界で飛行を続け、自分の船をさらに発展させていき、将来のアップデートを待つことができます。良い飛行を！</String>
+  <String id="34660">ブラックホールからのエネルギーの集積</String>
+  <String id="34661">エネルギーの塊を攻撃し、得られた濃縮されたエネルギーを集めて、ナブールのエネルギー核にブラックホールのエネルギーを与えましょう。</String>
+  <String id="34662">ブラックホールのエネルギー</String>
+  <String id="34663">エネルギーの塊</String>
+  <String id="34664">エネルギーの塊</String>
+  <String id="34665">エネルギーの塊</String>
+  <String id="34666">エネルギーの塊</String>
+  <String id="34667">エネルギーの塊</String>
+  <String id="34668">エネルギーの塊</String>
+  <String id="34669">エネルギーの塊</String>
+  <String id="34670">エネルギーの塊</String>
+  <String id="34671">エネルギーの塊</String>
+  <String id="34672">エネルギーの塊</String>
+  <String id="34673">エネルギーの塊</String>
+  <String id="34674">エネルギーの塊</String>
+  <String id="34675">エネルギーの塊</String>
+  <String id="34676">エネルギーの塊</String>
+  <String id="34677">エネルギーの塊</String>
+  <String id="34678">エネルギーの塊</String>
+  <String id="34679">エネルギーの塊</String>
+  <String id="34680">エネルギーの塊</String>
+  <String id="34681">エネルギーの塊</String>
+  <String id="34682">エネルギーの塊</String>
+  <String id="34683">エネルギーの塊</String>
+  <String id="34684">エネルギーの塊</String>
+  <String id="34685">エネルギーの塊</String>
+  <String id="34686">エネルギーの塊</String>
+  <String id="34687">エネルギーの塊</String>
+  <String id="34688">エネルギーの塊</String>
+  <String id="34689">エネルギーの塊</String>
+  <String id="34690">エネルギーの塊</String>
+  <String id="34691">エネルギーの塊</String>
+  <String id="34692">エネルギーの塊</String>
+  <String id="34693">エネルギーの塊</String>
+  <String id="34694">エネルギーの塊</String>
+  <String id="34695">エネルギーの塊</String>
+  <String id="34696">エネルギーの塊</String>
+  <String id="34697">ハッチャー</String>
+  <String id="34698">ダーシー</String>
+  <String id="34699">アラリック</String>
+  <String id="34700">アルファ 1</String>
+  <String id="34701">アルファ 2</String>
+  <String id="34702">アルファ 3</String>
+  <String id="34703">アルファ 4</String>
+  <String id="34704">アルファ 5</String>
+  <String id="34705">エディソン・トレント</String>
+  <String id="34706">クリーク</String>
+  <String id="34707">クリーク</String>
+  <String id="34708">戦艦ミズーリ</String>
+  <String id="34709">発砲</String>
+  <String id="34710">戦艦オシリス</String>
+  <String id="33331">ミッション 1. ベルリン、ブランデンブルク前哨基地</String>
+  <String id="32000">ミッション 1. シグマ13、ガス採掘船マクデブルク</String>
+  <String id="33332">ミッション 1. シグマ8、小惑星帯</String>
+  <String id="32100">ミッション 1. 惑星ベルリン</String>
+  <String id="33333">ミッション 2. オメガ15、ジャンカー</String>
+  <String id="33334">ミッション 2. オメガ15、パニッシャーとの合流</String>
+  <String id="33335">ミッション 2. オメガ15、コルセア基地強襲</String>
+  <String id="32200">ミッション 2. ビスマルク、戦艦シャルンホルスト</String>
+  <String id="33336">ミッション 3. ケーニヒスベルクに接近</String>
+  <String id="33337">ミッション 3. ケーニヒスベルクのシールド崩壊</String>
+  <String id="32300">ミッション 3. シグマ8、シュタルケステーション</String>
+  <String id="33338">ミッション 4. ベルリン、ケルンステーション</String>
+  <String id="33339">ミッション 4. シグマ8、フォーブスへのジャンプホール</String>
+  <String id="32400">ミッション 4. ミュンヘン、惑星ノルトルフ</String>
+  <String id="33340">ミッション 5. フォーブス、密輸品倉庫</String>
+  <String id="33341">ミッション 5. シグマ17、輸送船オメガ9</String>
+  <String id="33342">ミッション 5. シグマ17、研究ステーション爆発</String>
+  <String id="33343">ミッション 5. シグマ17、戦艦グリフィン</String>
+  <String id="32500">ミッション 5. 惑星フォーブス</String>
+  <String id="33344">ミッション 6. スフィアに接近</String>
+  <String id="33345">ミッション 6. スフィア、最初のエアロック通過後</String>
+  <String id="33346">ミッション 6. スフィア、ノーマッド区域</String>
+  <String id="33347">ミッション 6. スフィアのコア</String>
+  <String id="33348">ミッション 6. 研究所</String>
+  <String id="32600">ミッション 6. ニューヨーク、惑星ピッツバーグ</String>
+  <String id="33349">ミッション 7. マルタ、ビル・アイアンサイド発見</String>
+  <String id="33350">ミッション 7. オミクロン・マイナー、破壊工作前</String>
+  <String id="33351">ミッション 7. オミクロン・マイナー、輸送船迎撃</String>
+  <String id="32700">ミッション 7. マルタ、自由港トリニダード</String>
+  <String id="33352">ミッション 8. リバティ哨戒部隊</String>
+  <String id="32800">ミッション 8. 惑星アヴァロン</String>
+  <String id="33353">ミッション 9. シリウス、戦闘機の哨戒部隊</String>
+  <String id="33354">ミッション 9. シリウス、砲艦の哨戒部隊</String>
+  <String id="33355">ミッション 9. シリウス、駆逐艦隊</String>
+  <String id="32900">ミッション 9. オメガ3、横浜ステーション</String>
+  <String id="33356">ミッション 10. ゼノス、主星雲の内部</String>
+  <String id="33357">ミッション 10. ゼノス、基地付近</String>
+  <String id="33000">ミッション 10. ゼノス星系、戦艦武蔵</String>
+  <String id="33358">ミッション 11. オーダー本部、バビロンステーションの戦い</String>
+  <String id="33359">ミッション 11. ウィーンステーション、ロックフォードが遺物を強奪</String>
+  <String id="33100">ミッション 11. オメガ7、戦艦武蔵</String>
+  <String id="33360">ミッション 12. ASF本部、ブッシュ砦宙域の戦い</String>
+  <String id="33361">ミッション 12. プロメテウス、戦艦ロゴス無力化</String>
+  <String id="33200">ミッション 12. シリウス、惑星スプレイグ</String>
+  <String id="33362">ミッション 13. スフィア、クリーク復活</String>
+  <String id="33363">ミッション 13. オメガ13、繭</String>
+  <String id="33364">ミッション 13. オメガ13、第二の繭</String>
+  <String id="33365">ミッション 13. オメガ13、第二の繭の後</String>
+  <String id="33366">ミッション 13. ブラックホール</String>
+  <String id="33300">ミッション 13. スフィア付近、戦艦オシリス</String>
+  <String id="45001">*個人日誌:
+時間をかけて、日記を書いてみましょう。これは、フリーランスの人々にとって、流行っているテーマです。宇宙では危険が伴います。自分の宇宙船が爆発してしまう可能性があります。でも、何か記録として残すためには、黒い箱のそばに、読むことができる日記を置いておくしかありません。何かを書いてみましょう。まさに、人生を変える絶好の機会です。今は、すでに船に乗ることを待っているところです。</String>
+  <String id="45002">*個人日誌:
+おそらく、その日記には、何らかの背景があるはずです。正直なところ、私はまるで別の現実の中で生きているような気がします。何かをしているとき、その名前や人々のことを思い出します。もしかすると、別の現実では、それらが少し違っていたかもしれません…私の名前はエディソン・トレントです。私が一度も会ったことのない母が、なんと、あの無名の戦争の英雄の名前を娘に付けることにしたのです。長い間、私たちはそれを単なる話だと思っていました。つまり、50年前にエディソン・トレントという人がいて、彼にはジュニという恋人がいて、そしてキングが彼らを守っていたという話です。そして、私が生まれたその地域の何人かの人々は、「あの絵に描かれているその英雄に似ている」と思い始めました。そして、その人物の名前をそのまま使うことにしました。今では、彼らは私をその人物と間違えることがよくあります。実際、私とその人物には似ている点があります。だから、私は今、ずっと間違われている状態です。もしかすると、私がその人物そのものなのかもしれません。そして、残念ながら、そうではありません。彼ではありません。そうであってほしいですよね。もちろんです！</String>
+  <String id="45003">*個人日誌:
+これは、フリーランスになるという私の最初の試みではありません。私が行った場所では、ほとんどの人がフリーランスになっていました。私と友人のアラリックは、すぐに飛行学校に通いましたが、彼のキャリアはうまくいきました。私たちもまあまあうまく飛行できましたが、私には運がなく、荷物を失ってしまい、お金を失ってしまいました。カリフォルニアで住んでいる私は、どうやって借金を返済するかを考えていました。最近は、地元のバーテンダーに仕事をしていました。彼は単純な注文しか受け付けておらず、支払い額は少なかったですが、安定していました。今は、借金を完済したので、再び新しいキャリアを始めることができます。ちょうどその時、アラリックと連絡が取れました。彼は、面白い仕事があると言っています。その点については、彼が何らかの秘密機関で働くのが好きな人間だということは疑いありません。しかし、今回の仕事は、単純なものではないはずです。なぜなら、彼は私に飛行機をくれると約束したからです。ええ、単純な飛行機ですが、でも、それで飛ぶことができるのです。</String>
+  <String id="45004">*個人日誌:
+チャーター便の輸送というのは、本当に楽しいものです。隣には、なんとなく怪しい雰囲気の男たちが座っていました。彼らは何か怪しい話をしていました。きっと、彼らは単なる密輸業者に過ぎないのでしょう。ディクシーギャングの仲間ではないでしょう。どうやら、何も問題は起こらなかったようです。海賊たちに捕まることはありませんでした。警察でさえ、その事件を調査することはありませんでした。</String>
+  <String id="45005">*個人日誌:
+マクデブルクというのは、本当にひどい場所です。そこで人々はどうやって生活しているのでしょうか。幸い、私はそこに長く留まることはありません。アラリックは、地元のバーで私を待っていると約束してくれました。彼がどんな仕事を提案してくるか、見てみましょう。</String>
+  <String id="45006">*個人日誌:
+今日、アラリックはとても親切でした。彼は、以前から話していた自分の古い船を私に渡してくれました。その船は、かつて彼の叔父が乗っていたものです。彼はその船を「グラン・トリノ」と呼んでいました。なぜそう呼んだのかはわかりません。当時としては、それはかなり古い船でした。今ではなおさらです。でも、エンジンや発電機はちゃんと動いているようです。飛ぶことはできるでしょう。もう少し様子を見てみます。もしかすると、すぐに何かを交換する必要があるかもしれません。例えば、より強力なフォースアップを取り付けることで、エンジンの弱さを補うことができるかもしれません。もしこのレアな機体がベルリンに到着したら、私は本当に幸運な人になれるでしょう。</String>
+  <String id="45007">*個人日誌:
+シグマ-13。飛行は正常です。パイロットはいません。トレードレーンも正常に機能しています。ジャンプゲートも作動しています。しかし、ベルリンに向かう途中で何か問題が発生しました。何らかの対テロ作戦が行われているようです。みんなを検査しているようです。私は無害ですが、それでも快適ではありません。もし、私が何か余計なことを書いてしまったら、その後で、あなたがヒマラヤ山脈の駅から来た人間ではないと証明しようとしても無駄だよ。</String>
+  <String id="45008">*個人日誌:
+そして、それがあのテロリストたちです！攻撃的な連中です。なぜか、彼らは一隻の巡洋艦を破壊してしまったのです。そして、そのテロリストたちを操っているのは、何者かの地元の人物です。なぜ彼がこんなことをするのか、興味深いですね。その巡洋艦には、間違いなく地元の軍人たちが乗っていました。もし、何か特別な称号を得たいと思っているなら、その後で彼に感謝の言葉を述べることはできないでしょう。どうやら、彼にはとても大きな計画があるようです。</String>
+  <String id="45009">*個人日誌:
+私たちは、ビスマルクのもとへ連行されるべき、その二人の男を見つけました。見た感じ、悪い人たちではありません。普通の商人に見えます。そのうちの年上の男は、少し口ごもり気味ですが、それもほとんど気づかれない程度です。ベルリン市内を自由に歩く時間はあまりありませんでした。とても大きな工業都市です。価格を覚えておく必要があります。もしかすると、後でここで何か工業用の製品を購入して、それを他の場所で再販するということもできるかもしれません。</String>
+  <String id="45010">*個人日誌:
+ここで、私たちはテロリストであるディトリヒを連れて行くことについて話し合ったけど、やはり何も理解できなかった。彼は、反対派の人間としては、かなり攻撃的な人物だった。でも、もし私に地元の政治に関与しないようにという頼みがあったのなら、私はそうしまないつもりです。私がより気になるのは、こんなに内陸のような場所に、無事に到達できるということです。これは良いことではありません。</String>
+  <String id="45011">*個人日誌:
+私たちが連れて行く子供たちは、とても無知なんです。私たちは彼らに、「商業路を通って飛んでいけ」と言います。それは安全な方法ですし、少なくとも、すぐに助けを呼べるからです。でも、彼らはアステロイドの方向に飛んでいきます！また、彼らは、運んでいる荷物についてはほとんど何も話しません。あるいは、シュタルケに向かう途中で、誰かが待っていることを知っているようです。最も面白いのは、彼らが小惑星のそばでも待ち受けられていたことです。状況はかなり厳しく、前哨地もとても遠くにありました。でも、何とかやり過ごすことができました。もちろん、私の頭の中では、もし私が窒息してしまったら、船のジェネレーターが完全に破壊されてしまうと思われました。でも、何とか持ちこたえました。これからも進み続けます。</String>
+  <String id="45012">*個人日誌:
+アラリックは、私がルツを警察に頼んで助けを求めることを間違った行動だと書いてきました。しかし、私はアラリックの意見に同意しません。ルツの飛行能力は、私の方がずっと優れています。でも、ルツは飛ぶことが全くできません。私は、ルツが誰かをぶつけてしまうか、あるいは、私よりも早く燃やされてしまうのではないかと心配していました。アデルマールならまだしも、彼には鎧があるから大丈夫だ。でも、どうやら最も難しいのはこれからだ。願わくば、そうであってほしい。これからは、警察がどこにでもいるはずだ。もう、誰も昼間に襲撃するようなことはできないだろう。もちろん、もしまたあのテロリストの仲間が現れたら、それは別だ。</String>
+  <String id="45013">*個人日誌:
+荷物は届けられました。ビスマルクのバーで、人々と少し話をしました。総額としては、まずまずの金額を支払いました。やはり、彼らが何を運んでいたのか気になります。ルツォは、私の乗る船が気に入らなかったようです。まずは自分の船で飛ぶ練習をしてみたらどうでしょうか。しかも、彼はまだ批判を続けています。でも、アラリックの意見に同意します。私の船も、何もできないということです。ただし、今すぐに船の各要素を改善できるということを忘れてはいけません。ジェネレーターは確かに弱いかもしれませんが、もっと強力なものにすることができます。また、シールドも同様です。何度も試してみる必要があります。ただ、何よりも重要なのは、船の中で最も重要なものがジェネレーターであるということを常に忘れてはいけません。もし、強力なエンジンや、弱い発電機を持っているシールドを使うなら、その幸運を手にしても、遠くまで飛ぶことはできないでしょう。ですから、機器の選択には注意が必要です。でも、どうやら、パイロットからいくつかの装置を手に入れることができそうです。その中には、自分が使えるものがあるかもしれません。あとは、その機器を修理するだけです。</String>
+  <String id="45014">*個人日誌:
+私は、落ち着いて治療を続けています。すると、名前がヴィルヘルムという奇妙な人物から、何かわからないテキストメッセージが届きます。彼は、ラインラントの戦艦で任務を与えてほしいと呼びかけています。どうやら、彼は軍人なようです。そして、軍人はお金をたくさん払ってくれます。</String>
+  <String id="45015">*個人日誌:
+このヴィルヘルムは、なかなかの達人ですね。策略を巡らせて、私のKPCのメッセージを消してしまいます。しかし、実際の課題は、単純なものです。何かをどこかで見つけて、ヴィルヘルムのところに持ち帰る必要があります。探すべき場所や情報を知っている情報提供者もいます。私の役割は、ラインラントの肩章を隠さないことです。実際、それほど難しいことではありません。</String>
+  <String id="45016">*個人日誌:
+鉱山の共同体です。今日は、鉱夫として活動しましょう。こういった拠点では、何かを発見する必要があります。アステロイドから白金の塊を手に入れるまでは、降下許可は与えられません。それほど難しいことではありません。アステロイドの塊を破壊すればいいのです。もし、私のインターフェースが、この小惑星が正しいと表示されたら、必要なプラチナの塊を見つけるまで、ずっと掘り続けます。そうすれば、すぐに採掘船に乗ることができます。まだ、なぜ彼らがそうするのか理解できません。おそらく、あなたに何らかの試練を与えようとしているのでしょう。そうすれば、誰も無駄に時間を費やすことはないでしょう。そして、どのコミュニティでも同じです。ガスを生産する人々や、ゴミを処理する人々の場合も同じです。何も変わりません。唯一面白いのは、破壊行為に関することです。そこでは、必要な色のボタンを押して、地域のパネルを開ける必要があります。私にとって最も簡単なのは、地雷原の破片の中から鍵を見つけることです。ほとんどの人は、そのキーがインターフェース上に表示されていることを知りません。遠くの物体をスキャンし、Tキーを使って物体を選びます。青いマークが付いている物体を見つけて、そこに飛んでいきます。その後、キーを手に入れて、現地の基地に着陸します。聞いたところによると、とても絶望的なフリーランスの人々が、手で全ての船を探しているそうです。ニュースでは、黒人掘り労働者たちが発掘作業中に地雷に巻き込まれて死亡したと報じられていました。そういう絶望的な冒険好きな人々のことを忘れてはいけません。</String>
+  <String id="45017">*個人日誌:
+典型的な、ノートパソコンを持ったヒッカン系プログラマーです。これが私たちのジャコボです。でも、彼は実際に優秀な情報収集能力を持っていて、ヴィルヘルムという名前の影響も受けているようです。そこで、彼はすぐに必要な部品を集めて、私にそれを見せてくれました。さあ、出発しましょう。</String>
+  <String id="45018">*個人日誌:
+最初は、ジャコボという言葉にあまり注意を払わなかった。つまり、ヴィルヘルムは遠くに座って、他の人に汚い仕事を任せるのが好きなんだろうと思った。でも、その仕事は本当に汚いものだった！まるで、機械の油で汚れているような状態だった。なぜなら、私たちを迎えたのはジャンカーたちだったからだ。彼らの数はとても多かった。でも、私は彼らをみんな倒すことができた。必要な船を見つけました。そこから黒い箱を取り出し、ヴィルヘルムのもとに持って行きます。ちなみに、ジャコボは、将来何か仕事を提供してくれるように、私の連絡先を残しておくように頼みました。面白そうですね。まさに、社会的なつながりというものですよね。</String>
+  <String id="45019">*個人日誌:
+会った時、ヴィルヘルムは全ての武器を身につけていました。戦闘に備えて、ラインラントの軍艦たちが整っていました。彼らが準備をしたのは無駄ではありませんでした。私の黒い箱の中から、彼らは何かを発見したのです。ヴィルヘルムは私にも参加するように勧めました。もう迷っていましたが…でも、社会的なつながりもあるからです。もし今助けを提供すれば、明日はその倍の恩恵を受けることができる。だから、飛び出すことにした。どうやってラインラントの人々が行動するか、見てみよう。</String>
+  <String id="45020">*個人日誌:
+私たちは、いくつかの倉庫を捜索しました。多くの海賊たちが逃げ出しました。私たちは、小さな海賊たちを捕らえることができましたが、トラックは逃げてしまいました。どうやら、これは失敗だったようです。しかし、ヴィルヘルムは愚か者ではありません。彼は、そのトラックを追跡するために偵察員を派遣しました。その偵察員は、うまく彼を追いかけ、最終的に何か基地を見つけました。そう、まさにその通りです。ラインラントの戦士が叫びました。「基地が見えます、基地が見えます！」私たちは一団となって、その偵察員を助けに向かいました。</String>
+  <String id="45021">*個人日誌:
+ここにある海賊の基地は、実際にかなり堅固なものです。その周囲には大砲が配置されており、私の任務は、その基地を無力化することでした。敵の数も多かったし、大砲も強力でした。でも、何とかやり抜くことができました。その後、ヴィルヘルムの部下たちが魚雷を発射し、その基地を完全に破壊しました。今のところ、海賊たちは、この地域の人々をこれ以上悩ませることはないでしょう。どうやら、私の任務は完了したようです。しかし、ヴィルヘルムは、私にシャルンホルストに戻るようにと頼みました。このような提案を断る理由はないと思います。</String>
+  <String id="45022">*個人日誌:
+シャルンホルストで、私を迎えたのは、ラインラント出身の偉大な将軍、ライヒマンでした。とても重要な人物です。禿頭で、脳内にネットワークが接続されているようでした。どうやら、彼は直接、自分の艦隊に命令を下しているようでした。彼はとても親切でしたが、最後にはヴィルヘルムに対して、私の報酬を倍にしてくれるように頼みました。なんて素晴らしい将軍なんだろう！社会とのつながりがしっかりしている。もしこのような状況が続けば、もう単なるラインラントのフリーランスではなく、実際には将軍になれるだろう。まあ、当然のことだよね！将軍になる人は他にいるのか？いないのか？それなら、私が最初の人になるわけだ！</String>
+  <String id="45023">*個人日誌:
+ヴィルヘルムが再び連絡を取ってきました。今回は、珍しい場所で任務を実行するという提案です。シグマ-8システム、シュタルケ基地です。どうやら、何か面白いことを計画しているようです。</String>
+  <String id="45024">*個人日誌:
+ヴィルヘルムは、地元の指導者であるハスラーという人物を紹介してくれました。彼らはディートリヒを見つけ、今いる場所を攻撃しようとしています。その場所は、私が知らない、ケーニヒスベルクという名前の星系にある、廃墟と化した駅です。そんな駅の名前は聞いたことがありませんが、レーゲンスブルクの廃墟については聞いたことがあります。かつて、ラインラント地方では、その場所でクサリと一緒に楽しい騒ぎが起こったことがあります。ただし、ケーニヒスベルクの駅は誰も破壊しませんでした。その後、ディートリヒがそこに住むようになりました。ですから、私たちの仕事は、彼をそこから追い出すことです。</String>
+  <String id="45025">*個人日誌:
+ここには、レインランドの艦隊全体が集結しているようです。まさに大規模な作戦ですね。私とハスラーは、機動性の高い破壊部隊を担当します。主力艦隊が到着する前に、その施設の運営を妨害してみましょう。実際、この作戦はかなり危険なものです。願わくば、彼らがフリランセラーを雇ったのは、単に彼を利用するためではないことを願います。もちろん、以前もそういうことがあったことを忘れてはいけません。</String>
+  <String id="45026">*個人日誌:
+ハスラーには、ケーニヒスベルクにあるその穴を開けるための、興味深い装置があります。どこでそれを手に入れたのか、知りたいですね。もし、それがアデルマールから運んできた荷物だったら、面白いでしょうね。でも、それは本当に偶然の一致です。でも、将来、私も同じような装置が必要になるかもしれません。</String>
+  <String id="45027">*個人日誌:
+さて、ここがケーニヒスベルクです。このシステムに侵入する際、私たちはシステムの防御者たちと戦わなければなりませんでした。そのため、敵は私たちの存在をすでに知っており、すぐにシールドを充電し始めています。ケーニヒスベルクのシールドは実際に非常に強力です。もちろん、なぜこんなに巨大なシールドを持っているのか、それがわかればいいのですが。そこには、一隻の艦隊が収容できるほどのスペースがあり、さらに、補給品を運ぶための別の2隻の商船も収容できるだろう。おそらく、この盾がそれほど大きいのは、そのためなのでしょう。それが、この盾の利点でもあり、欠点でもある。初期段階では、この盾はあまり強くないため、まだ、その生成器を攻撃することができる。私は最初のジェネレーターの方に向かっている。一方、第二の襲撃者のグループは、第二のジェネレーターを破壊しに行った。もうすぐ、ディートリヒにとって悪い日が来るだろう。</String>
+  <String id="45028">*個人日誌:
+私たちは最初のジェネレーターを破壊しましたが、ディートリヒはそんなに簡単な人物ではありませんでした。彼はいつも変わり者で、策略家のような人物でした。だから彼は私たちを騙して、二つ目のジェネレーターも破壊してしまいました。ちなみに、会話から判断すると、彼とハスラーはかつて仲間だったようです。幸いなことに、ハスラーは脱走するつもりはないようです。ですから、私たちは略奪行為を続けるしかありません。そこにはきっと、多くの海賊やディートリヒの部下たちが待ち構えているでしょう。でも、どちらにせよ、私たちが彼らを全滅させることでしょう。</String>
+  <String id="45029">*個人日誌:
+ガンマンたちよ！そして、ヴィルヘルムとライヒマンも到着した。盾が弱まる間に、私たちは海賊たちを追い払うことができた。その後、敵軍は逃げ出した。ケーニヒスベルクの全軍が四方に散り散りになった。ディートリヒもその中にいた。私には、その悪党を追いかけるという任務が与えられた。ある瞬間、ディートリヒはブレーキを踏み、車を回して私たちに攻撃を仕掛けました。その時、彼の部隊が運転するトラックは、そのまま走り続けていました。それは非常に奇妙なことでしたが、とりあえずはディートリヒをどう対処するかを考えなければなりません。彼には、一時的なスーパーメガシールドがあるようですので、それを破壊しようと試みる必要があります。ディートリヒがまだ弱い間は、私は依然として彼の船の追加装備を破壊することができます。もし彼のスポイラーを破壊すれば、彼は砲台やミサイル発射装置を失うことになります。そうなれば、彼を破壊するのはずっと簡単になります。試してみるべきです。</String>
+  <String id="45030">*個人日誌:
+ディートリヒ、もうダメだ！その素晴らしい防御システムも、彼を救うことはできなかった。しかし、ライヒマンは、トラックが去ってしまったことを明らかに喜んでいなかった。だから、ハスラーは叱られたけど、私たちは一緒にトラックの後を追いかけて行った。私は、成功するとは全く思っていない。なぜなら、ディートリヒを長時間かけて追いかけていたし、トラックを狙うような計画は誰も立てていなかったからだ。まさにその通りです！</String>
+  <String id="45031">*個人日誌:
+私の判断は正しかった。トラックは逃げてしまった。今、私たちは現地の基地に向かっている。ええ、直接、海賊たちのもとに向かうつもりです。どうやら、ハスラーにはとても良い人脈があるようです。海賊たちでさえも彼を恐れているのですから。</String>
+  <String id="45032">*個人日誌:
+これが、社会的なつながりというものです。ミッションを遂行し、ディートリヒを殺しました。もう、英雄になれるわけです。しかし、そのトラックのせいで、私に支払われるべきお金は全額支払われない予定です。2コペイカしか渡されていないのに、ハスラーはこれを解決すると約束しました。彼に任せておきましょう。どうせ、また私は無視されてしまうだけです。正直なところ、もう、そういう優しくて親切な将軍たちを信じる気にはなれない。何か方法を考えて、アラリックと連絡を取って、もっと面白い仕事を見つけなければならない。ラインラントでの成功したキャリアについては、もう自信がない。</String>
+  <String id="45033">*個人日誌:
+ジャコボからのメッセージです。急いで助けを求めています。彼はミュンヘン星系のある惑星にいるようです。急いで向かいます。彼はとても不安そうでした。奇妙ですね。</String>
+  <String id="45034">*個人日誌:
+今、私はジャコボが不安に思っている理由がわかりました。彼は当局の監視下にいるようです。私がそのバーに入った時、そこにはラインダントの軍人たちがたくさんいました。私はジャコボを見つけることができました。彼は、ラインダントから逃げ出し、いくつかの重要な書類を運ぶのを手伝ってほしいと懇願しました。やっとのことで、私は同意しました。彼は報酬を約束していましたし、その少年を捨てることもしたくありませんでした。うまくいけば、パトロールをすり抜けることができるでしょう。</String>
+  <String id="45035">*個人日誌:
+ジャコボは、本当に自殺を望む人間です。彼はドロマーダーを購入しました。ええ、彼の動機には同意します。彼の古い船はすでに古くなっていましたが、ドロマーダーは静かで安全な乗り物です。でも、せめて戦闘機くらいは購入できたはずですよね。</String>
+  <String id="45036">*個人日誌:
+私たちの目的地はもう決まっています。ジャコボは愚かにも、クサリに向かうのではなく、直接ラインラント地方に向かうことにしました。私も彼と同意できます。日本のジャンプゲートでは、追跡される可能性がありましたが、彼を説得してジャンプホールを見つけようとすることは必要でした。結局、私たちはビスマルクですぐに捕まってしまいました。今、どこかのクレイトマイヤーが私たちを直接ケルン駅へと導いています。どうか、処刑台には連れて行かれないことを願います。でも、もう何も驚くことはありません。</String>
+  <String id="45037">*個人日誌:
+ええ、結局は絞首刑になってしまったわ。幸い、ハスラーとアラリックが駆けつけてきて、護衛たちを倒してくれました。ただ、古い戦艦ヴォタンを壊さなければならなかったのは残念です。インターフェースのマークがなければ、ずっとその戦艦を分解し続けていただろう。</String>
+  <String id="45038">*個人日誌:
+私たちは、ほぼビスマルクを離れてしまった。飛行している間、ハスラーは、ケーニヒスベルクで行われていた特別作戦の参加者たちが逮捕されるか、または阻止されることになるという陰謀について話してくれました。ハスラーはそのことを調べ上げ、アラリックを見つけ出しました。そして、彼らはケルンに到着し、そこで私を見つけることができると知ったのです。彼らはちょうどいいタイミングで来てくれました。さもなければ、私のその黒い引き出しの中に入っているその日記を探さなければならなかったでしょう。</String>
+  <String id="45039">*個人日誌:
+待ち伏せです！シグム-8の上には、すでにレイランド級巡洋艦を率いる部隊が待ち構えています。今、その部隊を破壊しなければなりません。ええ、私たちは飛行学校で、このような戦術についても訓練を受けています。彼の弱点を狙って攻撃しなければなりません。船首、砲塔、そしてエンジンです。そうすれば、彼はすぐに機能を失ってしまいます！これらの目標は、インターフェース上に表示されていますが、実際には、それらを明確に示す方が簡単です。そうすれば、ロケットも必要な方向に向かって飛ぶことになります！</String>
+  <String id="45040">*個人日誌:
+巡洋艦は、どうやらほぼ無事で済んだようです。しかし、その時、レンドンダーたちがジャコボを迎え撃ちました。私は、ドロマデアというのは、とても不安定な船だと知っていました。悲しいことですが、ジャコボが私の船のコンピューターに、運ばれる書類を二つ分保存しておいたのは正しい判断でした。その時、ハスラーはこのニュースに対して、どうも適切に反応できなかった。彼は、それが実際にはディートリヒのトラックから出てきた書類なのだろうと思っているのかもしれない。何が起こってもいい。しかし、もう引き下がるわけにはいかない。もし私が止まったら、すぐに軍人たちに捕まってしまうだろう。だから、急いでここからリバティへ向かわなければならない。できるだけ早く行動しなければならない。</String>
+  <String id="45041">*個人日誌:
+私たちはもうフォーブスに到着していました。途中で、海賊たちが私たちの邪魔をしました。その後、ハスラーは自分の持っている「楽しい装置」を使って、私たちをジャンプホールを通ってリバティへと送りました。ハスラー自身は一緒に飛ぶことを拒否しました。それは奇妙なことでしたが、彼が無事でいればいいと思います。でも、これはもう彼の個人的な問題です。フォーブスでは、ジャコボから情報を受け取った人と連絡を取った。その人はハッチャーという人物だった。彼女はフォーブスの惑星にあるバーで私たちを招待してくれた。断るわけにはいかないよね！</String>
+  <String id="45042">*個人日誌:
+ジャコボの死による悲しみはありましたが、その移動自体も大変な苦労でした。今では、私はラインラントや比較的安全な場所から遠く離れています。そして、アラリックと一緒にこの移動をするために、私たちは良い報酬を得ました。最初は、私は全てが好きでした。しかし、その後、アラリックの顔に浮かんでいるその満足そうな笑みの理由を尋ねてみることにしました。すると、そのハッチャーは地元の秘密警察のために働いていることがわかりました。またしても、ヴィルヘルムのような策略家です。私はまた失敗しました。まるで地獄から飛び出してきたような気分でした。もう、安心して平和に暮らせるはずだったのに…。そして、またしても、私の元に、また一つの天才的な発想が浮かんできます。しかし、アラリックは、ヘッチャーが非常に秘密厳重な諜報機関で働いていると言っています。もしかすると、それはエディソン・トレントの冒険話で言及されていた「オーダー」と関係があるのかもしれません。どうやら、どこでも、オーダーの黄金時代は過去のことであり、今ではそれは単なる古い伝説に過ぎないと書かれているようです。でも、そうではないかもしれませんね。時間が証明してくれるでしょう。</String>
+  <String id="45043">*個人日誌:
+ハッチャーが再び電話をかけてきました。彼女によると、彼女はその文書を調べてみたそうです。文書の内容はとても良いものですが、ハッチャーの周りの人々は、その文書の内容を完全に理解するにはあまりにも愚かすぎるそうです。そのため、ハッチャーは、この文書の内容を理解できるような、有能な学者を見つけてほしいと頼んでいます。でも、今では、彼女が誰のために働いているのかがわかります。それはオーダーではなく、アライアンスの何らかのセキュリティサービスです。ええ、それはリバティのセキュリティサービスではありません。でも、もしかすると、これはまだオーダーと関係があるのかもしれませんね。ちょっと様子を見てみましょう。ハッチャー自身も、ASFのマークが付いた自分の身分証明書を使えば、何か問題が起きたときに、どのドアの鍵も簡単に手に入るだろうと述べています。まあ、今のところはテロリストを倒す必要はないので、この任務はとても簡単で魅力的に思えます。試してみる価値がありますね。</String>
+  <String id="45044">*個人日誌:
+第一の原則です。私が停車しなければならないデトロイト駅は、すべて閉鎖されています。停車することはできません。私はアラリックに助けを求めました。彼は、海賊のもとに行って、その場所で鍵について何か情報を得るように勧めました。そこで私はモントゴメリー倉庫に向かいました。そこは悪い場所です。きっと、そこには何か情報があるはずです。</String>
+  <String id="45045">*個人日誌:
+モントゴメリーで、私はある男を見つけました。その男は、あちこちの鍵を壊しているようでした。私は、デトロイトで重要な物を忘れてしまったふりをして、彼らの検査を乗り越えて、その重要な物を手に入れようとしました。その男は、親切にも、仲間の倉庫の住所を教えてくれました。これで、任務が簡単になりました。今問題なのは、これらの仲間たちがどれほど悪質な人物かということです。</String>
+  <String id="45046">*個人日誌:
+そして、その仲間たちはとても悪い人たちでした！どうやら、彼らの友人も、これが初めてではないようです。彼らは私の到着を快く受け入れませんでした。しかし、その時、ハッチャーが現れて、私に海賊たちを処理するのを手伝ってほしいと頼みました。でも、私はまだ鍵を手に入れる必要があります。ここには密輸品を保管している倉庫があるようです。その内部の内容物を排出するためには、まずそのドアを開けなければなりません。そのためには、まず下部にある3つの倉庫を破壊する必要があります。その後、核心部分に入り、そこを爆発させる必要があります。仕方がないので、とにかく行動しましょう。</String>
+  <String id="45047">*個人日誌:
+核心部分は爆発しました！鍵は私の手元にあります。ハッチャーと一緒に、私たちはデトロイトへ向かいました。どうやら、この能力試験には無事合格したようです。ただ、彼女は私の暗示を理解できなかったようですが、とにかく、その女性はうまくやったとみなしましょう。これで、あとは、その科学者を見つけて、彼をその文書のそばに連れて行くだけです。そうすれば、彼が顕微鏡を使って、その文書を詳しく調べることができるでしょう。</String>
+  <String id="45048">*個人日誌:
+実際、ASFの記章はちゃんと機能しているんです！最初は地元のバーテンダーが警戒していましたが、その記章を見ると、すぐにマンドレイク教授のことを正確に伝えてくれました。教授はクラーク駅に住んでいます。その駅はシグム17に位置しています。つまり、隣のシステムです。ハッチャーを連れて、前に進みましょう！</String>
+  <String id="45049">*個人日誌:
+何かが繰り返されているような感覚があります。まるで、黒い猫が私のそばを素早く走り抜けていくようです。クラーク駅は閉鎖されています！どうやら、そこにも行くしかないようです。その時、私たちの近くで奇襲を受けた輸送手段からメッセージが届きました。そちらに助けに行きましょう。どうか、その輸送手段が私たちがクラーク号に乗るのに役立つかどうかはわかりません。でも、人を救うことは絶対に必要です！</String>
+  <String id="45050">*個人日誌:
+ビンゴ！運送業者は、私たちが乗り降りするのを手伝ってくれるでしょう。今は、その運送業者をクラークまで運ばなければなりません。人間関係や親切、礼儀正しさは、いつでも役立ちます。必ずしも、単に手を振るだけでは済まないわけではありません。</String>
+  <String id="45051">*個人日誌:
+私には、一体何が起こっているのか全くわかりません。しかし、その輸送機は何か問題のあるものを駅に運んできてしまい、その結果、駅が爆発してしまったのです！破片があちこちに飛び散り、その破片の中には救助用のカプセルが埋め込まれていました。マンドレイクがそのようなカプセルに乗り込むことができたことを願っています。課題は簡単です。破片を攻撃し、カプセルを破壊して、それらを船内に運び込むだけです。私は、マンドレイクだけでなく、他の科学者たちも救うべきだと思います。</String>
+  <String id="45052">*個人日誌:
+今、私は、なぜハッチャーがリバティでの利益相反問題を心配していたのかを理解しました。私たちは妨害されようとしていました。そして、私は逮捕されようとしていました！今、私は、なぜこれがアライアンスのセキュリティ部門の仕事なのかを理解しました。なぜなら、リバティには、アライアンスのセキュリティ部門とは何の関係もないからです！私の考えでは、そのサービスはオーダーとは全く関係がないようです。まるで、使い捨ての布切れのようなものです。しかし、すべての遊牧民の神々に感謝します。ちょうど、私に手錠をかけようとしたその時、目に見えない場所からラインラントの船が現れ、私を殺そうとしました。そして、リバティのパイロットたちにとっても、私は魅力的な獲物だったので、彼らは私と別れることを望まなかったのです。私たちがラインラントの人々と戦っている間、地元のコマンダー、ティルトンから、上層部からの電話がかかってきました。つまり、ASFはかなり重要な存在なので、ハッチャーは急いで私に、ティルトンが気が変わるまで、その戦場から離れるように要求しました。私も彼女の意見に完全に同意しました。</String>
+  <String id="45053">*個人日誌:
+それでも、ASFは「オーダー」と関連しています。実際には、それを「断片」と呼ぶ方が適切でしょう。でも、今日の出来事を考えると、それは「哀れな断片」と呼ぶ方が適切でしょう。どうやら、ラインラントの秘密警察の方が、リバティのASFよりも権力を持っているようです。でも、彼らはやはり、ノーマッドやアーティファクト、その他の異星人のものを何かを操作しているようです。実際のところ、私はまだ何も理解していませんが、仕事の対価としてお金をもらえました。それに、またしても、私のことについての話が、決して冗談ではないことが証明されました。もちろん、それは嬉しいことですが、これらの冒険が実際には命にとってどれほど危険かなんて、私は全く考えもしませんでした。</String>
+  <String id="45054">*個人日誌:
+ハッチャーが再び連絡を取ってきました。どうやら、彼らは自分たちの科学者たちとの問題を解決したようです。彼女は私をマンハッタン星系内のピッツバーグという惑星に呼び寄せました。</String>
+  <String id="45055">*個人日誌:
+ピッツバーグのバーで、私はハッチャーだけでなく、アラリックも見つけました。彼女は、レインランドの人々がその場所で何か危険なことをすることがないように、あるスフィアを封鎖する手術を私たちに提案しました。私も彼女の意見に同意する。というのも、実際にラインラントへの遠征が、ノーマッドに問題を引き起こす原因となったからです。今のところ、状況はまずまずです。</String>
+  <String id="45056">*個人日誌:
+ええ、ハッチャーは、もちろん嘘をついているだけです。最初は、単にゲームを遊ぶだけだと言っていましたが、今はプレイリストを変えてしまい、またしても忍者や暗殺者としてのゲームを始めているのです。今回は、単に暗殺者として行動するだけでは不十分です。まず、非常に危険な隠形装置を身につけなければなりません。そして、レインランドの人々の群れをすり抜けて、さらにどこかに忍び込み、誰かを殺さなければなりません。アラリックは、これが非常に有益な作戦だと考えています。しかし、私は、私たちはもうあまりにも遠くまで進みすぎていると思います。正直、私はもう少し時間をかけて、少しずつお金を集めることも考えていました。しかし、アラリックのために、今は急ぐ必要はありません。それに、ハッチャーはすでに私たちにあまりにも多くの秘密情報を提供してしまいました。ですから、今は前に進むしかありません。そして、彼女はこの作戦のために、とても多くのお金を提示してくれました。でも、私はもう、そのお金を手に入れることができるかどうか、自信がありません。</String>
+  <String id="45057">*個人日誌:
+私たちは、とても奇妙なシステムの中にいるようです。ハッチャーがアラリックに伝えた情報によると、私たちは、異星人の立方体で構成されている何か奇妙な空間に入ることになるようです。その空間は、まるで地上のファラオの墓のような外観をしています。ピラミッドがあり、そのピラミッドから墓へと続く通路があるようです。ただ、今回はピラミッドへの入り口を守っているのは、ラインラントの人々の群れです。ハッチャーは、特別な戦略を使って進むことを提案しました。そうした戦略によって、困難な状況から抜け出す方法が考えられています。でも、私はいつでも、無理やり進むこともできます。例えば、この場所では、パトロールが巡回しています。もし、パトロールに見つからなければ、何の問題もなく、安心して飛行することができます。ここには、合計で5つのパトロールがあります。1つはスフィアの内部にあり、2つはハンブルクの造船所の周りにいます。残りの2つは、スフィアの内部にあるトンネルを通って移動しています。</String>
+  <String id="45058">*個人日誌:
+私たちはトンネルを通り抜けました。その場所はとても不気味でした。そこにある巨大な彫刻たちのせいで、心がずいぶん冷たくなりました。レインランドの研究所を見つけましたが、まずはライターマン教授を殺さなければなりません。その後で、さらに遠くまで行かなければなりません。それは私の仕事になるでしょう。一方、アラリックは、どうやってその研究所の防壁を突破するかを考えているでしょう。</String>
+  <String id="45059">*個人日誌:
+さあ、今こそ、勇敢に行動できる時です。ノーマッド！たくさんのノーマッドがいます。彼らは、何かの穀物の周りを飛んでいます。そのため、地元の防御システムが私の飛行を妨げています。まったく、困ったことです。もし、ノーマッドを直接攻撃すれば、船を破壊できます。あるいは、戦略を使うこともできます。ここから下には、何か発電機があるようです。その発電機を破壊すると、ノーマッドが損傷してしまいます。ただし、最も重要なのは、自分自身がそのエネルギーによって傷つかないことです。粒を破壊するときは、その粒がノーマッドの船を作り出す能力を持っていることを忘れてはいけません。ですから、粒をできるだけ早く破壊すれば、対抗するノーマッドの数を減らすことができます。</String>
+  <String id="45060">*個人日誌:
+穀物はすべて破壊されてしまった。これから先へ進むしかない。道は開いているので、それが私を目的地へと導いてくれるはずだ。ちょっと気になるのは、その核心にあるスフィアの中に何があるかということ…ハッチャーのデータによると、ここには2つの拠点があるようだ。一方にはライターマンの小さな基地があり、もう一方には彼の助手たちの基地がある。もし私がライターマンを驚かせたら、彼らは必ずアシスタントを助けに送り出すだろう。ここでは壁があまりにも厚すぎて、助けを求める信号を送ることはできない。だから、ライターマンを阻止するだけでなく、アシスタントが自分の仲間たちのところに到達するのを防がなければならない。そうしないと、私とアラリックはラボを清掃するのに間に合わないだろう。だから、急いで行動しなければならない。最悪の場合でも、私はその戦略を利用することができます。</String>
+  <String id="45061">*個人日誌:
+アサシンの任務は完了しました。今はアラリックのもとに戻る時です。そして、今は何もいない…ただ、レーザーの真ん中に、奇妙な球形の物体が置かれているだけです。</String>
+  <String id="45062">*個人日誌:
+私たちは実験室を出ました。アラリックは素早く爆発物を隠しました。私はそのアーティファクトを手に入れました。その奇妙な鍵と、有名なプロテアスの本です。その鍵については、それがスフィアへの入り口を開くためのものだということは理解できます。でも、なぜ彼らはその本を持っていたのでしょうか？しかし、これらはすべて貴重なアーティファクトであり、実験室も破壊されてしまったので、私はリスクを冒すことはしなかったのです。どうか、すべてが私の側にあってほしい。そうすれば、ハッチャーも喜ぶだろう。</String>
+  <String id="45063">*個人日誌:
+私は、任務が終わったと思っていましたが、実際にはそうではありませんでした。敵の魚雷掃海艇が近づいているという信号音が聞こえました。今は、魚雷を破壊するための爆雷や、他のどんなミサイルでも使う必要があります。そうすれば、魚雷を簡単に破壊できます。</String>
+  <String id="45064">*個人日誌:
+奇妙なことが起きています。どうやら、その魚雷からは逃げられたようですが、ミズーリはまだスフィアを離れることができません。ですから、私はデルタグループと一緒に自分の足で行くように命じられました。そうすれば、アートファクターを失うことはないでしょう。</String>
+  <String id="45065">*個人日誌:
+捕まりました…着きました。</String>
+  <String id="45066">*個人日誌:
+長い間不在だった後、再び日記に戻ります。ここでは、一連の出来事が起こりました。つまり、私はあの「オーディナル・オーダー」と出会ったのです。ただし、私は囚人として捕らえられてしまいました。奇跡的に逃げ出すことができました。でも、すべては順調に進んでいました。最初は、私たちが「スフィアシステム」から出ようとした時に捕まってしまったのです。それは、ナヴフードノソールという名前の戦艦でした。私たちは戦艦に乗せられ、その部屋に閉じ込められました。その後、シードという名前の士官が現れ、自分を二重のスパイだと名乗りました。彼は私たちに服を与え、自分の船で戦艦を離れることを許しました。しかし、アートファクターは私たちに渡しませんでした。そうでなければ、彼は職を失うことになっていたでしょう。でも、それでもこれが最善の選択肢です。そこで終わってしまうと思っていました。しかし、デルタグループの人たちは、私を全く喜ばせてくれませんでした。報酬も全く期待できない状態です。今は完全に無価値な状態です。だから、もしリバティに戻ったら、私の皮を剥がされるでしょう。だから、何かしなければなりません。アートファクターを手に入れて、それをハッチャーに持ってきてもらうしかない。でも、どうやって？彼らの居場所がわからない。だから、とりあえず現地での仕事をして、お金を貯めることにした。また、あるビル・アイロンサイドに対する暗殺任務が与えられている。間違っていなければ、彼は半合法のチェヴィクで働いている人だ。しかし、彼らもまたリバティの敵であるため、私は心配する必要はありません。殺してしまえば、それで済むのです。</String>
+  <String id="45067">*個人日誌:
+正しいことだと思います。フリポルタでのバーメンバーたちを信頼してはいけないのです。外の世界ではなおさらです。ビル・アイロンサイドに対して支払われたお金はあまりにも少なかったので、何も言うことがありません。ちょっと、そのバーメンバーを殴りたくなりましたが、その時、ロックフォードという人から連絡が来ました。彼は、自分がASFのメンバーだと言っています。そして、私が持っているアーティファクトを取り戻すのを手伝ってくれると言っています。彼を信頼してもいいでしょうか？わかりませんが、どうしても選択肢がないのです。どうせそうなるしかないのです。</String>
+  <String id="45068">*個人日誌:
+このロックフォードは、地元のスーパースターなんだ。私がマルティのバーに入った瞬間、すぐに暗殺者たちがやって来た。でも、彼らが狙ったのは私ではなく、ロックフォードのことだった！もう少し遅れていれば、私も拷問を受けていただろう。しかし、ロックフォードが来て、全員を撃ち殺してから、「もう終わりだ」と言ったのだ。私にできることは、それしかありませんでした。</String>
+  <String id="45069">*個人日誌:
+何か、止まることのないアクションが起こっているようです。私たちはオーダーの部隊をマルタの軌道に配置し、小さなオミクロン方面へ向かいました。ロックフォードによると、その場所にはアーティファクトが保管されているそうです。マール・オミクロンでは、彼は私に爆弾を渡してくれました。その爆弾を使えば、今、アーティファクトが保管されているトルトゥガ基地を攻撃することができます。それらの爆弾は本当に奇妙なものです。爆発範囲が非常に広いので、できるだけ遠くからそれらを置いて、その後で爆発させる必要があります。とにかく、この基地から逃げ出した方がいい。さもないと、私もその爆弾によって破壊されてしまうだろう。</String>
+  <String id="45070">*個人日誌:
+ロックフォードの言う通りだった。トルトゥガは、そのアートファクターを隣接する基地に運ぶために、輸送隊を派遣した。私はちょうど間に合った。しかし、それはとても高性能な輸送車両だった。その輸送車には電磁砲が装備されており、さらに強力な盾も備えられている。私はその輸送車と一緒にいる必要がある。そうしないと、発電機が破壊されてしまうからだ。それは危険ですが、他に方法がありません。もし私が回復できれば、そのジェネレーターも再び機能するでしょう。</String>
+  <String id="45071">*個人日誌:
+やり遂げました。プロテアは私の手元にあります。一方、ロックフォードはナイトキーを手に入れました。ロックフォードによると、彼のところにはオメガ13システム内に基地があるそうです。そこで私たちは休むことができ、アートファクターをASFに送る方法を考えることができます。</String>
+  <String id="45072">*個人日誌:
+私は、まるで生きているかのようです。またしても、私は日記の前に立っています。私の物語が、奇跡的に続いていると思っています。ロックフォードは、実際にはASFのエージェントではありませんでした。ある瞬間、彼は私を殺すことにしたようでした。しかし、どういうわけか、私が手に入れたアーティファクトのうちの一つが起動し、その瞬間に私をシリウスセクターの別の場所に移動させました。どうやってそうなるのかはわかりません。でも、今はブレトニアにいるようです。近くには戦艦があります。そこには私を助けてくれる人がいるかもしれません。</String>
+  <String id="45073">*個人日誌:
+プリンス・オブ・ウェールズという戦艦に乗っている間、私はダーシーに出会いました。彼女は、もしプロテアの文書が偽物でないという条件の下で、私がASFを見つけるのを手伝ってくれると約束しました。そして、その文書を確認するために、彼女はアヴァロン星にいる知り合いの古物商を利用しています。今すぐ出発することもできますが、現地の戦艦に乗っている間に、別の船を購入することもできます。安価ですが、私の現在持っているものよりはまだ良いです。そして、この奇妙なテレポートの副作用もありません。</String>
+  <String id="45074">*個人日誌:
+ええ、その古物商は自分の仕事をよく理解しているようです。彼のコレクションは本当に素晴らしいです。特に、バケツの中にいる鼹鼠や、「イロン」と書かれた看板を持っている男の姿は、私を楽しませてくれました。他にも、ジャバがその本の真実性を証明してくれましたが、ダーシーの反応は気に入りませんでした。でも、今では彼女は、私が嘘をついていないことを確信しているでしょう。</String>
+  <String id="45075">*個人日誌:
+これが、ダーシーが混乱に陥った理由です。宇宙の中では、私たちを待っているのはジャバの人々でした。しかし今回は、逆で、ダーシーは喜んでジャバを捕らえて、護衛のもとで連れて行きました。どうやらジャバは以前から地元の当局者たちにとって頭の痛い存在だったようです。そして私がそのための口実を与えたのです。彼のコレクションが売却されることはないことを願っています。もしかすると、博物館として活用されるかもしれません。あるいは、そういった形で何かを作ることもできるでしょう。</String>
+  <String id="45076">*個人日誌:
+ダーシーから連絡が来ました。アバロン星で会うことになっています。彼女が、ASFと連絡を取る方法を見つけてくれることを願っています。</String>
+  <String id="45077">*個人日誌:
+私はアヴァロンというバーでダーシーを見つけました。彼女のおかげで、2人の面白い人に出会うことができました。それは、プリンセス・ケイトリンとアドミラル・ブライトンです。プリンセスというのは、なんだか変わった人で、私たちが何をしているかなんて、彼女には全く関係ないようでした。そして、ブライトンは、地元のテロリストたちが、立ち入り禁止のシステム内でどのような冒険をしているかについて語ってくれました。そのシステムは、オーダーと異星人と関係があります。だからこそ、私が呼ばれたのです。なぜなら、私は今、オーダーに関する専門家と見なされているからです。どうしてでしょうか？しかし、断るのは悪いことです。というのも、オリンピックの原則に基づいて、素晴らしい報酬が提示されていたからです。そうすれば、私はたくさんのお金を得ることができます。</String>
+  <String id="45078">*個人日誌:
+タウ-44というシステムは、何か不気味なものです。単にそういうわけではありません。私たちが見つけたのは、テロリストたちの拠点の残骸と、放棄された実験室だけでした。その実験室では、何かを研究していたようです…巨大な食器のようなものです。どうやら、それがロゴフ・ノーマッドだったようです。ロゴフの入り口で、ダーシーと一緒に、リバティのパトロール隊を見つけました。彼は、何の予告もなく、私たちと戦い始めました。その後、私たちには、その巣窟に侵入するよう命じられました。私はスフィアに何度か行ったことがあり、かなり慣れていますが、これは全く別の状況です。もしここにノーマッドがいるとしたら、その数はかなり多いかもしれません。</String>
+  <String id="45079">*個人日誌:
+この任務全体が、まったく意味のないものです。オシリスから飛び立った後、ようやくその日記にたどり着きました。私たちはその巣窟に到着し、そこでティルトンを見つけました。彼は私たちを縛り付け、自分を神のように思い込んでいました。彼は、クレセールからノーマッドを撃ち込みました。それによって連鎖反応が起こり、ロゴフの巣が破壊されてしまったのです。ティルトンと彼の仲間たちも同じ運命に遭いました。私とダーシーは、足をきれいに見せながら、かろうじて逃げることができました。外側では、状況がさらに悪化していったのです。そこにはリバティ号という巨大な艦隊がいました。一方、私たちの助けとしてブライトン号が到着しました。私たちは、その艦隊の破壊を阻止しようとしましたが、連鎖反応が悪化し、ブライトン号も損傷しました。全員にシステムから撤退するよう命じられましたが、ブライトンはその艦船に留まることを選び、英雄的な死を遂げました。ダーシーはとても落ち込んでいましたが、それでもこれが終わりではありません。巣の爆発音に驚いて、ミス・ハッチャーが駆けつけました。一方で、私は自分の目的を達成し、ASFを見つけることができました。しかし、またしても私は「束縛」を受け、ASFとの話し合いのために連行されました。ハッチャーは、私を見つけたことに明らかに喜んでいました。もし、私が彼女に殺されていたら、彼女はもっと幸せになっただろう。彼女は私たちをASFの指導者であるキング将軍のもとに連れて行ったのだ。そう、彼は本当に存在していて、現在もASFを率いているのだ。彼の年齢はどれくらいだろう？おそらく100歳を超えているだろう。私は彼に、ロックフォードとの会談のことや、私がどのようにしてアートファクターを失ったかについて話した。どうやら、もうすぐ私は自分の用事を済ませて解放されることになるようです。しかし、その連中もまた、政治的な陰謀を企んでいます。正直、もう、誰が何のために、どのような政治的な陰謀をしているかなんて、もうどうでもよくなりました。しかし、ここで私は、アラリックがオーダーの手に落ちてしまったと言われました。そして、いつものように、彼を救出するのは私だけです。彼らは私に選択肢を与えていません。ですから、次の目的地は、オーダーの中に侵入してみることです。どうやって行うかはわかりません。ハッチャーがすぐにその方法を教えてくれるでしょう。</String>
+  <String id="45080">*個人日誌:
+ハッチャーからの連絡です。彼らは、オーダーと連絡を取る方法を見つけました。会合の場所は、オメガ-3システム内の横浜駅です。ダーシーはそこで私を待っています。今、出発します。</String>
+  <String id="45081">*個人日誌:
+ヨコハマ駅というのは、見た目は普通の、ただ大きいだけの商業駅に見えます。しかし実際には、ここはオーダーの本社なのです。シリウスセクターの真ん中に位置しています。私はよくこの駅に行っていましたが、それに気づかなかったのです。でも今は、逆になってしまいました。私の存在に気づかれてしまったのです！彼の目は、まるで私を焼き尽くすように私をじっと見つめていました。その時、ダーシーと一緒にハスラーが私たちのところにやって来ました。どうやら、彼は今、オーダーのエージェントになったようです。もちろん、理にかなっていることです。というのも、ラインラントではもう働けないからです。彼は、私をオーダーのリーダーである山本のところに連れて行ってくれました。ハスラーは、私を危害から守ると約束してくれました。彼を信頼しない理由もありません。そこで、私たちは実際にヨコハマのバーへ行きました。そして…うわあ、本当に素晴らしいバーでした。ダンスや楽しい時間を過ごしました。残念なことに、私だけが冗談を言う気になれなかった。私は山本と一緒にテーブルに座った。いつものように、彼は策略を巡らせ始めた。彼はロックフォードの件で私を助けてくれることに同意したが、その代わりに、私はASFに対して何か悪いことをしなければならなかった。実際、そんな犯罪行為は何もなかったのに、ダーシーはそれに非常に怒っていた。でも、私には選択肢があるのでしょうか？</String>
+  <String id="45082">*個人日誌:
+どう見ても、これらの人々は悪い人たちには見えない。彼らはやる気があり、自分の目標や信念を持っている人たちだ。私がASFで働いていた時、そこでは人々が自分が何をしているのかさえわかっていないように感じられた。単に、仕事を進めることができない状態だった。何も進められないのだ。また、オーダーも同じように言っている。どうやら、SBAのこの「絶対に許さない」という政策も、彼らにとっては苦痛なようです。しかし、何かが私に告げているようです。オーダーがこの理由だけで行動しているわけではないようです。</String>
+  <String id="45083">*個人日誌:
+あの連中は本当に狂っている！私たちには、普通に逃げるチャンスがあったのに、地元のエンジニアが、その地元の戦艦をひっくり返してしまったのだ！どんな愛国的な映画を彼らに見せているのか、わからない。まるで本物の神風特攻隊のようだ。今、私は、なぜハスラーが彼らのために働いているのかを理解しました。ただ、彼にはキムという新しいキャラクターに関する問題があります。そのキムという人物は、本当に強力な戦士です。彼は、相手の指を切り落とすこともできるほどの力を持っています。彼の反応から判断すると、この作戦を計画したのはハスラー自身であり、ハスラーがオーダーをそのリスクを冒すよう説得したのだ。なぜか？彼らは、エンタープライズに関するこれらのデータを使って、一体何を計画しているのだろうか？謎だ。</String>
+  <String id="45084">*個人日誌:
+今日は、クサリ社が製造した強力な戦艦の内部で「夜明け」が訪れていました。私はダーシーと会ってから、ハスラーのいるバールへ向かいました。彼はついに、私にとって本当に必要なことについて話し始めました。アラリックをどうやって救うかについてです。私の古い友人は、異常な牢獄に閉じ込められているのです。彼がどうやってそこに到達したのか、そしてなぜそうなったのかはわかりません。この刑務所から、私は他の誰かを救い出さなければなりません。一方、アラリックはさらに苦しむことになるでしょう。つまり、彼は罰を受けることになるのです。もちろん、もし私がそういう目的を持たなかったら、アラリックに何が起こっただろうか、それが気になるところです。しかし、ここでは明らかに、この重要な囚人が非常に価値がある人物であることがわかります。そのため、オーダーはこの作戦のために、多大な資源を投じるつもりです。これは興味深いことです。</String>
+  <String id="45085">*個人日誌:
+私の船は、出発の準備が整っています。船体は、特殊なミミクリーティング素材で処理されています。これから数時間かけて作業を行うため、迅速に作業を進めなければなりません。この雲の中には、いくつかの種類のガスがあります。濃いガスと、薄いガスがあります。濃いガスの中では、私は完全に見えないでしょう。私の宇宙船のインターフェースや動作状態に注意を払うことが重要です。インターフェースが「私が雲から離れた」と表示されるまでは、私は見えません。また、エンジンの動作状態からもそれがわかります。私が密なガスの中にいる限り、宇宙船の速度は遅くなります。慎重に行動し、慌てないようにしなければなりません。もしすべてがうまくいけば、すぐに治療を終えることができるでしょう。</String>
+  <String id="45086">*個人日誌:
+私は、希薄なガスの領域を通過しました。今は、主に雲の中にいる状態です。ケノソスたちはここに地雷を仕掛けています。今は、彼らの間を通過しなければなりません。爆発しないように注意しなければなりません。急がないことが重要です。少し離れて、シールが再び機能するのを待つことができます。そうすれば、すべてがうまくいくでしょう。</String>
+  <String id="45087">*個人日誌:
+また、パネルをハッキングするという課題があります。いつものように、必要な色を見つける必要があります。その色は「最大値」というフレーズで表されています。注意深く行動し、正確に適切な色を狙って攻撃する必要があります。そうしないと、地元の防御システムを刺激してしまう可能性があります。</String>
+  <String id="45088">*個人日誌:
+クセノソスの拠点への攻撃は、非常に激しいものでした。私たちは走り込んで中央地区に到達し、その場所の銃砲を破壊し、拠点を火勢で包囲しました。その時、装甲輸送車が到着しました。しかし、その兵士たちはとても速かったので、すぐに現地の敵を倒し、囚人たちを連れて逃げ出しました。あとは、その輸送手段を武蔵まで送り届けるだけです。そして、そこからどんな重要な人物を連れてきたのかを確認するだけです。</String>
+  <String id="45089">*個人日誌:
+これは素晴らしいことです。どうやら、私はアラリックを解放するだけでなく、自分自身も解放したようです。あのエドソン・トレントです！もちろん、彼はもうキングほどハンサムではありません。どうやら、クセノソスの牢獄には、エンタープライズにあるような整形外科医はいないようです。彼の外見は…まあ、彼を裏切り者と呼ぶしかありません。ただ、なぜかそう思ってしまった。でも、彼に会えるなんて、とても興味深かった。彼はとても自信に満ちていて、独立心が強い人だった。明らかに、彼にとっても、政府や秘密警察の存在は、私が今感じているのと同じように、とても苦痛なものだったのだ。残念ながら、彼と話すことはできなかった。なぜなら、ハスラーがまた何か新しいニュースを持ってきたからだ。オーダーがロックフォードを見つけたのだ。それはオメガ7システム内のある拠点で起こっている出来事です。ただ、彼がそこで何をしているのかはわかりません。ただ座って休んでいるだけなのでしょうか？私には、オーダーが待ち伏せを仕掛ける前に、彼を無視させるという任務が与えられています。実際、これはかなりリスクの高い行為です。本当は、その任務を断るべきかと思いました。まさか、その瞬間にロクフォードが拳銃を取り出して、何かをするということはないだろうね。マルタのあのサルーンでのことのように。しかし、アラリックは、リスクを冒すべきだと私に説得した。彼は捕虜になった後、すっかり弱ってしまったが、私がロクフォードと対処しなければ、他の誰かがオーダーを助けてくれるだろうと判断したのだ。それは、おそらくキムかもしれない。あるいはハッチャーかもしれない。後ろから近づいてきて、「山本さん、こんにちは」と言って、ライフルで撃つかもしれない。もちろん、私はそれを確認することはしない。</String>
+  <String id="45090">*個人日誌:
+私は失敗しました。ロックフォードを止めることができませんでした。彼はバーから出て行くのが早すぎました。でも、私は生きていますし、彼も何もしていません。どうやら、私は彼の関心の対象ではないようです。でも、彼はなぜそのバーにいたのか、そしてなぜそんなに急いで去ったのか？おそらく、彼は何かを待っていたのです。そして、その時が来たのです。もし、私たちが早く到着できていたら、準備を整えることができただろう。つまり、何か別のことが起こったのだ。今、私の宇宙船はすでに宇宙へと出発している。キムと一緒に、私たちはロックフォードを宇宙で追いかけようとする。もし彼を殺せなくても、少なくとも彼が何を企んでいるかを知ることができるだろう。そして、騎兵部隊を呼び寄せることができるだろう。</String>
+  <String id="45091">*個人日誌:
+一体、何なんだこれは。まず第一に、このシステムには、まるで軍隊のような組織があるなんて知りませんでした。そして第二に、彼らは攻撃されてしまったのです。ラインラント連合艦隊がやって来て、ここで大規模な戦闘を起こしました！彼らは何かの発電機を奪い去ってしまったのです。山本はそれをとても不快に思ったようです。例えば、落ち着いた日本人にとっては、それは十分に攻撃的な行動でした。しかし、キムにとっては、その反応は普通のことでした。オーダーシステム自体も、非常に興味深いものです。ここには、巨大なメガバース「バビロン」があり、さらに、地形を変えるための施設も置かれています。彼らは、この地球を利用して、将来的にはそこに人々を住まわせるつもりのようです。彼らはうまくやっているようですが、まだ2億人ほどの人々をここに移住させる必要があります。</String>
+  <String id="45092">*個人日誌:
+今、私は、ロックフォードが何を期待していたのかを理解しました。彼自身が手を貸したのか、それとも単に知っていただけなのか…でも、私たちがラインラント族の手元にある発電機を見つけると、すぐにロックフォードが現れて、その伝令を殺し、発電機を奪いました！オーダーは重要なアーティファクトを失ってしまいましたが、ロックフォードは自分の望むものを手に入れて、無事に逃げてしまいました。正直、もううんざりしてしまった。これは私の仕事ではない。何度も何かがうまくいかず、明日にはたくさんの警官が私を捕まえてきて、「ごちそうさま」と言ってくれるのを楽しみにしている。そして、また失敗したら、射殺されるだろう！今回の場合、山本は本当に怒っていた。ロックフォードがその発電機を奪ったその瞬間、ライヒマンが自分の緑色の宇宙船で到着しました。彼は何かをつぶやきました。そして、山本は私たちに、グネーゼナウ号を粉々に破壊するよう命じました。まあ、ラインラントの人々はすでに降伏するつもりでしたが、山本は、その戦艦を完全に破壊して、それを見せしめとして残すことにしました！これは、まるで天然の粗悪品のようなものです。正直、このような政治的な争いに参加する気はありません。もう十分です。</String>
+  <String id="45093">*個人日誌:
+私の計画は再び変わってしまった。もう、どうすればいいかわからなくなったその時、私の親友が現れて、まだ動くのは早いと言った。実際の状況は、私たちが思っているよりもずっと深刻だった。ロックフォードは単に発電機を盗んだだけではない。彼には何か「世界を救う」という計画があるのだ。彼を止めなければならない。私の手には、それを実行するためのすべての鍵があります。どうやら、それはそれほど難しいことではないようです。重要なのは、適切な人々に正しい決断をさせることです。実際、誰かを殺す必要はありません。むしろ、それを試してみるのも面白いかもしれません！</String>
+  <String id="45094">*個人日誌:
+私は、すべての友人をスプレイグに呼びました。飛行中に、キムが私のことを思い出しました。トレント氏と会う前に、キムは私に落ち着いて、合図が来るのを待つように頼みました。そして、私は飛び立ちました。その合図とは、山本が今行おうとしている何らかの作業に関するものでした。これはもう、最悪です。特別な作戦は、自分たちで行うべきです。他にも、もっと重要な仕事があります。</String>
+  <String id="45095">*個人日誌:
+そして、またしても筋が変わります。どのような特別作戦について話しているのかがわかりました！そのハスラーという人物は、ASFの司令部に関する情報を集めていたのです。そして、彼らは一団となってエンタープライズを攻撃し、その建物を破壊しようとしたのです！私は、ハッチャーがロックフォードを助けることに同意するまで、何もできませんでした。みんな、オーダーが実行されるのを防ぐために、急いでエンタープライズに向かって走りました。今は、みんなで一緒に飛んでいます。ダーシーはブレトニアと連絡を取ろうとしましたが、あのクズどもは、私たちを助ける気もありません。どうやら、もしオーダーが勝利を収め、キングを打ち負かすことができれば、ブレトニアは彼と和平を結び、利益の分与について協議することになるだろう。実に興味深い状況だ。つまり、今はオーダーと一人で対決することになる。そして、私は確信している——そのオーダーの連中は、ロックフォードのことは気にしないだろう。もちろん、ちょっとした悪い考えもあります。もしかすると、オーダーが私をロックフォードに対抗させるのに役立つかもしれない、と。しかし、オーダーが私の同じ名前を持つエディソン・トレントを刑務所から救い出したのは、単なる偶然ではないと思います。つまり、誰かがその結果を予想していて、山本を説得しようとしたのです。つまり、今はキングを説得する必要があります。そのためには、キングが生き残るようにしなければなりません。</String>
+  <String id="45096">*個人日誌:
+それは非常に攻撃的な作戦でしたが、私たちはそれを成功させることができました。山本は私たちの手に落ちました。また、私たちはキングを説得し、ロックフォードの計画を止めるようにしました。今、私たちはスフィアへ向かっています。どうやら、その「スフィア」というのは、単なる立方体の集まりに過ぎないわけではなく、実際にはとても大きくて危険な存在のようです。そして、それは非常に強力な力を持っているので、ほとんどの人にとっては恐ろしい存在に思えるでしょう。まるで、小さな地域内の超新星のようなものです。</String>
+  <String id="45097">*個人日誌:
+リングロー・オシリス。私たちはすでにスフィアを離れてしまった。出来事は急速に進行していった。私たちはロックフォードが作った放射器を破壊することには成功したが、それでも時すでに遅しだった。彼は、その放射器をスフィアの中央にあるその球体に当てることに成功したのだ。マンドレイクは、それが恐ろしい異星人であり、彼はその異星人を「クリーク」と名付けたと言った。ほぼ円形の形をしています。ただし、クリークという名前です。私たちは、そのクリークにエネルギーを与えないようにしましたが、それでもクリークはノーマッドと手を組み、私たちを攻撃しようとしました。その時、私の友人が助けてくれました。彼が予備の出口を開くと、私たちはオシリスへと飛んでいきました。今、私たちは、自分が作ったナイトブラックジェネレーターを使って、そのジェネレーターをブラックホールに送り込み、クリークを永遠にそこに留めておく必要があります。どうやってそれを実行すればいいのかわかりません。私が理解した限りでは、このジェネレーターはとても優れているようです。もし正しく設定すれば、特別なドゥムカヴァシュのフェロモンを放出することができるようです。マンドレイクは、クリークがその餌によって狂ってしまい、無理やりジェネレーターと一緒にブラックホールへと送られるだろうと考えている。つまり、地獄のような場所へと送られるということだ。</String>
+  <String id="45098">*個人日誌:
+いつものように、すべてが予定通りには進まなかった。単純な作業のように思えるが、小惑星帯を通過してブラックホールに到達するというものだ。しかし、ノーマッドは自分の種子を使って、すべてを妨害してしまった。そして、クリークはその種子をさらに悪化させてしまった。私の船はその負荷に耐えたが、同じような船は壊れてしまった。彼自身は無事ですが、もう避難の指示を出しています。しかし、彼はもう飛ぶことはできません。そのため、ジェネレーターをブラックホールに運ぶのは私がやらなければなりません。そして、船内にはジェネレーターを運ぶためのカタパルトがないので、私が自分で船を操縦しなければなりません。理論上、私には、何の手もなく、ブラックホールに入ってしまい、またそこから生きて出ることもできないでしょう。ですから、この雑誌を船から捨てることはありません。もしブラックホールの中で何とか生き延びることができたら、それは、私のような愚か者にとって、面白い発見になるでしょう。さようなら、世界！</String>
+  <String id="150001">アラリック</String>
+  <String id="150002">アラリック</String>
+  <String id="150003">アラリック</String>
+  <String id="150004">アラリック</String>
+  <String id="150005">情報提供者</String>
+  <String id="150006">トレント</String>
+  <String id="150007">アラリック</String>
+  <String id="150008">アラリック</String>
+  <String id="150009">トレント</String>
+  <String id="150010">ブランデンブルク</String>
+  <String id="150011">アラリック</String>
+  <String id="150012">ブランデンブルク</String>
+  <String id="150013">アラリック</String>
+  <String id="150014">ディートリヒ</String>
+  <String id="150015">ディートリヒ</String>
+  <String id="150016">巡洋艦</String>
+  <String id="150017">ディートリヒ</String>
+  <String id="150018">トレント</String>
+  <String id="150019">アラリック</String>
+  <String id="150020">ブランデンブルク</String>
+  <String id="150021">ブランデンブルク</String>
+  <String id="150022">アラリック</String>
+  <String id="150023">アラリック</String>
+  <String id="150024">アラリック</String>
+  <String id="150025">アデルマール</String>
+  <String id="150026">アデルマール</String>
+  <String id="150027">ルツ</String>
+  <String id="150028">ルツ</String>
+  <String id="150029">アラリック</String>
+  <String id="150030">トレント</String>
+  <String id="150031">ルツ</String>
+  <String id="150032">アラリック</String>
+  <String id="150033">ルツ</String>
+  <String id="150034">アデルマール</String>
+  <String id="150035">アデルマール</String>
+  <String id="150036">ルツ</String>
+  <String id="150037">ルツ</String>
+  <String id="150038">アラリック</String>
+  <String id="150039">ルツ</String>
+  <String id="150040">アラリック</String>
+  <String id="150041">アラリック</String>
+  <String id="150042">アラリック</String>
+  <String id="150043">ルツ</String>
+  <String id="150044">アラリック</String>
+  <String id="150045">ルツ</String>
+  <String id="150046">トレント</String>
+  <String id="150047">ルツ</String>
+  <String id="150048">トレント</String>
+  <String id="150049">ルツ</String>
+  <String id="150050">アラリック</String>
+  <String id="150051">アラリック</String>
+  <String id="150052">ルツ</String>
+  <String id="150053">アデルマール</String>
+  <String id="150054">トレント</String>
+  <String id="150055">アラリック</String>
+  <String id="150056">トレント</String>
+  <String id="150057">アデルマール</String>
+  <String id="150058">トレント</String>
+  <String id="150059">アラリック</String>
+  <String id="150060">アデルマール</String>
+  <String id="150061">アラリック</String>
+  <String id="150062">アデルマール</String>
+  <String id="150063">アデルマール</String>
+  <String id="150064">ルツ</String>
+  <String id="150065">ルツ</String>
+  <String id="150066">トレント</String>
+  <String id="150067">アラリック</String>
+  <String id="150068">アラリック</String>
+  <String id="150069">ヴィルヘルム</String>
+  <String id="150070">トレント</String>
+  <String id="150071">ヴィルヘルム</String>
+  <String id="150072">ヴィルヘルム</String>
+  <String id="150073">ヴィルヘルム</String>
+  <String id="150074">トレント</String>
+  <String id="150075">ヴィルヘルム</String>
+  <String id="150076">ヴィルヘルム</String>
+  <String id="150077">ジャコボ</String>
+  <String id="150078">トレント</String>
+  <String id="150079">ジャコボ</String>
+  <String id="150080">ジャコボ</String>
+  <String id="150081">ジャコボ</String>
+  <String id="150082">ジャコボ</String>
+  <String id="150083">トレント</String>
+  <String id="150084">トレント</String>
+  <String id="150085">ジャコボ</String>
+  <String id="150086">ジャコボ</String>
+  <String id="150087">トレント</String>
+  <String id="150088">ジャンカー</String>
+  <String id="150089">ジャンカー</String>
+  <String id="150090">ジャンカー</String>
+  <String id="150091">ジャンカー</String>
+  <String id="150092">ジャコボ</String>
+  <String id="150093">トレント</String>
+  <String id="150094">トレント</String>
+  <String id="150095">ジャコボ</String>
+  <String id="150096">トレント</String>
+  <String id="150097">ジャコボ</String>
+  <String id="150098">トレント</String>
+  <String id="150099">ジャコボ</String>
+  <String id="150100">トレント</String>
+  <String id="150101">ヴィルヘルム</String>
+  <String id="150102">ヴィルヘルム</String>
+  <String id="150103">トレント</String>
+  <String id="150104">ヴィルヘルム</String>
+  <String id="150105">パニッシャー</String>
+  <String id="150106">ヴィルヘルム</String>
+  <String id="150107">トレント</String>
+  <String id="150108">ヴィルヘルム</String>
+  <String id="150109">トレント</String>
+  <String id="150110">パニッシャー</String>
+  <String id="150111">ヴィルヘルム</String>
+  <String id="150112">パニッシャー</String>
+  <String id="150113">ヴィルヘルム</String>
+  <String id="150114">パニッシャー</String>
+  <String id="150115">パニッシャー</String>
+  <String id="150116">ヴィルヘルム</String>
+  <String id="150117">ヴィルヘルム</String>
+  <String id="150118">ヴィルヘルム</String>
+  <String id="150119">ヴィルヘルム</String>
+  <String id="150120">パニッシャー</String>
+  <String id="150121">ヴィルヘルム</String>
+  <String id="150122">パニッシャー</String>
+  <String id="150123">ヴィルヘルム</String>
+  <String id="150124">ヴィルヘルム</String>
+  <String id="150125">トレント</String>
+  <String id="150126">ヴィルヘルム</String>
+  <String id="150127">トレント</String>
+  <String id="150128">ヴィルヘルム</String>
+  <String id="150129">ニューロン網</String>
+  <String id="150130">ニューロン網</String>
+  <String id="150131">ニューロン網</String>
+  <String id="150132">ニューロン網</String>
+  <String id="150133">ニューロン網</String>
+  <String id="150134">ヴィルヘルム</String>
+  <String id="150135">ハスラー</String>
+  <String id="150136">ヴィルヘルム</String>
+  <String id="150137">ハスラー</String>
+  <String id="150138">ヴィルヘルム</String>
+  <String id="150139">ライヒマン</String>
+  <String id="150140">ライヒマン</String>
+  <String id="150141">ライヒマン</String>
+  <String id="150142">ライヒマン</String>
+  <String id="150143">ライヒマン</String>
+  <String id="150144">ハスラー</String>
+  <String id="150145">マラドール</String>
+  <String id="150146">ハスラー</String>
+  <String id="150147">ハスラー</String>
+  <String id="150148">ハスラー</String>
+  <String id="150149">ハスラー</String>
+  <String id="150150">マラドール</String>
+  <String id="150151">ハスラー</String>
+  <String id="150152">ハスラー</String>
+  <String id="150153">マラドール</String>
+  <String id="150154">ハスラー</String>
+  <String id="150155">ハスラー</String>
+  <String id="150156">マラドール</String>
+  <String id="150157">ハスラー</String>
+  <String id="150158">ライヒマン</String>
+  <String id="150159">ディートリヒ</String>
+  <String id="150160">ハスラー</String>
+  <String id="150161">ディートリヒ</String>
+  <String id="150162">ハスラー</String>
+  <String id="150163">ハスラー</String>
+  <String id="150164">ライヒマン</String>
+  <String id="150165">ヴィルヘルム</String>
+  <String id="150166">ハスラー</String>
+  <String id="150167">ハスラー</String>
+  <String id="150168">トレント</String>
+  <String id="150169">ハスラー</String>
+  <String id="150170">ライヒマン</String>
+  <String id="150171">ハスラー</String>
+  <String id="150172">ハスラー</String>
+  <String id="150173">トレント</String>
+  <String id="150174">ハスラー</String>
+  <String id="150175">パニッシャー</String>
+  <String id="150176">ハスラー</String>
+  <String id="150177">ライヒマン</String>
+  <String id="150178">ハスラー</String>
+  <String id="150179">ライヒマン</String>
+  <String id="150180">ハスラー</String>
+  <String id="150181">パニッシャー</String>
+  <String id="150182">ハスラー</String>
+  <String id="150183">トレント</String>
+  <String id="150184">ハスラー</String>
+  <String id="150185">ニューロン網</String>
+  <String id="150186">ニューロン網</String>
+  <String id="150187">ニューロン網</String>
+  <String id="150188">ニューロン網</String>
+  <String id="150189">ニューロン網</String>
+  <String id="150190">ニューロン網</String>
+  <String id="150191">ニューロン網</String>
+  <String id="150192">ニューロン網</String>
+  <String id="150193">ニューロン網</String>
+  <String id="150194">ニューロン網</String>
+  <String id="150195">ニューロン網</String>
+  <String id="150196">ジャコボ</String>
+  <String id="150197">トレント</String>
+  <String id="150198">ジャコボ</String>
+  <String id="150199">トレント</String>
+  <String id="150200">ジャコボ</String>
+  <String id="150201">トレント</String>
+  <String id="150202">ジャコボ</String>
+  <String id="150203">ジャコボ</String>
+  <String id="150204">トレント</String>
+  <String id="150205">ジャコボ</String>
+  <String id="150206">トレント</String>
+  <String id="150207">クレイトマイヤー</String>
+  <String id="150208">クレイトマイヤー</String>
+  <String id="150209">トレント</String>
+  <String id="150210">クレイトマイヤー</String>
+  <String id="150211">ジャコボ</String>
+  <String id="150212">クレイトマイヤー</String>
+  <String id="150213">トレント</String>
+  <String id="150214">ライヒマン</String>
+  <String id="150215">ライヒマン</String>
+  <String id="150216">クレイトマイヤー</String>
+  <String id="150217">ライヒマン</String>
+  <String id="150218">ハスラー</String>
+  <String id="150219">アラリック</String>
+  <String id="150220">ライヒマン</String>
+  <String id="150221">クレイトマイヤー</String>
+  <String id="150222">トレント</String>
+  <String id="150223">ハスラー</String>
+  <String id="150224">ハスラー</String>
+  <String id="150225">ハスラー</String>
+  <String id="150226">ハスラー</String>
+  <String id="150227">ハスラー</String>
+  <String id="150228">アラリック</String>
+  <String id="150229">トレント</String>
+  <String id="150230">ハスラー</String>
+  <String id="150231">トレント</String>
+  <String id="150232">ハスラー</String>
+  <String id="150233">ハスラー</String>
+  <String id="150234">ハスラー</String>
+  <String id="150235">ハスラー</String>
+  <String id="150236">ジャコボ</String>
+  <String id="150237">トレント</String>
+  <String id="150238">ハスラー</String>
+  <String id="150239">ジャコボ</String>
+  <String id="150240">ハスラー</String>
+  <String id="150241">ハスラー</String>
+  <String id="150242">アラリック</String>
+  <String id="150243">巡洋艦</String>
+  <String id="150244">ジャコボ</String>
+  <String id="150245">ジャコボ</String>
+  <String id="150246">トレント</String>
+  <String id="150247">ハスラー</String>
+  <String id="150248">ハスラー</String>
+  <String id="150249">トレント</String>
+  <String id="150250">ハスラー</String>
+  <String id="150251">トレント</String>
+  <String id="150252">ハスラー</String>
+  <String id="150253">トレント</String>
+  <String id="150254">ハスラー</String>
+  <String id="150255">アラリック</String>
+  <String id="150256">ハスラー</String>
+  <String id="150257">トレント</String>
+  <String id="150258">ハスラー</String>
+  <String id="150259">トレント</String>
+  <String id="150260">ハスラー</String>
+  <String id="150261">前線基地</String>
+  <String id="150262">ハスラー</String>
+  <String id="150263">前線基地</String>
+  <String id="150264">トレント</String>
+  <String id="150265">アラリック</String>
+  <String id="150266">ハスラー</String>
+  <String id="150267">アラリック</String>
+  <String id="150268">ハスラー</String>
+  <String id="150269">ハスラー</String>
+  <String id="150270">アラリック</String>
+  <String id="150271">トレント</String>
+  <String id="150272">ハスラー</String>
+  <String id="150273">ハスラー</String>
+  <String id="150274">アラリック</String>
+  <String id="150275">トレント</String>
+  <String id="150276">ハスラー</String>
+  <String id="150277">アラリック</String>
+  <String id="150278">トレント</String>
+  <String id="150279">トレント</String>
+  <String id="150280">アラリック</String>
+  <String id="150281">ハッチャー</String>
+  <String id="150282">トレント</String>
+  <String id="150283">ハッチャー</String>
+  <String id="150284">トレント</String>
+  <String id="150285">トレント</String>
+  <String id="150286">ハッチャー</String>
+  <String id="150287">トレント</String>
+  <String id="150288">ハッチャー</String>
+  <String id="150289">ハッチャー</String>
+  <String id="150290">トレント</String>
+  <String id="150291">トレント</String>
+  <String id="150292">デトロイト</String>
+  <String id="150293">トレント</String>
+  <String id="150294">デトロイト</String>
+  <String id="150295">トレント</String>
+  <String id="150296">トレント</String>
+  <String id="150297">トレント</String>
+  <String id="150298">アラリック</String>
+  <String id="150299">トレント</String>
+  <String id="150300">トレント</String>
+  <String id="150301">密輸業者</String>
+  <String id="150302">密輸業者</String>
+  <String id="150303">トレント</String>
+  <String id="150304">密輸業者</String>
+  <String id="150305">密輸業者</String>
+  <String id="150306">ハッチャー</String>
+  <String id="150307">トレント</String>
+  <String id="150308">ハッチャー</String>
+  <String id="150309">トレント</String>
+  <String id="150310">ハッチャー</String>
+  <String id="150311">トレント</String>
+  <String id="150312">ハッチャー</String>
+  <String id="150313">トレント</String>
+  <String id="150314">ハッチャー</String>
+  <String id="150315">トレント</String>
+  <String id="150316">トレント</String>
+  <String id="150317">ハッチャー</String>
+  <String id="150318">トレント</String>
+  <String id="150319">ハッチャー</String>
+  <String id="150320">トレント</String>
+  <String id="150321">ハッチャー</String>
+  <String id="150322">トレント</String>
+  <String id="150323">ハッチャー</String>
+  <String id="150324">トレント</String>
+  <String id="150325">トレント</String>
+  <String id="150326">クラーク駅</String>
+  <String id="150327">トレント</String>
+  <String id="150328">商人</String>
+  <String id="150329">クラーク駅</String>
+  <String id="150330">トレント</String>
+  <String id="150331">ハッチャー</String>
+  <String id="150332">商人</String>
+  <String id="150333">トレント</String>
+  <String id="150334">商人</String>
+  <String id="150335">商人</String>
+  <String id="150336">商人</String>
+  <String id="150337">クラーク駅</String>
+  <String id="150338">商人</String>
+  <String id="150339">マンドレイク</String>
+  <String id="150340">商人</String>
+  <String id="150341">マンドレイク</String>
+  <String id="150342">商人</String>
+  <String id="150343">クラーク駅</String>
+  <String id="150344">クラーク駅</String>
+  <String id="150345">クラーク駅</String>
+  <String id="150346">ハッチャー</String>
+  <String id="150347">ハッチャー</String>
+  <String id="150348">トレント</String>
+  <String id="150349">ハッチャー</String>
+  <String id="150350">警察官</String>
+  <String id="150351">トレント</String>
+  <String id="150352">警察官</String>
+  <String id="150353">ハッチャー</String>
+  <String id="150354">ティルトン</String>
+  <String id="150355">ティルトン</String>
+  <String id="150356">トレント</String>
+  <String id="150357">ティルトン</String>
+  <String id="150358">ハッチャー</String>
+  <String id="150359">警察官</String>
+  <String id="150360">キラー</String>
+  <String id="150361">警察官</String>
+  <String id="150362">ティルトン</String>
+  <String id="150363">ティルトン</String>
+  <String id="150364">ハッチャー</String>
+  <String id="150365">ティルトン</String>
+  <String id="150366">ハッチャー</String>
+  <String id="150367">ティルトン</String>
+  <String id="150368">ハッチャー</String>
+  <String id="150369">ティルトン</String>
+  <String id="150370">トレント</String>
+  <String id="150371">ハッチャー</String>
+  <String id="150372">トレント</String>
+  <String id="150373">トレント</String>
+  <String id="150374">ハッチャー</String>
+  <String id="150375">トレント</String>
+  <String id="150376">ハッチャー</String>
+  <String id="150377">トレント</String>
+  <String id="150378">ハッチャー</String>
+  <String id="150379">トレント</String>
+  <String id="150380">ハッチャー</String>
+  <String id="150381">ハッチャー</String>
+  <String id="150382">トレント</String>
+  <String id="150383">ハッチャー</String>
+  <String id="150384">トレント</String>
+  <String id="150385">ハッチャー</String>
+  <String id="150386">トレント</String>
+  <String id="150387">ハッチャー</String>
+  <String id="150388">ハッチャー</String>
+  <String id="150389">トレント</String>
+  <String id="150390">ハッチャー</String>
+  <String id="150391">トレント</String>
+  <String id="150392">ハッチャー</String>
+  <String id="150393">ハッチャー</String>
+  <String id="150394">ハッチャー</String>
+  <String id="150395">アラリック</String>
+  <String id="150396">前線基地</String>
+  <String id="150397">アラリック</String>
+  <String id="150398">トレント</String>
+  <String id="150399">アラリック</String>
+  <String id="150400">アラリック</String>
+  <String id="150401">トレント</String>
+  <String id="150402">アラリック</String>
+  <String id="150403">トレント</String>
+  <String id="150404">アラリック</String>
+  <String id="150405">アラリック</String>
+  <String id="150406">アラリック</String>
+  <String id="150407">トレント</String>
+  <String id="150408">アラリック</String>
+  <String id="150409">トレント</String>
+  <String id="150410">アシスタント</String>
+  <String id="150411">アラリック</String>
+  <String id="150412">アラリック</String>
+  <String id="150413">ハッチャー</String>
+  <String id="150414">キャプテン</String>
+  <String id="150415">キャプテン</String>
+  <String id="150416">ハッチャー</String>
+  <String id="150417">ハッチャー</String>
+  <String id="150418">トレント</String>
+  <String id="150419">ハッチャー</String>
+  <String id="150420">アラリック</String>
+  <String id="150421">トレント</String>
+  <String id="150422">デルタ-1</String>
+  <String id="150423">オーダーのパイロット</String>
+  <String id="150424">シード</String>
+  <String id="150425">トレント</String>
+  <String id="150426">デルタ-1</String>
+  <String id="150427">トレント</String>
+  <String id="150428">デルタ-3</String>
+  <String id="150429">デルタ-1</String>
+  <String id="150430">デルタ-1</String>
+  <String id="150431">ライターマン</String>
+  <String id="150432">フィン</String>
+  <String id="150433">フィン</String>
+  <String id="150434">フィン</String>
+  <String id="150435">フィン</String>
+  <String id="150436">フィン</String>
+  <String id="150437">前線基地</String>
+  <String id="150438">ハッチャー</String>
+  <String id="150439">ハッチャー</String>
+  <String id="150440">キャプテン</String>
+  <String id="150441">トレント</String>
+  <String id="150442">バーメン</String>
+  <String id="150443">バーメン</String>
+  <String id="150444">バーメン</String>
+  <String id="150445">トレント</String>
+  <String id="150446">トレント</String>
+  <String id="150447">ロックフォード</String>
+  <String id="150448">ロックフォード</String>
+  <String id="150449">ロックフォード</String>
+  <String id="150450">トレント</String>
+  <String id="150451">ロックフォード</String>
+  <String id="150452">トレント</String>
+  <String id="150453">ロックフォード</String>
+  <String id="150454">トレント</String>
+  <String id="150455">ロックフォード</String>
+  <String id="150456">トレント</String>
+  <String id="150457">ロックフォード</String>
+  <String id="150458">トレント</String>
+  <String id="150459">ロックフォード</String>
+  <String id="150460">ロックフォード</String>
+  <String id="150461">トレント</String>
+  <String id="150462">ロックフォード</String>
+  <String id="150463">ロックフォード</String>
+  <String id="150464">ロックフォード</String>
+  <String id="150465">トレント</String>
+  <String id="150466">ロックフォード</String>
+  <String id="150467">トレント</String>
+  <String id="150468">ロックフォード</String>
+  <String id="150469">ロックフォード</String>
+  <String id="150470">ロックフォード</String>
+  <String id="150471">トレント</String>
+  <String id="150472">ロックフォード</String>
+  <String id="150473">ロックフォード</String>
+  <String id="150474">トルトゥガ</String>
+  <String id="150475">トルトゥガ</String>
+  <String id="150476">トレント</String>
+  <String id="150477">ロックフォード</String>
+  <String id="150478">ロックフォード</String>
+  <String id="150479">ロックフォード</String>
+  <String id="150480">ロックフォード</String>
+  <String id="150481">トレント</String>
+  <String id="150482">ロックフォード</String>
+  <String id="150483">ロックフォード</String>
+  <String id="150484">トレント</String>
+  <String id="150485">ロックフォード</String>
+  <String id="150486">ロックフォード</String>
+  <String id="150487">ロックフォード</String>
+  <String id="150488">ロックフォード</String>
+  <String id="150489">トレント</String>
+  <String id="150490">ロックフォード</String>
+  <String id="150491">トレント</String>
+  <String id="150492">ロックフォード</String>
+  <String id="150493">トレント</String>
+  <String id="150494">ロックフォード</String>
+  <String id="150495">ロックフォード</String>
+  <String id="150496">トレント</String>
+  <String id="150497">ダーシー</String>
+  <String id="150498">ダーシー</String>
+  <String id="150499">ダーシー</String>
+  <String id="150500">バンディット</String>
+  <String id="150501">ダーシー</String>
+  <String id="150502">ダーシー</String>
+  <String id="150503">ダーシー</String>
+  <String id="150504">ダーシー</String>
+  <String id="150505">ダーシー</String>
+  <String id="150506">ブライトン</String>
+  <String id="150507">ブライトン</String>
+  <String id="150508">ブライトン</String>
+  <String id="150509">トレント</String>
+  <String id="150510">ブライトン</String>
+  <String id="150511">ダーシー</String>
+  <String id="150512">トレント</String>
+  <String id="150513">ダーシー</String>
+  <String id="150514">トレント</String>
+  <String id="150515">ダーシー</String>
+  <String id="150516">トレント</String>
+  <String id="150517">ダーシー</String>
+  <String id="150518">トレント</String>
+  <String id="150519">トレント</String>
+  <String id="150520">ダーシー</String>
+  <String id="150521">トレント</String>
+  <String id="150522">ダーシー</String>
+  <String id="150523">トレント</String>
+  <String id="150524">ダーシー</String>
+  <String id="150525">ブライトン</String>
+  <String id="150526">ダーシー</String>
+  <String id="150527">トレント</String>
+  <String id="150528">ブライトン</String>
+  <String id="150529">ダーシー</String>
+  <String id="150530">トレント</String>
+  <String id="150531">ダーシー</String>
+  <String id="150532">ダーシー</String>
+  <String id="150533">トレント</String>
+  <String id="150534">トレント</String>
+  <String id="150535">ブライトン</String>
+  <String id="150536">ブライトン</String>
+  <String id="150537">トレント</String>
+  <String id="150538">ダーシー</String>
+  <String id="150539">ダーシー</String>
+  <String id="150540">トレント</String>
+  <String id="150541">ダーシー</String>
+  <String id="150542">トレント</String>
+  <String id="150543">ダーシー</String>
+  <String id="150544">トレント</String>
+  <String id="150545">ダーシー</String>
+  <String id="150546">トレント</String>
+  <String id="150547">ダーシー</String>
+  <String id="150548">トレント</String>
+  <String id="150549">ティルトン</String>
+  <String id="150550">トレント</String>
+  <String id="150551">ティルトン</String>
+  <String id="150552">ダーシー</String>
+  <String id="150553">トレント</String>
+  <String id="150554">ティルトン</String>
+  <String id="150555">ウォーフィッシュ</String>
+  <String id="150556">ティルトン</String>
+  <String id="150557">ティルトン</String>
+  <String id="150558">ティルトン</String>
+  <String id="150559">ティルトン</String>
+  <String id="150560">ティルトン</String>
+  <String id="150561">ウォーフィッシュ</String>
+  <String id="150562">ティルトン</String>
+  <String id="150563">ダーシー</String>
+  <String id="150564">トレント</String>
+  <String id="150565">ティルトン</String>
+  <String id="150566">ウォーフィッシュ</String>
+  <String id="150567">ティルトン</String>
+  <String id="150568">ダーシー</String>
+  <String id="150569">トレント</String>
+  <String id="150570">ダーシー</String>
+  <String id="150571">ダーシー</String>
+  <String id="150572">ダーシー</String>
+  <String id="150573">ダーシー</String>
+  <String id="150574">ダーシー</String>
+  <String id="150575">ダーシー</String>
+  <String id="150576">ブライトン</String>
+  <String id="150577">ダーシー</String>
+  <String id="150578">ブライトン</String>
+  <String id="150579">トレント</String>
+  <String id="150580">ブライトン</String>
+  <String id="150581">トレント</String>
+  <String id="150582">ブライトン</String>
+  <String id="150583">ブライトン</String>
+  <String id="150584">ブライトン</String>
+  <String id="150585">ブライトン</String>
+  <String id="150586">トレント</String>
+  <String id="150587">ダーシー</String>
+  <String id="150588">ブライトン</String>
+  <String id="150589">トレント</String>
+  <String id="150590">ダーシー</String>
+  <String id="150591">ブライトン</String>
+  <String id="150592">ダーシー</String>
+  <String id="150593">ブライトン</String>
+  <String id="150594">ダーシー</String>
+  <String id="150595">ブライトン</String>
+  <String id="150596">ブライトン</String>
+  <String id="150597">ダーシー</String>
+  <String id="150598">トレント</String>
+  <String id="150599">ハッチャー</String>
+  <String id="150600">トレント</String>
+  <String id="150601">ハッチャー</String>
+  <String id="150602">トレント</String>
+  <String id="150603">ハッチャー</String>
+  <String id="150604">赤い指導者</String>
+  <String id="150605">ハッチャー</String>
+  <String id="150606">ダーシー</String>
+  <String id="150607">ダーシー</String>
+  <String id="150608">ハッチャー</String>
+  <String id="150609">ハッチャー</String>
+  <String id="150610">赤い指導者</String>
+  <String id="150611">ハッチャー</String>
+  <String id="150612">ダーシー</String>
+  <String id="150613">ハッチャー</String>
+  <String id="150614">トレント</String>
+  <String id="150615">ハッチャー</String>
+  <String id="150616">ダーシー</String>
+  <String id="150617">ハッチャー</String>
+  <String id="150618">ダーシー</String>
+  <String id="150619">ハッチャー</String>
+  <String id="150620">トレント</String>
+  <String id="150621">ダーシー</String>
+  <String id="150622">トレント</String>
+  <String id="150623">ハッチャー</String>
+  <String id="150624">トレント</String>
+  <String id="150625">ハッチャー</String>
+  <String id="150626">トレント</String>
+  <String id="150627">ハッチャー</String>
+  <String id="150628">ハッチャー</String>
+  <String id="150629">ハッチャー</String>
+  <String id="150630">ハッチャー</String>
+  <String id="150631">ダーシー</String>
+  <String id="150632">トレント</String>
+  <String id="150633">ダーシー</String>
+  <String id="150634">ハッチャー</String>
+  <String id="150635">キム</String>
+  <String id="150636">キム</String>
+  <String id="150637">マトメ</String>
+  <String id="150638">トレント</String>
+  <String id="150639">キム</String>
+  <String id="150640">トレント</String>
+  <String id="150641">キム</String>
+  <String id="150642">キム</String>
+  <String id="150643">トレント</String>
+  <String id="150644">ダーシー</String>
+  <String id="150645">ダーシー</String>
+  <String id="150646">キム</String>
+  <String id="150647">マトメ</String>
+  <String id="150648">トレント</String>
+  <String id="150649">キム</String>
+  <String id="150650">キム</String>
+  <String id="150651">キム</String>
+  <String id="150652">キム</String>
+  <String id="150653">キム</String>
+  <String id="150654">キム</String>
+  <String id="150655">トレント</String>
+  <String id="150656">ダーシー</String>
+  <String id="150657">トレント</String>
+  <String id="150658">キム</String>
+  <String id="150659">トレント</String>
+  <String id="150660">マトメ</String>
+  <String id="150661">マトメ</String>
+  <String id="150662">トレント</String>
+  <String id="150663">マトメ</String>
+  <String id="150664">桜</String>
+  <String id="150665">キム</String>
+  <String id="150666">ダーシー</String>
+  <String id="150667">キム</String>
+  <String id="150668">桜</String>
+  <String id="150669">キム</String>
+  <String id="150670">キム</String>
+  <String id="150671">キム</String>
+  <String id="150672">キム</String>
+  <String id="150673">マトメ</String>
+  <String id="150674">桜</String>
+  <String id="150675">キム</String>
+  <String id="150676">キム</String>
+  <String id="150677">キム</String>
+  <String id="150678">キク科の植物</String>
+  <String id="150679">キム</String>
+  <String id="150680">トレント</String>
+  <String id="150681">キム</String>
+  <String id="150682">キム</String>
+  <String id="150683">キム</String>
+  <String id="150684">キク科の植物</String>
+  <String id="150685">キム</String>
+  <String id="150686">キム</String>
+  <String id="150687">キム</String>
+  <String id="150688">キム</String>
+  <String id="150689">キム</String>
+  <String id="150690">キク科の植物</String>
+  <String id="150691">キク科の植物</String>
+  <String id="150692">キク科の植物</String>
+  <String id="150693">キク科の植物</String>
+  <String id="150694">キク科の植物</String>
+  <String id="150695">キク科の植物</String>
+  <String id="150696">キク科の植物</String>
+  <String id="150697">キク科の植物</String>
+  <String id="150698">キム</String>
+  <String id="150699">キム</String>
+  <String id="150700">マトメ</String>
+  <String id="150701">マトメ</String>
+  <String id="150702">マトメ</String>
+  <String id="150703">マトメ</String>
+  <String id="150704">キム</String>
+  <String id="150705">キム</String>
+  <String id="150706">キム</String>
+  <String id="150707">桜</String>
+  <String id="150708">マトメ</String>
+  <String id="150709">キム</String>
+  <String id="150710">マトメ</String>
+  <String id="150711">キム</String>
+  <String id="150712">マトメ</String>
+  <String id="150713">マトメ</String>
+  <String id="150714">キム</String>
+  <String id="150715">ダーシー</String>
+  <String id="150716">キム</String>
+  <String id="150717">ハスラー</String>
+  <String id="150718">キム</String>
+  <String id="150719">ハスラー</String>
+  <String id="150720">ハスラー</String>
+  <String id="150721">トレント</String>
+  <String id="150722">ハスラー</String>
+  <String id="150723">ハスラー</String>
+  <String id="150724">ダーシー</String>
+  <String id="150725">トレント</String>
+  <String id="150726">トレント</String>
+  <String id="150727">ダーシー</String>
+  <String id="150728">ダーシー</String>
+  <String id="150729">トレント</String>
+  <String id="150730">ダーシー</String>
+  <String id="150731">ダーシー</String>
+  <String id="150732">ダーシー</String>
+  <String id="150733">ダーシー</String>
+  <String id="150734">トレント</String>
+  <String id="150735">トレント</String>
+  <String id="150736">ダーシー</String>
+  <String id="150737">トレント</String>
+  <String id="150738">ダーシー</String>
+  <String id="150739">ダーシー</String>
+  <String id="150740">ダーシー</String>
+  <String id="150741">ダーシー</String>
+  <String id="150742">ダーシー</String>
+  <String id="150743">ダーシー</String>
+  <String id="150744">ダーシー</String>
+  <String id="150745">ダーシー</String>
+  <String id="150746">トール</String>
+  <String id="150747">ハスラー</String>
+  <String id="150748">ダーシー</String>
+  <String id="150749">トール</String>
+  <String id="150750">ダーシー</String>
+  <String id="150751">ハスラー</String>
+  <String id="150752">ダーシー</String>
+  <String id="150753">ダーシー</String>
+  <String id="150754">キム</String>
+  <String id="150755">キム</String>
+  <String id="150756">トレント</String>
+  <String id="150757">キム</String>
+  <String id="150758">トレント</String>
+  <String id="150759">キム</String>
+  <String id="150760">キム</String>
+  <String id="150761">山本</String>
+  <String id="150762">キム</String>
+  <String id="150763">山本</String>
+  <String id="150764">キム</String>
+  <String id="150765">トレント</String>
+  <String id="150766">キム</String>
+  <String id="150767">キム</String>
+  <String id="150768">キム</String>
+  <String id="150769">キャプテン</String>
+  <String id="150770">キム</String>
+  <String id="150771">キャプテン</String>
+  <String id="150772">キム</String>
+  <String id="150773">トレント</String>
+  <String id="150774">キム</String>
+  <String id="150775">キム</String>
+  <String id="150776">キャプテン</String>
+  <String id="150777">山本</String>
+  <String id="150778">山本</String>
+  <String id="150779">キム</String>
+  <String id="150780">トレント</String>
+  <String id="150781">キム</String>
+  <String id="150782">トレント</String>
+  <String id="150783">キム</String>
+  <String id="150784">キム</String>
+  <String id="150785">キム</String>
+  <String id="150786">トレント</String>
+  <String id="150787">キム</String>
+  <String id="150788">山本</String>
+  <String id="150789">キム</String>
+  <String id="150790">トレント</String>
+  <String id="150791">キム</String>
+  <String id="150792">山本</String>
+  <String id="150793">トレント</String>
+  <String id="150794">山本</String>
+  <String id="150795">ライヒマン</String>
+  <String id="150796">山本</String>
+  <String id="150797">ライヒマン</String>
+  <String id="150798">山本</String>
+  <String id="150799">ライヒマン</String>
+  <String id="150800">キム</String>
+  <String id="150801">山本</String>
+  <String id="150802">山本</String>
+  <String id="150803">キム</String>
+  <String id="150804">トレント</String>
+  <String id="150805">エディソン・トレント</String>
+  <String id="150806">エディソン・トレント</String>
+  <String id="150807">トレント</String>
+  <String id="150808">エディソン・トレント</String>
+  <String id="150809">エディソン・トレント</String>
+  <String id="150810">トレント</String>
+  <String id="150811">エディソン・トレント</String>
+  <String id="150812">エディソン・トレント</String>
+  <String id="150813">エディソン・トレント</String>
+  <String id="150814">エディソン・トレント</String>
+  <String id="150815">エディソン・トレント</String>
+  <String id="150816">エディソン・トレント</String>
+  <String id="150817">トレント</String>
+  <String id="150818">エディソン・トレント</String>
+  <String id="150819">トレント</String>
+  <String id="150820">エディソン・トレント</String>
+  <String id="150821">トレント</String>
+  <String id="150822">エディソン・トレント</String>
+  <String id="150823">エディソン・トレント</String>
+  <String id="150824">トレント</String>
+  <String id="150825">エディソン・トレント</String>
+  <String id="150826">エディソン・トレント</String>
+  <String id="150827">トレント</String>
+  <String id="150828">エディソン・トレント</String>
+  <String id="150829">トレント</String>
+  <String id="150830">ハッチャー</String>
+  <String id="150831">トレント</String>
+  <String id="150832">ハッチャー</String>
+  <String id="150833">トレント</String>
+  <String id="150834">ダーシー</String>
+  <String id="150835">トレント</String>
+  <String id="150836">ダーシー</String>
+  <String id="150837">トレント</String>
+  <String id="150838">アラリック</String>
+  <String id="150839">トレント</String>
+  <String id="150840">アラリック</String>
+  <String id="150841">トレント</String>
+  <String id="150842">アラリック</String>
+  <String id="150843">トレント</String>
+  <String id="150844">アラリック</String>
+  <String id="150845">トレント</String>
+  <String id="150846">キム</String>
+  <String id="150847">トレント</String>
+  <String id="150848">キム</String>
+  <String id="150849">キム</String>
+  <String id="150850">トレント</String>
+  <String id="150851">キム</String>
+  <String id="150852">トレント</String>
+  <String id="150853">キム</String>
+  <String id="150854">ハッチャー</String>
+  <String id="150855">ハッチャー</String>
+  <String id="150856">クリューガー</String>
+  <String id="150857">クリューガー</String>
+  <String id="150858">ハッチャー</String>
+  <String id="150859">ハッチャー</String>
+  <String id="150860">ダーシー</String>
+  <String id="150861">トレント</String>
+  <String id="150862">ダーシー</String>
+  <String id="150863">トレント</String>
+  <String id="150864">ハッチャー</String>
+  <String id="150865">ハッチャー</String>
+  <String id="150866">クリューガー</String>
+  <String id="150867">ハッチャー</String>
+  <String id="150868">オマハ</String>
+  <String id="150869">ハッチャー</String>
+  <String id="150870">ハッチャー</String>
+  <String id="150871">ハッチャー</String>
+  <String id="150872">フォート・ブッシュ</String>
+  <String id="150873">ハッチャー</String>
+  <String id="150874">キング</String>
+  <String id="150875">フォート・ブッシュ</String>
+  <String id="150876">トレント</String>
+  <String id="150877">ハッチャー</String>
+  <String id="150878">ハッチャー</String>
+  <String id="150879">ダーシー</String>
+  <String id="150880">ハッチャー</String>
+  <String id="150881">キング</String>
+  <String id="150882">ハッチャー</String>
+  <String id="150883">キング</String>
+  <String id="150884">ハッチャー</String>
+  <String id="150885">キング</String>
+  <String id="150886">キング</String>
+  <String id="150887">ハッチャー</String>
+  <String id="150888">キング</String>
+  <String id="150889">キング</String>
+  <String id="150890">ハッチャー</String>
+  <String id="150891">アラリック</String>
+  <String id="150892">ハッチャー</String>
+  <String id="150893">ハッチャー</String>
+  <String id="150894">ダーシー</String>
+  <String id="150895">ハッチャー</String>
+  <String id="150896">アラリック</String>
+  <String id="150897">ハッチャー</String>
+  <String id="150898">ハッチャー</String>
+  <String id="150899">キング</String>
+  <String id="150900">チンシニアッティ</String>
+  <String id="150901">リオ・グランデ</String>
+  <String id="150902">ハッチャー</String>
+  <String id="150903">キング</String>
+  <String id="150904">ハッチャー</String>
+  <String id="150905">ハッチャー</String>
+  <String id="150906">ハッチャー</String>
+  <String id="150907">アラリック</String>
+  <String id="150908">チンシニアッティ</String>
+  <String id="150909">ハッチャー</String>
+  <String id="150910">キング</String>
+  <String id="150911">アラリック</String>
+  <String id="150912">ハッチャー</String>
+  <String id="150913">ハッチャー</String>
+  <String id="150914">キング</String>
+  <String id="150915">ハッチャー</String>
+  <String id="150916">ハッチャー</String>
+  <String id="150917">トレント</String>
+  <String id="150918">マンドレイク</String>
+  <String id="150919">アラリック</String>
+  <String id="150920">ダーシー</String>
+  <String id="150921">マンドレイク</String>
+  <String id="150922">ハッチャー</String>
+  <String id="150923">マンドレイク</String>
+  <String id="150924">マンドレイク</String>
+  <String id="150925">マンドレイク</String>
+  <String id="150926">マンドレイク</String>
+  <String id="150927">マンドレイク</String>
+  <String id="150928">トレント</String>
+  <String id="150929">マンドレイク</String>
+  <String id="150930">ハッチャー</String>
+  <String id="150931">ダーシー</String>
+  <String id="150932">トレント</String>
+  <String id="150933">マンドレイク</String>
+  <String id="150934">マンドレイク</String>
+  <String id="150935">トレント</String>
+  <String id="150936">ロックフォード</String>
+  <String id="150937">ハッチャー</String>
+  <String id="150938">ロックフォード</String>
+  <String id="150939">アラリック</String>
+  <String id="150940">ロックフォード</String>
+  <String id="150941">アラリック</String>
+  <String id="150942">ダーシー</String>
+  <String id="150943">アラリック</String>
+  <String id="150944">ダーシー</String>
+  <String id="150945">キング</String>
+  <String id="150946">アラリック</String>
+  <String id="150947">ダーシー</String>
+  <String id="150948">ハッチャー</String>
+  <String id="150949">ハッチャー</String>
+  <String id="150950">アラリック</String>
+  <String id="150951">ハッチャー</String>
+  <String id="150952">キング</String>
+  <String id="150953">マンドレイク</String>
+  <String id="150954">トレント</String>
+  <String id="150955">キング</String>
+  <String id="150956">ハッチャー</String>
+  <String id="150957">キング</String>
+  <String id="150958">ハッチャー</String>
+  <String id="150959">キング</String>
+  <String id="150960">ハッチャー</String>
+  <String id="150961">キング</String>
+  <String id="150962">ハッチャー</String>
+  <String id="150963">ハッチャー</String>
+  <String id="150964">アラリック</String>
+  <String id="150965">マンドレイク</String>
+  <String id="150966">マンドレイク</String>
+  <String id="150967">マンドレイク</String>
+  <String id="150968">トレント</String>
+  <String id="150969">キング</String>
+  <String id="150970">ハッチャー</String>
+  <String id="150971">トレント</String>
+  <String id="150972">ハッチャー</String>
+  <String id="150973">アラリック</String>
+  <String id="150974">マンドレイク</String>
+  <String id="150975">ダーシー</String>
+  <String id="150976">マンドレイク</String>
+  <String id="150977">アラリック</String>
+  <String id="150978">マンドレイク</String>
+  <String id="150979">トレント</String>
+  <String id="150980">トレント</String>
+  <String id="150981">ハッチャー</String>
+  <String id="150982">エディソン・トレント</String>
+  <String id="150983">ハッチャー</String>
+  <String id="150984">ダーシー</String>
+  <String id="150985">ハッチャー</String>
+  <String id="150986">トレント</String>
+  <String id="150987">マンドレイク</String>
+  <String id="150988">ハッチャー</String>
+  <String id="150989">アラリック</String>
+  <String id="150990">エディソン・トレント</String>
+  <String id="150991">エディソン・トレント</String>
+  <String id="150992">マンドレイク</String>
+  <String id="150993">マンドレイク</String>
+  <String id="150994">エディソン・トレント</String>
+  <String id="150995">マンドレイク</String>
+  <String id="150996">キング</String>
+  <String id="150997">キング</String>
+  <String id="150998">エディソン・トレント</String>
+  <String id="150999">キング</String>
+  <String id="151000">エディソン・トレント</String>
+  <String id="151001">エディソン・トレント</String>
+  <String id="151002">トレント</String>
+  <String id="151003">エディソン・トレント</String>
+  <String id="151004">エディソン・トレント</String>
+  <String id="151005">エディソン・トレント</String>
+  <String id="151006">エディソン・トレント</String>
+  <String id="151007">エディソン・トレント</String>
+  <String id="151008">エディソン・トレント</String>
+  <String id="151009">エディソン・トレント</String>
+  <String id="151010">エディソン・トレント</String>
+  <String id="151011">エディソン・トレント</String>
+  <String id="151012">トレント</String>
+  <String id="151013">トレント</String>
+  <String id="151014">トレント</String>
+  <String id="151015">エディソン・トレント</String>
+  <String id="151016">エディソン・トレント</String>
+  <String id="151017">トレント</String>
+  <String id="151018">エディソン・トレント</String>
+  <String id="151019">エディソン・トレント</String>
+  <String id="151020">エディソン・トレント</String>
+  <String id="151021">キング</String>
+  <String id="151022">エディソン・トレント</String>
+  <String id="151023">エディソン・トレント</String>
+  <String id="151024">エディソン・トレント</String>
+  <String id="151025">エディソン・トレント</String>
+  <String id="151026">エディソン・トレント</String>
+  <String id="151027">トレント</String>
+  <String id="151028">エディソン・トレント</String>
+  <String id="151029">エディソン・トレント</String>
+  <String id="151030">エディソン・トレント</String>
+  <String id="151031">トレント</String>
+  <String id="151032">エディソン・トレント</String>
+  <String id="151033">エディソン・トレント</String>
+  <String id="151034">エディソン・トレント</String>
+  <String id="151035">エディソン・トレント</String>
+  <String id="151036">トレント</String>
+  <String id="151037">エディソン・トレント</String>
+  <String id="151038">エディソン・トレント</String>
+  <String id="151039">トレント</String>
+  <String id="151040">エディソン・トレント</String>
+  <String id="151041">トレント</String>
+  <String id="151042">エディソン・トレント</String>
+  <String id="151043">トレント</String>
+  <String id="151044">エディソン・トレント</String>
+  <String id="151045">トレント</String>
+  <String id="151046">エディソン・トレント</String>
+  <String id="151047">トレント</String>
+  <String id="151048">エディソン・トレント</String>
+  <String id="151049">マンドレイク</String>
+  <String id="151050">トレント</String>
+  <String id="151051">エディソン・トレント</String>
+  <String id="151052">トレント</String>
+  <String id="151053">エディソン・トレント</String>
+  <String id="151054">トレント</String>
+  <String id="151055">ハッチャー</String>
+  <String id="151056">トレント</String>
+  <String id="151057">ハッチャー</String>
+  <String id="151058">トレント</String>
+  <String id="151059">ハッチャー</String>
+  <String id="151060">トレント</String>
+  <String id="151061">ハッチャー</String>
+  <String id="151062">トレント</String>
+  <String id="151063">ハッチャー</String>
+  <String id="151064">ハッチャー</String>
+  <String id="151065">トレント</String>
+  <String id="151066">ハッチャー</String>
+  <String id="151067">トレント</String>
+  <String id="151068">トレント</String>
+  <String id="151069">ハッチャー</String>
+  <String id="151070">トレント</String>
+  <String id="151071">トレント</String>
+  <String id="151072">ニューロン網</String>
+  <String id="151073">トレント</String>
+  <String id="151074">ニューロン網</String>
+  <String id="151075">トレント</String>
+  <String id="151076">トレント</String>
+  <String id="151077">トレント</String>
+  <String id="151078">ニューロン網</String>
+  <String id="151079">トレント</String>
+  <String id="151080">ニューロン網</String>
+  <String id="151081">トレント</String>
+  <String id="151082">ニューロン網</String>
+  <String id="151083">トレント</String>
+  <String id="151084">トレント</String>
+  <String id="151085">ニューロン網</String>
+  <String id="151086">トレント</String>
+  <String id="151087">トレント</String>
+  <String id="151088">ニューロン網</String>
+  <String id="151089">トレント</String>
+  <String id="151090">トレント</String>
+  <String id="151091">ニューロン網</String>
+  <String id="151092">トレント</String>
+  <String id="151093">ニューロン網</String>
+  <String id="151094">トレント</String>
+  <String id="151095">トレント</String>
+  <String id="151096">ニューロン網</String>
+  <String id="151097">トレント</String>
+  <String id="151098">ニューロン網</String>
+  <String id="151099">トレント</String>
+  <String id="151100">ニューロン網</String>
+  <String id="151101">トレント</String>
+  <String id="151102">トレント</String>
+  <String id="151103">ニューロン網</String>
+  <String id="151104">ニューロン網</String>
+  <String id="151105">ニューロン網</String>
+  <String id="151106">トレント</String>
+  <String id="151107">ニューロン網</String>
+  <String id="151108">トレント</String>
+  <String id="151109">ニューロン網</String>
+  <String id="151110">トレント</String>
+  <String id="807">ウェイポイントをすべて消去</String>
+  <String id="943">ルートマーカー</String>
+  <String id="1045">ミッションマーカーを表示</String>
+  <String id="1090">ルート上の地点</String>
+  <String id="1091">ミッション地点</String>
+  <String id="1092">プレイヤーのウェイポイント %d</String>
+  <String id="1101">ミッション地点</String>
+  <String id="1102">プレイヤーのウェイポイント</String>
+  <String id="1125">プレイヤーのウェイポイント</String>
+  <String id="1239">ウェイポイントを設定</String>
+  <String id="1240">ウェイポイントを解除</String>
+  <String id="1280">ウェイポイントを表示</String>
+  <String id="1347">ウェイポイント順に並べ替え</String>
+  <String id="1354">プレイヤーのウェイポイント</String>
+  <String id="1355">プレイヤーのルート %d</String>
+  <String id="1368">ミッションのウェイポイント</String>
+  <String id="89999">注意！</String>
+  <String id="90000">あなたは、取引ルートを有効にしていません。</String>
+  <String id="90001">あなたは、目的地に到着できませんでした。</String>
+  <String id="90002">あなたは、戦闘の場を離れてしまいました。</String>
+  <String id="90003">ジャンプゲートをアクティブ化していません。</String>
+  <String id="90004">基準値と一致させることができませんでした。</String>
+  <String id="987">ミッション失敗:
+</String>
+  <String id="1039">ミッション情報なし</String>
+  <String id="1042">ミッション状況:
+失敗</String>
+  <String id="1231">ミッション結果:
+成功</String>
+  <String id="1552">航行コンピューターのログ</String>
+  <String id="1574">目標:
+</String>
+  <String id="1575">ミッション概要</String>
+  <String id="1576">ミッション</String>
+  <String id="1577">日誌</String>
+  <String id="1827">あなたは死亡しました。
+次は幸運を祈ります。</String>
+</Strings>

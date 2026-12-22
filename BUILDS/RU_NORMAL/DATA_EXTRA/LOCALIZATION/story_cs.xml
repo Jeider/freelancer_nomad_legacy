@@ -1,0 +1,2790 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Strings language="cs">
+  <String id="33501">Promluvte si s Alarikem v baru</String>
+  <String id="33502">Odstartujte do vesmíru</String>
+  <String id="33503">Použijte vyznačenou obchodní trasu</String>
+  <String id="33504">Použijte vyznačenou skokovou bránu</String>
+  <String id="33505">Použijte vyznačenou obchodní trasu</String>
+  <String id="33506">Vyčkejte na dokončení kontroly</String>
+  <String id="33507">Zničte Korzáry</String>
+  <String id="33508">Použijte vyznačenou obchodní trasu</String>
+  <String id="33509">Přistaňte na planetě</String>
+  <String id="33510">Mise 1</String>
+  <String id="33511">ÚKOL:
+Doprovodit porýnský obchodní konvoj.
+
+OBTÍŽNOST:
+Lehká.
+
+ODMĚNA:
+5 000 kreditů.</String>
+  <String id="33512">Slovo autora</String>
+  <String id="33513">Vítejte ve hře Odkaz nomádů!
+
+Tlačítkem Ano spustíte kampaň.
+
+Tlačítkem Ne spustíte kampaň bez úvodních titulků.</String>
+  <String id="33514">Slovo autora</String>
+  <String id="33515">Vítejte v modifikaci Odkaz nomádů!
+
+Pokud jste Freelancer ještě nehráli, rychle se ho naučíte ovládat. Většinu času si vystačíte s myší. Klávesou W zrychlíte, X zapnete zpětný chod a klávesou Tab přídavné spalování. Klávesami A a D se pohybujete do stran, Q a E ovládají náklon. Klávesa Z vypne motor a loď poletí setrvačností. Shift+W zapne cestovní pohon.
+
+Autopilota ovládáte tlačítky na horním panelu nebo klávesami. F2 přiblíží loď k vybranému cíli, F3 zahájí přistávací manévr a F4 vás zařadí do formace s cílovou lodí.
+
+Šťastný let!</String>
+  <String id="33516">Alaric</String>
+  <String id="33517">Adelmar</String>
+  <String id="33518">Odstartujte do vesmíru</String>
+  <String id="33519">Leťte k Adelmarovi</String>
+  <String id="33520">Zničte nepřítele</String>
+  <String id="33521">Zařaďte se do formace s Adelmarem</String>
+  <String id="33522">Následujte Adelmara</String>
+  <String id="33523">Přistaňte na planetě</String>
+  <String id="33524">Mise 1</String>
+  <String id="33525">ÚKOL:
+Doprovodit porýnský obchodní konvoj.
+
+OBTÍŽNOST:
+Lehká.
+
+ODMĚNA:
+5 000 kreditů.</String>
+  <String id="33526">Lutz</String>
+  <String id="33527">Alaric</String>
+  <String id="33528">Adelmar</String>
+  <String id="33529">Najděte Wilhelma v baru na bitevní lodi Scharnhorst</String>
+  <String id="33530">Odstartujte do vesmíru</String>
+  <String id="33531">Použijte vyznačenou obchodní trasu</String>
+  <String id="33532">Použijte vyznačenou skokovou bránu</String>
+  <String id="33533">Použijte vyznačenou obchodní trasu</String>
+  <String id="33534">Získejte přístup na těžební loď Matilda a přistaňte na ní</String>
+  <String id="33535">Leťte k bodu trasy</String>
+  <String id="33536">Leťte k bodu trasy</String>
+  <String id="33537">Oskenujte objekty</String>
+  <String id="33538">Zničte Šroťaře</String>
+  <String id="33539">Odstřelte černou skříňku</String>
+  <String id="33540">Vyzvedněte černou skříňku</String>
+  <String id="33541">Použijte vyznačenou obchodní trasu</String>
+  <String id="33542">Vyčkejte na zpracování údajů z černé skříňky</String>
+  <String id="33543">Leťte k bodu trasy</String>
+  <String id="33544">Leťte k bodu trasy</String>
+  <String id="33545">Zničte dělové plošiny</String>
+  <String id="33546">Zničte Korzáry</String>
+  <String id="33547">Leťte k vyznačené skokové bráně</String>
+  <String id="33548">Použijte vyznačenou skokovou bránu</String>
+  <String id="33549">Použijte vyznačenou obchodní trasu</String>
+  <String id="33550">Přistaňte na bitevní lodi</String>
+  <String id="33551">Mise 2</String>
+  <String id="33552">ÚKOL:
+Najít vrak lodi, získat z něj užitečné informace a doručit je Wilhelmovi.
+
+OBTÍŽNOST:
+Nízká.
+
+ODMĚNA:
+5 000 kreditů.</String>
+  <String id="33553">Wilhelm</String>
+  <String id="33554">Dobrý den, herr Trent. Jmenuji se Wilhelm a zastupuji ozbrojené síly Porýní. Zapůsobilo na nás, čeho jste za tak krátkou dobu na našem území dosáhl. Rádi bychom vám nabídli práci ve vašem oboru. Chci vás rovnou upozornit, že tato práce vyžaduje jistou míru utajení. Pokud vás nabídka zaujala, mohli bychom se osobně sejít na bitevní lodi Scharnhorst v systému Bismarck.</String>
+  <String id="33555">Těžba z asteroidů</String>
+  <String id="33556">Abyste získali přístup na těžební loď, musíte z některého asteroidu vytěžit klíč.
+
+S těžbou se budete setkávat i mimo tuto misi. Stejným způsobem se otevírají všechny podobné objekty. Nápovědu najdete v popisu objektu, který chcete zpřístupnit. V tomto případě si prohlédněte popis těžební lodi. Chcete spustit výcvik?</String>
+  <String id="33557">Jacobo</String>
+  <String id="33558">Wilhelm</String>
+  <String id="33559">Mstitel 1</String>
+  <String id="33560">Mstitel 2</String>
+  <String id="33561">Mstitel 3</String>
+  <String id="33562">Mstitel 4</String>
+  <String id="33563">Mstitel 5</String>
+  <String id="33564">Königsberg</String>
+  <String id="33565">Generátor</String>
+  <String id="33566">Generátor</String>
+  <String id="33567">Nabíjecí zařízení</String>
+  <String id="33568">Nabíjecí zařízení</String>
+  <String id="33569">Dokovací uzel 1</String>
+  <String id="33570">Dokovací uzel 2</String>
+  <String id="33571">Sejděte se s Wilhelmem v baru na stanici Starke</String>
+  <String id="33572">Odstartujte do vesmíru</String>
+  <String id="33573">Zničte Korzáry</String>
+  <String id="33574">Zničte nepřítele</String>
+  <String id="33575">Leťte k bodu trasy</String>
+  <String id="33576">Leťte k vyznačené skokové díře</String>
+  <String id="33577">Počkejte na aktivaci skokové díry</String>
+  <String id="33578">Použijte vyznačenou skokovou díru</String>
+  <String id="33579">Leťte k bodu trasy</String>
+  <String id="33580">Leťte k bodu trasy</String>
+  <String id="33581">Leťte ke generátoru</String>
+  <String id="33582">Zničte generátor</String>
+  <String id="33583">Leťte k bodu trasy</String>
+  <String id="33584">Leťte k bodu trasy</String>
+  <String id="33585">Leťte ke generátoru</String>
+  <String id="33586">Zničte generátor</String>
+  <String id="33587">Pronásledujte Dietricha</String>
+  <String id="33588">Pronásledujte Dietricha</String>
+  <String id="33589">Pronásledujte Dietricha</String>
+  <String id="33590">Pronásledujte Dietricha</String>
+  <String id="33591">Pronásledujte Dietricha</String>
+  <String id="33592">Pronásledujte Dietricha</String>
+  <String id="33593">Pronásledujte Dietricha</String>
+  <String id="33594">Pronásledujte Dietricha</String>
+  <String id="33595">Zničte Dietricha</String>
+  <String id="33596">Sledujte nákladní loď</String>
+  <String id="33597">Leťte k vyznačené skokové bráně</String>
+  <String id="33598">Použijte vyznačenou skokovou bránu</String>
+  <String id="33599">Leťte k bodu trasy</String>
+  <String id="33600">Přistaňte na základně Vigo</String>
+  <String id="33601">Mise 3</String>
+  <String id="33602">ÚKOL:
+Zúčastnit se operace s cílem zničit předsunutou základnu generála Dietricha.
+
+OBTÍŽNOST:
+Vysoká.
+
+ODMĚNA:
+25 000 kreditů.</String>
+  <String id="33603">Wilhelm</String>
+  <String id="33604">Hassler</String>
+  <String id="33605">Mstitel 1</String>
+  <String id="33606">Mstitel 2</String>
+  <String id="33607">Mstitel 3</String>
+  <String id="33608">Mstitel 4</String>
+  <String id="33609">Nájezdník 1</String>
+  <String id="33610">Nájezdník 2</String>
+  <String id="33611">Nájezdník 3</String>
+  <String id="33612">Nájezdník 4</String>
+  <String id="33613">Orel skalní 1</String>
+  <String id="33614">Dietrich</String>
+  <String id="33615">Bitevní loď Wotan</String>
+  <String id="33616">Reaktor bitevní lodi</String>
+  <String id="33617">Porýnský křižník</String>
+  <String id="33618">Porýnský křižník</String>
+  <String id="33619">Porýnský dělový člun</String>
+  <String id="33620">Porýnský dělový člun</String>
+  <String id="33621">Porýnský křižník</String>
+  <String id="33622">Sejděte se s Jacobem v baru na planetě Nortorf</String>
+  <String id="33623">Odstartujte do vesmíru</String>
+  <String id="33624">Použijte vyznačenou obchodní trasu</String>
+  <String id="33625">Použijte vyznačenou obchodní trasu</String>
+  <String id="33626">Použijte vyznačenou skokovou bránu</String>
+  <String id="33627">Následujte důstojníka</String>
+  <String id="33628">Bojujte!</String>
+  <String id="33629">Zničte boční panel reaktoru</String>
+  <String id="33630">Leťte k vyznačené skokové díře</String>
+  <String id="33631">Použijte vyznačenou skokovou díru</String>
+  <String id="33632">Zničte křižník</String>
+  <String id="33633">Zničte nepřátelské stíhačky</String>
+  <String id="33634">Leťte k bodu trasy</String>
+  <String id="33635">Leťte k bodu trasy</String>
+  <String id="33636">Leťte k bodu trasy</String>
+  <String id="33637">Zničte Korzáry</String>
+  <String id="33638">Leťte k vyznačené skokové díře</String>
+  <String id="33639">Použijte vyznačenou skokovou díru</String>
+  <String id="33640">Počkejte na aktivaci díry</String>
+  <String id="33641">Doleťte na nejbližší základnu</String>
+  <String id="33642">Použijte vyznačenou obchodní trasu</String>
+  <String id="33643">Přistaňte na planetě</String>
+  <String id="33644">Mise 4</String>
+  <String id="33645">ÚKOL:
+Doprovodit Jacoba do systému Forbes.
+
+OBTÍŽNOST:
+Neznámá.
+
+ODMĚNA:
+Neznámá (nejspíš vysoká).</String>
+  <String id="33646">Slabá místa</String>
+  <String id="33647">Čelním útokem nepřátelský křižník zničíte jen velmi obtížně. Můžete ale zaútočit na jeho slabá místa!
+
+Slabá místa poznáte podle odlišné barvy. Když takové místo zničíte, způsobíte křižníku další škody.
+
+Chcete-li zaměřit konkrétní část nepřátelské lodi, vyberte ji v ovládacím panelu. Na vybrané místo zamíří i vaše rakety.</String>
+  <String id="33648">Jacobo</String>
+  <String id="33649">Hassler</String>
+  <String id="33650">Alaric</String>
+  <String id="33651">Kreitmaier</String>
+  <String id="33652">Porýnský křižník</String>
+  <String id="33653">Porýnský křižník</String>
+  <String id="33654">Porýnský dělový člun</String>
+  <String id="33655">Porýnský dělový člun</String>
+  <String id="33656">Porýnský křižník</String>
+  <String id="33657">Pašerácký sklad</String>
+  <String id="33658">Výzkumná stanice Clark</String>
+  <String id="33659">Transport Omega 9</String>
+  <String id="33660">Sejděte se s Hatcherovou v baru na planetě Forbes</String>
+  <String id="33661">Odstartujte do vesmíru</String>
+  <String id="33662">Použijte vyznačenou obchodní trasu</String>
+  <String id="33663">Použijte vyznačenou obchodní trasu</String>
+  <String id="33664">Použijte vyznačenou obchodní trasu</String>
+  <String id="33665">Použijte vyznačenou obchodní trasu</String>
+  <String id="33666">Přistaňte na Detroitu</String>
+  <String id="33667">Leťte k pirátské základně</String>
+  <String id="33668">Přistaňte na pirátské základně</String>
+  <String id="33669">Leťte k pašeráckému skladu</String>
+  <String id="33670">Zničte pašeráky</String>
+  <String id="33671">Zničte skladiště i jádro pašeráckého skladu</String>
+  <String id="33672">Seberte klíč</String>
+  <String id="33673">Vraťte se na Detroit</String>
+  <String id="33674">Přistaňte na Detroitu</String>
+  <String id="33675">Použijte vyznačenou skokovou bránu</String>
+  <String id="33676">Použijte vyznačenou obchodní trasu</String>
+  <String id="33677">Použijte vyznačenou obchodní trasu</String>
+  <String id="33678">Doleťte k výzkumné stanici</String>
+  <String id="33679">Přistaňte na výzkumné stanici</String>
+  <String id="33680">Leťte k bodu trasy</String>
+  <String id="33681">Zničte piráty</String>
+  <String id="33682">Zařaďte se do formace s transportem</String>
+  <String id="33683">Doprovázejte transport</String>
+  <String id="33684">Počkejte na povolení k přistání</String>
+  <String id="33685">Zachraňte Mandraka z trosek stanice</String>
+  <String id="33686">Pokuste se zachránit všechny vědce!</String>
+  <String id="33687">Vraťte se k obchodní trase</String>
+  <String id="33688">Zničte porýnské stíhačky</String>
+  <String id="33689">Použijte vyznačenou skokovou bránu</String>
+  <String id="33690">Přistaňte na planetě</String>
+  <String id="33691">Mise 5</String>
+  <String id="33692">ÚKOL:
+Zjistit, kde je doktor Mandrake, a dopravit ho na planetu Forbes.
+
+OBTÍŽNOST:
+Střední.
+
+ODMĚNA:
+12 500 kreditů.</String>
+  <String id="33693">Základna se slabými místy</String>
+  <String id="33694">Ke zničení základny musíte proniknout dovnitř a zničit její jádro.
+
+Palbou na skladiště označená na vašem displeji modře odblokujete dveře základny.
+
+Pak vleťte do tunelu a zaútočte na jádro.
+
+S podobnými základnami se v budoucnu můžete setkat v náhodných misích, které vám nabídnou v baru.</String>
+  <String id="33695">Záchrana vědců</String>
+  <String id="33696">Záchranné moduly se nestačily aktivovat!
+
+Rozstřílejte trosky stanice, abyste uvolnili záchranné moduly a mohli vyzvednout vědce.
+
+Rychle! Systémy podpory života brzy selžou!</String>
+  <String id="33697">Odměna</String>
+  <String id="33698">Modul s Mandrakem</String>
+  <String id="33699">Modul s vědcem</String>
+  <String id="33700">Trosky s Mandrakem</String>
+  <String id="33701">Trosky stanice</String>
+  <String id="33702">Trosky stanice</String>
+  <String id="33703">Trosky stanice</String>
+  <String id="33704">Trosky stanice</String>
+  <String id="33705">Trosky stanice</String>
+  <String id="33706">Trosky stanice</String>
+  <String id="33707">Trosky stanice</String>
+  <String id="33708">Trosky stanice</String>
+  <String id="33709">Trosky stanice</String>
+  <String id="33710">Trosky stanice</String>
+  <String id="33711">Trosky stanice</String>
+  <String id="33712">Hatcherová</String>
+  <String id="33713">Transport Omega 9</String>
+  <String id="33714">Bitevní loď Missouri</String>
+  <String id="33715">Bitevní loď Missouri</String>
+  <String id="33716">Bitevní loď Missouri</String>
+  <String id="33717">Bitevní loď Missouri</String>
+  <String id="33718">Laboratoř</String>
+  <String id="33719">Skoková díra do Velkého Omikronu</String>
+  <String id="33720">Svobodný přístav Trinidad</String>
+  <String id="33721">Teleskop</String>
+  <String id="33722">Teleskop</String>
+  <String id="33723">Teleskop</String>
+  <String id="33724">Teleskop</String>
+  <String id="33725">Semeno nomádů</String>
+  <String id="33726">Generátor</String>
+  <String id="33727">Zářič</String>
+  <String id="33728">Dveře</String>
+  <String id="33729">Laboratoř</String>
+  <String id="33730">Generátor štítu</String>
+  <String id="33731">Generátor štítu</String>
+  <String id="33732">Kontrolní stanoviště</String>
+  <String id="33733">Sklad</String>
+  <String id="33734">Prolomení ochrany</String>
+  <String id="33735">Prolomení ochrany</String>
+  <String id="33736">Prolomení ochrany</String>
+  <String id="33737">Prolomení ochrany</String>
+  <String id="33738">Prolomení ochrany</String>
+  <String id="33739">Prolomení ochrany</String>
+  <String id="33740">Prolomení ochrany</String>
+  <String id="33741">Prolomení ochrany</String>
+  <String id="33742">Porýnský křižník</String>
+  <String id="33743">Porýnský křižník</String>
+  <String id="33744">Porýnský dělový člun</String>
+  <String id="33745">Porýnský dělový člun</String>
+  <String id="33746">Porýnský dělový člun</String>
+  <String id="33747">Sejděte se s Hatcherovou v baru na planetě Pittsburgh</String>
+  <String id="33748">Odstartujte do vesmíru</String>
+  <String id="33749">Leťte k Missouri</String>
+  <String id="33750">Vyzvedněte označené zařízení</String>
+  <String id="33751">Namontujte zařízení na zneviditelnění a odstartujte</String>
+  <String id="33752">Leťte k bodu trasy</String>
+  <String id="33753">Leťte k bodu trasy</String>
+  <String id="33754">Leťte k bodu trasy</String>
+  <String id="33755">Vrazte lodí do teleskopu a přitom zůstaňte neviditelní</String>
+  <String id="33756">Leťte k bodu trasy</String>
+  <String id="33757">Leťte k bodu trasy</String>
+  <String id="33758">Doleťte k porýnské stanici</String>
+  <String id="33759">Pronikněte do Sféry</String>
+  <String id="33760">Doleťte k přechodové komoře</String>
+  <String id="33761">Proleťte přechodovou komorou</String>
+  <String id="33762">Leťte k další přechodové komoře</String>
+  <String id="33763">Leťte k bodu trasy</String>
+  <String id="33764">Leťte k bodu trasy</String>
+  <String id="33765">Leťte k bodu trasy</String>
+  <String id="33766">Leťte k bodu trasy</String>
+  <String id="33767">Leťte k bodu trasy</String>
+  <String id="33768">Proleťte druhou přechodovou komorou</String>
+  <String id="33769">Leťte k přechodové komoře</String>
+  <String id="33770">Proleťte přechodovou komorou</String>
+  <String id="33771">Leťte k další přechodové komoře</String>
+  <String id="33772">Leťte k bodu trasy</String>
+  <String id="33773">Leťte k bodu trasy</String>
+  <String id="33774">Leťte k bodu trasy</String>
+  <String id="33775">Leťte k bodu trasy</String>
+  <String id="33776">Leťte k bodu trasy</String>
+  <String id="33777">Leťte k bodu trasy</String>
+  <String id="33778">Zničte označený objekt</String>
+  <String id="33779">Okamžitě opusťte tuto oblast</String>
+  <String id="33780">Dostaňte se z dosahu laseru</String>
+  <String id="33781">Zničte semeno nomádů</String>
+  <String id="33782">Zničte nomádské stíhačky</String>
+  <String id="33783">Pronikněte do jádra Sféry</String>
+  <String id="33784">Leťte k přechodové komoře</String>
+  <String id="33785">Proleťte přechodovou komorou</String>
+  <String id="33786">Leťte k jádru Sféry</String>
+  <String id="33787">Leťte k přechodové komoře</String>
+  <String id="33788">Pronikněte do jádra Sféry</String>
+  <String id="33789">Leťte k bodu trasy</String>
+  <String id="33790">Leťte k bodu trasy</String>
+  <String id="33791">Leťte k bodu trasy</String>
+  <String id="33792">Leťte k bodu trasy</String>
+  <String id="33793">Prolomte zabezpečení dveří základny</String>
+  <String id="33794">Leťte k bodu trasy</String>
+  <String id="33795">Leťte k bodu trasy</String>
+  <String id="33796">Leťte k bodu trasy</String>
+  <String id="33797">Prolomte zabezpečení dveří základny</String>
+  <String id="33798">Leťte k bodu trasy</String>
+  <String id="33799">Leťte k bodu trasy</String>
+  <String id="33800">Leťte k Rottermannovi</String>
+  <String id="33801">Zabijte Rottermanna</String>
+  <String id="33802">Dohoňte a zabijte asistenta</String>
+  <String id="33803">Leťte k přechodové komoře</String>
+  <String id="33804">Leťte k bodu trasy</String>
+  <String id="33805">Leťte k bodu trasy</String>
+  <String id="33806">Leťte k bodu trasy</String>
+  <String id="33807">Leťte k bodu trasy</String>
+  <String id="33808">Leťte k přechodové komoře</String>
+  <String id="33809">Proleťte přechodovou komorou</String>
+  <String id="33810">Leťte k laboratoři</String>
+  <String id="33811">Zničte generátory štítu laboratoře</String>
+  <String id="33812">Připojte se k laboratoři</String>
+  <String id="33813">Opusťte Sféru</String>
+  <String id="33814">Leťte k bodu trasy</String>
+  <String id="33815">Leťte k přechodové komoře</String>
+  <String id="33816">Proleťte přechodovou komorou</String>
+  <String id="33817">Leťte k bodu trasy</String>
+  <String id="33818">Přistaňte na Missouri</String>
+  <String id="33819">Leťte na bojiště</String>
+  <String id="33820">Zničte torpéda</String>
+  <String id="33821">Leťte ke skokové díře do Velkého Omikronu</String>
+  <String id="33822">Použijte skokovou díru do Velkého Omikronu</String>
+  <String id="33823">Leťte ke svobodnému přístavu Trinidad</String>
+  <String id="33824">Přistaňte ve svobodném přístavu Trinidad</String>
+  <String id="33825">Mise 6</String>
+  <String id="33826">ÚKOL:
+Zastavit porýnský výzkum v přísně střeženém objektu.
+
+OBTÍŽNOST:
+Riskantní.
+
+ODMĚNA:
+250 000 kreditů.</String>
+  <String id="33827">Montáž zařízení na zneviditelnění</String>
+  <String id="33828">Hatcherová vám dala zařízení na zneviditelnění. Namontujte je na místo vypouštěče klamných cílů.
+
+Pokud odstartujete bez namontovaného zařízení na zneviditelnění, mise skončí neúspěchem.</String>
+  <String id="33829">Zařízení na zneviditelnění</String>
+  <String id="33830">Zařízení na zneviditelnění je aktivní. Za žádnou cenu ho nevypínejte předčasně, jinak mise skončí neúspěchem.</String>
+  <String id="33831">Hlídky</String>
+  <String id="33832">Vstupujete do oblasti střežené hlídkami, které vás mohou odhalit. Pozorně sledujte pohyb nepřátelských nákladních lodí. Jedině ty vás dokážou zaznamenat. Pokud se některá přiblíží, spustí se výstraha.
+
+Hlášení analytiků o oblasti s hlídkami:
+
+Po obvodu základny jsou rozmístěny teleskopy. I v podprostoru můžete do jiných objektů fyzicky narazit a poškodit je. Nárazem do teleskopu odlákáte nepřátelskou hlídku a můžete nerušeně vletět do Sféry.
+
+Nahrát postup do neuronové sítě?</String>
+  <String id="33833">Oblast nomádů</String>
+  <String id="33834">Před bojem musíte vypnout neviditelnost. Výchozí klávesová zkratka je Ctrl+W.
+
+Zkratku můžete změnit v nastavení. Změňte DRUHOU klávesu u akce TAŽNÝ PAPRSEK (vše) / NEVIDITELNOST. Kombinace musí obsahovat Ctrl.
+
+Hlášení analytiků o oblasti nomádů:
+
+Dole je otvor vedoucí do energetické komory. Zničením generátoru vyvoláte prudký výboj energie, který může semeno nomádů zničit nebo alespoň poškodit. Pozor, energie může poškodit i vaši loď! Opusťte energetickou komoru a vyhněte se paprsku.
+
+Nahrát postup do neuronové sítě?</String>
+  <String id="33835">Jádro Sféry</String>
+  <String id="33836">Blížíte se k jádru. Nevíme, kolik porýnských vědců se uvnitř nachází. Nikdo nesmí jádro opustit, jinak mise skončí neúspěchem.
+
+Pokud máte s touto misí potíže, můžete ve spouštěči přepnout na lehkou obtížnost. Až vás vědci odhalí, budou ze Sféry unikat pomaleji.
+
+Hlášení analytiků o jádru Sféry:
+
+V okolí jádra jsou malé laboratoře, ve kterých se Rottermann může ukrýt. Doporučujeme předem prolomit zabezpečení jejich dveří a zablokovat je. Senzory vědeckých lodí jsou poměrně slabé. Když poletíte stranou od nich, zůstanete nepozorováni. Nejbližší stanoviště má sledovací senzory. Jeho zabezpečení prolomte až jako poslední, jinak vás okamžitě odhalí. Pak ihned zaútočte na Rottermanna.
+
+Nahrát postup do neuronové sítě?</String>
+  <String id="33837">Prolomení ochrany</String>
+  <String id="33838">Chcete-li prolomit ochranu panelu, musíte zničit všechny bloky správné barvy.
+
+Střílejte na různé bloky a hledejte správnou barvu. Zvuková odezva jednotlivých bloků se liší podle toho, jak blízko jste správné barvě. Možné hodnoty jsou maximum, velmi vysoká, vysoká, střední, nízká, velmi nízká a minimum.
+
+Najděte barvu, u které uslyšíte „maximum“, a zničte všechny bloky této barvy.</String>
+  <String id="33839">Torpéda</String>
+  <String id="33840">Nepřátelské lodě útočí na Missouri těžkými torpédy.
+
+Sestřelujte torpéda palubními děly. Můžete použít i libovolné rakety včetně těch, které vyřazují cestovní pohon. Při střetu s nimi může torpédo vybuchnout.
+
+Nesnažte se torpéda zastavit vlastním štítem. Vaši loď by to okamžitě zničilo!</String>
+  <String id="33841">Hatcherová</String>
+  <String id="33842">Alaric</String>
+  <String id="33843">Alaric</String>
+  <String id="33844">Rottermann</String>
+  <String id="33845">Finn</String>
+  <String id="33846">Delta 1</String>
+  <String id="33847">Porýnský křižník</String>
+  <String id="33848">Porýnský křižník</String>
+  <String id="33849">Porýnský dělový člun</String>
+  <String id="33850">Porýnský dělový člun</String>
+  <String id="33851">Porýnský dělový člun</String>
+  <String id="33852">_</String>
+  <String id="33853">_</String>
+  <String id="33854">_</String>
+  <String id="33855">_</String>
+  <String id="33856">_</String>
+  <String id="33857">_</String>
+  <String id="33858">Komunikátor</String>
+  <String id="33859">Opravárenská loď</String>
+  <String id="33860">Opravárenská loď</String>
+  <String id="33861">Transport</String>
+  <String id="33862">Transport</String>
+  <String id="33863">_</String>
+  <String id="33864">Bitevní loď Princ z Walesu</String>
+  <String id="33865">Obrněný transport</String>
+  <String id="33866">Odstartujte do vesmíru</String>
+  <String id="33867">Leťte k bodu trasy</String>
+  <String id="33868">Leťte k bodu trasy</String>
+  <String id="33869">Zničte lodě Starlineovy bandy</String>
+  <String id="33870">Zabijte Billa Ironsida</String>
+  <String id="33871">Leťte k bodu trasy</String>
+  <String id="33872">Použijte vyznačenou obchodní trasu</String>
+  <String id="33873">Použijte vyznačenou obchodní trasu</String>
+  <String id="33874">Zničte stíhačky Řádu</String>
+  <String id="33875">Použijte vyznačenou obchodní trasu</String>
+  <String id="33876">Použijte vyznačenou obchodní trasu</String>
+  <String id="33877">Použijte vyznačenou skokovou bránu</String>
+  <String id="33878">Leťte k bodu trasy</String>
+  <String id="33879">Vyzvedněte bomby</String>
+  <String id="33880">Doleťte ke komunikátoru</String>
+  <String id="33881">Svrhněte a odpalte bomby, abyste zničili jádro komunikátoru (pozor, držte se v bezpečné vzdálenosti)</String>
+  <String id="33882">Opusťte Tortugu</String>
+  <String id="33883">Leťte na místo přepadu</String>
+  <String id="33884">Leťte na místo, kde byl zadržen transport</String>
+  <String id="33885">Zaútočte na obrněný transport</String>
+  <String id="33886">Přibližte se k transportu, abyste přetížili jeho generátor</String>
+  <String id="33887">Zničte obrněný transport</String>
+  <String id="33888">Vyzvedněte artefakty</String>
+  <String id="33889">Leťte k vyznačené skokové díře</String>
+  <String id="33890">Použijte vyznačenou skokovou díru</String>
+  <String id="33891">Leťte k bodu trasy</String>
+  <String id="33892">Přistaňte na bitevní lodi</String>
+  <String id="33893">Vylepšete si loď a odstartujte do vesmíru</String>
+  <String id="33894">Použijte vyznačenou obchodní trasu</String>
+  <String id="33895">Přistaňte na planetě</String>
+  <String id="33896">Zničte bandity</String>
+  <String id="33897">Mise 7</String>
+  <String id="33898">ÚKOL:
+Najít způsob, jak obnovit spojení s BSA a získat zpět artefakty.
+
+OBTÍŽNOST:
+Riskantní.
+
+ODMĚNA:
+Slíbených 250 000 kreditů.</String>
+  <String id="33899">Supertěžké bomby</String>
+  <String id="33900">Vyzvedněte bomby do nákladového prostoru.
+
+V seznamu nákladu je najdete v oddílu Munice.
+
+Přileťte ke komunikátoru a v jeho blízkosti vypusťte bomby z nákladového prostoru. Při vypouštění buďte opatrní, při kontaktu s jinými objekty mohou bomby vybuchnout.
+
+Chcete-li bomby odpálit, odleťte do bezpečné vzdálenosti a vystřelte na ně z palubních děl. Výbuch zasáhne obrovskou oblast. Doporučujeme proto střílet z maximálního dostřelu vašich děl nebo bomby odpálit raketou.
+
+Při vypouštění bomb buďte opatrní. Při sebemenším dotyku s jiným objektem mohou vybuchnout.</String>
+  <String id="33901">Slovo autora</String>
+  <String id="33902">Obrněný transport má tak silný štít, že ho palbou z děl neprorazíte.
+
+Štít ale můžete vyřadit, když transport přimějete používat elektromagnetické dělo (EMP) tak často, až se přehřeje generátor.
+
+Stačí se držet co nejblíž transportu, aby proti vám použil EMP.
+
+Musíte zůstat v dosahu EMP po celou dobu. Jakmile oblast opustíte, generátor transportu se vrátí do normálu.</String>
+  <String id="33903">Rockford</String>
+  <String id="33904">Bill Ironside</String>
+  <String id="33905">Darcy</String>
+  <String id="33906">Bandita 1</String>
+  <String id="33907">Obrněný transport</String>
+  <String id="33908">Bitevní loď Princ z Walesu</String>
+  <String id="33909">Bitevní loď Princ z Walesu</String>
+  <String id="33910">Bitevní loď Princ z Walesu</String>
+  <String id="33911">Přepážka přechodové komory</String>
+  <String id="33912">Rozbuška</String>
+  <String id="33913">Rozbuška</String>
+  <String id="33914">Rozbuška</String>
+  <String id="33915">Rozbuška</String>
+  <String id="33916">Rozbuška</String>
+  <String id="33917">Rozbuška</String>
+  <String id="33918">Rozbuška</String>
+  <String id="33919">Rozbuška</String>
+  <String id="33920">Rozbuška</String>
+  <String id="33921">Rozbuška</String>
+  <String id="33922">Rozbuška</String>
+  <String id="33923">Rozbuška</String>
+  <String id="33924">Proud energie</String>
+  <String id="33925">Proud energie</String>
+  <String id="33926">Proud energie</String>
+  <String id="33927">Proud energie</String>
+  <String id="33928">Proud energie</String>
+  <String id="33929">Proud energie</String>
+  <String id="33930">Proud energie</String>
+  <String id="33931">Proud energie</String>
+  <String id="33932">Pevnost Bush</String>
+  <String id="33933">Pevnost Jefferson</String>
+  <String id="33934">Pevnost Alamo</String>
+  <String id="33935">Pevnost Starmer</String>
+  <String id="33936">Pevnost Ross</String>
+  <String id="33937">Pevnost Knox</String>
+  <String id="33938">Bitevní loď Osiris</String>
+  <String id="33939">Bitevní loď Mississippi</String>
+  <String id="33940">Bitevní loď Osiris</String>
+  <String id="33941">Křižník Liberty</String>
+  <String id="33942">Křižník Liberty</String>
+  <String id="33943">Křižník Liberty</String>
+  <String id="33944">Křižník Liberty</String>
+  <String id="33945">Křižník Liberty</String>
+  <String id="33946">Sejděte se s Darcy v baru na planetě Avalon</String>
+  <String id="33947">Odstartujte do vesmíru</String>
+  <String id="33948">Přistaňte na bitevní lodi Princ z Walesu</String>
+  <String id="33949">Připravte se na misi a odstartujte</String>
+  <String id="33950">Prozkoumejte oblast</String>
+  <String id="33951">Leťte k bodu trasy</String>
+  <String id="33952">Leťte k bodu trasy</String>
+  <String id="33953">Leťte k bodu trasy</String>
+  <String id="33954">Leťte k bodu trasy</String>
+  <String id="33955">Leťte k bodu trasy</String>
+  <String id="33956">Leťte k bodu trasy</String>
+  <String id="33957">Zničte nepřátelské stíhačky</String>
+  <String id="33958">Leťte k bodu trasy</String>
+  <String id="33959">Leťte k bodu trasy</String>
+  <String id="33960">Leťte k bodu trasy</String>
+  <String id="33961">Leťte k bodu trasy</String>
+  <String id="33962">Leťte k bodu trasy</String>
+  <String id="33963">Leťte k bodu trasy</String>
+  <String id="33964">Leťte k bodu trasy</String>
+  <String id="33965">Leťte k bodu trasy</String>
+  <String id="33966">Leťte k bodu trasy</String>
+  <String id="33967">Leťte k bodu trasy</String>
+  <String id="33968">Leťte k bodu trasy</String>
+  <String id="33969">Zničte přepážku přechodové komory</String>
+  <String id="33970">Leťte k bodu trasy</String>
+  <String id="33971">Leťte k bodu trasy</String>
+  <String id="33972">Leťte k bodu trasy</String>
+  <String id="33973">Leťte k bodu trasy</String>
+  <String id="33974">Leťte k bodu trasy</String>
+  <String id="33975">Leťte k bodu trasy</String>
+  <String id="33976">Leťte k bodu trasy</String>
+  <String id="33977">Leťte k bodu trasy</String>
+  <String id="33978">Leťte k bodu trasy</String>
+  <String id="33979">Leťte k bodu trasy</String>
+  <String id="33980">Leťte k bodu trasy</String>
+  <String id="33981">Leťte k bodu trasy</String>
+  <String id="33982">Leťte k bodu trasy</String>
+  <String id="33983">Leťte k bodu trasy</String>
+  <String id="33984">Proleťte tunelem</String>
+  <String id="33985">Leťte k bodu trasy</String>
+  <String id="33986">Leťte k bodu trasy</String>
+  <String id="33987">Leťte k bodu trasy</String>
+  <String id="33988">Leťte k bodu trasy</String>
+  <String id="33989">Leťte k bodu trasy</String>
+  <String id="33990">Leťte k bodu trasy</String>
+  <String id="33991">Leťte k bodu trasy</String>
+  <String id="33992">Leťte k bodu trasy</String>
+  <String id="33993">Leťte k bodu trasy</String>
+  <String id="33994">Leťte k bodu trasy</String>
+  <String id="33995">Leťte k bodu trasy</String>
+  <String id="33996">Leťte k bodu trasy</String>
+  <String id="33997">Zapojte se do bitvy</String>
+  <String id="33998">Zničte energetické sloupy</String>
+  <String id="33999">Leťte k bodu trasy</String>
+  <String id="34000">Následujte Hatcherovou</String>
+  <String id="34001">Leťte k bodu trasy</String>
+  <String id="34002">Přistaňte na planetě Sprague</String>
+  <String id="34003">Mise 8</String>
+  <String id="34004">ÚKOL:
+Zjistit, co se děje na předsunuté základně IRA v oblasti pod kontrolou BSA.
+
+OBTÍŽNOST:
+Střední.
+
+ODMĚNA:
+50 000 kreditů.</String>
+  <String id="34005">Bitevní loď už je na místě</String>
+  <String id="34006">Bitevní loď už dorazila na místo operace. Připravte si loď a odstartujte, jakmile budete připraveni.</String>
+  <String id="34007">Energetické sloupy</String>
+  <String id="34008">Zaútočte na energetické sloupy. Jsou rozmístěné podél rovníku doupěte nomádů.</String>
+  <String id="34009">Mise splněna</String>
+  <String id="34010">Artefakt byl úspěšně předán výzkumné stanici. Mise skončila. Vyčkejte, až se vám ozve Hatcherová.</String>
+  <String id="34011">Darcy</String>
+  <String id="34012">Hatcherová</String>
+  <String id="34013">Křižník Liberty</String>
+  <String id="34014">Křižník Liberty</String>
+  <String id="34015">Křižník Liberty</String>
+  <String id="34016">Křižník Liberty</String>
+  <String id="34017">Křižník Liberty</String>
+  <String id="34018">Chryzantéma</String>
+  <String id="34019">Senzor</String>
+  <String id="34020">Bitevní loď Musaši</String>
+  <String id="34021">Torpédoborec Saracén</String>
+  <String id="34022">Torpédoborec Mohawk</String>
+  <String id="34023">Torpédoborec Kipling</String>
+  <String id="34024">Torpédoborec Maori</String>
+  <String id="34025">Torpédoborec Núbijec</String>
+  <String id="34026">Torpédoborec Kimberley</String>
+  <String id="34027">Torpédoborec Viking</String>
+  <String id="34028">Torpédoborec Jupiter</String>
+  <String id="34029">Torpédoborec Neptun</String>
+  <String id="34030">Torpédoborec Uran</String>
+  <String id="34031">Torpédoborec Mars</String>
+  <String id="34032">Torpédoborec Venuše</String>
+  <String id="34033">Torpédoborec Pluto</String>
+  <String id="34034">Torpédoborec Merkur</String>
+  <String id="34035">Torpédoborec Saturn</String>
+  <String id="34036">Torpédoborec Montrose</String>
+  <String id="34037">Torpédoborec Mackay</String>
+  <String id="34038">Torpédoborec Havock</String>
+  <String id="34039">Bretonský dělový člun</String>
+  <String id="34040">Bretonský dělový člun</String>
+  <String id="34041">Bretonský dělový člun</String>
+  <String id="34042">Bretonský dělový člun</String>
+  <String id="34043">Bretonský dělový člun</String>
+  <String id="34044">Bretonský dělový člun</String>
+  <String id="34045">Bretonský dělový člun</String>
+  <String id="34046">Bretonský dělový člun</String>
+  <String id="34047">Bretonský dělový člun</String>
+  <String id="34048">Sejděte se s informátorem na stanici Jokohama v systému Omega-3</String>
+  <String id="34049">Odstartujte do vesmíru</String>
+  <String id="34050">Použijte vyznačenou obchodní trasu</String>
+  <String id="34051">Použijte vyznačenou obchodní trasu</String>
+  <String id="34052">Leťte k vyznačené skokové díře</String>
+  <String id="34053">Použijte vyznačenou skokovou díru</String>
+  <String id="34054">Leťte k bodu trasy</String>
+  <String id="34055">Zařaďte se do formace s nákladním vlakem</String>
+  <String id="34056">Následujte nákladní vlak</String>
+  <String id="34057">Doleťte k senzoru</String>
+  <String id="34058">Držte se co nejblíž senzoru</String>
+  <String id="34059">Zastavte nepřátelskou hlídku</String>
+  <String id="34060">Zničte nepřátelskou hlídku</String>
+  <String id="34061">Zastavte dělové čluny BSA</String>
+  <String id="34062">Zničte lodě BSA</String>
+  <String id="34063">Zastavte torpédoborce BSA</String>
+  <String id="34064">Poškoďte nepřátelské torpédoborce</String>
+  <String id="34065">Zneškodněte torpéda</String>
+  <String id="34066">Získejte modul z Chryzantémy</String>
+  <String id="34067">Leťte k bodu trasy</String>
+  <String id="34068">Přistaňte na bitevní lodi Musaši</String>
+  <String id="34069">Mise 9</String>
+  <String id="34070">ÚKOL:
+Pomoci Řádu získat důležité údaje o BSA.
+
+OBTÍŽNOST:
+Vysoká.
+
+ODMĚNA:
+Řád splní svůj díl dohody.</String>
+  <String id="34071">Torpédoborce</String>
+  <String id="34072">Torpédoborce se chystají vypálit salvu torpéd. Musíte je poškodit dřív, než vystřelí.
+
+Torpédoborcům první letky můžete zničit motory. Když nedoletí na palebnou pozici, nebudou se moci zapojit do boje.
+
+Jakmile torpédoborce zaujmou palebnou pozici, na motory už útočit nemůžete. Stále ale můžete poškodit pylon, na kterém je upevněný torpédomet. Tak vyřadíte torpédoborec z boje, aniž byste museli zničit celou loď.
+
+Doporučujeme poškodit pylony co největšímu počtu torpédoborců. Přiletí jich hodně. Čím méně jich bude schopno střílet, tím méně torpéd budete muset zneškodnit.
+
+Pokud máte s touto misí potíže, můžete ve spouštěči přepnout na lehkou obtížnost. K záchraně Chryzantémy pak stačí sestřelit méně torpéd.</String>
+  <String id="34073">Kym</String>
+  <String id="34074">Matome</String>
+  <String id="34075">Darcy</String>
+  <String id="34076">Chryzantéma</String>
+  <String id="34077">Nakladač Chryzantémy</String>
+  <String id="34078">Montážní loď Chryzantémy</String>
+  <String id="34079">Sakura 1</String>
+  <String id="34080">Sakura 2</String>
+  <String id="34081">Sakura 3</String>
+  <String id="34082">Sakura 4</String>
+  <String id="34083">Sakura 5</String>
+  <String id="34084">Suzuki 1</String>
+  <String id="34085">Suzuki 2</String>
+  <String id="34086">Suzuki 3</String>
+  <String id="34087">Suzuki 4</String>
+  <String id="34088">Suzuki 5</String>
+  <String id="34089">Suzuki 1</String>
+  <String id="34090">Suzuki 2</String>
+  <String id="34091">Suzuki 3</String>
+  <String id="34092">Suzuki 4</String>
+  <String id="34093">Suzuki 5</String>
+  <String id="34094">Janagi 1</String>
+  <String id="34095">Janagi 2</String>
+  <String id="34096">Janagi 3</String>
+  <String id="34097">Janagi 4</String>
+  <String id="34098">Janagi 5</String>
+  <String id="34099">Janagi 1</String>
+  <String id="34100">Janagi 2</String>
+  <String id="34101">Janagi 3</String>
+  <String id="34102">Janagi 4</String>
+  <String id="34103">Janagi 5</String>
+  <String id="34104">Torpédoborec Saracén</String>
+  <String id="34105">Torpédoborec Mohawk</String>
+  <String id="34106">Torpédoborec Kipling</String>
+  <String id="34107">Torpédoborec Maori</String>
+  <String id="34108">Torpédoborec Núbijec</String>
+  <String id="34109">Torpédoborec Kimberley</String>
+  <String id="34110">Torpédoborec Viking</String>
+  <String id="34111">Torpédoborec Jupiter</String>
+  <String id="34112">Torpédoborec Neptun</String>
+  <String id="34113">Torpédoborec Uran</String>
+  <String id="34114">Torpédoborec Mars</String>
+  <String id="34115">Torpédoborec Venuše</String>
+  <String id="34116">Torpédoborec Pluto</String>
+  <String id="34117">Torpédoborec Merkur</String>
+  <String id="34118">Torpédoborec Saturn</String>
+  <String id="34119">Torpédoborec Montrose</String>
+  <String id="34120">Torpédoborec Mackay</String>
+  <String id="34121">Torpédoborec Havock</String>
+  <String id="34122">Bretonský dělový člun</String>
+  <String id="34123">Bretonský dělový člun</String>
+  <String id="34124">Bretonský dělový člun</String>
+  <String id="34125">Bretonský dělový člun</String>
+  <String id="34126">Bretonský dělový člun</String>
+  <String id="34127">Bretonský dělový člun</String>
+  <String id="34128">Bretonský dělový člun</String>
+  <String id="34129">Bretonský dělový člun</String>
+  <String id="34130">Bretonský dělový člun</String>
+  <String id="34131">Dveře</String>
+  <String id="34132">Prolomení ochrany</String>
+  <String id="34133">Prolomení ochrany</String>
+  <String id="34134">Prolomení ochrany</String>
+  <String id="34135">Prolomení ochrany</String>
+  <String id="34136">Bitevní loď Musaši</String>
+  <String id="34137">Bitevní loď Musaši</String>
+  <String id="34138">Dělová plošina</String>
+  <String id="34139">Dělová plošina</String>
+  <String id="34140">Dělová plošina</String>
+  <String id="34141">Dělová plošina</String>
+  <String id="34142">Dělová plošina</String>
+  <String id="34143">Dělová plošina</String>
+  <String id="34144">Obrněný transport</String>
+  <String id="34145">Obrněný transport</String>
+  <String id="34146">Odstartujte do vesmíru</String>
+  <String id="34147">Leťte k bodu trasy</String>
+  <String id="34148">Doleťte k velkému oblaku a vyhněte se hlídkám</String>
+  <String id="34149">Leťte k bodu trasy</String>
+  <String id="34150">Zničte dveře</String>
+  <String id="34151">Prolomte zabezpečení ovládacího panelu</String>
+  <String id="34152">Leťte na místo srazu s Darcy a letkou Loki</String>
+  <String id="34153">Zamiřte k základně Xenů</String>
+  <String id="34154">Zničte dělové plošiny</String>
+  <String id="34155">Zajistěte bezpečné přistání transportu</String>
+  <String id="34156">Počkejte na transport</String>
+  <String id="34157">Chraňte transport, dokud neopustí bojiště</String>
+  <String id="34158">Leťte k bodu trasy</String>
+  <String id="34159">Leťte k bodu trasy</String>
+  <String id="34160">Přistaňte na bitevní lodi Musaši</String>
+  <String id="34161">Mise 10</String>
+  <String id="34162">ÚKOL:
+Osvobodit vězně z věznice na základně Xenů.
+
+OBTÍŽNOST:
+Vysoká.
+
+ODMĚNA:
+Osvobození Alarika a splnění dohody.</String>
+  <String id="34163">Darcy</String>
+  <String id="34164">Loki 1</String>
+  <String id="34165">Loki 2</String>
+  <String id="34166">Loki 3</String>
+  <String id="34167">Loki 4</String>
+  <String id="34168">Odin 1</String>
+  <String id="34169">Odin 2</String>
+  <String id="34170">Odin 3</String>
+  <String id="34171">Odin 4</String>
+  <String id="34172">Odin 5</String>
+  <String id="34173">Odin 6</String>
+  <String id="34174">Obrněný transport</String>
+  <String id="34175">Obrněný transport</String>
+  <String id="34176">Bitevní loď Musaši</String>
+  <String id="34177">Bitevní loď Gneisenau</String>
+  <String id="34178">Bitevní loď Musaši</String>
+  <String id="34179">Skoková brána do Vídně</String>
+  <String id="34180">Skoková brána do Siria</String>
+  <String id="34181">Bitevní loď Musaši</String>
+  <String id="34182">Výzkumný kontejner</String>
+  <String id="34183">Výzkumný kontejner</String>
+  <String id="34184">Výzkumný kontejner</String>
+  <String id="34185">Výzkumný kontejner</String>
+  <String id="34186">Výzkumný kontejner</String>
+  <String id="34187">Výzkumný kontejner</String>
+  <String id="34188">Výzkumný kontejner</String>
+  <String id="34189">Výzkumný kontejner</String>
+  <String id="34190">Výzkumný kontejner</String>
+  <String id="34191">Výzkumný kontejner</String>
+  <String id="34192">Výzkumný kontejner</String>
+  <String id="34193">Výzkumný kontejner</String>
+  <String id="34194">Výzkumný kontejner</String>
+  <String id="34195">Výzkumný kontejner</String>
+  <String id="34196">Výzkumný kontejner</String>
+  <String id="34197">Výzkumný kontejner</String>
+  <String id="34198">Energetické jádro nomádů</String>
+  <String id="34199">Porýnský křižník</String>
+  <String id="34200">Porýnský křižník</String>
+  <String id="34201">Porýnský křižník</String>
+  <String id="34202">Porýnský křižník</String>
+  <String id="34203">Torpédoborec Kusari</String>
+  <String id="34204">Torpédoborec Kusari</String>
+  <String id="34205">Torpédoborec Kusari</String>
+  <String id="34206">Torpédoborec Kusari</String>
+  <String id="34207">Porýnský křižník</String>
+  <String id="34208">Porýnský křižník</String>
+  <String id="34209">Porýnský křižník</String>
+  <String id="34210">Torpédoborec Kusari</String>
+  <String id="34211">Torpédoborec Kusari</String>
+  <String id="34212">Rockford</String>
+  <String id="34213">Wilhelm</String>
+  <String id="34214">Bitevní loď Gneisenau</String>
+  <String id="34215">Odstartujte do vesmíru</String>
+  <String id="34216">Použijte vyznačenou obchodní trasu</String>
+  <String id="34217">Přistaňte na stanici Haradžuku</String>
+  <String id="34218">Pronásledujte Rockforda</String>
+  <String id="34219">Pronásledujte Rockforda</String>
+  <String id="34220">Pronásledujte Rockforda</String>
+  <String id="34221">Pronásledujte Rockforda</String>
+  <String id="34222">Leťte k vyznačené skokové bráně</String>
+  <String id="34223">Použijte vyznačenou skokovou bránu</String>
+  <String id="34224">Leťte k bodu trasy</String>
+  <String id="34225">Leťte k bodu trasy</String>
+  <String id="34226">Leťte k bodu trasy</String>
+  <String id="34227">Zničte porýnské lodě</String>
+  <String id="34228">Leťte k bodu trasy</String>
+  <String id="34229">Leťte k bodu trasy</String>
+  <String id="34230">Použijte vyznačenou skokovou bránu</String>
+  <String id="34231">Leťte k bodu trasy</String>
+  <String id="34232">Zničte výzkumné kontejnery</String>
+  <String id="34233">Zničte porýnskou vlajkovou loď</String>
+  <String id="34234">Přistaňte na bitevní lodi Musaši</String>
+  <String id="34235">Vyzvedněte artefakt</String>
+  <String id="34236">Leťte k bodu trasy</String>
+  <String id="34237">Leťte k bodu trasy</String>
+  <String id="34238">Použijte vyznačenou skokovou bránu</String>
+  <String id="34239">Použijte vyznačenou obchodní trasu</String>
+  <String id="34240">Přistaňte na planetě Sprague</String>
+  <String id="34241">Mise 11</String>
+  <String id="34242">ÚKOL:
+Pomoci Řádu zlikvidovat Rockforda.
+
+OBTÍŽNOST:
+Riskantní.
+
+ODMĚNA:
+Úplné očištění vašeho jména.</String>
+  <String id="34243">Kym</String>
+  <String id="34244">Lambda 1</String>
+  <String id="34245">Lambda 2</String>
+  <String id="34246">Lambda 3</String>
+  <String id="34247">Edison Trent</String>
+  <String id="34248">Porýnský křižník</String>
+  <String id="34249">Porýnský křižník</String>
+  <String id="34250">Porýnský křižník</String>
+  <String id="34251">Porýnský křižník</String>
+  <String id="34252">Torpédoborec Kusari</String>
+  <String id="34253">Torpédoborec Kusari</String>
+  <String id="34254">Torpédoborec Kusari</String>
+  <String id="34255">Torpédoborec Kusari</String>
+  <String id="34256">Porýnský křižník</String>
+  <String id="34257">Porýnský křižník</String>
+  <String id="34258">Porýnský křižník</String>
+  <String id="34259">Torpédoborec Kusari</String>
+  <String id="34260">Torpédoborec Kusari</String>
+  <String id="34261">Rockford</String>
+  <String id="34262">Wilhelm</String>
+  <String id="34263">Bitevní loď Gneisenau</String>
+  <String id="34264">Klíč nomádů</String>
+  <String id="34265">Ženijní loď Kohaja</String>
+  <String id="34266">Ženijní loď Šúinsen</String>
+  <String id="34267">Ženijní loď Ural</String>
+  <String id="34268">Pevnost Bush</String>
+  <String id="34269">Pevnost Jefferson</String>
+  <String id="34270">Pevnost Alamo</String>
+  <String id="34271">Pevnost Starmer</String>
+  <String id="34272">Pevnost Ross</String>
+  <String id="34273">Pevnost Knox</String>
+  <String id="34274">Počítadlo</String>
+  <String id="34275">Počítadlo</String>
+  <String id="34276">EMP dělo Osirisu</String>
+  <String id="34277">Bitevní loď Logos</String>
+  <String id="34278">Bitevní loď Osiris</String>
+  <String id="34279">Generátor štítu Logosu</String>
+  <String id="34280">Generátor štítu Logosu</String>
+  <String id="34281">Můstek Logosu</String>
+  <String id="34282">Můstek Logosu</String>
+  <String id="34283">Reaktor Logosu</String>
+  <String id="34284">Bitevní loď Mucu</String>
+  <String id="34285">Bitevní loď Connecticut</String>
+  <String id="34286">Torpédoborec Amagi</String>
+  <String id="34287">Torpédoborec Kongó</String>
+  <String id="34288">Křižník Omaha</String>
+  <String id="34289">Křižník Delaware</String>
+  <String id="34290">Křižník Utah</String>
+  <String id="34291">Bitevní loď Nagato</String>
+  <String id="34292">Bitevní loď Kawači</String>
+  <String id="34293">Bitevní loď Vermont</String>
+  <String id="34294">Bitevní loď Jamato</String>
+  <String id="34295">Bitevní loď Tosa</String>
+  <String id="34296">Bitevní loď Ise</String>
+  <String id="34297">Torpédoborec Katori</String>
+  <String id="34298">Torpédoborec Šikišima</String>
+  <String id="34299">Torpédoborec Fudži</String>
+  <String id="34300">Torpédoborec Čin-jen</String>
+  <String id="34301">Křižník Tennessee</String>
+  <String id="34302">Křižník Montana</String>
+  <String id="34303">Bitevní loď Osiris</String>
+  <String id="34304">Bitevní loď Nabukadnezar</String>
+  <String id="34305">Bitevní loď Brahma</String>
+  <String id="34306">Bitevní loď Caduceus</String>
+  <String id="34307">Bitevní loď Vigilant</String>
+  <String id="34308">Bitevní loď Ganéša</String>
+  <String id="34309">Bitevní loď Ikarus</String>
+  <String id="34310">Bitevní loď Artaxerxés</String>
+  <String id="34311">Bitevní loď Hammer</String>
+  <String id="34312">Bitevní loď Oregon</String>
+  <String id="34313">Bitevní loď Kentucky</String>
+  <String id="34314">Bitevní loď Cincinnati</String>
+  <String id="34315">Bitevní loď Rio Grande</String>
+  <String id="34316">Obrněný transport</String>
+  <String id="34317">Obrněný transport</String>
+  <String id="34318">Odstartujte do vesmíru</String>
+  <String id="34319">Leťte k vyznačené skokové bráně</String>
+  <String id="34320">Použijte vyznačenou skokovou bránu</String>
+  <String id="34321">Leťte k bodu trasy</String>
+  <String id="34322">Leťte k bodu trasy</String>
+  <String id="34323">Zničte ženijní lodě</String>
+  <String id="34324">Leťte k bodu trasy</String>
+  <String id="34325">Leťte k bodu trasy</String>
+  <String id="34326">Leťte k bodu trasy</String>
+  <String id="34327">Leťte k bodu trasy</String>
+  <String id="34328">Leťte k bodu trasy</String>
+  <String id="34329">Leťte k bodu trasy</String>
+  <String id="34330">Zničte motory bitevních lodí Kusari</String>
+  <String id="34331">Vleťte do koule uvnitř stanice Enterprise</String>
+  <String id="34332">Leťte k bodu trasy</String>
+  <String id="34333">Leťte k bodu trasy</String>
+  <String id="34334">Leťte k bodu trasy</String>
+  <String id="34335">Doleťte k Logosu</String>
+  <String id="34336">Vyčkejte na přílet bitevní lodi Osiris</String>
+  <String id="34337">Zničte generátor štítu Logosu</String>
+  <String id="34338">Zničte velitelský můstek Logosu</String>
+  <String id="34339">Zničte reaktor Logosu</String>
+  <String id="34340">Zajistěte bezpečí výsadkové lodi</String>
+  <String id="34341">Počkejte, až výsadek zajme Jamamota</String>
+  <String id="34342">Počkejte, až bude Jamamoto na palubě Osirisu</String>
+  <String id="34343">Přistaňte na bitevní lodi Osiris</String>
+  <String id="34344">Mise 12</String>
+  <String id="34345">ÚKOL:
+Zabránit zničení stanice Enterprise a štábu BSA.
+
+OBTÍŽNOST:
+Zachránit lidstvo.
+
+Odměna:
+Přežití.</String>
+  <String id="34346">Hatcherová</String>
+  <String id="34347">Darcy</String>
+  <String id="34348">Alaric</String>
+  <String id="34349">Bitevní loď Mucu</String>
+  <String id="34350">Bitevní loď Connecticut</String>
+  <String id="34351">Torpédoborec Amagi</String>
+  <String id="34352">Torpédoborec Kongó</String>
+  <String id="34353">Křižník Omaha</String>
+  <String id="34354">Křižník Delaware</String>
+  <String id="34355">Křižník Utah</String>
+  <String id="34356">Bitevní loď Nagato</String>
+  <String id="34357">Bitevní loď Kawači</String>
+  <String id="34358">Bitevní loď Vermont</String>
+  <String id="34359">Bitevní loď Jamato</String>
+  <String id="34360">Bitevní loď Tosa</String>
+  <String id="34361">Bitevní loď Ise</String>
+  <String id="34362">Torpédoborec Katori</String>
+  <String id="34363">Torpédoborec Šikišima</String>
+  <String id="34364">Torpédoborec Fudži</String>
+  <String id="34365">Torpédoborec Čin-jen</String>
+  <String id="34366">Křižník Tennessee</String>
+  <String id="34367">Křižník Montana</String>
+  <String id="34368">Bitevní loď Osiris</String>
+  <String id="34369">Bitevní loď Nabukadnezar</String>
+  <String id="34370">Bitevní loď Brahma</String>
+  <String id="34371">Bitevní loď Caduceus</String>
+  <String id="34372">Bitevní loď Vigilant</String>
+  <String id="34373">Bitevní loď Ganéša</String>
+  <String id="34374">Bitevní loď Ikarus</String>
+  <String id="34375">Bitevní loď Artaxerxés</String>
+  <String id="34376">Bitevní loď Hammer</String>
+  <String id="34377">Bitevní loď Oregon</String>
+  <String id="34378">Bitevní loď Kentucky</String>
+  <String id="34379">Bitevní loď Cincinnati</String>
+  <String id="34380">Bitevní loď Rio Grande</String>
+  <String id="34381">Obrněný transport</String>
+  <String id="34382">Obrněný transport</String>
+  <String id="34383">test</String>
+  <String id="34384">test</String>
+  <String id="34385">test</String>
+  <String id="34386">test</String>
+  <String id="34387">test</String>
+  <String id="34388">test</String>
+  <String id="34389">test</String>
+  <String id="34390">test</String>
+  <String id="34391">test</String>
+  <String id="34392">Generátor</String>
+  <String id="34393">Generátor</String>
+  <String id="34394">Generátor</String>
+  <String id="34395">Generátor</String>
+  <String id="34396">Generátor</String>
+  <String id="34397">Generátor</String>
+  <String id="34398">Generátor</String>
+  <String id="34399">Generátor</String>
+  <String id="34400">Generátor</String>
+  <String id="34401">Generátor</String>
+  <String id="34402">Generátor</String>
+  <String id="34403">Generátor</String>
+  <String id="34404">Generátor</String>
+  <String id="34405">Generátor</String>
+  <String id="34406">Generátor</String>
+  <String id="34407">Generátor</String>
+  <String id="34408">Generátor</String>
+  <String id="34409">Generátor</String>
+  <String id="34410">Generátor</String>
+  <String id="34411">Generátor</String>
+  <String id="34412">Generátor</String>
+  <String id="34413">Generátor</String>
+  <String id="34414">Východ</String>
+  <String id="34415">Krieg</String>
+  <String id="34416">Krieg</String>
+  <String id="34417">Krieg</String>
+  <String id="34418">Krieg</String>
+  <String id="34419">Krieg</String>
+  <String id="34420">Zásah!</String>
+  <String id="34421">Generátor</String>
+  <String id="34422">Generátor</String>
+  <String id="34423">Generátor</String>
+  <String id="34424">Dělová plošina</String>
+  <String id="34425">Dělová plošina</String>
+  <String id="34426">Dělová plošina</String>
+  <String id="34427">Dělová plošina</String>
+  <String id="34428">Dělová plošina</String>
+  <String id="34429">Dělová plošina</String>
+  <String id="34430">Dělová plošina</String>
+  <String id="34431">Dělová plošina</String>
+  <String id="34432">Dělová plošina</String>
+  <String id="34433">Dělová plošina</String>
+  <String id="34434">Dělová plošina</String>
+  <String id="34435">Dělová plošina</String>
+  <String id="34436">Dělová plošina</String>
+  <String id="34437">Dělová plošina</String>
+  <String id="34438">Dělová plošina</String>
+  <String id="34439">Dělová plošina</String>
+  <String id="34440">Dělová plošina</String>
+  <String id="34441">Dělová plošina</String>
+  <String id="34442">Dělová plošina</String>
+  <String id="34443">Dělová plošina</String>
+  <String id="34444">Dělová plošina</String>
+  <String id="34445">Dělová plošina</String>
+  <String id="34446">Dělová plošina</String>
+  <String id="34447">Dělová plošina</String>
+  <String id="34448">Dělová plošina</String>
+  <String id="34449">Dělová plošina</String>
+  <String id="34450">Dělová plošina</String>
+  <String id="34451">Dělová plošina</String>
+  <String id="34452">Dělová plošina</String>
+  <String id="34453">Dělová plošina</String>
+  <String id="34454">Dělová plošina</String>
+  <String id="34455">Bitevní loď Osiris</String>
+  <String id="34456">Bitevní loď Osiris</String>
+  <String id="34457">Proud energie ze Sféry</String>
+  <String id="34458">Proud energie ze Sféry</String>
+  <String id="34459">Bitevní loď nomádů</String>
+  <String id="34460">Bitevní loď nomádů</String>
+  <String id="34461">Bitevní loď nomádů</String>
+  <String id="34462">Bitevní loď nomádů</String>
+  <String id="34463">Bitevní loď nomádů</String>
+  <String id="34464">Kontejner s energetickým jádrem</String>
+  <String id="34465">Stěna Sféry</String>
+  <String id="34466">Stěna Sféry</String>
+  <String id="34467">Stěna Sféry</String>
+  <String id="34468">Stěna Sféry</String>
+  <String id="34469">Bitevní loď Osiris</String>
+  <String id="34470">Semeno nomádů</String>
+  <String id="34471">Semeno nomádů</String>
+  <String id="34472">Semeno nomádů</String>
+  <String id="34473">Semeno nomádů</String>
+  <String id="34474">Semeno nomádů</String>
+  <String id="34475">Semeno nomádů</String>
+  <String id="34476">Semeno nomádů</String>
+  <String id="34477">Semeno nomádů</String>
+  <String id="34478">Semeno nomádů</String>
+  <String id="34479">Semeno nomádů</String>
+  <String id="34480">Semeno nomádů</String>
+  <String id="34481">Semeno nomádů</String>
+  <String id="34482">Semeno nomádů</String>
+  <String id="34483">Semeno nomádů</String>
+  <String id="34484">Semeno nomádů</String>
+  <String id="34485">Semeno nomádů</String>
+  <String id="34486">Semeno nomádů</String>
+  <String id="34487">Semeno nomádů</String>
+  <String id="34488">Semeno nomádů</String>
+  <String id="34489">Semeno nomádů</String>
+  <String id="34490">Semeno nomádů</String>
+  <String id="34491">Semeno nomádů</String>
+  <String id="34492">Semeno nomádů</String>
+  <String id="34493">Semeno nomádů</String>
+  <String id="34494">Semeno nomádů</String>
+  <String id="34495">Semeno nomádů</String>
+  <String id="34496">Semeno nomádů</String>
+  <String id="34497">Semeno nomádů</String>
+  <String id="34498">Semeno nomádů</String>
+  <String id="34499">Semeno nomádů</String>
+  <String id="34500">Semeno nomádů</String>
+  <String id="34501">Semeno nomádů</String>
+  <String id="34502">Semeno nomádů</String>
+  <String id="34503">Semeno nomádů</String>
+  <String id="34504">Semeno nomádů</String>
+  <String id="34505">Semeno nomádů</String>
+  <String id="34506">Semeno nomádů</String>
+  <String id="34507">Semeno nomádů</String>
+  <String id="34508">Semeno nomádů</String>
+  <String id="34509">Semeno nomádů</String>
+  <String id="34510">Semeno nomádů</String>
+  <String id="34511">Semeno nomádů</String>
+  <String id="34512">Semeno nomádů</String>
+  <String id="34513">Semeno nomádů</String>
+  <String id="34514">Semeno nomádů</String>
+  <String id="34515">Semeno nomádů</String>
+  <String id="34516">Semeno nomádů</String>
+  <String id="34517">Semeno nomádů</String>
+  <String id="34518">Semeno nomádů</String>
+  <String id="34519">Semeno nomádů</String>
+  <String id="34520">Semeno nomádů</String>
+  <String id="34521">Semeno nomádů</String>
+  <String id="34522">Semeno nomádů</String>
+  <String id="34523">Semeno nomádů</String>
+  <String id="34524">Semeno nomádů</String>
+  <String id="34525">Semeno nomádů</String>
+  <String id="34526">Semeno nomádů</String>
+  <String id="34527">Semeno nomádů</String>
+  <String id="34528">Semeno nomádů</String>
+  <String id="34529">Semeno nomádů</String>
+  <String id="34530">Semeno nomádů</String>
+  <String id="34531">Semeno nomádů</String>
+  <String id="34532">Semeno nomádů</String>
+  <String id="34533">Semeno nomádů</String>
+  <String id="34534">Semeno nomádů</String>
+  <String id="34535">Semeno nomádů</String>
+  <String id="34536">Semeno nomádů</String>
+  <String id="34537">Semeno nomádů</String>
+  <String id="34538">Semeno nomádů</String>
+  <String id="34539">Semeno nomádů</String>
+  <String id="34540">Přepážka tunelu</String>
+  <String id="34541">Přepážka tunelu</String>
+  <String id="34542">Přepážka tunelu</String>
+  <String id="34543">Přepážka tunelu</String>
+  <String id="34544">Přepážka tunelu</String>
+  <String id="34545">Přepážka tunelu</String>
+  <String id="34546">Přepážka tunelu</String>
+  <String id="34547">Přepážka tunelu</String>
+  <String id="34548">Asteroid</String>
+  <String id="34549">Asteroid</String>
+  <String id="34550">Krieg</String>
+  <String id="34551">Bitevní loď nomádů</String>
+  <String id="34552">Bitevní loď nomádů</String>
+  <String id="34553">Bitevní loď nomádů</String>
+  <String id="34554">Bitevní loď nomádů</String>
+  <String id="34555">Bitevní loď nomádů</String>
+  <String id="34556">Bitevní loď nomádů</String>
+  <String id="34557">Bitevní loď nomádů</String>
+  <String id="34558">Bitevní loď nomádů</String>
+  <String id="34559">Bitevní loď nomádů</String>
+  <String id="34560">Černá díra</String>
+  <String id="34561">Bedna s kořistí</String>
+  <String id="34562">Nomádský výrůstek</String>
+  <String id="34563">Nomádský výrůstek</String>
+  <String id="34564">Nomádský výrůstek</String>
+  <String id="34565">Generátor</String>
+  <String id="34566">Generátor</String>
+  <String id="34567">Generátor</String>
+  <String id="34568">Generátor</String>
+  <String id="34569">Generátor</String>
+  <String id="34570">Generátor</String>
+  <String id="34571">Generátor</String>
+  <String id="34572">Dělová plošina</String>
+  <String id="34573">Dělová plošina</String>
+  <String id="34574">Dělová plošina</String>
+  <String id="34575">Dělová plošina</String>
+  <String id="34576">Dělová plošina</String>
+  <String id="34577">Dělová plošina</String>
+  <String id="34578">Dělová plošina</String>
+  <String id="34579">Dělová plošina</String>
+  <String id="34580">Dělová plošina</String>
+  <String id="34581">Dělová plošina</String>
+  <String id="34582">Dělová plošina</String>
+  <String id="34583">Dělová plošina</String>
+  <String id="34584">Bitevní loď Missouri</String>
+  <String id="34585">Výstřel</String>
+  <String id="34586">Bitevní loď Osiris</String>
+  <String id="34587">Odstartujte do vesmíru</String>
+  <String id="34588">Leťte k bodu trasy</String>
+  <String id="34589">Leťte k bodu trasy</String>
+  <String id="34590">Zničte generátory laseru</String>
+  <String id="34591">Leťte k bodu trasy</String>
+  <String id="34592">Leťte k bodu trasy</String>
+  <String id="34593">Leťte k bodu trasy</String>
+  <String id="34594">Leťte k bodu trasy</String>
+  <String id="34595">Leťte k bodu trasy</String>
+  <String id="34596">Leťte k bodu trasy</String>
+  <String id="34597">Leťte k bodu trasy</String>
+  <String id="34598">Leťte k bodu trasy</String>
+  <String id="34599">Leťte k bodu trasy</String>
+  <String id="34600">Leťte k bodu trasy</String>
+  <String id="34601">Přerušte proud energie</String>
+  <String id="34602">Přerušte proud energie</String>
+  <String id="34603">Leťte k bodu trasy</String>
+  <String id="34604">Leťte k bodu trasy</String>
+  <String id="34605">Zničte kontejner s energetickým jádrem</String>
+  <String id="34606">Vyzvedněte energetické jádro</String>
+  <String id="34607">Leťte k bodu trasy</String>
+  <String id="34608">Leťte k bodu trasy</String>
+  <String id="34609">Přistaňte na Osirisu</String>
+  <String id="34610">Leťte k bodu trasy</String>
+  <String id="34611">Leťte k bodu trasy</String>
+  <String id="34612">Leťte k bodu trasy</String>
+  <String id="34613">Leťte k bodu trasy</String>
+  <String id="34614">Leťte k bodu trasy</String>
+  <String id="34615">Leťte k bodu trasy</String>
+  <String id="34616">Leťte k bodu trasy</String>
+  <String id="34617">Leťte k bodu trasy</String>
+  <String id="34618">Leťte k bodu trasy</String>
+  <String id="34619">Leťte k bodu trasy</String>
+  <String id="34620">Leťte k bodu trasy</String>
+  <String id="34621">Leťte k bodu trasy</String>
+  <String id="34622">Leťte k bodu trasy</String>
+  <String id="34623">Leťte k bodu trasy</String>
+  <String id="34624">Leťte k bodu trasy</String>
+  <String id="34625">Leťte k bodu trasy</String>
+  <String id="34626">Leťte k bodu trasy</String>
+  <String id="34627">Leťte k bodu trasy</String>
+  <String id="34628">Leťte k bodu trasy</String>
+  <String id="34629">Leťte k bodu trasy</String>
+  <String id="34630">Leťte k bodu trasy</String>
+  <String id="34631">Leťte k bodu trasy</String>
+  <String id="34632">Leťte k bodu trasy</String>
+  <String id="34633">Leťte k bodu trasy</String>
+  <String id="34634">Leťte k bodu trasy</String>
+  <String id="34635">Leťte k bodu trasy</String>
+  <String id="34636">Leťte k bodu trasy</String>
+  <String id="34637">Zničte přepážku</String>
+  <String id="34638">Zničte přepážku</String>
+  <String id="34639">Zničte jádro</String>
+  <String id="34640">Zničte přepážku</String>
+  <String id="34641">Zničte přepážku</String>
+  <String id="34642">Zničte přepážku</String>
+  <String id="34643">Zničte přepážku</String>
+  <String id="34644">Zničte přepážku</String>
+  <String id="34645">Zničte přepážku</String>
+  <String id="34646">Zničte nomádské stíhačky</String>
+  <String id="34647">Zničte semeno</String>
+  <String id="34648">Vyzvedněte energetické jádro</String>
+  <String id="34649">Zamiřte do černé díry</String>
+  <String id="34650">Vyzvedněte v této oblasti nanoboty a baterie štítu</String>
+  <String id="34651">Leťte ke Kriegovi</String>
+  <String id="34652">Braňte se!</String>
+  <String id="34653">Získejte energii z černé díry</String>
+  <String id="34654">Zničte nomádské výrůstky na Kriegovi</String>
+  <String id="34655">Opusťte Kriegovy útroby</String>
+  <String id="34656">Mise 13</String>
+  <String id="34657">ÚKOL:
+Překazit Rockfordovy plány ve Sféře.
+
+OBTÍŽNOST:
+Zachránit lidstvo.
+
+ODMĚNA:
+Přežití.</String>
+  <String id="34658">Mise splněna</String>
+  <String id="34659">Úspěšně jste dokončili hlavní kampaň hry Odkaz nomádů! Vaše mise tím ale nekončí. Co vás čeká dál? To je zatím ve hvězdách!
+
+Hlavního hrdinu vzal na palubu tajemný zachránce. Náš hrdina se časem dozví spoustu novinek o tom, co se ve světě odehrálo během jeho pobytu v černé díře. A že se toho stalo! Zažili jste totiž stejný jev jako na Millerově planetě a ocitli jste se v budoucnosti, deset let po vstupu do černé díry!
+
+Chcete vědět, co našeho hrdinu čeká dál a do jakých dobrodružství se ještě zaplete? Podpořte projekt některým ze způsobů uvedených na webu nebo ve spouštěči hry. Mějte prosím na paměti, že lví podíl práce odvedl jediný člověk. Dalo to pořádnou dřinu a autor doufá, že mu právě vaše podpora dodá chuť pustit se do pokračování.
+
+Zatím můžete dál létat mezi hlavními světy sektoru Sirius. Vnější světy a světy nomádů jsou teď bohužel nepřístupné. Ještě se na nich pracuje a nudili byste se tam. Než vyjdou další aktualizace, můžete se věnovat průzkumu hlavních světů a vylepšování své lodi. Šťastný let!</String>
+  <String id="34660">Čerpání energie z černé díry</String>
+  <String id="34661">Útočte na shluky energie a sbírejte získaný koncentrát, abyste nabili energetické jádro nomádů energií z černé díry.</String>
+  <String id="34662">Energie černé díry</String>
+  <String id="34663">Shluk energie</String>
+  <String id="34664">Shluk energie</String>
+  <String id="34665">Shluk energie</String>
+  <String id="34666">Shluk energie</String>
+  <String id="34667">Shluk energie</String>
+  <String id="34668">Shluk energie</String>
+  <String id="34669">Shluk energie</String>
+  <String id="34670">Shluk energie</String>
+  <String id="34671">Shluk energie</String>
+  <String id="34672">Shluk energie</String>
+  <String id="34673">Shluk energie</String>
+  <String id="34674">Shluk energie</String>
+  <String id="34675">Shluk energie</String>
+  <String id="34676">Shluk energie</String>
+  <String id="34677">Shluk energie</String>
+  <String id="34678">Shluk energie</String>
+  <String id="34679">Shluk energie</String>
+  <String id="34680">Shluk energie</String>
+  <String id="34681">Shluk energie</String>
+  <String id="34682">Shluk energie</String>
+  <String id="34683">Shluk energie</String>
+  <String id="34684">Shluk energie</String>
+  <String id="34685">Shluk energie</String>
+  <String id="34686">Shluk energie</String>
+  <String id="34687">Shluk energie</String>
+  <String id="34688">Shluk energie</String>
+  <String id="34689">Shluk energie</String>
+  <String id="34690">Shluk energie</String>
+  <String id="34691">Shluk energie</String>
+  <String id="34692">Shluk energie</String>
+  <String id="34693">Shluk energie</String>
+  <String id="34694">Shluk energie</String>
+  <String id="34695">Shluk energie</String>
+  <String id="34696">Shluk energie</String>
+  <String id="34697">Hatcherová</String>
+  <String id="34698">Darcy</String>
+  <String id="34699">Alaric</String>
+  <String id="34700">Alfa 1</String>
+  <String id="34701">Alfa 2</String>
+  <String id="34702">Alfa 3</String>
+  <String id="34703">Alfa 4</String>
+  <String id="34704">Alfa 5</String>
+  <String id="34705">Edison Trent</String>
+  <String id="34706">Krieg</String>
+  <String id="34707">Krieg</String>
+  <String id="34708">Bitevní loď Missouri</String>
+  <String id="34709">Výstřel</String>
+  <String id="34710">Bitevní loď Osiris</String>
+  <String id="33331">Mise 1. Berlín, předsunutá základna Brandenburg</String>
+  <String id="32000">Mise 1. Sigma-13, plynová těžební loď Magdeburg</String>
+  <String id="33332">Mise 1. Sigma-8, pás asteroidů</String>
+  <String id="32100">Mise 1. Planeta Berlín</String>
+  <String id="33333">Mise 2. Omega-15, Šroťaři</String>
+  <String id="33334">Mise 2. Omega-15, setkání se Mstiteli</String>
+  <String id="33335">Mise 2. Omega-15, útok na základnu Korzárů</String>
+  <String id="32200">Mise 2. Bismarck, bitevní loď Scharnhorst</String>
+  <String id="33336">Mise 3. Přílet ke Königsbergu</String>
+  <String id="33337">Mise 3. Zničení štítu Königsbergu</String>
+  <String id="32300">Mise 3. Sigma-8, stanice Starke</String>
+  <String id="33338">Mise 4. Berlín, stanice Kolín</String>
+  <String id="33339">Mise 4. Sigma-8, skoková díra do systému Forbes</String>
+  <String id="32400">Mise 4. Mnichov, planeta Nortorf</String>
+  <String id="33340">Mise 5. Forbes, pašerácký sklad</String>
+  <String id="33341">Mise 5. Sigma-17, transport Omega 9</String>
+  <String id="33342">Mise 5. Sigma-17, výbuch výzkumné stanice</String>
+  <String id="33343">Mise 5. Sigma-17, bitevní loď Griffin</String>
+  <String id="32500">Mise 5. Planeta Forbes</String>
+  <String id="33344">Mise 6. Přílet ke Sféře</String>
+  <String id="33345">Mise 6. Sféra, za první přechodovou komorou</String>
+  <String id="33346">Mise 6. Sféra, oblast nomádů</String>
+  <String id="33347">Mise 6. Jádro Sféry</String>
+  <String id="33348">Mise 6. Laboratoř</String>
+  <String id="32600">Mise 6. New York, planeta Pittsburgh</String>
+  <String id="33349">Mise 7. Malta, nalezení Billa Ironsida</String>
+  <String id="33350">Mise 7. Malý Omikron, před sabotáží</String>
+  <String id="33351">Mise 7. Malý Omikron, zadržení transportu</String>
+  <String id="32700">Mise 7. Malta, svobodný přístav Trinidad</String>
+  <String id="33352">Mise 8. Hlídka Liberty</String>
+  <String id="32800">Mise 8. Planeta Avalon</String>
+  <String id="33353">Mise 9. Sirius, hlídka stíhaček</String>
+  <String id="33354">Mise 9. Sirius, hlídka dělových člunů</String>
+  <String id="33355">Mise 9. Sirius, torpédoborce</String>
+  <String id="32900">Mise 9. Omega-3, stanice Jokohama</String>
+  <String id="33356">Mise 10. Xenové, uvnitř hlavní mlhoviny</String>
+  <String id="33357">Mise 10. Xenové, poblíž základny</String>
+  <String id="33000">Mise 10. Systém Xenů, bitevní loď Musaši</String>
+  <String id="33358">Mise 11. Štáb Řádu, bitva u stanice Babylon</String>
+  <String id="33359">Mise 11. Stanice Vídeň, Rockford ukradl artefakty</String>
+  <String id="33100">Mise 11. Omega-7, bitevní loď Musaši</String>
+  <String id="33360">Mise 12. Štáb BSA, bitva v sektoru pevnosti Bush</String>
+  <String id="33361">Mise 12. Prométheus, vyřazení bitevní lodi Logos</String>
+  <String id="33200">Mise 12. Sirius, planeta Sprague</String>
+  <String id="33362">Mise 13. Sféra, Krieg ožil</String>
+  <String id="33363">Mise 13. Omega-13, kokon</String>
+  <String id="33364">Mise 13. Omega-13, druhý kokon</String>
+  <String id="33365">Mise 13. Omega-13, po druhém kokonu</String>
+  <String id="33366">Mise 13. Černá díra</String>
+  <String id="33300">Mise 13. Bitevní loď Osiris poblíž Sféry</String>
+  <String id="45001">*OSOBNÍ DENÍK:
+Je načase založit si deník! Mezi volnými piloty to teď frčí. Ve vesmíru je nebezpečno, každou chvíli ti můžou rozstřílet loď. A tak po tobě aspoň něco zbude na památku. Vedle černé skříňky najdou i deník a můžou si počíst. Tak já sem teda zkusím něco napsat. Zrovna se mi naskytla příležitost změnit svůj život. Už čekám, až mě pustí na palubu transportní lodi.</String>
+  <String id="45002">*OSOBNÍ DENÍK:
+Možná bych měl na úvod napsat něco o tom, co bylo předtím. Abych pravdu řekl, mám občas pocit, že žiju v nějaké paralelní realitě. Člověk se dře jak mezek, kouká kolem sebe na ty lidi, slyší ta jména a říká si, co když to v nějaké jiné realitě bylo celé trochu jinak... Tak třeba já. Jmenuju se Edison Trent. Moje máma, kterou jsem v životě neviděl, si usmyslela, že mě pojmenuje po dávném hrdinovi kdovíjaké války. Dlouho jsme ji měli za pohádku. Bylo nebylo, před padesáti lety žil jeden Edison Trent, měl holku jménem Juni a záda jim kryl King. No a tam u nás, kde jsem se narodil, se na mě někdo podíval a povídá si: „Vždyť on je celej ten hrdina z obrázků!“ A už jsem se jmenoval do puntíku stejně. Od té doby v tom mají všichni guláš. Shodou okolností jsem mu totiž vážně podobný. Tak si mě s ním pořád pletou a pro jistotu se ještě ptají, jestli jsem opravdu TEN Trent. A mě mrzí, že musím říct ne. Nejsem. Chtěl bych být? No jasně!</String>
+  <String id="45003">*OSOBNÍ DENÍK:
+Není to poprvé, co zkouším lítat na volné noze. Tam, kde jsem se pohyboval, odcházeli s volnými piloty skoro všichni. S kámošem Alarikem jsme šli rovnou do letecké školy, jenže on to pak dotáhl dál. Lítali jsme oba celkem slušně, ale já měl smůlu. Přišel jsem o náklad a stálo mě to majlant. Usadil jsem se na Kalifornii a hledal způsob, jak splatit dluhy. Poslední dobou jsem nedělal nic jiného, než že jsem makal pro místního barmana. Měl pro mě jednoduché zakázky, platil málo, ale pravidelně. Teď už mám dluh z krku jednou provždy a můžu zkusit začít znovu. Zrovna se mi zase ozval Alaric. Prý má pro mě zajímavý kšeft. O tom nepochybuju, on vždycky děsně rád dělal pro všelijaké tajné služby. Tentokrát to ale asi nebude žádná brnkačka, protože mi slíbil loď. Jo, jen takovou obyčejnou. Ale aspoň budu mít v čem lítat.</String>
+  <String id="45004">*OSOBNÍ DENÍK:
+Cestovat charterovým letem, to je teda požitek. Vedle mě sedělo pár pochybných týpků, co smrděli na sto honů. Plácali něco o nějakých dost podezřelých kšeftech. Doufám, že to byli jen pašeráci a ne nějací kumpáni z gangu Dixie. Snad to dobře dopadlo. Piráti nás nepřepadli. Ani policie nás neprohledala.</String>
+  <String id="45005">*OSOBNÍ DENÍK:
+Magdeburg, to je ale díra. Jak tady lidi můžou žít? Naštěstí se dlouho nezdržím. Alaric slíbil, že na mě počká v místním baru. Uvidíme, co mi nabídne za práci.</String>
+  <String id="45006">*OSOBNÍ DENÍK:
+Alaric je dneska podezřele štědrý. Věnoval mi tu svou starou rachotinu, o které mi už kdysi vyprávěl. V těchhle neckách se svého času proháněl jeho strýc. Říkal jí „Gran Torino“, ani nevím proč. Už tenkrát to byl pěkný šrot, natož dneska. Ale motor a generátor snad fungují. Lítat to bude. Ještě se podívám, jestli by nestálo za to něco rovnou vyměnit. Pro začátek třeba namontovat silnější přídavné spalování, abych trochu dohnal slabý výkon motoru. Jestli tenhle muzejní kousek doletí až do Berlína, budu mít kliku jak hrom.</String>
+  <String id="45007">*OSOBNÍ DENÍK:
+Sigma-13. Let probíhá normálně. Piráti nikde, obchodní trasy fungují, skokové brány se otvírají. Jenže při příletu do Berlína se to nějak zvrtlo. Probíhá tu jakási protiteroristická akce, všechny prohlížejí a prověřují. Mám sice čistý štít, ale příjemné to není. Ještě na mě něco hodí a pak dokazuj, že nejsi dromedár ze stanice Himálaj.</String>
+  <String id="45008">*OSOBNÍ DENÍK:
+A máme tu ty slavné teroristy! Pěkně ostří hoši. Z nějakého důvodu rozstříleli celý křižník. A přitom jim velí nějaký zdejší chlápek. To by mě zajímalo, proč ten cirkus vůbec pořádá. Na křižníku přece určitě sloužili místní vojáci. Jestli si tím chce vysloužit nějakou extra hodnost, tak za tohle mu zrovna nepoděkují. Ten asi míří mnohem výš.</String>
+  <String id="45009">*OSOBNÍ DENÍK:
+Našli jsme ty dva chlapíky, co je máme doprovodit do Bismarcku. Vypadají docela sympaticky. Obyčejní obchodníci. Ten starší jako by trochu koktal, ale skoro to není poznat. Na procházku po Berlíně mi moc času nezbylo. Obrovská průmyslová planeta. Musím si zapamatovat ceny. Třeba se mi tu jednou vyplatí nakoupit nějaké průmyslové zboží a jinde ho pak se ziskem prodat.</String>
+  <String id="45010">*OSOBNÍ DENÍK:
+Popovídali jsme si s našimi svěřenci o tom teroristovi Dietrichovi a stejně z toho nejsme o nic moudřejší. Na politika z opozice je nějak moc agresivní. Ale když mě požádali, abych se do místní politiky nepletl, tak se do ní plést nebudu. Víc mi vrtá hlavou, že si Korzáři klidně doletí až do samého srdce Porýní. To nevěstí nic dobrého.</String>
+  <String id="45011">*OSOBNÍ DENÍK:
+Ti naši svěřenci se dočista pomátli. Říkáme jim, poletíme po obchodní trase. Je to bezpečnější, nebo aspoň rychle přivoláme pomoc. A oni si to namířili mezi asteroidy! Buď nám toho o nákladu zatraceně moc zamlčeli, nebo vědí najisto, že na ně cestou ke Starke někdo číhá. Nejlepší je, že na ně číhali i u asteroidů. Strhla se pěkná mela a k předsunuté základně bylo ukrutně daleko. Nakonec jsme se ubránili, i když jsem měl chvílemi pocit, že stačí, aby mi zaskočilo, a generátor mojí lodi definitivně shoří. Ale vydržel. Letíme dál.</String>
+  <String id="45012">*OSOBNÍ DENÍK:
+Alaric mi poslal textovku, že jsem neměl navrhovat, ať Lutz zaletí pro pomoc na policii. Jenže v tomhle s Alarikem nesouhlasím. Lutzova loď je od pohledu o třídu lepší než moje, ale ten chlap vůbec neumí lítat. Spíš jsem se bál, že do někoho vrazí, nebo že ho usmaží ještě dřív než mě. Adelmar, to je jiná, ten má pancíř. Ale to nejhorší už snad máme za sebou. Aspoň doufám. Dál by měli být policajti na každém kroku. Za bílého dne už si na nás nikdo netroufne. Ledaže by se zase objevili kámoši toho teroristy.</String>
+  <String id="45013">*OSOBNÍ DENÍK:
+Konvoj jsme doprovodili až do cíle a pokecali s lidmi v baru na Bismarcku. Zaplatili nám celkem slušně. Stejně by mě zajímalo, co to vlastně vezli. Jen Lutzovi se nelíbila moje loď. Nejdřív by se měl naučit lítat s tou svou! A ještě bude kritizovat. Ale musím dát Alarikovi za pravdu, ty moje necky taky za moc nestojí. Hlavně nesmím zapomenout, že si jednotlivé součásti lodi můžu vylepšit už teď. Generátor je sice slabý, ale můžu si pořídit silnější. Stejně tak štít. Musím to vyzkoušet. Hlavně mít pořád na paměti, že nejdůležitější věc na lodi je generátor. Když si ke slabému generátoru namontuju špičkový motor nebo štít, s celou tou parádou moc daleko nedoletím. Takže vybavení vybírat s rozmyslem. Po pirátech mi ale zbylo pár kousků výbavy. Třeba se mezi tím najde něco, co se dá namontovat na mou loď. Jen to budu muset napřed opravit.</String>
+  <String id="45014">*OSOBNÍ DENÍK:
+Tak si v klidu letím a najednou mi přistane nějaká záhadná textovka od podivína jménem Wilhelm. Zve mě na porýnskou bitevní loď, prý má pro mě práci. Nejspíš voják. A vojáci platí dobře.</String>
+  <String id="45015">*OSOBNÍ DENÍK:
+Ten Wilhelm je nějaký kouzelník. Spřádá intriky, vymazal mi zprávu z kapesního počítače. Ale práce vypadá jednoduše. Mám někde něco najít a přivézt to zpátky Wilhelmovi. Existuje informátor, co ví, kde a co hledat. Já jsem tam od toho, abych nikde nemával porýnskými výložkami. Nic složitého.</String>
+  <String id="45016">*OSOBNÍ DENÍK:
+Hornická osada. Dneska si zahrajeme na havíře. Na takových základnách si člověk věčně musí něčím otevřít přístup. Dokud z asteroidu nevytěžíš kus platiny, přistání ti nepovolí. Nic těžkého. Odstřelíš kus asteroidu. Jestli ti displej ukáže, že je to ten pravý, bušíš do něj tak dlouho, až najdeš kýžený kousek platiny. A pak můžeš rovnou přistát na těžební lodi. Pořád nechápu, proč to dělají. Asi tě chtějí vyzkoušet, proklepnout si tě. Aby jim tam nelezl každý. A tak je to v každé osadě. U těžařů plynu i ve zpracovnách odpadu. Pořád to samé. Zajímavější je jen prolamování ochrany. Tam člověk musí prolomit zabezpečení místního panelu tím, že aktivuje bloky správné barvy. Podle mě je nejjednodušší najít klíček v troskách v minovém poli. Málokdo ví, že klíček je na displeji vyznačený. Oskenuješ objekty z dálky, klávesou T mezi nimi přepínáš, najdeš stíhačku s modře označenou součástkou, doletíš k ní, vyzvedneš klíč a přistaneš na místní základně. Slyšel jsem, že někteří zvlášť otrlí volní piloti prohledávali všechny lodě ručně. Ve zprávách říkali, že při rabování vraků vyletěla na minách do vzduchu celá banda vykradačů. Čest památce těch neohrožených dobrodruhů.</String>
+  <String id="45017">*OSOBNÍ DENÍK:
+Typický programátor, co nevyleze z brlohu a nedá z ruky notebook. To je náš Jacobo. Ale informátor to asi vážně je a Wilhelmovo jméno na něj zabralo. Takže rychle sbalil svých pět švestek a vyrazil mi ukázat ty správné vraky stíhaček. Odlétáme.</String>
+  <String id="45018">*OSOBNÍ DENÍK:
+Napřed jsem moc nevnímal, co Jacobo povídal o tom, jak Wilhelm rád sedí někde v bezpečné vzdálenosti a špinavou práci nechává na druhých. A že to byla špinavá práce! Přímo zapatlaná od strojního oleje, protože nás tam přivítali Šroťaři! Bylo jich hodně. Ale fakt hodně. Všechny jsem je ale pěkně rozprášil. Hledanou loď jsme našli, tak jsem z ní sundal černou skříňku a vezu ji Wilhelmovi. Mimochodem, Jacobo se mě zeptal, jestli si na mě může nechat kontakt, kdyby pro mě někdy měl práci. To zní slibně. Takhle se budují známosti!</String>
+  <String id="45019">*OSOBNÍ DENÍK:
+Wilhelm mě přivítal v plné polní. Celá eskadra porýnských válečných lodí připravená vyrazit do akce. A nepřipravovali se nadarmo, v mojí černé skříňce vážně něco našli. Wilhelm mi nabídl, jestli se nechci přidat. Chvíli jsem váhal... Ale... Ty známosti, že jo. Dneska pomůžu a zítra se mi to vrátí dvakrát. Tak jsem se rozhodl letět. Podíváme se, co Porýňáci předvedou v akci.</String>
+  <String id="45020">*OSOBNÍ DENÍK:
+Uspořádali jsme zátah na nějaké sklady. Byla tam hromada Korzárů, rozprchli se na všechny strany. Pochytali jsme drobotinu, ale nákladní loď nám pláchla. Člověk by řekl, že jsme to zvorali. Jenže Wilhelm není hloupý a poslal za ní průzkumníka. Ten se jí úspěšně držel v patách a nakonec objevil nějakou základnu. Jo, ten porýnský voják vážně vykřikl: „Základna! Vidím základnu!“ A tak jsme našemu průzkumníkovi všichni svorně vyrazili na pomoc.</String>
+  <String id="45021">*OSOBNÍ DENÍK:
+Korzáři tu mají vážně slušnou základnu. Kolem dokola dělové plošiny a já dostal za úkol je vyřadit. Nepřátel jak máku, plošiny toho hodně vydržely a ještě měly pořádně silné věže. Ale nějak jsme to ustáli. Pak Wilhelmovi lidi vypálili torpéda a poslali celou základnu do horoucích pekel. Od Korzárů teď budou mít lidi v tomhle systému na nějakou dobu pokoj. Řekl bych, že tím mám splněno, jenže Wilhelm mě požádal, ať se vrátím na Scharnhorst. Nevidím důvod takové pozvání odmítnout.</String>
+  <String id="45022">*OSOBNÍ DENÍK:
+Na Scharnhorstu nás přivítal sám porýnský admirál Reichmann. Moc velké zvíře. Plešatý a napojený na neuronovou síť. Asi naživo diriguje celou svou admiralitu. Byl samá laskavost a nakonec dokonce řekl Wilhelmovi, ať mi zdvojnásobí honorář. To je ale zlatíčko, tenhle admirál! Známosti fungují. Jestli to takhle půjde dál, brzo ze mě bude místo obyčejného volného pilota v Porýní rovnou generál polní maršál. A proč vlastně ne! Kdo je tu poslední ve frontě na maršála? Nikdo? Tak já budu první!</String>
+  <String id="45023">*OSOBNÍ DENÍK:
+Zase se ozval Wilhelm. Nabízí mi další misi, ale tentokrát si vybral nezvyklé místo. Systém Sigma-8, stanice Starke. Nejspíš se chystá něco zajímavého.</String>
+  <String id="45024">*OSOBNÍ DENÍK:
+Wilhelm mě seznámil se zdejším vrchním zeleným mozkem jménem Hassler. Našli Dietricha a chystají se vzít jeho současné bydliště útokem. Nějaká opuštěná stanice v mně neznámém systému Königsberg. V životě jsem o ní neslyšel, zato o troskách stanice Řezno už jo. Porýní tam kdysi mělo s Kusari docela veselou přestřelku. Jenže stanici Königsberg nikdo nezničil a teď se tam navíc usadil Dietrich. Takže je na nás, abychom ho odtamtud vykouřili.</String>
+  <String id="45025">*OSOBNÍ DENÍK:
+Tady se snad sešla celá porýnská flotila, mají tu dokonce i bitevní loď! Pěkné, tohle bude akce ve velkém. S Hasslerem budeme tvořit mobilní záškodnickou skupinu. Zkusíme narušit chod stanice ještě před příletem hlavních sil. Když o tom tak přemýšlím, je to dost nebezpečná práce. Doufám, že si volného pilota nenajali jen proto, aby měli koho předhodit nepřátelským dělům. I když teď si zrovna nemůžu vzpomenout, kdy to bylo jinak.</String>
+  <String id="45026">*OSOBNÍ DENÍK:
+Hassler má zajímavou věcičku, kterou otevřel skokovou díru do toho jejich Königsbergu. Tak vědět, kde k ní přišel. To by byla legrace, kdyby to byl zrovna ten náklad, co jsme doprovázeli s Adelmarem. Ale to už by byla moc velká náhoda. Každopádně něco takového by se mi do budoucna taky hodilo.</String>
+  <String id="45027">*OSOBNÍ DENÍK:
+A tady už máme samotný Königsberg. Hned při vstupu do systému jsme si museli zastřílet na jeho obránce, takže nepřítel už o nás ví a začíná nabíjet štít. Königsberg má vážně obrovský štít. Ještě tak vědět, k čemu potřebuje zrovna takového obra. Vejde se pod něj celé válečné loďstvo a ještě pár obchodních flotil se zásobami. Hádám, že právě proto je tak velký. Je to jeho výhoda i slabina. Během první fáze nabíjení je ještě slabý a my můžeme napadnout jeho generátory. Mířím k prvnímu, druhá letka, Nájezdníci, se vydala zničit ten druhý. Dietrichovi bude brzy pěkně horko.</String>
+  <String id="45028">*OSOBNÍ DENÍK:
+První generátor jsme zničili, jenže Dietrich nebyl takový trouba, jak... Ale co, vždycky to byl šílený intrikán. Nachytal nás a sestřelil nám celou druhou letku. Mimochodem, podle toho, jak spolu mluvili, byli s Hasslerem kdysi kámoši. Hassler naštěstí nehodlá přeběhnout na druhou stranu, takže letíme dodělat práci za Nájezdníky. Určitě tam na nás čeká horda Korzárů a Dietrichových lidí, ale stejně je všechny rozprášíme.</String>
+  <String id="45029">*OSOBNÍ DENÍK:
+Generátor je v háji! A dorazili Wilhelm s Reichmannem. Než štít zeslábl, stihli jsme rozprášit Korzáry a pak už to bylo samé prchání. Celá posádka Königsbergu se rozletěla na všechny strany, Dietrich nevyjímaje. Dostal jsem za úkol toho teroristu pronásledovat. Najednou Dietrich dupl na brzdu, otočil se a zaútočil na nás. Nákladní loď z jeho formace ale letěla dál. To bylo hodně divné, jenže teď se musím vypořádat s Dietrichem. Má nějaký dočasný supermegaštít, který musím zkusit rozstřílet. Když je Dietrich zranitelný, můžu pořád ještě poškodit výbavu připevněnou na trupu jeho lodi. Když mu ustřelím spojler, přijde o věž i o pokladač min. Pak bude mnohem snazší ho zničit. Stojí to za pokus.</String>
+  <String id="45030">*OSOBNÍ DENÍK:
+Je po Dietrichovi! Ani ta vychvalovaná ochrana ho nespasila. Jenže Reichmann zjevně nebyl ani trochu nadšený z toho, že nám pláchla nákladní loď. Takže Hassler dostal pořádně za uši a všichni jsme se za ní hnali. Vůbec nevěřím, že z toho něco bude. Dietricha jsme pižlali celou věčnost a s honem na náklaďák nikdo nepočítal. A to byla chyba!</String>
+  <String id="45031">*OSOBNÍ DENÍK:
+Měl jsem pravdu, náklaďák je v tahu. Teď míříme na místní základnu. Jo, letíme rovnou k pirátům. Hassler musí mít setsakramentsky dobré známosti, když se ho bojí i piráti.</String>
+  <String id="45032">*OSOBNÍ DENÍK:
+Tak tady máte ty slavné známosti. Misi jsem splnil, Dietricha zabil. Už ze mě mohl být hrdina. A oni mi kvůli tomu náklaďáku ani nehodlají vyplatit celou odměnu. Dali mi pár šupů a Hassler slíbil, že to vyřeší. Jen ať řeší, protože jak to tak vypadá, zase se mnou vyběhli. Upřímně řečeno, na ty milé a laskavé admirály už nevěřím. Budu se muset nějak spojit s Alarikem a najít si zajímavější práci. Tou zářnou kariérou v Porýní už si nějak nejsem jistý.</String>
+  <String id="45033">*OSOBNÍ DENÍK:
+Přišla mi zpráva od Jacoba. Naléhavě mě prosí o pomoc, je na nějaké planetě v systému Mnichov. Vyrážím. Byl dost rozrušený. To je divné.</String>
+  <String id="45034">*OSOBNÍ DENÍK:
+Teď už chápu, proč byl Jacobo tak nervózní. Ukázalo se, že ho sledují úřady. Když jsem vešel do baru, bylo tam plno porýnských vojáků. Podařilo se mi Jacoba najít. Zapřísahal mě, abych mu pomohl dostat se z Porýní a doručit nějaké důležité dokumenty. Dalo mu to práci, ale nakonec jsem kývl. Slíbil odměnu a taky se mi nechtělo nechat toho kluka ve štychu. Doufám, že se nám podaří proklouznout mezi hlídkami.</String>
+  <String id="45035">*OSOBNÍ DENÍK:
+Jacobo je vážně sebevrah. Koupil si Dromedára! Ne že bych nechápal, co ho k tomu vedlo. Jeho starou loď už znali a tohle je úplně nenápadný náklaďák. Ale mohl si přece koupit aspoň stíhačku!</String>
+  <String id="45036">*OSOBNÍ DENÍK:
+Naše písnička dohrála. Jacobo se hloupě rozhodl, že do Kusari nepoletíme, a zavedl nás přímo na území Porýní. Asi bych mu dal za pravdu, že u skokové brány do Honšú na nás mohla čekat past, ale měl jsem ho přemluvit, ať zkusíme najít skokovou díru. Takhle nás v Bismarcku chytli skoro hned. Teď nás nějaký Kreitmaier vede rovnou na stanici Kolín. Doufám, že ne na popraviště. I když už by mě asi nic nepřekvapilo.</String>
+  <String id="45037">*OSOBNÍ DENÍK:
+No jo, na popraviště! Naštěstí přiletěli Hassler s Alarikem a vyřídili naši eskortu. Jenom škoda, že jsme museli rozebrat na kusy starou bitevní loď Wotan. Dalo mi pořádně zabrat, než jsem přišel na to, kam střílet. Nebýt značky na displeji, piplal bych se s ní celou věčnost.</String>
+  <String id="45038">*OSOBNÍ DENÍK:
+Už jsme skoro venku z Bismarcku. Cestou nám Hassler vyprávěl o nějakém spiknutí, kvůli kterému vydali rozkaz zatknout nebo zadržet všechny účastníky zvláštní operace v Königsbergu. Hassler to vyčmuchal a našel Alarika. A když zjistili, že mě můžou najít u Kolína, přiletěli tam spolu. To teda měli načasování! Ještě chvíli a mohli hledat mou černou skříňku s tímhle deníkem!</String>
+  <String id="45039">*OSOBNÍ DENÍK:
+Léčka! V Sigmě-8 už na nás čekala eskadra a v jejím čele rovnou porýnský křižník! Teď ho musíme zničit. Jo, i tohle nás učili v letecké škole. Chce to mířit přesně na slabá místa. Příď, věže a motor. Pak bude rychle ze hry! Tyhle cíle jsou na displeji označené, ale často je jednodušší vybrat si je přímo. Pak i rakety poletí tam, kam mají!</String>
+  <String id="45040">*OSOBNÍ DENÍK:
+Křižník je na odpis a už jsme to skoro měli v kapse. Jenže vtom Porýňáci dostali Jacoba. Já věděl, že ten Dromedár jsou jen děravé necky! Nerad to říkám, ale Jacobo udělal dobře, že mi do palubního počítače nahrál kopie dokumentů, které vezl. Hassler vzal tu zprávu nějak až moc klidně. Že by si myslel, že jsou to právě ty dokumenty z Dietrichova náklaďáku? Možné je všechno. Jenže teď už není cesty zpátky. Jakmile zastavím, vojáci mě hned seberou. Takže musím odsud do Liberty. A čím rychleji, tím líp.</String>
+  <String id="45041">*OSOBNÍ DENÍK:
+Už jsme v soustavě Forbes. Do cesty se nám připletli Korzáři a pak nás Hassler pomocí té své legrační mašinky poslal aktivovanou skokovou dírou do Liberty. Sám s námi letět odmítl. Zvláštní. Doufám, že bude v pořádku, ale to už je jeho věc. Ve Forbesu se nám ozvala žena, které máme předat informace od Jacoba, jistá Hatcherová. Pozvala nás na rande do baru na planetě Forbes. To by byl hřích odmítnout!</String>
+  <String id="45042">*OSOBNÍ DENÍK:
+Jacobovy smrti je mi líto, ale samotná cesta stála za to. Jsem daleko od Porýní, v relativním bezpečí, a za přelet jsme s Alarikem dostali pěkně zaplaceno. Ze začátku se mi to všechno docela zamlouvalo. Pak mě napadlo zeptat se Alarika, proč se tak spokojeně culí. Ukázalo se, že ta Hatcherová dělá pro místní tajnou službu! Další intrikánka jako Wilhelm. To mám zase jednou štěstí. Člověk se vyhrabe z pekla a říká si, že už si bude žít v klidu. A hned se na něj přilepí další geniální stratég. Alaric se ale dušoval, že Hatcherová pracuje pro opravdu hodně tajnou službu. Nemá to něco společného s tím Řádem z příběhů o dobrodružstvích Edisona Trenta? Všude sice psali, že zlaté časy Řádu jsou dávno pryč a že už z něj zbylo jen jméno v těch starých báchorkách. Nebo je to jinak? Čas ukáže.</String>
+  <String id="45043">*OSOBNÍ DENÍK:
+Zase se ozvala Hatcherová. Prý prostudovala ty dokumenty a jsou skvělé, jenže její lidi jsou moc natvrdlí, než aby z nich byli úplně moudří. Takže po mně chce, abych našel nějakou vědeckou kapacitu, která se v tom vyzná. Aspoň už vím, pro koho pracuje. Řád to není, je to jakási Bezpečnostní služba Aliance. Ano, ani ne bezpečnostní služba Liberty. Ale třeba to s Řádem přece jen souvisí. Uvidíme. Hatcherová tvrdí, že kdybych narazil na potíže, stačí zamávat jejím průkazem s odznakem BSA a dostanu klíč od každých dveří. Zatím po mně nikdo nechce likvidovat teroristy, takže to zní jako jednoduchá a docela lákavá práce. Zkusím to.</String>
+  <String id="45044">*OSOBNÍ DENÍK:
+První zádrhel. Na stanici Detroit, kde mám přistát, je všechno zavřené. K přistání mě nepustí. Zavolal jsem Alarikovi o pomoc. Navrhl mi zaletět za piráty a poptat se po klíči u nich. Zamířil jsem do skladiště Montgomery. Pěkné doupě neřesti. Tam o tom určitě někdo něco ví.</String>
+  <String id="45045">*OSOBNÍ DENÍK:
+Na Montgomery jsem našel nějakého feťáka, který se v těch klíčích vyzná. Nakecal jsem mu, že jsem na Detroitu zapomněl pytlík fetu a teď se potřebuju prosmýknout kontrolou, abych si z něj mohl trochu užít. Feťák mi ochotně dal souřadnice skladu svých kumpánů. Hned je to jednodušší. Otázkou je, jak moc budou jeho kumpáni naštvaní.</String>
+  <String id="45046">*OSOBNÍ DENÍK:
+A byli naštvaní pořádně! Jejich kamarád feťák je zřejmě takhle nepodrazil poprvé. Z mého příletu radost neměli, ale vtom přiletěla sama Hatcherová a nabídla mi pomoc s piráty. Pořád se ale ještě musím dostat ke klíči. Vidím tu sklad pašovaného zboží. Abych z něj vytřásl obsah, musím otevřít vrata. Nejdřív musím zničit tři sklady v jeho spodní části, pak vletět dovnitř k jádru a vyhodit ho do povětří. Nedá se nic dělat, jdeme na to.</String>
+  <String id="45047">*OSOBNÍ DENÍK:
+Jádro je na kusy! Klíč mám. S Hatcherovou jsme zamířili k Detroitu. Řekl bych, že jsem v téhle přijímací zkoušce obstál. Narážku sice nepochopila, ale přičtěme to tomu, že je dáma přepracovaná. Teď už jen najít vědce a dopravit ho k těm dokumentům, aby je mohl pěkně důkladně prozkoumat pod mikroskopem.</String>
+  <String id="45048">*OSOBNÍ DENÍK:
+Ten odznak BSA vážně funguje! Místní barman se nejdřív kroutil, ale jak uviděl odznak, hned na mě o profesoru Mandrakovi všechno vysypal. Profesor sídlí na stanici Clark v soustavě Sigma-17. To je hned vedle. Hatcherovou pod paži a vzhůru na cestu!</String>
+  <String id="45049">*OSOBNÍ DENÍK:
+Mám déjà vu a kolem mě se jen míhají černé kočky. Stanice Clark je zavřená! Budu muset sehnat přístup i tam. Vtom se ozvala transportní loď, kterou kousek od nás přepadli ze zálohy. Letíme jí na pomoc. Nevím, jestli nám ten chlapík pomůže přistát na Clarku, ale zachránit ho musíme tak jako tak!</String>
+  <String id="45050">*OSOBNÍ DENÍK:
+Bingo! Pilot transportní lodi nám rád pomůže s přistáním. Teď ho jen dostat na Clark. Kontakty, dobré srdce a trocha galantnosti, to vždycky zabere. Člověk nemusí hned mávat šavlí.</String>
+  <String id="45051">*OSOBNÍ DENÍK:
+Vůbec nechápu, co se stalo. Transportní loď na stanici přivezla něco, co neměla, a celá stanice vyletěla do povětří! Trosky se rozletěly do všech stran a mezi nimi vězí záchranné moduly. Doufám, že se Mandrake stihl do jednoho z nich dostat! Úkol je jednoduchý. Rozstřílet trosky, uvolnit moduly a přitáhnout je do nákladového prostoru. Myslím, že by bylo správné zkusit zachránit všechny vědce, nejen Mandraka.</String>
+  <String id="45052">*OSOBNÍ DENÍK:
+Teď už chápu, proč si Hatcherová dělala starosti se střetem zájmů v Liberty. Pokusili se nás zadržet a mě zatknout! Už vím, proč se to jmenuje Bezpečnostní služba Aliance. Protože Liberty je tahle služba úplně ukradená! Když s ní takhle vytírají podlahu, těžko může mít něco společného s Řádem. A zachránili mě, díky všem nomádským bohům, zrovna Porýňané. Zrovna když mi chtěli nasadit pouta, vynořily se z neviditelnosti porýnské lodě a pustily se do mě s jasným úmyslem mě dorazit. Jenže pro piloty Liberty jsem byl taky pěkně tučné sousto a jen tak se mě vzdát nehodlali. A zatímco jsme bojovali s Porýňany, místnímu veliteli Tiltonovi zavolala nějaká velká zvířata. Takže BSA přece jen něco zmůže. Hatcherová mě hned hnala z bojiště, než si to Tilton rozmyslí. V tom jsem s ní naprosto souhlasil.</String>
+  <String id="45053">*OSOBNÍ DENÍK:
+Tak přece jen má BSA něco společného s Řádem. Vlastně je to takový jeho zbytek. Po dnešku bych řekl, že dost ubohý zbytek. Mám pocit, že i v Porýní mají tajné služby víc pravomocí než BSA v Liberty. Přesto tam pořád něco kutí s nomády, artefakty a dalšími mimozemskými záležitostmi. Zatím z toho vážně nejsem moudrý, ale za práci mi zaplatili. A zase se potvrdilo, že ty báchorky o mém jmenovci nebyly žádná legrace. To mě samozřejmě těší. Jen jsem si nikdy nepředstavoval, jak moc jde při takových dobrodružstvích o krk.</String>
+  <String id="45054">*OSOBNÍ DENÍK:
+Ozvala se Hatcherová. S těmi svými vědci už mají zřejmě jasno. Pozvala mě na planetu Pittsburgh v soustavě Manhattan.</String>
+  <String id="45055">*OSOBNÍ DENÍK:
+V baru na Pittsburghu jsem našel nejen Hatcherovou, ale taky Alarika. Navrhla nám akci, při které máme uzavřít jakousi Sféru, aby tam Porýňané nevyvedli s mimozemšťany něco obzvlášť nebezpečného. Asi jí dám za pravdu. Vždyť právě porýnská výprava kdysi způsobila všechny ty potíže s nomády. Zatím to nevypadá špatně.</String>
+  <String id="45056">*OSOBNÍ DENÍK:
+No jo, Hatcherová lže, jako když tiskne. Nejdřív slibovala, že jen něco zavřeme, a teď obrátila a už si zase hrajeme na nindži a zabijáky. Tentokrát nestačí být nájemným vrahem. Ještě si na loď musím namontovat zatraceně nebezpečné maskovací zařízení, proklouznout mezi houfy Porýňanů a pak se bůhvíkudy dostat bůhvíkam a zabít bůhvíkoho. Alaric si myslí, že je to náramně výhodný kšeft. Já si myslím, že už jsme zašli moc daleko. Popravdě jsem si už chtěl sbalit fidlátka, ale kvůli Alarikovi jsem se rozhodl ještě chvíli počkat. A Hatcherová nám toho stejně prozradila tolik tajného, že už není cesty zpátky. Za tuhle akci nám nabídla nehorázné peníze. Jen už si nejsem tak jistý, že se jich dožiju.</String>
+  <String id="45057">*OSOBNÍ DENÍK:
+Dostali jsme se do pěkně děsivé soustavy. Podle informací, které Hatcherová předala Alarikovi, se máme dostat do nějaké podivné Sféry poskládané z mimozemských krychlí. Vypadá to jako hrobka pozemského faraona. Pyramida, chodba k pohřební komoře, všechno tu je. Jen vchod do pyramidy tentokrát hlídá horda Porýňanů. Hatcherová navrhla využít speciální strategie. Vždycky se v nich najde nějaký nápad, jak z bryndy ven. Pořád to ale můžu zkusit i na vlastní pěst a proletět rovnou skrz. Tady třeba létají hlídky. Stačí se jim neplést do cesty a člověk v pohodě proletí. Celkem jich tu je pět. Jedna uvnitř Sféry, dvě kolem loděnice Hamburk a další dvě v tunelu do Sféry.</String>
+  <String id="45058">*OSOBNÍ DENÍK:
+Proletěli jsme tunelem. Je to tu pěkně strašidelné. Z těch obrovských soch mi místy běhal mráz po zádech. Našli jsme porýnskou laboratoř, ale nejdřív musíme zabít profesora Rottermanna. A k němu je to ještě pořádný kus cesty. To bude moje práce. Alaric zatím vymyslí, jak se dostat přes štíty do laboratoře.</String>
+  <String id="45059">*OSOBNÍ DENÍK:
+Tak a teď si můžu začít hrát na hrdinu. Nomádi! Spousta nomádů. Krouží kolem nějakého semene. A kvůli tomu semeni mě místní obranný systém nechce pustit dál. To mi ještě scházelo. Můžu na to jít hrubou silou a rozstřílet nomádské lodě. Nebo využít strategii. Dole je nějaký generátor. Když ho zničím, odnese to i pár nomádů. Hlavně abych přitom sám neschytal ten výboj. Až se pustím do semene, musím mít na paměti, že umí vyrábět nomádské lodě. Čím rychleji ho zničím, tím míň nomádů budu mít na krku.</String>
+  <String id="45060">*OSOBNÍ DENÍK:
+Semeno je zničené a musím dál. Průchod se otevřel a měl by mě dovést k cíli. Zajímalo by mě, co v tom jádru Sféry je… Podle údajů od Hatcherové jsou tu dvě předsunuté základny. Na jedné má malé pracoviště Rottermann, na druhé sídlí jeho asistenti. Jakmile Rottermanna vyruším, určitě pošlou jednoho z asistentů pro pomoc. Stěny jsou tu příliš silné, tísňový signál přes ně neprojde. Musím tedy dostat Rottermanna a taky zabránit asistentovi, aby doletěl ke svým. Jinak s Alarikem nestihneme vyklidit laboratoř. Tak do toho. V nejhorším můžu využít strategii.</String>
+  <String id="45061">*OSOBNÍ DENÍK:
+Úkol nájemného zabijáka splněn. Čas vrátit se k Alarikovi. V jádru je teď zdánlivě klid. Ani živáčka… Jen taková divná kulatá věc uprostřed těch laserů.</String>
+  <String id="45062">*OSOBNÍ DENÍK:
+Opustili jsme laboratoř. Alaric rychle nastražil nálože a já sebral artefakty. Zvláštní klíč a slavnou Próteovu knihu. S klíčem je to jasné, otevřel vstup do Sféry. Ale na co jim byla kniha? Každopádně je to cenný artefakt, a když už jsme tu laboratoř vyhodili do povětří, nechtěl jsem riskovat. Radši to všechno nechám u sebe. Aspoň bude mít Hatcherová radost.</String>
+  <String id="45063">*OSOBNÍ DENÍK:
+Myslel jsem, že máme hotovo, ale kdepak. Rozezněly se sirény. Blíží se nepřátelské torpédové dělové čluny. Musím si pořídit rušičky cestovního pohonu nebo nějaké jiné rakety. Snadno se s nimi dají odpálit přilétající torpéda.</String>
+  <String id="45064">*OSOBNÍ DENÍK:
+Dějí se divné věci. Torpédový útok jsme snad odrazili, ale Missouri zatím nemůže opustit Sféru. Abychom nepřišli o artefakty, dostal jsem rozkaz odletět se skupinou Delta po vlastní ose.</String>
+  <String id="45065">*OSOBNÍ DENÍK:
+Dostali nás… Tak jsme dojeli.</String>
+  <String id="45066">*OSOBNÍ DENÍK:
+Po dlouhé době se zase dostávám k deníku. Mezitím se toho semlelo požehnaně. Tak jsem se přece jen seznámil s tím slavným Řádem. Jako jeho vězeň. Vyvázli jsme jen zázrakem. Ale popořadě. Když jsme opouštěli soustavu Sféry, chytila nás jakási bitevní loď jménem Nabukadnezar. Donutili nás přistát na palubě a šoupli nás do cely. Pak přišel nějaký kapitán Ceed a představil se nám jako dvojitý agent. Dal nám oblečení a dovolil nám odletět na mé lodi, ale artefakty nám nevrátil. Jinak by ho prý vyhodili ze služby. I tak to dopadlo nejlíp, jak mohlo. Už jsem myslel, že tam zhebnu. Zato kluci z Delty mě vůbec nepotěšili. Nejenže žádná odměna nebude, ale navíc jsem tak strašně upadl v nemilost, že jestli se vrátím do Liberty, stáhnou mě z kůže. Musím s tím něco udělat. Získat artefakty zpátky a přivézt je Hatcherové. Ale jak? Ani nevím, kde jsou. Tak jsem se rozhodl, že si tu zatím najdu nějakou práci a našetřím pár drobných. Zase mám někoho oddělat. Tentokrát nějakého Billa Ironsidea. Jestli se nepletu, dělá pro pololegální soukromou vojenskou společnost z Liberty. Jenže i samotná Liberty je má za nepřátele, takže si nemusím dělat hlavu. Odděláme ho a vyděláme.</String>
+  <String id="45067">*OSOBNÍ DENÍK:
+Měl jsem dát na ty, co mi říkali, ať nevěřím barmanům ve svobodných přístavech, a ve Vnějších světech už vůbec ne. Za toho Billa Ironsidea mi zaplatili takovou almužnu, že škoda mluvit. Zrovna jsem se chystal dát barmanovi přes hubu, když se mi ozval nějaký Rockford. Prý je od BSA a pomůže mi získat artefakty zpátky. Můžu mu věřit? Nemám tušení, ale taky nemám na výběr. Buď s ním, nebo vůbec.</String>
+  <String id="45068">*OSOBNÍ DENÍK:
+Ten Rockford je zřejmě místní celebrita. Sotva jsem vpadl do baru na Maltě, už se tam seběhli nájemní zabijáci. A tentokrát si nepřišli pro mě, ale pro Rockforda! Ještě chvilku a začali by mě mučit. Jenže přišel Rockford, všechny je tam postřílel a povídá „Letíme“. Co jiného mi zbývalo.</String>
+  <String id="45069">*OSOBNÍ DENÍK:
+Jeden by se ani nezastavil. Na oběžné dráze Malty jsme rozprášili oddíl Řádu a vyrazili k Malému Omikronu. Rockford tvrdí, že právě tam mají artefakty. V Malém Omikronu mi dal bomby, abych mohl provést sabotáž na základně Tortuga, kde teď artefakty skladují. Jsou to nějaké zvláštní bomby. Mají obrovský dosah, takže až je rozmístím, musím se před odpálením dostat co nejdál. Nejlepší bude vyletět ze základny úplně, jinak to smete i mě.</String>
+  <String id="45070">*OSOBNÍ DENÍK:
+Rockford měl pravdu. Z Tortugy vyslali konvoj s artefakty na sousední základnu. Stihl jsem to včas. Ta transportní loď je ale pořádně vyšperkovaná. Pálí z elektromagnetického děla a má zatraceně silný štít. Abych přetížil generátor, musím se držet v její blízkosti. Je to risk, jenže jinak to nejde. Jakmile se vzdálím, generátor se vzpamatuje.</String>
+  <String id="45071">*OSOBNÍ DENÍK:
+Hotovo. Próteovu knihu mám já, klíč nomádů si vzal Rockford. Prý má nedaleko odsud v soustavě Omega-13 základnu. Tam si oddechneme a vymyslíme, jak artefakty dopravit k BSA.</String>
+  <String id="45072">*OSOBNÍ DENÍK:
+Já snad žiju? Zase sedám k deníku s pocitem, že můj příběh pokračuje jen zázrakem. Rockford vůbec nebyl agent BSA. V jednu chvíli se prostě rozhodl, že mě zabije. Jenže jeden z artefaktů, které jsem získal, se zničehonic aktivoval a v posledním okamžiku mě přenesl na druhý konec sektoru Sirius. Netuším, jak je to vůbec možné. Teď jsem zřejmě v Bretonii. Nedaleko je bitevní loď. Třeba se na palubě najde někdo, kdo mi pomůže.</String>
+  <String id="45073">*OSOBNÍ DENÍK:
+Na bitevní lodi Princ z Walesu jsem se seznámil s Darcy. Slíbila, že mi pomůže najít BSA, pokud Próteova kniha není padělek. Na planetě Avalon zná jednoho vetešníka, který to může ověřit. Můžeme vyrazit. I když na téhle bitevní lodi bych si ještě mohl koupit jinou loď. Levnou, ale pořád lepší než tu moji současnou. A bez následků té podivné teleportace.</String>
+  <String id="45074">*OSOBNÍ DENÍK:
+Ten vetešník se vážně vyzná. Má úžasnou sbírku. Nejvíc mě pobavil krtek ve sklenici a chlápek s nápisem „Elon“. Jabba zkrátka potvrdil, že kniha je pravá, jenže Darcy se jeho reakce nelíbila. Proč asi? Teď už přece ví jistě, že jsem nelhal.</String>
+  <String id="45075">*OSOBNÍ DENÍK:
+Tak proto byla Darcy tak rozhozená. Ve vesmíru už na nás čekali Jabbovi lidé. I když tentokrát to vypadalo spíš obráceně. Darcy s očividným potěšením Jabbu sebrala a nechala ho odvést pod eskortou. Nejspíš už místním úřadům dlouho ležel v žaludku a já jim k tomu dal záminku. Doufám, že jeho sbírku nerozprodají. Třeba si založím muzeum. Nebo něco na ten způsob.</String>
+  <String id="45076">*OSOBNÍ DENÍK:
+Ozvala se Darcy. Máme se sejít na planetě Avalon. Doufám, že přišla na to, jak mě spojit s BSA.</String>
+  <String id="45077">*OSOBNÍ DENÍK:
+Našel jsem Darcy v baru na Avalonu. Představila mi dvě zajímavé osobnosti, princeznu Kaitlyn a admirála Brightona. Ta princezna je nějaká divná. Jako by jí bylo úplně fuk, co děláme. Zato Brighton mi povyprávěl, co místní teroristi vyvádějí v jisté soustavě, kam je vstup zakázán. A ta soustava má něco společného s Řádem a mimozemšťany. Proto mě sem taky zavolali. Prý jsem teď odborník na Řád. Odkdy? Ale kdo by to odmítl, když tak skvěle platí, a ještě k tomu podle olympijského hesla. Hlavní je zúčastnit se. Ať tam najdeme cokoli, shrábnu balík.</String>
+  <String id="45078">*OSOBNÍ DENÍK:
+Ze soustavy Tau-44 jde tak trochu hrůza. A jak se ukázalo, právem. Našli jsme jen trosky základny teroristů a opuštěnou laboratoř. Zkoumali tam… létající talíř? Obrovský talíř, který, jestli jsem to správně pochopil, sloužil nomádům jako doupě. U vchodu jsme s Darcy narazili na hlídku z Liberty. Bez varování po nás začali pálit. Pak jsme dostali rozkaz proniknout dovnitř. Po tom, co jsem zažil ve Sféře, mě hned tak něco nerozhází, ale tohle je úplně jiná liga. Jestli někde mají být nomádi, tak tady. A nejspíš jich tam bude pěkná řádka.</String>
+  <String id="45079">*OSOBNÍ DENÍK:
+Celá tahle mise je jeden velký blázinec. K deníku jsem se dostal až teď, když startuju z Osirisu. Vletěli jsme do doupěte a našli tam Tiltona. Sebral nás a usmyslel si, že je bůh. Ze svého křižníku vystřelil na jádro doupěte nomádů. Spustil tím řetězovou reakci, která smetla celé doupě, jeho samotného i s celou jeho bandou. S Darcy jsme vzali roha a vyvázli jen o vlásek. Venku to bylo ještě horší. Čekala tam celá flotila Liberty. Naštěstí nám přiletěl na pomoc Brighton. Snažili jsme se zabránit zkáze doupěte, jenže řetězová reakce sílila a poškodila Brightonovu loď. Všichni dostali rozkaz opustit soustavu. Brighton se rozhodl zůstat na palubě a zemřel jako hrdina. Darcy z toho byla úplně na dně. A tím to ještě neskončilo. Jakmile se „ozval“ výbuch doupěte, přihnala se slečna Hatcherová. Na jednu stranu jsem dosáhl svého. Našel jsem BSA. Na druhou stranu mi zase nasadili „pouta“ a na kus řeči s BSA mě vypravili pod eskortou. Hatcherová měla očividně radost, že mě našla. Ještě větší radost by měla, kdyby mě mohla uškrtit. Zavedla nás k šéfovi BSA, k samotnému legendárnímu generálu Kingovi. Ano, vážně existuje a momentálně velí BSA. Kolik mu tak může být? Tipuju, že mu táhne na stovku. Pověděl jsem mu o setkání s Rockfordem i o tom, jak jsem přišel o artefakty. Už jsem si říkal, že mě konečně nechají jít po svých, ale tihle taky začali intrikovat. Upřímně řečeno, už je mi srdečně jedno, kdo s kým a proti komu v té politice co kuje. Jenže pak mi řekli, že Alarika zajal Řád a jako obvykle ho z toho můžu dostat jedině já. Na výběr mi nedali. Takže teď se zkusíme vetřít do Řádu. Jak? Netuším. Hatcherová mi to prý brzy poví.</String>
+  <String id="45080">*OSOBNÍ DENÍK:
+Volala Hatcherová. Přišli na to, jak se spojit s Řádem. Sraz na stanici Jokohama v soustavě Omega-3. Darcy už tam na mě čeká. Vyrážím.</String>
+  <String id="45081">*OSOBNÍ DENÍK:
+Na první pohled je Jokohama docela obyčejná, i když dost velká obchodní stanice. A ono je to rovnou hlavní sídlo Řádu. Uprostřed sektoru Sirius! Tolikrát jsem tu byl a ničeho jsem si nevšiml. Tentokrát to bylo naopak. Mě si všimli úplně všichni! Zírali na mě, div mě pohledem neprovrtali. Vtom k nám s Darcy přistoupil Hassler. Takže teď dělá agenta Řádu. Vlastně to dává smysl, pro Porýní už pracovat nemůže. Pozval mě na schůzku s vůdcem Řádu, nějakým Jamamotem. Hassler mi zaručil, že se mi nic nestane, a nemám důvod mu nevěřit. Tak jsme vyrazili do toho pravého baru na Jokohamě. A… no páni, tomu říkám bar! Tančilo se, všichni se bavili. Škoda že mně zrovna do smíchu nebylo. Posadili mě ke stolku s Jamamotem a začalo to, co vždycky. Další intriky. Byl ochotný pomoct mi s Rockfordem, jenže za to mám něco vyvést BSA. Žádný velký zločin to snad není, ale Darcy to pořádně znepokojilo. Mám snad na výběr?</String>
+  <String id="45082">*OSOBNÍ DENÍK:
+Na první pohled ti z Řádu nejsou tak špatní. Mají do toho chuť, každý má svoje cíle a svoje přesvědčení. Když jsem dělal pro BSA, měl jsem pocit, že tam sami nevědí, co dělají. Jen hlídají, aby se jim to celé nerozsypalo. „Tohle vrať, na tamto nesahej.“ U Řádu o nich ostatně mluví zrovna tak. Zřejmě jim ta politika BSA ve stylu „vrať to a nesahej na to“ taky pěkně leze krkem. Něco mi ale říká, že Řádu jde ještě o něco úplně jiného.</String>
+  <String id="45083">*OSOBNÍ DENÍK:
+Ti chlapi jsou vážně šílení! Mohli jsme se v klidu vypařit, ale jeden z místních inženýrů se pěkně rozjel a poslal zdejší bitevní loď k čertu! To by mě zajímalo, jakými vlasteneckými filmy je tam takhle hecují. Hotoví kamikadze. Teď už chápu, proč Hassler dělá zrovna pro ně. Jenže něco má s jedním novým hráčem, jistým Kymem. Ten Kym je pěkně ostrý hoch. Podej mu prst a urve ti celou ruku. Soudě podle jeho reakce naši akci naplánoval právě Hassler a taky to byl on, kdo přesvědčil Řád, aby to riziko podstoupil. Proč? Co mají s těmi údaji o Enterprise za lubem? Záhada.</String>
+  <String id="45084">*OSOBNÍ DENÍK:
+Dnešní „ráno“ mě zastihlo za silným pancířem bitevní lodi Řádu z kusarských loděnic. Sešli jsme se s Darcy a zašli do baru za Hasslerem. Konečně začal mluvit o tom, co mě doopravdy zajímá. Jak zachránit Alarika. Mého starého kamaráda prý drží v nějakém podivném vězení Xenů. Jak se tam dostal a proč? Těžko říct. Mám z té věznice vytáhnout někoho jiného a Alarika mi k němu přihodí. Takříkajíc jako drobné nazpátek. Zajímalo by mě, co by s Alarikem bylo, kdybych tuhle zakázku nedostal. Jedno je ale jasné. Na tom druhém vězni Řádu záleží tolik, že je ochotný na tuhle akci vyčlenit pořádné prostředky. Zajímavé.</String>
+  <String id="45085">*OSOBNÍ DENÍK:
+Připravují mi loď ke startu. Nanesli na ni speciální maskovací vrstvu. Vydrží jen pár hodin, takže sebou musím hodit. V téhle mlhovině jsou oblasti hustého i řídkého plynu. V hustém budu naprosto neviditelný. Musím sledovat údaje na displeji a dávat pozor, jak se loď chová. Dokud mi displej neohlásí, že jsem vyletěl z oblaku, nikdo mě neuvidí. Poznám to i podle motoru. V hustém plynu se loď vleče. Hlavně opatrně a nezmatkovat. Když všechno dobře dopadne, proletím tudy raz dva.</String>
+  <String id="45086">*OSOBNÍ DENÍK:
+Proletěl jsem oblastí řídkého plynu. Teď jsme v hlavním oblaku mlhoviny. Xenové tu rozeseli miny a já se mezi nimi musím proplést a nevyletět přitom do povětří. Hlavně nespěchat. Vždycky můžu uhnout stranou a počkat, až se mi dobije štít. Pak to půjde jako po másle.</String>
+  <String id="45087">*OSOBNÍ DENÍK:
+Zase musím prolomit zabezpečení panelu. Jako obvykle stačí najít správnou barvu. Až ji trefím, ozve se „maximum“. Musím si dát pozor a mířit přesně na správné barvy, jinak bych mohl spustit místní obranný systém.</String>
+  <String id="45088">*OSOBNÍ DENÍK:
+Útok na základnu Xenů měl pěkný spád. Vřítili jsme se rovnou do středu, rozstříleli věže a drželi základnu pod palbou. Vtom k nám přiletěla obrněná transportní loď s výsadkem. Ti chlapi se ale umějí ohánět! S místními si poradili raz dva a už vybíhali i s vězni. Zbývá jen doprovodit transportní loď k Musaši a podívat se, koho tak důležitého odtamtud vytáhli.</String>
+  <String id="45089">*OSOBNÍ DENÍK:
+To bylo představení! Ukázalo se, že jsem osvobodil nejen Alarika, ale taky sám sebe. Toho slavného Edisona Trenta! Takový fešák jako King už to teda není. Ve vězení Xenů asi nemají takové plastické chirurgy jako na Enterprise. Vypadá jako… řekněme renegát. Ani nevím, proč mě to napadlo. Každopádně jsem ho moc rád poznal. Tolik sebejistoty a nezávislosti. Očividně už má všech těch vlád a tajných služeb dávno plné zuby, asi jako já teď. Škoda že jsme si nestihli popovídat. Přišel Hassler s další novinkou. Řád našel Rockforda. Poflakuje se na jedné ze stanic v soustavě Omega-7. Jenom není jasné, co tam dělá. Sedí a odpočívá? Dostal jsem za úkol odvést jeho pozornost, než na něj Řád nastraží past. Je to pořádný risk a vážně jsem uvažoval, že to odmítnu. Co když Rockford prostě vytáhne revolver a udělá prásk, prásk? Jako v tom saloonu na Maltě. Ale Alaric mě přesvědčil, že to musím risknout. Zajetí ho hrozně vysílilo, ale v jednom má pravdu. Jestli Řádu nepomůžu zbavit se Rockforda, pomůže pak Řádu někdo jiný zbavit se mě. Třeba ten Kym. Nebo Hatcherová? Přijde zezadu, řekne „Pan Jamamoto vás nechává pozdravovat“ a vpálí mi to do zad z upilované brokovnice. Zkoušet to radši nebudu.</String>
+  <String id="45090">*OSOBNÍ DENÍK:
+Zvoral jsem to. Rockford odešel z baru moc brzy a já ho nestačil zdržet. Zato jsem naživu a žádné prásk, prásk se nekonalo. Zjevně ho nezajímám. Ale proč vůbec do toho baru přišel a proč pak tak narychlo zmizel? Myslím, že na něco čekal a dočkal se. Kdybychom přiletěli dřív, měli bychom čas se připravit. Takže se muselo stát ještě něco. Právě startuju. S Kymem se pokusíme Rockforda dohonit ve vesmíru. Když už ho nedostaneme, třeba aspoň zjistíme, co tu má za lubem, a přivoláme kavalerii.</String>
+  <String id="45091">*OSOBNÍ DENÍK:
+Co se to tu děje? Zaprvé jsem vůbec netušil, že Řád má v téhle soustavě celé velitelství. A zadruhé ho zrovna někdo napadl. Přiletěla sem celá flotila z Porýní a strhla se tu mela jako hrom! Podařilo se jim ukrást nějaký generátor a Jamamotovi se to vůbec nelíbilo. Řekněme, že na tak klidného Japonce byl docela agresivní. U Kyma by to byla běžná reakce. Samotná soustava, kde má Řád velitelství, je dost zajímavá. Je tu obrovská základna Babylon a taky terraformovací stanice. Upravují zdejší planetu a časem ji zřejmě plánují osídlit. Pánové se tu pěkně zařídili. Už sem jen přestěhovat pár miliard lidí.</String>
+  <String id="45092">*OSOBNÍ DENÍK:
+Teď už vím, na co tu Rockford čekal. Nevím, jestli sem tu flotilu z Porýní poštval sám, nebo o ní jen věděl, ale sotva jsme u nich našli generátor, objevil se Rockford, zabil kurýra a generátor jim vyfoukl! Řád přišel o důležitý artefakt, Rockford dostal, co chtěl, a ve zdraví se vypařil. Mě už to vážně štve. Tohle není práce pro mě. Zase mi něco proklouzlo mezi prsty. Už se vidím, jak si pro mě zítra přijde houf důstojníků, nasadí mi pouta a povídají „Račte s námi, pane“. A za další botu mě postaví ke zdi! Jamamoto tentokrát přímo zuřil. Zrovna když Rockford uloupil generátor, přiletěl Reichmann ve své zelené kocábce, něco zabručel a Jamamoto nám najednou rozkázal rozstřílet bitevní loď Gneisenau na cucky. Vždyť už se ti z Porýní chtěli vzdát! Jenže Jamamoto se rozhodl, že bitevní loď pro výstrahu dorazí. To je fakt síla. Do takových politických tahanic se mi vážně nechce. Mám toho dost.</String>
+  <String id="45093">*OSOBNÍ DENÍK:
+Zase změna plánu. Zrovna jsem se chystal zřídit se něčím ostřejším, když se objevil můj jmenovec a začal do mě hustit, že na to, abych vzal do zaječích, je ještě brzy. Všechno je prý mnohem vážnější, než jsme si mysleli. Rockford ten generátor neukradl jen tak. Má nějaký plán na „záchranu světa“ a musíme ho zastavit. Všechny klíče k tomu mám v rukou já. Zní to docela jednoduše. Stačí přesvědčit ty správné lidi, aby udělali správná rozhodnutí. Dokonce ani nemusím nikoho zabít. Docela rád bych si to zkusil!</String>
+  <String id="45094">*OSOBNÍ DENÍK:
+Svolal jsem všechny přátele na Sprague. Cestou si na mě vzpomněl Kym. Ještě před rozhovorem s panem Trentem mě požádal, ať vychladnu a počkám na signál. A já pak odletěl. Ten signál se prý týkal nějaké operace, kterou teď chystá Jamamoto. S tím už ať jdou do háje. Speciální operace ať si dělají sami. Mám na práci důležitější věci.</String>
+  <String id="45095">*OSOBNÍ DENÍK:
+A je tu další zvrat! Už vím, o jaké speciální operaci byla řeč. Ten tchoř Hassler sehnal informace o velitelství BSA a celý Řád vyrazil útokem na Enterprise, aby ji vyhodil do povětří! Ani jsem nestihl přesvědčit Hatcherovou, aby mi pomohla s Rockfordem. Všichni jsme vyrazili jako splašení k Enterprise, abychom Řádu překazili plány. Teď tam letíme celá banda na plný plyn. Darcy se pokusila spojit s Bretonií, ale ty krysy nám vůbec nemají v úmyslu pomáhat. Jestli se Řád probije a porazí Kinga, nejspíš s ním Bretonie uzavře mír a dohodnou se, jak si rozdělit sféry vlivu. Pěkná situace. Takže jsme na Řád zůstali sami. A vsadil bych krk, že těm beranům z Řádu je Rockford ukradený. I když mě napadla jedna bláznivá věc. Co když by mi s Rockfordem pomohl právě Řád? Jenže ono asi nebude náhodou, že mého jmenovce Edisona Trenta vytáhl z vězení zrovna Řád. Někdo tam věděl, že to takhle dopadne, a Jamamota už se pokusili přesvědčit. Takže teď musím přesvědčit Kinga. A k tomu potřebuju, aby King zůstal naživu.</String>
+  <String id="45096">*OSOBNÍ DENÍK:
+Byla to pěkně ostrá akce, ale zvládli jsme to. Jamamota jsme zajali a Kinga se nám podařilo přesvědčit, že musíme Rockfordovy plány překazit. Už míříme ke Sféře. Ukázalo se, že Sféra není jen hromádka kostiček. Je to něco obrovského a nebezpečného, co může tak parádně bouchnout, že to pocítíme všichni. Taková malá místní supernova.</String>
+  <String id="45097">*OSOBNÍ DENÍK:
+Bitevní loď Osiris. Už jsme venku ze Sféry. Všechno se seběhlo hrozně rychle. Dokázali jsme poškodit zářič, který Rockford sestrojil, ale už bylo pozdě. Stihl zasáhnout tu kouli uprostřed Sféry. Podle Mandraka je to strašlivý a hrůzostrašný mimozemšťan. Říkal mu Krieg. Skoro jako kruh. Akorát že Krieg. Zabránili jsme Kriegovi, aby se nabil energií, jenže on se rozhodl skamarádit s nomády a poštvat je na nás. V tu chvíli nám pomohl můj jmenovec. Otevřel záložní průchod a my vyrazili k Osirisu. Teď musíme vzít ten generátor nomádů, který jsem odtamtud vytáhl, a vystřelit ho do černé díry, abychom tam Kriega poslali jednou provždy. Nevím, jak to má fungovat. Pokud jsem to dobře pochopil, generátor je pro Kriega náramná pochoutka. Když se správně vyladí, začne vylučovat zvláštní feromony dom’kavašů. Mandrake si myslí, že se Krieg z té návnady dočista pomine a poslušně se vydá za generátorem do černé díry. Zkrátka rovnou do pekla.</String>
+  <String id="45098">*OSOBNÍ DENÍK:
+Jako obvykle šlo všechno jinak, než jsme plánovali. Přitom taková banalita. Proletět pásem asteroidů a dostat se k černé díře. Jenže nomádi to tu stihli celé zaminovat svými semeny a Krieg jejich účinek ještě zesílil. Moje loď tu zátěž vydržela, ta jmenovcova vypověděla službu. On sám je v pořádku a už jsem pro něj zavolal záchranu, ale dál nepoletí. Generátor do černé díry budu muset dopravit já. A protože na lodi nemám katapult na generátory, budu tam muset vletět osobně. Teoreticky nemám nejmenší šanci dostat se do černé díry živý, natož se z ní živý vrátit. Takže tenhle deník nevyhodím z lodi. Nechám si ho u sebe. Jestli tam uvnitř někde přežiju, bude to zajímavý nález pro dalšího takového pitomce, jako jsem já. Sbohem, světe!</String>
+  <String id="150001">Alaric</String>
+  <String id="150002">Alaric</String>
+  <String id="150003">Alaric</String>
+  <String id="150004">Alaric</String>
+  <String id="150005">Informátor</String>
+  <String id="150006">Trent</String>
+  <String id="150007">Alaric</String>
+  <String id="150008">Alaric</String>
+  <String id="150009">Trent</String>
+  <String id="150010">Brandenburg</String>
+  <String id="150011">Alaric</String>
+  <String id="150012">Brandenburg</String>
+  <String id="150013">Alaric</String>
+  <String id="150014">Dietrich</String>
+  <String id="150015">Dietrich</String>
+  <String id="150016">Křižník</String>
+  <String id="150017">Dietrich</String>
+  <String id="150018">Trent</String>
+  <String id="150019">Alaric</String>
+  <String id="150020">Brandenburg</String>
+  <String id="150021">Brandenburg</String>
+  <String id="150022">Alaric</String>
+  <String id="150023">Alaric</String>
+  <String id="150024">Alaric</String>
+  <String id="150025">Adelmar</String>
+  <String id="150026">Adelmar</String>
+  <String id="150027">Lutz</String>
+  <String id="150028">Lutz</String>
+  <String id="150029">Alaric</String>
+  <String id="150030">Trent</String>
+  <String id="150031">Lutz</String>
+  <String id="150032">Alaric</String>
+  <String id="150033">Lutz</String>
+  <String id="150034">Adelmar</String>
+  <String id="150035">Adelmar</String>
+  <String id="150036">Lutz</String>
+  <String id="150037">Lutz</String>
+  <String id="150038">Alaric</String>
+  <String id="150039">Lutz</String>
+  <String id="150040">Alaric</String>
+  <String id="150041">Alaric</String>
+  <String id="150042">Alaric</String>
+  <String id="150043">Lutz</String>
+  <String id="150044">Alaric</String>
+  <String id="150045">Lutz</String>
+  <String id="150046">Trent</String>
+  <String id="150047">Lutz</String>
+  <String id="150048">Trent</String>
+  <String id="150049">Lutz</String>
+  <String id="150050">Alaric</String>
+  <String id="150051">Alaric</String>
+  <String id="150052">Lutz</String>
+  <String id="150053">Adelmar</String>
+  <String id="150054">Trent</String>
+  <String id="150055">Alaric</String>
+  <String id="150056">Trent</String>
+  <String id="150057">Adelmar</String>
+  <String id="150058">Trent</String>
+  <String id="150059">Alaric</String>
+  <String id="150060">Adelmar</String>
+  <String id="150061">Alaric</String>
+  <String id="150062">Adelmar</String>
+  <String id="150063">Adelmar</String>
+  <String id="150064">Lutz</String>
+  <String id="150065">Lutz</String>
+  <String id="150066">Trent</String>
+  <String id="150067">Alaric</String>
+  <String id="150068">Alaric</String>
+  <String id="150069">Wilhelm</String>
+  <String id="150070">Trent</String>
+  <String id="150071">Wilhelm</String>
+  <String id="150072">Wilhelm</String>
+  <String id="150073">Wilhelm</String>
+  <String id="150074">Trent</String>
+  <String id="150075">Wilhelm</String>
+  <String id="150076">Wilhelm</String>
+  <String id="150077">Jacobo</String>
+  <String id="150078">Trent</String>
+  <String id="150079">Jacobo</String>
+  <String id="150080">Jacobo</String>
+  <String id="150081">Jacobo</String>
+  <String id="150082">Jacobo</String>
+  <String id="150083">Trent</String>
+  <String id="150084">Trent</String>
+  <String id="150085">Jacobo</String>
+  <String id="150086">Jacobo</String>
+  <String id="150087">Trent</String>
+  <String id="150088">Šroťař</String>
+  <String id="150089">Šroťař</String>
+  <String id="150090">Šroťař</String>
+  <String id="150091">Šroťař</String>
+  <String id="150092">Jacobo</String>
+  <String id="150093">Trent</String>
+  <String id="150094">Trent</String>
+  <String id="150095">Jacobo</String>
+  <String id="150096">Trent</String>
+  <String id="150097">Jacobo</String>
+  <String id="150098">Trent</String>
+  <String id="150099">Jacobo</String>
+  <String id="150100">Trent</String>
+  <String id="150101">Wilhelm</String>
+  <String id="150102">Wilhelm</String>
+  <String id="150103">Trent</String>
+  <String id="150104">Wilhelm</String>
+  <String id="150105">Mstitel</String>
+  <String id="150106">Wilhelm</String>
+  <String id="150107">Trent</String>
+  <String id="150108">Wilhelm</String>
+  <String id="150109">Trent</String>
+  <String id="150110">Mstitel</String>
+  <String id="150111">Wilhelm</String>
+  <String id="150112">Mstitel</String>
+  <String id="150113">Wilhelm</String>
+  <String id="150114">Mstitel</String>
+  <String id="150115">Mstitel</String>
+  <String id="150116">Wilhelm</String>
+  <String id="150117">Wilhelm</String>
+  <String id="150118">Wilhelm</String>
+  <String id="150119">Wilhelm</String>
+  <String id="150120">Mstitel</String>
+  <String id="150121">Wilhelm</String>
+  <String id="150122">Mstitel</String>
+  <String id="150123">Wilhelm</String>
+  <String id="150124">Wilhelm</String>
+  <String id="150125">Trent</String>
+  <String id="150126">Wilhelm</String>
+  <String id="150127">Trent</String>
+  <String id="150128">Wilhelm</String>
+  <String id="150129">Neuronová síť</String>
+  <String id="150130">Neuronová síť</String>
+  <String id="150131">Neuronová síť</String>
+  <String id="150132">Neuronová síť</String>
+  <String id="150133">Neuronová síť</String>
+  <String id="150134">Wilhelm</String>
+  <String id="150135">Hassler</String>
+  <String id="150136">Wilhelm</String>
+  <String id="150137">Hassler</String>
+  <String id="150138">Wilhelm</String>
+  <String id="150139">Reichmann</String>
+  <String id="150140">Reichmann</String>
+  <String id="150141">Reichmann</String>
+  <String id="150142">Reichmann</String>
+  <String id="150143">Reichmann</String>
+  <String id="150144">Hassler</String>
+  <String id="150145">Nájezdník</String>
+  <String id="150146">Hassler</String>
+  <String id="150147">Hassler</String>
+  <String id="150148">Hassler</String>
+  <String id="150149">Hassler</String>
+  <String id="150150">Nájezdník</String>
+  <String id="150151">Hassler</String>
+  <String id="150152">Hassler</String>
+  <String id="150153">Nájezdník</String>
+  <String id="150154">Hassler</String>
+  <String id="150155">Hassler</String>
+  <String id="150156">Nájezdník</String>
+  <String id="150157">Hassler</String>
+  <String id="150158">Reichmann</String>
+  <String id="150159">Dietrich</String>
+  <String id="150160">Hassler</String>
+  <String id="150161">Dietrich</String>
+  <String id="150162">Hassler</String>
+  <String id="150163">Hassler</String>
+  <String id="150164">Reichmann</String>
+  <String id="150165">Wilhelm</String>
+  <String id="150166">Hassler</String>
+  <String id="150167">Hassler</String>
+  <String id="150168">Trent</String>
+  <String id="150169">Hassler</String>
+  <String id="150170">Reichmann</String>
+  <String id="150171">Hassler</String>
+  <String id="150172">Hassler</String>
+  <String id="150173">Trent</String>
+  <String id="150174">Hassler</String>
+  <String id="150175">Mstitel</String>
+  <String id="150176">Hassler</String>
+  <String id="150177">Reichmann</String>
+  <String id="150178">Hassler</String>
+  <String id="150179">Reichmann</String>
+  <String id="150180">Hassler</String>
+  <String id="150181">Mstitel</String>
+  <String id="150182">Hassler</String>
+  <String id="150183">Trent</String>
+  <String id="150184">Hassler</String>
+  <String id="150185">Neuronová síť</String>
+  <String id="150186">Neuronová síť</String>
+  <String id="150187">Neuronová síť</String>
+  <String id="150188">Neuronová síť</String>
+  <String id="150189">Neuronová síť</String>
+  <String id="150190">Neuronová síť</String>
+  <String id="150191">Neuronová síť</String>
+  <String id="150192">Neuronová síť</String>
+  <String id="150193">Neuronová síť</String>
+  <String id="150194">Neuronová síť</String>
+  <String id="150195">Neuronová síť</String>
+  <String id="150196">Jacobo</String>
+  <String id="150197">Trent</String>
+  <String id="150198">Jacobo</String>
+  <String id="150199">Trent</String>
+  <String id="150200">Jacobo</String>
+  <String id="150201">Trent</String>
+  <String id="150202">Jacobo</String>
+  <String id="150203">Jacobo</String>
+  <String id="150204">Trent</String>
+  <String id="150205">Jacobo</String>
+  <String id="150206">Trent</String>
+  <String id="150207">Kreitmaier</String>
+  <String id="150208">Kreitmaier</String>
+  <String id="150209">Trent</String>
+  <String id="150210">Kreitmaier</String>
+  <String id="150211">Jacobo</String>
+  <String id="150212">Kreitmaier</String>
+  <String id="150213">Trent</String>
+  <String id="150214">Reichmann</String>
+  <String id="150215">Reichmann</String>
+  <String id="150216">Kreitmaier</String>
+  <String id="150217">Reichmann</String>
+  <String id="150218">Hassler</String>
+  <String id="150219">Alaric</String>
+  <String id="150220">Reichmann</String>
+  <String id="150221">Kreitmaier</String>
+  <String id="150222">Trent</String>
+  <String id="150223">Hassler</String>
+  <String id="150224">Hassler</String>
+  <String id="150225">Hassler</String>
+  <String id="150226">Hassler</String>
+  <String id="150227">Hassler</String>
+  <String id="150228">Alaric</String>
+  <String id="150229">Trent</String>
+  <String id="150230">Hassler</String>
+  <String id="150231">Trent</String>
+  <String id="150232">Hassler</String>
+  <String id="150233">Hassler</String>
+  <String id="150234">Hassler</String>
+  <String id="150235">Hassler</String>
+  <String id="150236">Jacobo</String>
+  <String id="150237">Trent</String>
+  <String id="150238">Hassler</String>
+  <String id="150239">Jacobo</String>
+  <String id="150240">Hassler</String>
+  <String id="150241">Hassler</String>
+  <String id="150242">Alaric</String>
+  <String id="150243">Křižník</String>
+  <String id="150244">Jacobo</String>
+  <String id="150245">Jacobo</String>
+  <String id="150246">Trent</String>
+  <String id="150247">Hassler</String>
+  <String id="150248">Hassler</String>
+  <String id="150249">Trent</String>
+  <String id="150250">Hassler</String>
+  <String id="150251">Trent</String>
+  <String id="150252">Hassler</String>
+  <String id="150253">Trent</String>
+  <String id="150254">Hassler</String>
+  <String id="150255">Alaric</String>
+  <String id="150256">Hassler</String>
+  <String id="150257">Trent</String>
+  <String id="150258">Hassler</String>
+  <String id="150259">Trent</String>
+  <String id="150260">Hassler</String>
+  <String id="150261">Předsunutá základna</String>
+  <String id="150262">Hassler</String>
+  <String id="150263">Předsunutá základna</String>
+  <String id="150264">Trent</String>
+  <String id="150265">Alaric</String>
+  <String id="150266">Hassler</String>
+  <String id="150267">Alaric</String>
+  <String id="150268">Hassler</String>
+  <String id="150269">Hassler</String>
+  <String id="150270">Alaric</String>
+  <String id="150271">Trent</String>
+  <String id="150272">Hassler</String>
+  <String id="150273">Hassler</String>
+  <String id="150274">Alaric</String>
+  <String id="150275">Trent</String>
+  <String id="150276">Hassler</String>
+  <String id="150277">Alaric</String>
+  <String id="150278">Trent</String>
+  <String id="150279">Trent</String>
+  <String id="150280">Alaric</String>
+  <String id="150281">Hatcherová</String>
+  <String id="150282">Trent</String>
+  <String id="150283">Hatcherová</String>
+  <String id="150284">Trent</String>
+  <String id="150285">Trent</String>
+  <String id="150286">Hatcherová</String>
+  <String id="150287">Trent</String>
+  <String id="150288">Hatcherová</String>
+  <String id="150289">Hatcherová</String>
+  <String id="150290">Trent</String>
+  <String id="150291">Trent</String>
+  <String id="150292">Detroit</String>
+  <String id="150293">Trent</String>
+  <String id="150294">Detroit</String>
+  <String id="150295">Trent</String>
+  <String id="150296">Trent</String>
+  <String id="150297">Trent</String>
+  <String id="150298">Alaric</String>
+  <String id="150299">Trent</String>
+  <String id="150300">Trent</String>
+  <String id="150301">Pašerák</String>
+  <String id="150302">Pašerák</String>
+  <String id="150303">Trent</String>
+  <String id="150304">Pašerák</String>
+  <String id="150305">Pašerák</String>
+  <String id="150306">Hatcherová</String>
+  <String id="150307">Trent</String>
+  <String id="150308">Hatcherová</String>
+  <String id="150309">Trent</String>
+  <String id="150310">Hatcherová</String>
+  <String id="150311">Trent</String>
+  <String id="150312">Hatcherová</String>
+  <String id="150313">Trent</String>
+  <String id="150314">Hatcherová</String>
+  <String id="150315">Trent</String>
+  <String id="150316">Trent</String>
+  <String id="150317">Hatcherová</String>
+  <String id="150318">Trent</String>
+  <String id="150319">Hatcherová</String>
+  <String id="150320">Trent</String>
+  <String id="150321">Hatcherová</String>
+  <String id="150322">Trent</String>
+  <String id="150323">Hatcherová</String>
+  <String id="150324">Trent</String>
+  <String id="150325">Trent</String>
+  <String id="150326">Stanice Clark</String>
+  <String id="150327">Trent</String>
+  <String id="150328">Obchodník</String>
+  <String id="150329">Stanice Clark</String>
+  <String id="150330">Trent</String>
+  <String id="150331">Hatcherová</String>
+  <String id="150332">Obchodník</String>
+  <String id="150333">Trent</String>
+  <String id="150334">Obchodník</String>
+  <String id="150335">Obchodník</String>
+  <String id="150336">Obchodník</String>
+  <String id="150337">Stanice Clark</String>
+  <String id="150338">Obchodník</String>
+  <String id="150339">Mandrake</String>
+  <String id="150340">Obchodník</String>
+  <String id="150341">Mandrake</String>
+  <String id="150342">Obchodník</String>
+  <String id="150343">Stanice Clark</String>
+  <String id="150344">Stanice Clark</String>
+  <String id="150345">Stanice Clark</String>
+  <String id="150346">Hatcherová</String>
+  <String id="150347">Hatcherová</String>
+  <String id="150348">Trent</String>
+  <String id="150349">Hatcherová</String>
+  <String id="150350">Policista</String>
+  <String id="150351">Trent</String>
+  <String id="150352">Policista</String>
+  <String id="150353">Hatcherová</String>
+  <String id="150354">Tilton</String>
+  <String id="150355">Tilton</String>
+  <String id="150356">Trent</String>
+  <String id="150357">Tilton</String>
+  <String id="150358">Hatcherová</String>
+  <String id="150359">Policista</String>
+  <String id="150360">Nájemný vrah</String>
+  <String id="150361">Policista</String>
+  <String id="150362">Tilton</String>
+  <String id="150363">Tilton</String>
+  <String id="150364">Hatcherová</String>
+  <String id="150365">Tilton</String>
+  <String id="150366">Hatcherová</String>
+  <String id="150367">Tilton</String>
+  <String id="150368">Hatcherová</String>
+  <String id="150369">Tilton</String>
+  <String id="150370">Trent</String>
+  <String id="150371">Hatcherová</String>
+  <String id="150372">Trent</String>
+  <String id="150373">Trent</String>
+  <String id="150374">Hatcherová</String>
+  <String id="150375">Trent</String>
+  <String id="150376">Hatcherová</String>
+  <String id="150377">Trent</String>
+  <String id="150378">Hatcherová</String>
+  <String id="150379">Trent</String>
+  <String id="150380">Hatcherová</String>
+  <String id="150381">Hatcherová</String>
+  <String id="150382">Trent</String>
+  <String id="150383">Hatcherová</String>
+  <String id="150384">Trent</String>
+  <String id="150385">Hatcherová</String>
+  <String id="150386">Trent</String>
+  <String id="150387">Hatcherová</String>
+  <String id="150388">Hatcherová</String>
+  <String id="150389">Trent</String>
+  <String id="150390">Hatcherová</String>
+  <String id="150391">Trent</String>
+  <String id="150392">Hatcherová</String>
+  <String id="150393">Hatcherová</String>
+  <String id="150394">Hatcherová</String>
+  <String id="150395">Alaric</String>
+  <String id="150396">Předsunutá základna</String>
+  <String id="150397">Alaric</String>
+  <String id="150398">Trent</String>
+  <String id="150399">Alaric</String>
+  <String id="150400">Alaric</String>
+  <String id="150401">Trent</String>
+  <String id="150402">Alaric</String>
+  <String id="150403">Trent</String>
+  <String id="150404">Alaric</String>
+  <String id="150405">Alaric</String>
+  <String id="150406">Alaric</String>
+  <String id="150407">Trent</String>
+  <String id="150408">Alaric</String>
+  <String id="150409">Trent</String>
+  <String id="150410">Asistent</String>
+  <String id="150411">Alaric</String>
+  <String id="150412">Alaric</String>
+  <String id="150413">Hatcherová</String>
+  <String id="150414">Kapitán</String>
+  <String id="150415">Kapitán</String>
+  <String id="150416">Hatcherová</String>
+  <String id="150417">Hatcherová</String>
+  <String id="150418">Trent</String>
+  <String id="150419">Hatcherová</String>
+  <String id="150420">Alaric</String>
+  <String id="150421">Trent</String>
+  <String id="150422">Delta 1</String>
+  <String id="150423">Pilot Řádu</String>
+  <String id="150424">Ceed</String>
+  <String id="150425">Trent</String>
+  <String id="150426">Delta 1</String>
+  <String id="150427">Trent</String>
+  <String id="150428">Delta 3</String>
+  <String id="150429">Delta 1</String>
+  <String id="150430">Delta 1</String>
+  <String id="150431">Rottermann</String>
+  <String id="150432">Finn</String>
+  <String id="150433">Finn</String>
+  <String id="150434">Finn</String>
+  <String id="150435">Finn</String>
+  <String id="150436">Finn</String>
+  <String id="150437">Předsunutá základna</String>
+  <String id="150438">Hatcherová</String>
+  <String id="150439">Hatcherová</String>
+  <String id="150440">Kapitán</String>
+  <String id="150441">Trent</String>
+  <String id="150442">Barman</String>
+  <String id="150443">Barman</String>
+  <String id="150444">Barman</String>
+  <String id="150445">Trent</String>
+  <String id="150446">Trent</String>
+  <String id="150447">Rockford</String>
+  <String id="150448">Rockford</String>
+  <String id="150449">Rockford</String>
+  <String id="150450">Trent</String>
+  <String id="150451">Rockford</String>
+  <String id="150452">Trent</String>
+  <String id="150453">Rockford</String>
+  <String id="150454">Trent</String>
+  <String id="150455">Rockford</String>
+  <String id="150456">Trent</String>
+  <String id="150457">Rockford</String>
+  <String id="150458">Trent</String>
+  <String id="150459">Rockford</String>
+  <String id="150460">Rockford</String>
+  <String id="150461">Trent</String>
+  <String id="150462">Rockford</String>
+  <String id="150463">Rockford</String>
+  <String id="150464">Rockford</String>
+  <String id="150465">Trent</String>
+  <String id="150466">Rockford</String>
+  <String id="150467">Trent</String>
+  <String id="150468">Rockford</String>
+  <String id="150469">Rockford</String>
+  <String id="150470">Rockford</String>
+  <String id="150471">Trent</String>
+  <String id="150472">Rockford</String>
+  <String id="150473">Rockford</String>
+  <String id="150474">Tortuga</String>
+  <String id="150475">Tortuga</String>
+  <String id="150476">Trent</String>
+  <String id="150477">Rockford</String>
+  <String id="150478">Rockford</String>
+  <String id="150479">Rockford</String>
+  <String id="150480">Rockford</String>
+  <String id="150481">Trent</String>
+  <String id="150482">Rockford</String>
+  <String id="150483">Rockford</String>
+  <String id="150484">Trent</String>
+  <String id="150485">Rockford</String>
+  <String id="150486">Rockford</String>
+  <String id="150487">Rockford</String>
+  <String id="150488">Rockford</String>
+  <String id="150489">Trent</String>
+  <String id="150490">Rockford</String>
+  <String id="150491">Trent</String>
+  <String id="150492">Rockford</String>
+  <String id="150493">Trent</String>
+  <String id="150494">Rockford</String>
+  <String id="150495">Rockford</String>
+  <String id="150496">Trent</String>
+  <String id="150497">Darcy</String>
+  <String id="150498">Darcy</String>
+  <String id="150499">Darcy</String>
+  <String id="150500">Bandita</String>
+  <String id="150501">Darcy</String>
+  <String id="150502">Darcy</String>
+  <String id="150503">Darcy</String>
+  <String id="150504">Darcy</String>
+  <String id="150505">Darcy</String>
+  <String id="150506">Brighton</String>
+  <String id="150507">Brighton</String>
+  <String id="150508">Brighton</String>
+  <String id="150509">Trent</String>
+  <String id="150510">Brighton</String>
+  <String id="150511">Darcy</String>
+  <String id="150512">Trent</String>
+  <String id="150513">Darcy</String>
+  <String id="150514">Trent</String>
+  <String id="150515">Darcy</String>
+  <String id="150516">Trent</String>
+  <String id="150517">Darcy</String>
+  <String id="150518">Trent</String>
+  <String id="150519">Trent</String>
+  <String id="150520">Darcy</String>
+  <String id="150521">Trent</String>
+  <String id="150522">Darcy</String>
+  <String id="150523">Trent</String>
+  <String id="150524">Darcy</String>
+  <String id="150525">Brighton</String>
+  <String id="150526">Darcy</String>
+  <String id="150527">Trent</String>
+  <String id="150528">Brighton</String>
+  <String id="150529">Darcy</String>
+  <String id="150530">Trent</String>
+  <String id="150531">Darcy</String>
+  <String id="150532">Darcy</String>
+  <String id="150533">Trent</String>
+  <String id="150534">Trent</String>
+  <String id="150535">Brighton</String>
+  <String id="150536">Brighton</String>
+  <String id="150537">Trent</String>
+  <String id="150538">Darcy</String>
+  <String id="150539">Darcy</String>
+  <String id="150540">Trent</String>
+  <String id="150541">Darcy</String>
+  <String id="150542">Trent</String>
+  <String id="150543">Darcy</String>
+  <String id="150544">Trent</String>
+  <String id="150545">Darcy</String>
+  <String id="150546">Trent</String>
+  <String id="150547">Darcy</String>
+  <String id="150548">Trent</String>
+  <String id="150549">Tilton</String>
+  <String id="150550">Trent</String>
+  <String id="150551">Tilton</String>
+  <String id="150552">Darcy</String>
+  <String id="150553">Trent</String>
+  <String id="150554">Tilton</String>
+  <String id="150555">Warfish</String>
+  <String id="150556">Tilton</String>
+  <String id="150557">Tilton</String>
+  <String id="150558">Tilton</String>
+  <String id="150559">Tilton</String>
+  <String id="150560">Tilton</String>
+  <String id="150561">Warfish</String>
+  <String id="150562">Tilton</String>
+  <String id="150563">Darcy</String>
+  <String id="150564">Trent</String>
+  <String id="150565">Tilton</String>
+  <String id="150566">Warfish</String>
+  <String id="150567">Tilton</String>
+  <String id="150568">Darcy</String>
+  <String id="150569">Trent</String>
+  <String id="150570">Darcy</String>
+  <String id="150571">Darcy</String>
+  <String id="150572">Darcy</String>
+  <String id="150573">Darcy</String>
+  <String id="150574">Darcy</String>
+  <String id="150575">Darcy</String>
+  <String id="150576">Brighton</String>
+  <String id="150577">Darcy</String>
+  <String id="150578">Brighton</String>
+  <String id="150579">Trent</String>
+  <String id="150580">Brighton</String>
+  <String id="150581">Trent</String>
+  <String id="150582">Brighton</String>
+  <String id="150583">Brighton</String>
+  <String id="150584">Brighton</String>
+  <String id="150585">Brighton</String>
+  <String id="150586">Trent</String>
+  <String id="150587">Darcy</String>
+  <String id="150588">Brighton</String>
+  <String id="150589">Trent</String>
+  <String id="150590">Darcy</String>
+  <String id="150591">Brighton</String>
+  <String id="150592">Darcy</String>
+  <String id="150593">Brighton</String>
+  <String id="150594">Darcy</String>
+  <String id="150595">Brighton</String>
+  <String id="150596">Brighton</String>
+  <String id="150597">Darcy</String>
+  <String id="150598">Trent</String>
+  <String id="150599">Hatcherová</String>
+  <String id="150600">Trent</String>
+  <String id="150601">Hatcherová</String>
+  <String id="150602">Trent</String>
+  <String id="150603">Hatcherová</String>
+  <String id="150604">Velitel Rudé letky</String>
+  <String id="150605">Hatcherová</String>
+  <String id="150606">Darcy</String>
+  <String id="150607">Darcy</String>
+  <String id="150608">Hatcherová</String>
+  <String id="150609">Hatcherová</String>
+  <String id="150610">Velitel Rudé letky</String>
+  <String id="150611">Hatcherová</String>
+  <String id="150612">Darcy</String>
+  <String id="150613">Hatcherová</String>
+  <String id="150614">Trent</String>
+  <String id="150615">Hatcherová</String>
+  <String id="150616">Darcy</String>
+  <String id="150617">Hatcherová</String>
+  <String id="150618">Darcy</String>
+  <String id="150619">Hatcherová</String>
+  <String id="150620">Trent</String>
+  <String id="150621">Darcy</String>
+  <String id="150622">Trent</String>
+  <String id="150623">Hatcherová</String>
+  <String id="150624">Trent</String>
+  <String id="150625">Hatcherová</String>
+  <String id="150626">Trent</String>
+  <String id="150627">Hatcherová</String>
+  <String id="150628">Hatcherová</String>
+  <String id="150629">Hatcherová</String>
+  <String id="150630">Hatcherová</String>
+  <String id="150631">Darcy</String>
+  <String id="150632">Trent</String>
+  <String id="150633">Darcy</String>
+  <String id="150634">Hatcherová</String>
+  <String id="150635">Kym</String>
+  <String id="150636">Kym</String>
+  <String id="150637">Matome</String>
+  <String id="150638">Trent</String>
+  <String id="150639">Kym</String>
+  <String id="150640">Trent</String>
+  <String id="150641">Kym</String>
+  <String id="150642">Kym</String>
+  <String id="150643">Trent</String>
+  <String id="150644">Darcy</String>
+  <String id="150645">Darcy</String>
+  <String id="150646">Kym</String>
+  <String id="150647">Matome</String>
+  <String id="150648">Trent</String>
+  <String id="150649">Kym</String>
+  <String id="150650">Kym</String>
+  <String id="150651">Kym</String>
+  <String id="150652">Kym</String>
+  <String id="150653">Kym</String>
+  <String id="150654">Kym</String>
+  <String id="150655">Trent</String>
+  <String id="150656">Darcy</String>
+  <String id="150657">Trent</String>
+  <String id="150658">Kym</String>
+  <String id="150659">Trent</String>
+  <String id="150660">Matome</String>
+  <String id="150661">Matome</String>
+  <String id="150662">Trent</String>
+  <String id="150663">Matome</String>
+  <String id="150664">Sakura</String>
+  <String id="150665">Kym</String>
+  <String id="150666">Darcy</String>
+  <String id="150667">Kym</String>
+  <String id="150668">Sakura</String>
+  <String id="150669">Kym</String>
+  <String id="150670">Kym</String>
+  <String id="150671">Kym</String>
+  <String id="150672">Kym</String>
+  <String id="150673">Matome</String>
+  <String id="150674">Sakura</String>
+  <String id="150675">Kym</String>
+  <String id="150676">Kym</String>
+  <String id="150677">Kym</String>
+  <String id="150678">Chryzantéma</String>
+  <String id="150679">Kym</String>
+  <String id="150680">Trent</String>
+  <String id="150681">Kym</String>
+  <String id="150682">Kym</String>
+  <String id="150683">Kym</String>
+  <String id="150684">Chryzantéma</String>
+  <String id="150685">Kym</String>
+  <String id="150686">Kym</String>
+  <String id="150687">Kym</String>
+  <String id="150688">Kym</String>
+  <String id="150689">Kym</String>
+  <String id="150690">Chryzantéma</String>
+  <String id="150691">Chryzantéma</String>
+  <String id="150692">Chryzantéma</String>
+  <String id="150693">Chryzantéma</String>
+  <String id="150694">Chryzantéma</String>
+  <String id="150695">Chryzantéma</String>
+  <String id="150696">Chryzantéma</String>
+  <String id="150697">Chryzantéma</String>
+  <String id="150698">Kym</String>
+  <String id="150699">Kym</String>
+  <String id="150700">Matome</String>
+  <String id="150701">Matome</String>
+  <String id="150702">Matome</String>
+  <String id="150703">Matome</String>
+  <String id="150704">Kym</String>
+  <String id="150705">Kym</String>
+  <String id="150706">Kym</String>
+  <String id="150707">Sakura</String>
+  <String id="150708">Matome</String>
+  <String id="150709">Kym</String>
+  <String id="150710">Matome</String>
+  <String id="150711">Kym</String>
+  <String id="150712">Matome</String>
+  <String id="150713">Matome</String>
+  <String id="150714">Kym</String>
+  <String id="150715">Darcy</String>
+  <String id="150716">Kym</String>
+  <String id="150717">Hassler</String>
+  <String id="150718">Kym</String>
+  <String id="150719">Hassler</String>
+  <String id="150720">Hassler</String>
+  <String id="150721">Trent</String>
+  <String id="150722">Hassler</String>
+  <String id="150723">Hassler</String>
+  <String id="150724">Darcy</String>
+  <String id="150725">Trent</String>
+  <String id="150726">Trent</String>
+  <String id="150727">Darcy</String>
+  <String id="150728">Darcy</String>
+  <String id="150729">Trent</String>
+  <String id="150730">Darcy</String>
+  <String id="150731">Darcy</String>
+  <String id="150732">Darcy</String>
+  <String id="150733">Darcy</String>
+  <String id="150734">Trent</String>
+  <String id="150735">Trent</String>
+  <String id="150736">Darcy</String>
+  <String id="150737">Trent</String>
+  <String id="150738">Darcy</String>
+  <String id="150739">Darcy</String>
+  <String id="150740">Darcy</String>
+  <String id="150741">Darcy</String>
+  <String id="150742">Darcy</String>
+  <String id="150743">Darcy</String>
+  <String id="150744">Darcy</String>
+  <String id="150745">Darcy</String>
+  <String id="150746">Thor</String>
+  <String id="150747">Hassler</String>
+  <String id="150748">Darcy</String>
+  <String id="150749">Thor</String>
+  <String id="150750">Darcy</String>
+  <String id="150751">Hassler</String>
+  <String id="150752">Darcy</String>
+  <String id="150753">Darcy</String>
+  <String id="150754">Kym</String>
+  <String id="150755">Kym</String>
+  <String id="150756">Trent</String>
+  <String id="150757">Kym</String>
+  <String id="150758">Trent</String>
+  <String id="150759">Kym</String>
+  <String id="150760">Kym</String>
+  <String id="150761">Jamamoto</String>
+  <String id="150762">Kym</String>
+  <String id="150763">Jamamoto</String>
+  <String id="150764">Kym</String>
+  <String id="150765">Trent</String>
+  <String id="150766">Kym</String>
+  <String id="150767">Kym</String>
+  <String id="150768">Kym</String>
+  <String id="150769">Kapitán</String>
+  <String id="150770">Kym</String>
+  <String id="150771">Kapitán</String>
+  <String id="150772">Kym</String>
+  <String id="150773">Trent</String>
+  <String id="150774">Kym</String>
+  <String id="150775">Kym</String>
+  <String id="150776">Kapitán</String>
+  <String id="150777">Jamamoto</String>
+  <String id="150778">Jamamoto</String>
+  <String id="150779">Kym</String>
+  <String id="150780">Trent</String>
+  <String id="150781">Kym</String>
+  <String id="150782">Trent</String>
+  <String id="150783">Kym</String>
+  <String id="150784">Kym</String>
+  <String id="150785">Kym</String>
+  <String id="150786">Trent</String>
+  <String id="150787">Kym</String>
+  <String id="150788">Jamamoto</String>
+  <String id="150789">Kym</String>
+  <String id="150790">Trent</String>
+  <String id="150791">Kym</String>
+  <String id="150792">Jamamoto</String>
+  <String id="150793">Trent</String>
+  <String id="150794">Jamamoto</String>
+  <String id="150795">Reichmann</String>
+  <String id="150796">Jamamoto</String>
+  <String id="150797">Reichmann</String>
+  <String id="150798">Jamamoto</String>
+  <String id="150799">Reichmann</String>
+  <String id="150800">Kym</String>
+  <String id="150801">Jamamoto</String>
+  <String id="150802">Jamamoto</String>
+  <String id="150803">Kym</String>
+  <String id="150804">Trent</String>
+  <String id="150805">Edison Trent</String>
+  <String id="150806">Edison Trent</String>
+  <String id="150807">Trent</String>
+  <String id="150808">Edison Trent</String>
+  <String id="150809">Edison Trent</String>
+  <String id="150810">Trent</String>
+  <String id="150811">Edison Trent</String>
+  <String id="150812">Edison Trent</String>
+  <String id="150813">Edison Trent</String>
+  <String id="150814">Edison Trent</String>
+  <String id="150815">Edison Trent</String>
+  <String id="150816">Edison Trent</String>
+  <String id="150817">Trent</String>
+  <String id="150818">Edison Trent</String>
+  <String id="150819">Trent</String>
+  <String id="150820">Edison Trent</String>
+  <String id="150821">Trent</String>
+  <String id="150822">Edison Trent</String>
+  <String id="150823">Edison Trent</String>
+  <String id="150824">Trent</String>
+  <String id="150825">Edison Trent</String>
+  <String id="150826">Edison Trent</String>
+  <String id="150827">Trent</String>
+  <String id="150828">Edison Trent</String>
+  <String id="150829">Trent</String>
+  <String id="150830">Hatcherová</String>
+  <String id="150831">Trent</String>
+  <String id="150832">Hatcherová</String>
+  <String id="150833">Trent</String>
+  <String id="150834">Darcy</String>
+  <String id="150835">Trent</String>
+  <String id="150836">Darcy</String>
+  <String id="150837">Trent</String>
+  <String id="150838">Alaric</String>
+  <String id="150839">Trent</String>
+  <String id="150840">Alaric</String>
+  <String id="150841">Trent</String>
+  <String id="150842">Alaric</String>
+  <String id="150843">Trent</String>
+  <String id="150844">Alaric</String>
+  <String id="150845">Trent</String>
+  <String id="150846">Kym</String>
+  <String id="150847">Trent</String>
+  <String id="150848">Kym</String>
+  <String id="150849">Kym</String>
+  <String id="150850">Trent</String>
+  <String id="150851">Kym</String>
+  <String id="150852">Trent</String>
+  <String id="150853">Kym</String>
+  <String id="150854">Hatcherová</String>
+  <String id="150855">Hatcherová</String>
+  <String id="150856">Krüger</String>
+  <String id="150857">Krüger</String>
+  <String id="150858">Hatcherová</String>
+  <String id="150859">Hatcherová</String>
+  <String id="150860">Darcy</String>
+  <String id="150861">Trent</String>
+  <String id="150862">Darcy</String>
+  <String id="150863">Trent</String>
+  <String id="150864">Hatcherová</String>
+  <String id="150865">Hatcherová</String>
+  <String id="150866">Krüger</String>
+  <String id="150867">Hatcherová</String>
+  <String id="150868">Omaha</String>
+  <String id="150869">Hatcherová</String>
+  <String id="150870">Hatcherová</String>
+  <String id="150871">Hatcherová</String>
+  <String id="150872">Pevnost Bush</String>
+  <String id="150873">Hatcherová</String>
+  <String id="150874">King</String>
+  <String id="150875">Pevnost Bush</String>
+  <String id="150876">Trent</String>
+  <String id="150877">Hatcherová</String>
+  <String id="150878">Hatcherová</String>
+  <String id="150879">Darcy</String>
+  <String id="150880">Hatcherová</String>
+  <String id="150881">King</String>
+  <String id="150882">Hatcherová</String>
+  <String id="150883">King</String>
+  <String id="150884">Hatcherová</String>
+  <String id="150885">King</String>
+  <String id="150886">King</String>
+  <String id="150887">Hatcherová</String>
+  <String id="150888">King</String>
+  <String id="150889">King</String>
+  <String id="150890">Hatcherová</String>
+  <String id="150891">Alaric</String>
+  <String id="150892">Hatcherová</String>
+  <String id="150893">Hatcherová</String>
+  <String id="150894">Darcy</String>
+  <String id="150895">Hatcherová</String>
+  <String id="150896">Alaric</String>
+  <String id="150897">Hatcherová</String>
+  <String id="150898">Hatcherová</String>
+  <String id="150899">King</String>
+  <String id="150900">Cincinnati</String>
+  <String id="150901">Rio Grande</String>
+  <String id="150902">Hatcherová</String>
+  <String id="150903">King</String>
+  <String id="150904">Hatcherová</String>
+  <String id="150905">Hatcherová</String>
+  <String id="150906">Hatcherová</String>
+  <String id="150907">Alaric</String>
+  <String id="150908">Cincinnati</String>
+  <String id="150909">Hatcherová</String>
+  <String id="150910">King</String>
+  <String id="150911">Alaric</String>
+  <String id="150912">Hatcherová</String>
+  <String id="150913">Hatcherová</String>
+  <String id="150914">King</String>
+  <String id="150915">Hatcherová</String>
+  <String id="150916">Hatcherová</String>
+  <String id="150917">Trent</String>
+  <String id="150918">Mandrake</String>
+  <String id="150919">Alaric</String>
+  <String id="150920">Darcy</String>
+  <String id="150921">Mandrake</String>
+  <String id="150922">Hatcherová</String>
+  <String id="150923">Mandrake</String>
+  <String id="150924">Mandrake</String>
+  <String id="150925">Mandrake</String>
+  <String id="150926">Mandrake</String>
+  <String id="150927">Mandrake</String>
+  <String id="150928">Trent</String>
+  <String id="150929">Mandrake</String>
+  <String id="150930">Hatcherová</String>
+  <String id="150931">Darcy</String>
+  <String id="150932">Trent</String>
+  <String id="150933">Mandrake</String>
+  <String id="150934">Mandrake</String>
+  <String id="150935">Trent</String>
+  <String id="150936">Rockford</String>
+  <String id="150937">Hatcherová</String>
+  <String id="150938">Rockford</String>
+  <String id="150939">Alaric</String>
+  <String id="150940">Rockford</String>
+  <String id="150941">Alaric</String>
+  <String id="150942">Darcy</String>
+  <String id="150943">Alaric</String>
+  <String id="150944">Darcy</String>
+  <String id="150945">King</String>
+  <String id="150946">Alaric</String>
+  <String id="150947">Darcy</String>
+  <String id="150948">Hatcherová</String>
+  <String id="150949">Hatcherová</String>
+  <String id="150950">Alaric</String>
+  <String id="150951">Hatcherová</String>
+  <String id="150952">King</String>
+  <String id="150953">Mandrake</String>
+  <String id="150954">Trent</String>
+  <String id="150955">King</String>
+  <String id="150956">Hatcherová</String>
+  <String id="150957">King</String>
+  <String id="150958">Hatcherová</String>
+  <String id="150959">King</String>
+  <String id="150960">Hatcherová</String>
+  <String id="150961">King</String>
+  <String id="150962">Hatcherová</String>
+  <String id="150963">Hatcherová</String>
+  <String id="150964">Alaric</String>
+  <String id="150965">Mandrake</String>
+  <String id="150966">Mandrake</String>
+  <String id="150967">Mandrake</String>
+  <String id="150968">Trent</String>
+  <String id="150969">King</String>
+  <String id="150970">Hatcherová</String>
+  <String id="150971">Trent</String>
+  <String id="150972">Hatcherová</String>
+  <String id="150973">Alaric</String>
+  <String id="150974">Mandrake</String>
+  <String id="150975">Darcy</String>
+  <String id="150976">Mandrake</String>
+  <String id="150977">Alaric</String>
+  <String id="150978">Mandrake</String>
+  <String id="150979">Trent</String>
+  <String id="150980">Trent</String>
+  <String id="150981">Hatcherová</String>
+  <String id="150982">Edison Trent</String>
+  <String id="150983">Hatcherová</String>
+  <String id="150984">Darcy</String>
+  <String id="150985">Hatcherová</String>
+  <String id="150986">Trent</String>
+  <String id="150987">Mandrake</String>
+  <String id="150988">Hatcherová</String>
+  <String id="150989">Alaric</String>
+  <String id="150990">Edison Trent</String>
+  <String id="150991">Edison Trent</String>
+  <String id="150992">Mandrake</String>
+  <String id="150993">Mandrake</String>
+  <String id="150994">Edison Trent</String>
+  <String id="150995">Mandrake</String>
+  <String id="150996">King</String>
+  <String id="150997">King</String>
+  <String id="150998">Edison Trent</String>
+  <String id="150999">King</String>
+  <String id="151000">Edison Trent</String>
+  <String id="151001">Edison Trent</String>
+  <String id="151002">Trent</String>
+  <String id="151003">Edison Trent</String>
+  <String id="151004">Edison Trent</String>
+  <String id="151005">Edison Trent</String>
+  <String id="151006">Edison Trent</String>
+  <String id="151007">Edison Trent</String>
+  <String id="151008">Edison Trent</String>
+  <String id="151009">Edison Trent</String>
+  <String id="151010">Edison Trent</String>
+  <String id="151011">Edison Trent</String>
+  <String id="151012">Trent</String>
+  <String id="151013">Trent</String>
+  <String id="151014">Trent</String>
+  <String id="151015">Edison Trent</String>
+  <String id="151016">Edison Trent</String>
+  <String id="151017">Trent</String>
+  <String id="151018">Edison Trent</String>
+  <String id="151019">Edison Trent</String>
+  <String id="151020">Edison Trent</String>
+  <String id="151021">King</String>
+  <String id="151022">Edison Trent</String>
+  <String id="151023">Edison Trent</String>
+  <String id="151024">Edison Trent</String>
+  <String id="151025">Edison Trent</String>
+  <String id="151026">Edison Trent</String>
+  <String id="151027">Trent</String>
+  <String id="151028">Edison Trent</String>
+  <String id="151029">Edison Trent</String>
+  <String id="151030">Edison Trent</String>
+  <String id="151031">Trent</String>
+  <String id="151032">Edison Trent</String>
+  <String id="151033">Edison Trent</String>
+  <String id="151034">Edison Trent</String>
+  <String id="151035">Edison Trent</String>
+  <String id="151036">Trent</String>
+  <String id="151037">Edison Trent</String>
+  <String id="151038">Edison Trent</String>
+  <String id="151039">Trent</String>
+  <String id="151040">Edison Trent</String>
+  <String id="151041">Trent</String>
+  <String id="151042">Edison Trent</String>
+  <String id="151043">Trent</String>
+  <String id="151044">Edison Trent</String>
+  <String id="151045">Trent</String>
+  <String id="151046">Edison Trent</String>
+  <String id="151047">Trent</String>
+  <String id="151048">Edison Trent</String>
+  <String id="151049">Mandrake</String>
+  <String id="151050">Trent</String>
+  <String id="151051">Edison Trent</String>
+  <String id="151052">Trent</String>
+  <String id="151053">Edison Trent</String>
+  <String id="151054">Trent</String>
+  <String id="151055">Hatcherová</String>
+  <String id="151056">Trent</String>
+  <String id="151057">Hatcherová</String>
+  <String id="151058">Trent</String>
+  <String id="151059">Hatcherová</String>
+  <String id="151060">Trent</String>
+  <String id="151061">Hatcherová</String>
+  <String id="151062">Trent</String>
+  <String id="151063">Hatcherová</String>
+  <String id="151064">Hatcherová</String>
+  <String id="151065">Trent</String>
+  <String id="151066">Hatcherová</String>
+  <String id="151067">Trent</String>
+  <String id="151068">Trent</String>
+  <String id="151069">Hatcherová</String>
+  <String id="151070">Trent</String>
+  <String id="151071">Trent</String>
+  <String id="151072">Neuronová síť</String>
+  <String id="151073">Trent</String>
+  <String id="151074">Neuronová síť</String>
+  <String id="151075">Trent</String>
+  <String id="151076">Trent</String>
+  <String id="151077">Trent</String>
+  <String id="151078">Neuronová síť</String>
+  <String id="151079">Trent</String>
+  <String id="151080">Neuronová síť</String>
+  <String id="151081">Trent</String>
+  <String id="151082">Neuronová síť</String>
+  <String id="151083">Trent</String>
+  <String id="151084">Trent</String>
+  <String id="151085">Neuronová síť</String>
+  <String id="151086">Trent</String>
+  <String id="151087">Trent</String>
+  <String id="151088">Neuronová síť</String>
+  <String id="151089">Trent</String>
+  <String id="151090">Trent</String>
+  <String id="151091">Neuronová síť</String>
+  <String id="151092">Trent</String>
+  <String id="151093">Neuronová síť</String>
+  <String id="151094">Trent</String>
+  <String id="151095">Trent</String>
+  <String id="151096">Neuronová síť</String>
+  <String id="151097">Trent</String>
+  <String id="151098">Neuronová síť</String>
+  <String id="151099">Trent</String>
+  <String id="151100">Neuronová síť</String>
+  <String id="151101">Trent</String>
+  <String id="151102">Trent</String>
+  <String id="151103">Neuronová síť</String>
+  <String id="151104">Neuronová síť</String>
+  <String id="151105">Neuronová síť</String>
+  <String id="151106">Trent</String>
+  <String id="151107">Neuronová síť</String>
+  <String id="151108">Trent</String>
+  <String id="151109">Neuronová síť</String>
+  <String id="151110">Trent</String>
+  <String id="807">Smazat všechny body trasy</String>
+  <String id="943">Ukazatel trasy</String>
+  <String id="1045">Zobrazit ukazatel mise</String>
+  <String id="1090">Bod trasy</String>
+  <String id="1091">Bod trasy mise</String>
+  <String id="1092">Bod trasy hráče %d</String>
+  <String id="1101">Bod trasy mise</String>
+  <String id="1102">Bod trasy hráče</String>
+  <String id="1125">BOD TRASY HRÁČE</String>
+  <String id="1239">Přidat bod trasy</String>
+  <String id="1240">Smazat bod trasy</String>
+  <String id="1280">Zobrazit body trasy</String>
+  <String id="1347">Seřadit kontakty podle bodů trasy.</String>
+  <String id="1354">Body trasy hráče</String>
+  <String id="1355">Bod trasy hráče %d</String>
+  <String id="1368">Body trasy mise</String>
+  <String id="89999">Pozor!</String>
+  <String id="90000">Neaktivovali jste obchodní trasu</String>
+  <String id="90001">Nedorazili jste do cíle</String>
+  <String id="90002">Opustili jste bojiště</String>
+  <String id="90003">Neaktivovali jste skokovou bránu</String>
+  <String id="90004">Nepřistáli jste na základně</String>
+  <String id="987">MISE SELHALA:
+</String>
+  <String id="1039">Žádné informace o úkolu</String>
+  <String id="1042">Stav mise:
+Neúspěch</String>
+  <String id="1231">VÝSLEDEK MISE:
+Úspěch</String>
+  <String id="1552">DENÍK PALUBNÍHO POČÍTAČE</String>
+  <String id="1574">CÍL:
+</String>
+  <String id="1575">POKYNY K MISI</String>
+  <String id="1576">MISE</String>
+  <String id="1577">DENÍK</String>
+  <String id="1827">Zahynuli jste.
+Příště snad budete mít víc štěstí.</String>
+</Strings>

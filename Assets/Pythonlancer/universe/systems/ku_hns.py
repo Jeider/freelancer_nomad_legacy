@@ -44,7 +44,6 @@ class HonsStaticText(HonsMember, main_objects.RawText):
 name = ku_hns
 space_color = 10, 10, 25
 local_faction = ku_grp
-space_farclip = 60000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini
@@ -261,37 +260,9 @@ class HonsBaseMinesZone(zones.AsteroidZone):
     PROPERTY_FLAGS = 4128
 
 
-class HonsSolarMinesZone1(HonsMember, HonsBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 1
-
-
-class HonsSolarMinesZone2(HonsMember, HonsBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 2
-
-
-class HonsSolarMinesZone3(HonsMember, HonsBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 3
-
-
-class HonsSolarMinesZone4(HonsMember, HonsBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 4
-
-
-class HonsSolarMinesZone5(HonsMember, HonsBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 5
-
-
 class HonsSolarPlant1(HonsMember, HonsBaseSolarPlant):
     INDEX = 1
     BASE_INDEX = 61
-    ASTEROID_ZONES = [
-        HonsSolarMinesZone1,
-    ]
     RU_NAME = MS('Солн.генератор Кавогоэ', 'Solar Plant Kavogoe')
     MISC_EQUIP_TYPE = KU_PIRATE
     EQUIP_SET = markets.EquipSet(
@@ -303,9 +274,6 @@ class HonsSolarPlant1(HonsMember, HonsBaseSolarPlant):
 class HonsSolarPlant2(HonsMember, HonsBaseSolarPlant):
     INDEX = 2
     BASE_INDEX = 62
-    ASTEROID_ZONES = [
-        HonsSolarMinesZone2,
-    ]
     RU_NAME = MS('Солн.генератор Итабаси', "Solar Plant Itabashi")
     MISC_EQUIP_TYPE = KU_PIRATE
     EQUIP_SET = markets.EquipSet(
@@ -317,9 +285,6 @@ class HonsSolarPlant2(HonsMember, HonsBaseSolarPlant):
 class HonsSolarPlant3(HonsMember, HonsBaseSolarPlant):
     INDEX = 3
     BASE_INDEX = 63
-    ASTEROID_ZONES = [
-        HonsSolarMinesZone3,
-    ]
     RU_NAME = MS('Солн.генератор Накано', 'Solar Plant Nakano')
     MISC_EQUIP_TYPE = KU_PIRATE
     EQUIP_SET = markets.EquipSet(
@@ -331,9 +296,6 @@ class HonsSolarPlant3(HonsMember, HonsBaseSolarPlant):
 class HonsSolarPlant4(HonsMember, HonsBaseSolarPlant):
     INDEX = 4
     BASE_INDEX = 64
-    ASTEROID_ZONES = [
-        HonsSolarMinesZone4,
-    ]
     RU_NAME = MS('Солн.генератор Нэрима', 'Solar Plant Nerima')
     MISC_EQUIP_TYPE = KU_PIRATE
     EQUIP_SET = markets.EquipSet(
@@ -345,69 +307,12 @@ class HonsSolarPlant4(HonsMember, HonsBaseSolarPlant):
 class HonsSolarPlant5(HonsMember, HonsBaseSolarPlant):
     INDEX = 5
     BASE_INDEX = 65
-    ASTEROID_ZONES = [
-        HonsSolarMinesZone5,
-    ]
     RU_NAME = MS('Солн.генератор Кавагути', "Solar Plant Kavaguti")
     MISC_EQUIP_TYPE = KU_PIRATE
     EQUIP_SET = markets.EquipSet(
         Q.Power(KU_CIV, eq_classes=markets.SECRET3),
         Q.Shield(KU_PIRATE, eq_classes=markets.SECRET2),
     )
-
-
-class HonsSolarSupriseRewards(HonsMember, mineable.DefaultSupriseRewardsGroup):
-    NAME = 'ku_hns_solar_suprise'
-    SOLAR = suprise.KusariMiscFighter
-    REWARD_ITEM = None
-    ULTRA_REWARD_BASES = [
-        HonsSolarPlant1,
-        HonsSolarPlant2,
-        HonsSolarPlant3,
-        HonsSolarPlant4,
-        HonsSolarPlant5,
-    ]
-
-
-class HonsSolarSupriseField(mineable.DefaultField):
-    BOX_SIZE = 400
-    DENSITY_MULTIPLER = 4
-    DRIFT_X = 0.5
-    DRIFT_Y = 0.5
-    DRIFT_Z = 0.5
-    EMPTY_CHANCE = 0.2
-
-
-class HonsBaseSolarSupriseRewardField(mineable.SupriseRewardField):
-    ALIAS = 'solar'
-    FIELD_CLASS = HonsSolarSupriseField
-    REWARDS_GROUP_CLASS = HonsSolarSupriseRewards
-    ULTRA_REWARD = True
-
-
-class HonsSolarSupriseRewardField1(HonsMember, HonsBaseSolarSupriseRewardField):
-    INDEX = 1
-    ULTRA_BASE = HonsSolarPlant1
-
-
-class HonsSolarSupriseRewardField2(HonsMember, HonsBaseSolarSupriseRewardField):
-    INDEX = 2
-    ULTRA_BASE = HonsSolarPlant2
-
-
-class HonsSolarSupriseRewardField3(HonsMember, HonsBaseSolarSupriseRewardField):
-    INDEX = 3
-    ULTRA_BASE = HonsSolarPlant3
-
-
-class HonsSolarSupriseRewardField4(HonsMember, HonsBaseSolarSupriseRewardField):
-    INDEX = 4
-    ULTRA_BASE = HonsSolarPlant4
-
-
-class HonsSolarSupriseRewardField5(HonsMember, HonsBaseSolarSupriseRewardField):
-    INDEX = 5
-    ULTRA_BASE = HonsSolarPlant5
 
 
 class HonsTekagiJumpgate(HonsMember, main_objects.Jumpgate):

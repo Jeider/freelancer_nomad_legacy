@@ -1,0 +1,2786 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Strings language="hu">
+  <String id="33501">Beszélj Alarickal a bárban</String>
+  <String id="33502">Szállj fel</String>
+  <String id="33503">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33504">Használd a kijelölt ugrókaput</String>
+  <String id="33505">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33506">Várd meg az ellenőrzés végét</String>
+  <String id="33507">Semmisítsd meg a kalózokat</String>
+  <String id="33508">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33509">Szállj le a bolygóra a kijelölt dokkológyűrűn át</String>
+  <String id="33510">1. küldetés</String>
+  <String id="33511">FELADAT:
+Kísérd el a rheinlandi kereskedelmi konvojt.
+
+NEHÉZSÉG:
+Könnyű.
+
+JUTALOM:
+5 000 kredit.</String>
+  <String id="33512">A szerző üzenete</String>
+  <String id="33513">Üdv a The Nomad Legacy modban!
+
+A hadjárat indításához válaszd az Igen lehetőséget.
+
+A Nem lehetőséggel a bevezető nélkül indíthatod el a hadjáratot.</String>
+  <String id="33514">A szerző üzenete</String>
+  <String id="33515">Üdv a The Nomad Legacy modban!
+
+Ha még nem játszott Freelancert, nem nehéz megtanulni. A játék leginkább az egérrel van irányítva. W növeli a sebességet, X fordított, Tab utólag égő. A és D trafé. Q és E tekercs. Z elvágja a motort, és hagyja, hogy sodródj. A Shift + W a hajóút.
+
+Autopilot akciók a gombok a felső sáv, vagy ezek a kulcsok: F2 repül a kiválasztott cél, F3 dokkok a cél, F4 csatlakozik alakzatot a cél.
+
+Jó repülést!</String>
+  <String id="33516">Alaric</String>
+  <String id="33517">Adelmar</String>
+  <String id="33518">Szállj fel</String>
+  <String id="33519">Repülj Adelmarhoz</String>
+  <String id="33520">Semmisítsd meg az ellenséges hajókat</String>
+  <String id="33521">Csatlakozz Adelmar kötelékéhez</String>
+  <String id="33522">Kövesd Adelmárt</String>
+  <String id="33523">Szállj le a bolygóra a kijelölt dokkológyűrűn át</String>
+  <String id="33524">1. küldetés</String>
+  <String id="33525">FELADAT:
+Kísérd el a rheinlandi kereskedelmi konvojt.
+
+NEHÉZSÉG:
+Könnyű.
+
+JUTALOM:
+5 000 kredit.</String>
+  <String id="33526">Lutz</String>
+  <String id="33527">Alaric</String>
+  <String id="33528">Adelmar</String>
+  <String id="33529">Keresd meg Wilhelmet a Scharnhorst csatahajó bárjában</String>
+  <String id="33530">Szállj fel</String>
+  <String id="33531">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33532">Használd a kijelölt ugrókaput</String>
+  <String id="33533">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33534">Szerezz hozzáférést, majd dokkolj a Matilda bányászhajónál</String>
+  <String id="33535">Repülj az útvonalponthoz</String>
+  <String id="33536">Repülj az útvonalponthoz</String>
+  <String id="33537">Vizsgáld át a kijelölt objektumokat</String>
+  <String id="33538">Semmisítsd meg a roncsvadászokat</String>
+  <String id="33539">Lődd ki a fekete dobozt</String>
+  <String id="33540">Vedd fel a fekete dobozt</String>
+  <String id="33541">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33542">Várd meg a fekete doboz adatainak feldolgozását</String>
+  <String id="33543">Repülj az útvonalponthoz</String>
+  <String id="33544">Repülj az útvonalponthoz</String>
+  <String id="33545">Semmisítsd meg a fegyverplatformokat</String>
+  <String id="33546">Semmisítsd meg a kalózokat</String>
+  <String id="33547">Repülj az ugrókapuhoz</String>
+  <String id="33548">Használd a kijelölt ugrókaput</String>
+  <String id="33549">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33550">Dokkolj a csatahajónál</String>
+  <String id="33551">2. küldetés</String>
+  <String id="33552">FELADAT:
+Találják meg a hajótörést, szedjenek ki fontos információkat ebből a hajóból, és adják vissza Wilhelm-nek.
+
+NEHÉZSÉG:
+Könnyű.
+
+JUTALOM:
+5 000 kredit.</String>
+  <String id="33553">Wilhelm</String>
+  <String id="33554">Üdvözlöm, Herr Trent, Wilhelm vagyok, a Rheinland katonai erőinek tisztje. Le vagyunk nyűgözve a Rajna-vidéken elért eredményeiktől ilyen rövid idő alatt, és szeretnénk felajánlani önöknek egy állást a maguk területén.
+
+Szeretném azonnal figyelmeztetni önöket, hogy ez a munka bizonyos fokú titoktartással jár. 
+
+Ha érdekli a javaslat, találkozhatunk személyesen a csatahajón Scharnhorst a Bismarck rendszerben.</String>
+  <String id="33555">Aszteroidabányászat</String>
+  <String id="33556">Ahhoz, hogy hozzáférjen a roid bányász meg kell kivonat kulcsot közel aszteroidák.
+
+Ez nem csak a küldetés célja, ez egyfajta játék tevékenység. Meg kell nyitni ezeket a tárgyakat ezzel a "mini-játék". Továbbá, mindig kap segítséget infotard zárt objektum. Ih ebben az esetben - infotard Roid Miner. Akarsz futni a bemutató?</String>
+  <String id="33557">Jacobo</String>
+  <String id="33558">Wilhelm</String>
+  <String id="33559">Punisher 1</String>
+  <String id="33560">Punisher 2</String>
+  <String id="33561">Punisher 3</String>
+  <String id="33562">Punisher 4</String>
+  <String id="33563">Punisher 5</String>
+  <String id="33564">Königsberg</String>
+  <String id="33565">Generátor</String>
+  <String id="33566">Generátor</String>
+  <String id="33567">Töltőberendezés</String>
+  <String id="33568">Töltőberendezés</String>
+  <String id="33569">1. dokkolópont</String>
+  <String id="33570">2. dokkolópont</String>
+  <String id="33571">Találkozz Wilhelmmel a Starke állomás bárjában</String>
+  <String id="33572">Szállj fel</String>
+  <String id="33573">Semmisítsd meg a kalózokat</String>
+  <String id="33574">Semmisítsd meg az ellenséges hajókat</String>
+  <String id="33575">Repülj az útvonalponthoz</String>
+  <String id="33576">Repülj az ugrólyukhoz</String>
+  <String id="33577">Várd meg, amíg az ugrólyuk aktiválódik</String>
+  <String id="33578">Használd a kijelölt ugrólyukat</String>
+  <String id="33579">Repülj az útvonalponthoz</String>
+  <String id="33580">Repülj az útvonalponthoz</String>
+  <String id="33581">Repülj a generátorhoz</String>
+  <String id="33582">Semmisítsd meg a generátort</String>
+  <String id="33583">Repülj az útvonalponthoz</String>
+  <String id="33584">Repülj az útvonalponthoz</String>
+  <String id="33585">Repülj a generátorhoz</String>
+  <String id="33586">Semmisítsd meg a generátort</String>
+  <String id="33587">Érd utol Dietrichet</String>
+  <String id="33588">Érd utol Dietrichet</String>
+  <String id="33589">Érd utol Dietrichet</String>
+  <String id="33590">Érd utol Dietrichet</String>
+  <String id="33591">Érd utol Dietrichet</String>
+  <String id="33592">Érd utol Dietrichet</String>
+  <String id="33593">Érd utol Dietrichet</String>
+  <String id="33594">Érd utol Dietrichet</String>
+  <String id="33595">Semmisítsd meg Dietrich hajóját</String>
+  <String id="33596">Repülj a teherszállítóhoz</String>
+  <String id="33597">Repülj az ugrókapuhoz</String>
+  <String id="33598">Használd a kijelölt ugrókaput</String>
+  <String id="33599">Repülj az útvonalponthoz</String>
+  <String id="33600">Dokkolj a Vigo bázison</String>
+  <String id="33601">3. küldetés</String>
+  <String id="33602">FELADAT:
+Részt vesz Dietrich tábornok helyőrségének felszámolásában.
+
+NEHÉZSÉG:
+Magas.
+
+JUTALOM:
+25 000 kredit.</String>
+  <String id="33603">Wilhelm</String>
+  <String id="33604">Hassler</String>
+  <String id="33605">Punisher 1</String>
+  <String id="33606">Punisher 2</String>
+  <String id="33607">Punisher 3</String>
+  <String id="33608">Punisher 4</String>
+  <String id="33609">Marauder 1</String>
+  <String id="33610">Marauder 2</String>
+  <String id="33611">Marauder 3</String>
+  <String id="33612">Marauder 4</String>
+  <String id="33613">Aranysas 1</String>
+  <String id="33614">Dietrich</String>
+  <String id="33615">Wotan csatahajó</String>
+  <String id="33616">A csatahajó reaktora</String>
+  <String id="33617">Rheinland cirkáló</String>
+  <String id="33618">Rheinland cirkáló</String>
+  <String id="33619">Rheinland ágyúnaszád</String>
+  <String id="33620">Rheinland ágyúnaszád</String>
+  <String id="33621">Rheinland cirkáló</String>
+  <String id="33622">Találkozz Jacobóval a Nortorf bolygó bárjában</String>
+  <String id="33623">Szállj fel</String>
+  <String id="33624">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33625">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33626">Használd a kijelölt ugrókaput</String>
+  <String id="33627">Kövesd a tisztet</String>
+  <String id="33628">Harcra fel!</String>
+  <String id="33629">Semmisítsd meg a csatahajó oldalsó paneljét</String>
+  <String id="33630">Repülj az ugrólyukhoz</String>
+  <String id="33631">Használd a kijelölt ugrólyukat</String>
+  <String id="33632">Semmisítsd meg a cirkálót</String>
+  <String id="33633">Semmisítsd meg az ellenséges vadászgépeket</String>
+  <String id="33634">Repülj az útvonalponthoz</String>
+  <String id="33635">Repülj az útvonalponthoz</String>
+  <String id="33636">Repülj az útvonalponthoz</String>
+  <String id="33637">Semmisítsd meg a kalózokat</String>
+  <String id="33638">Repülj az ugrólyukhoz</String>
+  <String id="33639">Használd a kijelölt ugrólyukat</String>
+  <String id="33640">Várd meg az aktiválást</String>
+  <String id="33641">Juss el a legközelebbi bázisra</String>
+  <String id="33642">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33643">Szállj le a bolygóra a kijelölt dokkológyűrűn át</String>
+  <String id="33644">4. küldetés</String>
+  <String id="33645">FELADAT:
+Kísérje Jacobo-t a Forbes rendszerbe
+
+NEHÉZSÉG:
+Ismeretlen.
+
+JUTALOM:
+Ismeretlen (elméletileg magas).</String>
+  <String id="33646">Gyenge pontok</String>
+  <String id="33647">Nagyon nehéz elpusztítani a cirkálót közvetlen támadásokkal. De támadhatsz sebezhető pontokat!
+
+A sebezhető pontoknak különleges színük van: alapértelmezés szerint narancssárga. A Cruiser extra károkat fog kapni, miután elvesztette a sebezhető pontot.
+
+Kiválaszthatja a sebezhető pontot is, ha az interfészre kattint. Ha a kereszteződésedet erre a pontra állítod. A rakétáik is erre a pontra fognak célozni.</String>
+  <String id="33648">Jacobo</String>
+  <String id="33649">Hassler</String>
+  <String id="33650">Alaric</String>
+  <String id="33651">Kreitmaier</String>
+  <String id="33652">Rheinland cirkáló</String>
+  <String id="33653">Rheinland cirkáló</String>
+  <String id="33654">Rheinland ágyúnaszád</String>
+  <String id="33655">Rheinland ágyúnaszád</String>
+  <String id="33656">Rheinland cirkáló</String>
+  <String id="33657">A csempészek raktára</String>
+  <String id="33658">Clark kutatóállomás</String>
+  <String id="33659">Omega-9 szállítóhajó</String>
+  <String id="33660">Találkozz Hatcherrel a Forbes bolygó bárjában</String>
+  <String id="33661">Szállj fel</String>
+  <String id="33662">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33663">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33664">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33665">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33666">Dokkolj Detroitnál</String>
+  <String id="33667">Repülj a kalózbázishoz</String>
+  <String id="33668">Dokkolj a kalózbázison</String>
+  <String id="33669">Repülj a csempészek raktárához</String>
+  <String id="33670">Semmisítsd meg a csempészek hajóit</String>
+  <String id="33671">Semmisítsd meg a csempészek raktárát és annak magját</String>
+  <String id="33672">Vedd fel a kulcsot</String>
+  <String id="33673">Térj vissza Detroitba</String>
+  <String id="33674">Dokkolj Detroitnál</String>
+  <String id="33675">Használd a kijelölt ugrókaput</String>
+  <String id="33676">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33677">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33678">Juss el a kutatóállomáshoz</String>
+  <String id="33679">Dokkolj a kutatóállomáson</String>
+  <String id="33680">Repülj az útvonalponthoz</String>
+  <String id="33681">Semmisítsd meg a kalózokat</String>
+  <String id="33682">Csatlakozz a szállítóhajó kötelékéhez</String>
+  <String id="33683">Kísérd a szállítóhajót</String>
+  <String id="33684">Várd meg a dokkolási engedélyt</String>
+  <String id="33685">Mentsd ki Mandrake-et az állomás roncsai közül!</String>
+  <String id="33686">Próbáld megmenteni az összes tudóst!</String>
+  <String id="33687">Térj vissza a kereskedelmi útvonalhoz</String>
+  <String id="33688">Semmisítsd meg a rheinlandi vadászgépeket</String>
+  <String id="33689">Használd a kijelölt ugrókaput</String>
+  <String id="33690">Szállj le a bolygóra a kijelölt dokkológyűrűn át</String>
+  <String id="33691">5. küldetés</String>
+  <String id="33692">FELADAT:
+Keresse meg Mandrake professzor tartózkodási helyét, és vigye a Planet Forbes-ba.
+
+NEHÉZSÉG:
+Közepes.
+
+JUTALOM:
+12 500 kredit.</String>
+  <String id="33693">A bázis gyenge pontjai</String>
+  <String id="33694">A bázis lebontásához be kell hatolnod a bázisra, és elpusztítani a magot.
+
+Támadás a tárházak, jelölve kék színű az interfész. Ajtók nyílnak fel, miután felrobbant minden tároló.
+
+Miután beléptél az alagútba és elpusztítottad a magot.
+
+Ilyen bázisokat lehet találni bár küldetések ellen létesítmények freeflight módban.</String>
+  <String id="33695">A tudósok megmentése</String>
+  <String id="33696">A mentőkabinok nem aktiválódtak időben!
+
+El kell pusztítanod az állomásdarabokat és a zsákmányokat.
+
+Siess! A támogató rendszerek hamarosan elbuknak!</String>
+  <String id="33697">Jutalom</String>
+  <String id="33698">Mandrake mentőkapszulája</String>
+  <String id="33699">Tudós mentőkapszulája</String>
+  <String id="33700">Mandrake-et rejtő roncsdarab</String>
+  <String id="33701">Az állomás roncsdarabja</String>
+  <String id="33702">Az állomás roncsdarabja</String>
+  <String id="33703">Az állomás roncsdarabja</String>
+  <String id="33704">Az állomás roncsdarabja</String>
+  <String id="33705">Az állomás roncsdarabja</String>
+  <String id="33706">Az állomás roncsdarabja</String>
+  <String id="33707">Az állomás roncsdarabja</String>
+  <String id="33708">Az állomás roncsdarabja</String>
+  <String id="33709">Az állomás roncsdarabja</String>
+  <String id="33710">Az állomás roncsdarabja</String>
+  <String id="33711">Az állomás roncsdarabja</String>
+  <String id="33712">Hatcher</String>
+  <String id="33713">Omega-9 szállítóhajó</String>
+  <String id="33714">Missouri csatahajó</String>
+  <String id="33715">Missouri csatahajó</String>
+  <String id="33716">Missouri csatahajó</String>
+  <String id="33717">Missouri csatahajó</String>
+  <String id="33718">Laboratórium</String>
+  <String id="33719">Ugrólyuk az Omicron Major rendszerbe</String>
+  <String id="33720">Trinidad szabadkikötő</String>
+  <String id="33721">Távcső</String>
+  <String id="33722">Távcső</String>
+  <String id="33723">Távcső</String>
+  <String id="33724">Távcső</String>
+  <String id="33725">Nomád mag</String>
+  <String id="33726">Generátor</String>
+  <String id="33727">Sugárzó</String>
+  <String id="33728">Ajtó</String>
+  <String id="33729">Laboratórium</String>
+  <String id="33730">Pajzsgenerátor</String>
+  <String id="33731">Pajzsgenerátor</String>
+  <String id="33732">Előőrs</String>
+  <String id="33733">Raktár</String>
+  <String id="33734">Feltörés</String>
+  <String id="33735">Feltörés</String>
+  <String id="33736">Feltörés</String>
+  <String id="33737">Feltörés</String>
+  <String id="33738">Feltörés</String>
+  <String id="33739">Feltörés</String>
+  <String id="33740">Feltörés</String>
+  <String id="33741">Feltörés</String>
+  <String id="33742">Rheinland cirkáló</String>
+  <String id="33743">Rheinland cirkáló</String>
+  <String id="33744">Rheinland ágyúnaszád</String>
+  <String id="33745">Rheinland ágyúnaszád</String>
+  <String id="33746">Rheinland ágyúnaszád</String>
+  <String id="33747">Találkozz Hatcherrel a Pittsburgh bolygó bárjában</String>
+  <String id="33748">Szállj fel</String>
+  <String id="33749">Repülj a Missourihoz</String>
+  <String id="33750">Vedd fel az álcázóberendezést</String>
+  <String id="33751">Szereld fel az álcázóberendezést, majd szállj fel</String>
+  <String id="33752">Repülj az útvonalponthoz</String>
+  <String id="33753">Repülj az útvonalponthoz</String>
+  <String id="33754">Repülj az útvonalponthoz</String>
+  <String id="33755">Ütközz a távcsőnek, közben hagyd bekapcsolva az álcázást</String>
+  <String id="33756">Repülj az útvonalponthoz</String>
+  <String id="33757">Repülj az útvonalponthoz</String>
+  <String id="33758">Juss el a rheinlandi állomáshoz</String>
+  <String id="33759">Lépj be a Gömbbe</String>
+  <String id="33760">Juss el a légzsiliphez</String>
+  <String id="33761">Repülj át a légzsilipen</String>
+  <String id="33762">Repülj a következő légzsiliphez</String>
+  <String id="33763">Repülj az útvonalponthoz</String>
+  <String id="33764">Repülj az útvonalponthoz</String>
+  <String id="33765">Repülj az útvonalponthoz</String>
+  <String id="33766">Repülj az útvonalponthoz</String>
+  <String id="33767">Repülj az útvonalponthoz</String>
+  <String id="33768">Repülj át a második légzsilipen</String>
+  <String id="33769">Repülj a légzsiliphez</String>
+  <String id="33770">Repülj át a légzsilipen</String>
+  <String id="33771">Repülj a következő légzsiliphez</String>
+  <String id="33772">Repülj az útvonalponthoz</String>
+  <String id="33773">Repülj az útvonalponthoz</String>
+  <String id="33774">Repülj az útvonalponthoz</String>
+  <String id="33775">Repülj az útvonalponthoz</String>
+  <String id="33776">Repülj az útvonalponthoz</String>
+  <String id="33777">Repülj az útvonalponthoz</String>
+  <String id="33778">Semmisítsd meg a kijelölt objektumot</String>
+  <String id="33779">Hagyd el a területet!</String>
+  <String id="33780">Repülj ki a lézer hatósugarából!</String>
+  <String id="33781">Semmisítsd meg a nomád magot</String>
+  <String id="33782">Semmisítsd meg a nomád vadászgépeket</String>
+  <String id="33783">Lépj be a magba</String>
+  <String id="33784">Repülj a légzsiliphez</String>
+  <String id="33785">Repülj át a légzsilipen</String>
+  <String id="33786">Repülj a Gömb magjához</String>
+  <String id="33787">Repülj a légzsiliphez</String>
+  <String id="33788">Lépj be a magba</String>
+  <String id="33789">Repülj az útvonalponthoz</String>
+  <String id="33790">Repülj az útvonalponthoz</String>
+  <String id="33791">Repülj az útvonalponthoz</String>
+  <String id="33792">Repülj az útvonalponthoz</String>
+  <String id="33793">Törd fel az állomás ajtóit</String>
+  <String id="33794">Repülj az útvonalponthoz</String>
+  <String id="33795">Repülj az útvonalponthoz</String>
+  <String id="33796">Repülj az útvonalponthoz</String>
+  <String id="33797">Törd fel az állomás ajtóit</String>
+  <String id="33798">Repülj az útvonalponthoz</String>
+  <String id="33799">Repülj az útvonalponthoz</String>
+  <String id="33800">Repülj Reithermanhoz</String>
+  <String id="33801">Végezz Reithermannel</String>
+  <String id="33802">Érd utol az asszisztenst, és végezz vele</String>
+  <String id="33803">Repülj a légzsiliphez</String>
+  <String id="33804">Repülj az útvonalponthoz</String>
+  <String id="33805">Repülj az útvonalponthoz</String>
+  <String id="33806">Repülj az útvonalponthoz</String>
+  <String id="33807">Repülj az útvonalponthoz</String>
+  <String id="33808">Repülj a légzsiliphez</String>
+  <String id="33809">Repülj át a légzsilipen</String>
+  <String id="33810">Repülj a laboratóriumhoz</String>
+  <String id="33811">Semmisítsd meg a laboratórium pajzsgenerátorait</String>
+  <String id="33812">Dokkolj a laboratóriumnál</String>
+  <String id="33813">Hagyd el a Gömböt</String>
+  <String id="33814">Repülj az útvonalponthoz</String>
+  <String id="33815">Repülj a légzsiliphez</String>
+  <String id="33816">Repülj át a légzsilipen</String>
+  <String id="33817">Repülj az útvonalponthoz</String>
+  <String id="33818">Dokkolj a Missourinál</String>
+  <String id="33819">Repülj a harci zónába</String>
+  <String id="33820">Semmisítsd meg a torpedókat</String>
+  <String id="33821">Repülj az Omicron Major felé vezető ugrólyukhoz</String>
+  <String id="33822">Használd az Omicron Major felé vezető ugrólyukat</String>
+  <String id="33823">Repülj a Trinidad szabadkikötőhöz</String>
+  <String id="33824">Dokkolj a Trinidad szabadkikötőben</String>
+  <String id="33825">6. küldetés</String>
+  <String id="33826">FELADAT:
+Állítsák meg a Rheinland kutatást egy érzékeny helyen.
+
+NEHÉZSÉG:
+Kockázatos.
+
+JUTALOM:
+250 000 kredit.</String>
+  <String id="33827">Szereld fel az álcázóberendezést</String>
+  <String id="33828">Kaptál egy álcázót Hatcher-től. Fel kell szerelnie a hajó Ellenintézkedés Mount Point. Küldetés nem sikerül, ha megpróbálja kilőni nélkül az álcázó eszköz szerelt</String>
+  <String id="33829">Álcázóberendezés</String>
+  <String id="33830">Az álcázóberendezés működik. Csak akkor kapcsold ki, ha erre utasítást kapsz, különben a küldetés kudarcot vall.</String>
+  <String id="33831">Őrjáratok</String>
+  <String id="33832">Belépsz egy járőrzónába. A járőrök még az álcádat is észreveszik. Alaposan meg kell néznie az ellenséges teherhajókat. Ők az egyetlen hajók, amelyek képesek észlelni téged. A különleges riasztás akkor lép életbe, ha az ellenséges teherhajó túl közel van. 
+
+Van néhány teleszkóp telepítve. A hajóddal is megütöd őket (a hajód még mindig fizikailag itt van). Ez az akció eltereli az ellenséges járőrök figyelmét, és lehetővé teszi, hogy a Gömb probléma nélkül
+
+Betölteni ezt a stratégiát a NeuralNet-be?</String>
+  <String id="33833">Nomád zóna</String>
+  <String id="33834">Most ki kell kapcsolnia a köpenyét. Alapértelmezett billentyűzet kombináció: Ctrl + W
+
+A beállítások megváltoztathatók a "Traktor sugár (minden) / láthatatlanság" művelet MÁSODIK gombjának megváltoztatásával. A kombinációnak Ctrl gombot kell tartalmaznia.
+
+Analytics 's report on Nomád Zone:
+
+Ennek a zónának van egy átjárója, az alján, egy energiaterembe. Elpusztíthatja az energia generátort, hogy veszélyes energiasugarat generáljon. Ez a sugár árthat a nomád kernel és nomád vadászoknak. De figyelmeztetlek, hogy ez az energiasugár elpusztíthatja a hajódat, el kell hagynod az energiatermet, amilyen hamar csak lehet.
+
+Betölteni ezt a stratégiát a NeuralNet-be?</String>
+  <String id="33835">A Gömb magja</String>
+  <String id="33836">Közeledsz a maghoz. Nincs adat arról, hogy hány Rheinland tudós van bent. Ne hagyd, hogy bárki is elhagyja a magot, különben a küldetés kudarcot vall.
+
+Ha nem tudja kezelni ezt a küldetést: mindig lehet váltani nehézség könnyen indító. Akkor a célpontjaid kevésbé fognak gyorsan elmenekülni a Gömbből, amikor felfedeznek.
+
+Az analitika jelentése a magról:
+
+A mag közelében kis laboratóriumok vannak, ahol Baxman elbújhat. Először csapkodják be és zárják be az ajtót. A tudósok szenzorai gyengék, így jól el lehet repülni tőlük, és észrevétlenül maradni. A közeli előörsön vannak nyomkövető érzékelők, szóval hackeld meg utoljára, vagy azonnal kiszúrnak. Akkor azonnal támadják meg Baxmant.
+
+Betölteni ezt a stratégiát a NeuralNet-be?</String>
+  <String id="33837">Feltörés</String>
+  <String id="33838">Ahhoz, hogy feltörje ezt a panelt, megfelelő színekkel kell kilőnie a blokkokat. 
+
+Különböző háztömböket lőjenek a fegyvereikkel. Azok a blokkok aktiválódnak, és a megfelelő színnel hangzanak. Különböző blokkok különböző hangokat attól függően, hogy a távolság a kívánt szín: Maximális, Nagyon magas, Magas, Közepes. Alacsony, nagyon alacsony, Minimális.
+
+Keresse meg a szín megfelel "Maximális" és pusztítsa el a blokkokat, hogy a szín</String>
+  <String id="33839">Torpedók</String>
+  <String id="33840">Ellenséges hajók támadják meg Missourit erős torpedókkal, el kell pusztítaniuk őket.
+
+Megtámadhatják a torpedókat a fegyvereikkel. A rakétákat is használhatod. És CD rakétákat is használhatsz. A torpedókat bármilyen rakéta felrobbanthatja.
+
+Ne próbálja felrobbantani a torpedókat a pajzsával. Azonnal elpusztítalak!</String>
+  <String id="33841">Hatcher</String>
+  <String id="33842">Alaric</String>
+  <String id="33843">Alaric</String>
+  <String id="33844">Reitherman</String>
+  <String id="33845">Finn</String>
+  <String id="33846">Delta 1</String>
+  <String id="33847">Rheinland cirkáló</String>
+  <String id="33848">Rheinland cirkáló</String>
+  <String id="33849">Rheinland ágyúnaszád</String>
+  <String id="33850">Rheinland ágyúnaszád</String>
+  <String id="33851">Rheinland ágyúnaszád</String>
+  <String id="33852">_</String>
+  <String id="33853">_</String>
+  <String id="33854">_</String>
+  <String id="33855">_</String>
+  <String id="33856">_</String>
+  <String id="33857">_</String>
+  <String id="33858">Kommunikátor</String>
+  <String id="33859">Javítóhajó</String>
+  <String id="33860">Javítóhajó</String>
+  <String id="33861">Szállítóhajó</String>
+  <String id="33862">Szállítóhajó</String>
+  <String id="33863">_</String>
+  <String id="33864">Prince of Wales csatahajó</String>
+  <String id="33865">Páncélozott szállítóhajó</String>
+  <String id="33866">Szállj fel</String>
+  <String id="33867">Repülj az útvonalponthoz</String>
+  <String id="33868">Repülj az útvonalponthoz</String>
+  <String id="33869">Semmisítsd meg a Starline banda hajóit</String>
+  <String id="33870">Végezz Bill Ironside-dal</String>
+  <String id="33871">Repülj az útvonalponthoz</String>
+  <String id="33872">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33873">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33874">Semmisítsd meg a Rend hajóit</String>
+  <String id="33875">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33876">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33877">Használd a kijelölt ugrókaput</String>
+  <String id="33878">Repülj az útvonalponthoz</String>
+  <String id="33879">Vedd fel a bombákat</String>
+  <String id="33880">Juss el a kommunikátorhoz</String>
+  <String id="33881">Pusztítsd el a kommunikátor magját, dobj bombát a maghoz közel, és robbantsd fel a fegyvereiddel (légy óvatos és tartsd távol magad tőle)</String>
+  <String id="33882">Hagyd el Tortuga térségét</String>
+  <String id="33883">Juss el a rajtaütés helyszínére</String>
+  <String id="33884">Repülj az elfogott szállítóhajóhoz</String>
+  <String id="33885">Támadd meg a páncélozott szállítóhajót</String>
+  <String id="33886">Maradj a szállítóhajó közelében, hogy túlterheld a generátorát</String>
+  <String id="33887">Semmisítsd meg a páncélozott szállítóhajót</String>
+  <String id="33888">Gyűjtsd össze az ereklyéket</String>
+  <String id="33889">Repülj az ugrólyukhoz</String>
+  <String id="33890">Használd a kijelölt ugrólyukat</String>
+  <String id="33891">Repülj az útvonalponthoz</String>
+  <String id="33892">Dokkolj a csatahajónál</String>
+  <String id="33893">Fejleszd a hajódat, majd szállj fel</String>
+  <String id="33894">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="33895">Szállj le a bolygóra a kijelölt dokkológyűrűn át</String>
+  <String id="33896">Semmisítsd meg a banditákat</String>
+  <String id="33897">7. küldetés</String>
+  <String id="33898">FELADAT:
+Találja meg a módját, hogy kapcsolatba lépjen az ASF-fel, és szerezze vissza az ereklyéket.
+
+NEHÉZSÉG:
+Kockázatos.
+
+JUTALOM:
+250 000 kreditet ígért</String>
+  <String id="33899">Szupernehéz bombák</String>
+  <String id="33900">Gyűjtsd össze a bombákat, és vedd fel őket a raktérben.
+
+A bombák megjelennek a felszerelésed Ammo részében.
+
+Repülj a kommunikátorhoz, és indítsd el a bombákat a kommunikátor közelében. Legyen óvatos: bombákat lehet robbantani találatok más tárgyakat.
+
+A bombák felrobbantásához biztonságos távolságba kell repülniük, és a bombákat a fegyvereikkel kell felrobbantaniuk. A bombáknak rendkívül nagy hatótávolsága van. Javasoljuk, hogy a bombák közelében maradjunk. Fegyverrel és rakétákkal is menni fog.</String>
+  <String id="33901">A szerző üzenete</String>
+  <String id="33902">A páncélozott járműveknek túl erős a pajzsuk. Nem törheted el a fegyvereid miatt.
+
+Ezt a pajzsot csak akkor lehet feltörni, ha a páncélozott közlekedés túl sok EMI-ágyút használ, és a generátora túlmelegszik (EMI - elektromágneses impulzus).
+
+Páncélozott szállítóhajó közelében kellene maradnod, hogy megtámadjon az EMI-ágyúja.
+
+A lehető legtovább kell tartózkodnia az EMI-ágyú károsodási zónájában. Páncélozott transzport visszaállítja a generátort, amikor elhagyod az EMI-ágyú károkat zónát.</String>
+  <String id="33903">Rockford</String>
+  <String id="33904">Bill Ironside</String>
+  <String id="33905">Darcy</String>
+  <String id="33906">Bandit 1</String>
+  <String id="33907">Páncélozott szállítóhajó</String>
+  <String id="33908">Prince of Wales csatahajó</String>
+  <String id="33909">Prince of Wales csatahajó</String>
+  <String id="33910">Prince of Wales csatahajó</String>
+  <String id="33911">A légzsilip zárja</String>
+  <String id="33912">Detonátor</String>
+  <String id="33913">Detonátor</String>
+  <String id="33914">Detonátor</String>
+  <String id="33915">Detonátor</String>
+  <String id="33916">Detonátor</String>
+  <String id="33917">Detonátor</String>
+  <String id="33918">Detonátor</String>
+  <String id="33919">Detonátor</String>
+  <String id="33920">Detonátor</String>
+  <String id="33921">Detonátor</String>
+  <String id="33922">Detonátor</String>
+  <String id="33923">Detonátor</String>
+  <String id="33924">Energianyaláb</String>
+  <String id="33925">Energianyaláb</String>
+  <String id="33926">Energianyaláb</String>
+  <String id="33927">Energianyaláb</String>
+  <String id="33928">Energianyaláb</String>
+  <String id="33929">Energianyaláb</String>
+  <String id="33930">Energianyaláb</String>
+  <String id="33931">Energianyaláb</String>
+  <String id="33932">Bush erőd</String>
+  <String id="33933">Jefferson erőd</String>
+  <String id="33934">Alamo erőd</String>
+  <String id="33935">Starmer erőd</String>
+  <String id="33936">Ross erőd</String>
+  <String id="33937">Nox erőd</String>
+  <String id="33938">Osiris csatahajó</String>
+  <String id="33939">Mississippi csatahajó</String>
+  <String id="33940">Osiris csatahajó</String>
+  <String id="33941">Liberty cirkáló</String>
+  <String id="33942">Liberty cirkáló</String>
+  <String id="33943">Liberty cirkáló</String>
+  <String id="33944">Liberty cirkáló</String>
+  <String id="33945">Liberty cirkáló</String>
+  <String id="33946">Találkozz Darcyval az Avalon bolygó bárjában</String>
+  <String id="33947">Szállj fel</String>
+  <String id="33948">Dokkolj a Prince of Walesnél</String>
+  <String id="33949">Készítsd fel a hajódat, majd szállj fel</String>
+  <String id="33950">Derítsd fel a térséget</String>
+  <String id="33951">Repülj az útvonalponthoz</String>
+  <String id="33952">Repülj az útvonalponthoz</String>
+  <String id="33953">Repülj az útvonalponthoz</String>
+  <String id="33954">Repülj az útvonalponthoz</String>
+  <String id="33955">Repülj az útvonalponthoz</String>
+  <String id="33956">Repülj az útvonalponthoz</String>
+  <String id="33957">Semmisítsd meg az ellenséges vadászgépeket</String>
+  <String id="33958">Repülj az útvonalponthoz</String>
+  <String id="33959">Repülj az útvonalponthoz</String>
+  <String id="33960">Repülj az útvonalponthoz</String>
+  <String id="33961">Repülj az útvonalponthoz</String>
+  <String id="33962">Repülj az útvonalponthoz</String>
+  <String id="33963">Repülj az útvonalponthoz</String>
+  <String id="33964">Repülj az útvonalponthoz</String>
+  <String id="33965">Repülj az útvonalponthoz</String>
+  <String id="33966">Repülj az útvonalponthoz</String>
+  <String id="33967">Repülj az útvonalponthoz</String>
+  <String id="33968">Repülj az útvonalponthoz</String>
+  <String id="33969">Semmisítsd meg a légzsilip zárját</String>
+  <String id="33970">Repülj az útvonalponthoz</String>
+  <String id="33971">Repülj az útvonalponthoz</String>
+  <String id="33972">Repülj az útvonalponthoz</String>
+  <String id="33973">Repülj az útvonalponthoz</String>
+  <String id="33974">Repülj az útvonalponthoz</String>
+  <String id="33975">Repülj az útvonalponthoz</String>
+  <String id="33976">Repülj az útvonalponthoz</String>
+  <String id="33977">Repülj az útvonalponthoz</String>
+  <String id="33978">Repülj az útvonalponthoz</String>
+  <String id="33979">Repülj az útvonalponthoz</String>
+  <String id="33980">Repülj az útvonalponthoz</String>
+  <String id="33981">Repülj az útvonalponthoz</String>
+  <String id="33982">Repülj az útvonalponthoz</String>
+  <String id="33983">Repülj az útvonalponthoz</String>
+  <String id="33984">Repülj át az alagúton</String>
+  <String id="33985">Repülj az útvonalponthoz</String>
+  <String id="33986">Repülj az útvonalponthoz</String>
+  <String id="33987">Repülj az útvonalponthoz</String>
+  <String id="33988">Repülj az útvonalponthoz</String>
+  <String id="33989">Repülj az útvonalponthoz</String>
+  <String id="33990">Repülj az útvonalponthoz</String>
+  <String id="33991">Repülj az útvonalponthoz</String>
+  <String id="33992">Repülj az útvonalponthoz</String>
+  <String id="33993">Repülj az útvonalponthoz</String>
+  <String id="33994">Repülj az útvonalponthoz</String>
+  <String id="33995">Repülj az útvonalponthoz</String>
+  <String id="33996">Repülj az útvonalponthoz</String>
+  <String id="33997">Kapcsolódj be a csatába</String>
+  <String id="33998">Semmisítsd meg az energiaoszlopokat</String>
+  <String id="33999">Repülj az útvonalponthoz</String>
+  <String id="34000">Kövesd Hatchert</String>
+  <String id="34001">Repülj az útvonalponthoz</String>
+  <String id="34002">Dokkolj Sprague-nél</String>
+  <String id="34003">8. küldetés</String>
+  <String id="34004">FELADAT:
+Vizsgálja meg a helyzetet az IRA helyőrségi belső zónában, az ASF ellenőrzése alatt.
+
+NEHÉZSÉG:
+Közepes.
+
+JUTALOM:
+50 000 kredit</String>
+  <String id="34005">A csatahajó már megérkezett</String>
+  <String id="34006">A csatahajó már megérkezett a küldetés helyszínére. Készítsd fel a hajódat, és indulj, ha készen állsz.</String>
+  <String id="34007">Energiaoszlopok</String>
+  <String id="34008">Támadd meg az energiaoszlopokat a nomádok búvóhelyének egyenlítője mentén.</String>
+  <String id="34009">Küldetés teljesítve</String>
+  <String id="34010">Az ereklye megérkezett a kutatóállomásra. A küldetés sikerült. Várd Hatcher üzenetét.</String>
+  <String id="34011">Darcy</String>
+  <String id="34012">Hatcher</String>
+  <String id="34013">Liberty cirkáló</String>
+  <String id="34014">Liberty cirkáló</String>
+  <String id="34015">Liberty cirkáló</String>
+  <String id="34016">Liberty cirkáló</String>
+  <String id="34017">Liberty cirkáló</String>
+  <String id="34018">Krizantém</String>
+  <String id="34019">Érzékelő</String>
+  <String id="34020">Musashi csatahajó</String>
+  <String id="34021">Saracen romboló</String>
+  <String id="34022">Mohawk romboló</String>
+  <String id="34023">Kipling romboló</String>
+  <String id="34024">Maori romboló</String>
+  <String id="34025">Nubian romboló</String>
+  <String id="34026">Kimberley romboló</String>
+  <String id="34027">Viking romboló</String>
+  <String id="34028">Jupiter romboló</String>
+  <String id="34029">Neptune romboló</String>
+  <String id="34030">Uranus romboló</String>
+  <String id="34031">Mars romboló</String>
+  <String id="34032">Venus romboló</String>
+  <String id="34033">Pluto romboló</String>
+  <String id="34034">Mercury romboló</String>
+  <String id="34035">Saturn romboló</String>
+  <String id="34036">Montrose romboló</String>
+  <String id="34037">Makkey romboló</String>
+  <String id="34038">Havock romboló</String>
+  <String id="34039">Bretonia ágyúnaszád</String>
+  <String id="34040">Bretonia ágyúnaszád</String>
+  <String id="34041">Bretonia ágyúnaszád</String>
+  <String id="34042">Bretonia ágyúnaszád</String>
+  <String id="34043">Bretonia ágyúnaszád</String>
+  <String id="34044">Bretonia ágyúnaszád</String>
+  <String id="34045">Bretonia ágyúnaszád</String>
+  <String id="34046">Bretonia ágyúnaszád</String>
+  <String id="34047">Bretonia ágyúnaszád</String>
+  <String id="34048">Találkozz az informátorral az Omega-3 rendszer Yokohama állomásán</String>
+  <String id="34049">Szállj fel</String>
+  <String id="34050">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="34051">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="34052">Repülj az ugrólyukhoz</String>
+  <String id="34053">Használd a kijelölt ugrólyukat</String>
+  <String id="34054">Repülj az útvonalponthoz</String>
+  <String id="34055">Csatlakozz a tehervonat kötelékéhez</String>
+  <String id="34056">Kövesd a tehervonatot</String>
+  <String id="34057">Juss el az érzékelőhöz</String>
+  <String id="34058">Maradj a lehető legközelebb az érzékelőhöz</String>
+  <String id="34059">Érd utol az ellenséges őrjáratot</String>
+  <String id="34060">Semmisítsd meg az ellenséges őrjáratot</String>
+  <String id="34061">Érd utol az ellenséges ágyúnaszádokat</String>
+  <String id="34062">Semmisítsd meg az ASF hajóit</String>
+  <String id="34063">Érd utol a rombolókat</String>
+  <String id="34064">Rongáld meg az ellenséges rombolókat</String>
+  <String id="34065">Fogd el a torpedókat</String>
+  <String id="34066">Vedd fel a Krizantém kapszuláját</String>
+  <String id="34067">Repülj az útvonalponthoz</String>
+  <String id="34068">Dokkolj a Musashinál</String>
+  <String id="34069">9. küldetés</String>
+  <String id="34070">FELADAT:
+Segítség a Rend, hogy fontos adatokat ASF.
+
+NEHÉZSÉG:
+Magas.
+
+JUTALOM:
+A szerződés végrehajtása a Rend részéről</String>
+  <String id="34071">Rombolók</String>
+  <String id="34072">A rombolók tüzelési pozícióba állnak. Meg kell bántanod őket, mielőtt kilövik az első torpedókat.
+
+Elpusztíthatod az első rombolók motorjait. Ha a detonátorok nem érik el a tüzelési pozíciót, soha nem fognak torpedókat kilőni.
+
+Az első torpedó indítása után nem támadhatja meg a hajtóműveket. De még mindig elpusztíthatod a torpedóvetők hegyeit. Ez semlegesítheti a rombolókat anélkül, hogy felrobbanna az egész hajó.
+
+Nagyon ajánlott elpusztítani a torpedócsatokat a lehető legtöbb rombolótól. Sok romboló érkezik erre a küldetésre, így meg kell akadályozni minden lehetséges torpedó kilövését. Kevesebb torpedó kilövése - kevesebb torpedót kell elfognia térben. Ha nem tudja kezelni ezt a küldetést: mindig meg tudja változtatni a nehézséget, hogy könnyű a kilövője. Ebben az esetben kevesebb torpedót kell elpusztítani, hogy a Chrysantemum működőképes maradjon.</String>
+  <String id="34073">Kym</String>
+  <String id="34074">Matome</String>
+  <String id="34075">Darcy</String>
+  <String id="34076">Krizantém</String>
+  <String id="34077">A Krizantém vontatója</String>
+  <String id="34078">A Krizantém javítóhajója</String>
+  <String id="34079">Sakura 1</String>
+  <String id="34080">Sakura 2</String>
+  <String id="34081">Sakura 3</String>
+  <String id="34082">Sakura 4</String>
+  <String id="34083">Sakura 5</String>
+  <String id="34084">Suzuki 1</String>
+  <String id="34085">Suzuki 2</String>
+  <String id="34086">Suzuki 3</String>
+  <String id="34087">Suzuki 4</String>
+  <String id="34088">Suzuki 5</String>
+  <String id="34089">Suzuki 1</String>
+  <String id="34090">Suzuki 2</String>
+  <String id="34091">Suzuki 3</String>
+  <String id="34092">Suzuki 4</String>
+  <String id="34093">Suzuki 5</String>
+  <String id="34094">Yanagi 1</String>
+  <String id="34095">Yanagi 2</String>
+  <String id="34096">Yanagi 3</String>
+  <String id="34097">Yanagi 4</String>
+  <String id="34098">Yanagi 5</String>
+  <String id="34099">Yanagi 1</String>
+  <String id="34100">Yanagi 2</String>
+  <String id="34101">Yanagi 3</String>
+  <String id="34102">Yanagi 4</String>
+  <String id="34103">Yanagi 5</String>
+  <String id="34104">Saracen romboló</String>
+  <String id="34105">Mohawk romboló</String>
+  <String id="34106">Kipling romboló</String>
+  <String id="34107">Maori romboló</String>
+  <String id="34108">Nubian romboló</String>
+  <String id="34109">Kimberley romboló</String>
+  <String id="34110">Viking romboló</String>
+  <String id="34111">Jupiter romboló</String>
+  <String id="34112">Neptune romboló</String>
+  <String id="34113">Uranus romboló</String>
+  <String id="34114">Mars romboló</String>
+  <String id="34115">Venus romboló</String>
+  <String id="34116">Pluto romboló</String>
+  <String id="34117">Mercury romboló</String>
+  <String id="34118">Saturn romboló</String>
+  <String id="34119">Montrose romboló</String>
+  <String id="34120">Makkey romboló</String>
+  <String id="34121">Havock romboló</String>
+  <String id="34122">Bretonia ágyúnaszád</String>
+  <String id="34123">Bretonia ágyúnaszád</String>
+  <String id="34124">Bretonia ágyúnaszád</String>
+  <String id="34125">Bretonia ágyúnaszád</String>
+  <String id="34126">Bretonia ágyúnaszád</String>
+  <String id="34127">Bretonia ágyúnaszád</String>
+  <String id="34128">Bretonia ágyúnaszád</String>
+  <String id="34129">Bretonia ágyúnaszád</String>
+  <String id="34130">Bretonia ágyúnaszád</String>
+  <String id="34131">Ajtó</String>
+  <String id="34132">Feltörés</String>
+  <String id="34133">Feltörés</String>
+  <String id="34134">Feltörés</String>
+  <String id="34135">Feltörés</String>
+  <String id="34136">Musashi csatahajó</String>
+  <String id="34137">Musashi csatahajó</String>
+  <String id="34138">Fegyverplatform</String>
+  <String id="34139">Fegyverplatform</String>
+  <String id="34140">Fegyverplatform</String>
+  <String id="34141">Fegyverplatform</String>
+  <String id="34142">Fegyverplatform</String>
+  <String id="34143">Fegyverplatform</String>
+  <String id="34144">Páncélozott szállítóhajó</String>
+  <String id="34145">Páncélozott szállítóhajó</String>
+  <String id="34146">Szállj fel</String>
+  <String id="34147">Repülj az útvonalponthoz</String>
+  <String id="34148">Juss el a fő felhőhöz úgy, hogy az őrjáratok ne vegyenek észre</String>
+  <String id="34149">Repülj az útvonalponthoz</String>
+  <String id="34150">Semmisítsd meg az ajtót</String>
+  <String id="34151">Törd fel a vezérlőpanelt</String>
+  <String id="34152">Repülj a találkozópontra Darcyhoz és a Loki rajhoz</String>
+  <String id="34153">Repülj a xenók bázisához</String>
+  <String id="34154">Semmisítsd meg a fegyverplatformokat</String>
+  <String id="34155">Védd a szállítóhajót, amíg dokkol a bázison</String>
+  <String id="34156">Várd meg a szállítóhajót</String>
+  <String id="34157">Védd a szállítóhajót, amíg elhagyja a harci zónát</String>
+  <String id="34158">Repülj az útvonalponthoz</String>
+  <String id="34159">Repülj az útvonalponthoz</String>
+  <String id="34160">Dokkolj a Musashinál</String>
+  <String id="34161">10. küldetés</String>
+  <String id="34162">FELADAT:
+A foglyok megmentése a börtönből egy Xenos bázison.
+
+NEHÉZSÉG:
+Magas.
+
+JUTALOM:
+Szabadság Alaric számára, a szerződés végrehajtása</String>
+  <String id="34163">Darcy</String>
+  <String id="34164">Loki 1</String>
+  <String id="34165">Loki 2</String>
+  <String id="34166">Loki 3</String>
+  <String id="34167">Loki 4</String>
+  <String id="34168">Odin 1</String>
+  <String id="34169">Odin 2</String>
+  <String id="34170">Odin 3</String>
+  <String id="34171">Odin 4</String>
+  <String id="34172">Odin 5</String>
+  <String id="34173">Odin 6</String>
+  <String id="34174">Páncélozott szállítóhajó</String>
+  <String id="34175">Páncélozott szállítóhajó</String>
+  <String id="34176">Musashi csatahajó</String>
+  <String id="34177">Gneisenau csatahajó</String>
+  <String id="34178">Musashi csatahajó</String>
+  <String id="34179">Ugrókapu Bécsbe</String>
+  <String id="34180">Ugrókapu a Sirius rendszerbe</String>
+  <String id="34181">Musashi csatahajó</String>
+  <String id="34182">Kutatókonténer</String>
+  <String id="34183">Kutatókonténer</String>
+  <String id="34184">Kutatókonténer</String>
+  <String id="34185">Kutatókonténer</String>
+  <String id="34186">Kutatókonténer</String>
+  <String id="34187">Kutatókonténer</String>
+  <String id="34188">Kutatókonténer</String>
+  <String id="34189">Kutatókonténer</String>
+  <String id="34190">Kutatókonténer</String>
+  <String id="34191">Kutatókonténer</String>
+  <String id="34192">Kutatókonténer</String>
+  <String id="34193">Kutatókonténer</String>
+  <String id="34194">Kutatókonténer</String>
+  <String id="34195">Kutatókonténer</String>
+  <String id="34196">Kutatókonténer</String>
+  <String id="34197">Kutatókonténer</String>
+  <String id="34198">Nomád energiacella</String>
+  <String id="34199">Rheinland cirkáló</String>
+  <String id="34200">Rheinland cirkáló</String>
+  <String id="34201">Rheinland cirkáló</String>
+  <String id="34202">Rheinland cirkáló</String>
+  <String id="34203">Kusari romboló</String>
+  <String id="34204">Kusari romboló</String>
+  <String id="34205">Kusari romboló</String>
+  <String id="34206">Kusari romboló</String>
+  <String id="34207">Rheinland cirkáló</String>
+  <String id="34208">Rheinland cirkáló</String>
+  <String id="34209">Rheinland cirkáló</String>
+  <String id="34210">Kusari romboló</String>
+  <String id="34211">Kusari romboló</String>
+  <String id="34212">Rockford</String>
+  <String id="34213">Wilhelm</String>
+  <String id="34214">Gneisenau csatahajó</String>
+  <String id="34215">Szállj fel</String>
+  <String id="34216">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="34217">Dokkolj Harajukunál</String>
+  <String id="34218">Üldözd Rockfordot</String>
+  <String id="34219">Üldözd Rockfordot</String>
+  <String id="34220">Üldözd Rockfordot</String>
+  <String id="34221">Üldözd Rockfordot</String>
+  <String id="34222">Repülj az ugrókapuhoz</String>
+  <String id="34223">Használd a kijelölt ugrókaput</String>
+  <String id="34224">Repülj az útvonalponthoz</String>
+  <String id="34225">Repülj az útvonalponthoz</String>
+  <String id="34226">Repülj az útvonalponthoz</String>
+  <String id="34227">Semmisítsd meg a rheinlandi hajókat</String>
+  <String id="34228">Repülj az útvonalponthoz</String>
+  <String id="34229">Repülj az útvonalponthoz</String>
+  <String id="34230">Használd a kijelölt ugrókaput</String>
+  <String id="34231">Repülj az útvonalponthoz</String>
+  <String id="34232">Semmisítsd meg a kutatókonténereket</String>
+  <String id="34233">Semmisítsd meg a rheinlandi zászlóshajót</String>
+  <String id="34234">Dokkolj a Musashinál</String>
+  <String id="34235">Vedd fel az ereklyét</String>
+  <String id="34236">Repülj az útvonalponthoz</String>
+  <String id="34237">Repülj az útvonalponthoz</String>
+  <String id="34238">Használd a kijelölt ugrókaput</String>
+  <String id="34239">Használd a kijelölt kereskedelmi útvonalat</String>
+  <String id="34240">Dokkolj Sprague-nél</String>
+  <String id="34241">11. küldetés</String>
+  <String id="34242">FELADAT:
+Segíts a Rockford megsemmisítésére.
+
+NEHÉZSÉG:
+Kockázatos.
+
+JUTALOM:
+A hírnév teljes megtisztítása</String>
+  <String id="34243">Kym</String>
+  <String id="34244">Lambda 1</String>
+  <String id="34245">Lambda 2</String>
+  <String id="34246">Lambda 3</String>
+  <String id="34247">Edison Trent</String>
+  <String id="34248">Rheinland cirkáló</String>
+  <String id="34249">Rheinland cirkáló</String>
+  <String id="34250">Rheinland cirkáló</String>
+  <String id="34251">Rheinland cirkáló</String>
+  <String id="34252">Kusari romboló</String>
+  <String id="34253">Kusari romboló</String>
+  <String id="34254">Kusari romboló</String>
+  <String id="34255">Kusari romboló</String>
+  <String id="34256">Rheinland cirkáló</String>
+  <String id="34257">Rheinland cirkáló</String>
+  <String id="34258">Rheinland cirkáló</String>
+  <String id="34259">Kusari romboló</String>
+  <String id="34260">Kusari romboló</String>
+  <String id="34261">Rockford</String>
+  <String id="34262">Wilhelm</String>
+  <String id="34263">Gneisenau csatahajó</String>
+  <String id="34264">Nomád kulcs</String>
+  <String id="34265">Cochaya műszaki hajó</String>
+  <String id="34266">Sinsene műszaki hajó</String>
+  <String id="34267">Ural műszaki hajó</String>
+  <String id="34268">Bush erőd</String>
+  <String id="34269">Jefferson erőd</String>
+  <String id="34270">Alamo erőd</String>
+  <String id="34271">Starmer erőd</String>
+  <String id="34272">Ross erőd</String>
+  <String id="34273">Nox erőd</String>
+  <String id="34274">Számláló</String>
+  <String id="34275">Számláló</String>
+  <String id="34276">Az Osiris EMI-ágyúja</String>
+  <String id="34277">Logos csatahajó</String>
+  <String id="34278">Osiris csatahajó</String>
+  <String id="34279">A Logos pajzsgenerátora</String>
+  <String id="34280">A Logos pajzsgenerátora</String>
+  <String id="34281">A Logos irányítótornya</String>
+  <String id="34282">A Logos irányítótornya</String>
+  <String id="34283">A Logos reaktora</String>
+  <String id="34284">Mutsu csatahajó</String>
+  <String id="34285">Connecticut csatahajó</String>
+  <String id="34286">Amagi romboló</String>
+  <String id="34287">Congo romboló</String>
+  <String id="34288">Omaha cirkáló</String>
+  <String id="34289">Delaware cirkáló</String>
+  <String id="34290">Utah cirkáló</String>
+  <String id="34291">Nagato csatahajó</String>
+  <String id="34292">Kawachi csatahajó</String>
+  <String id="34293">Vermont csatahajó</String>
+  <String id="34294">Yamato csatahajó</String>
+  <String id="34295">Tosa csatahajó</String>
+  <String id="34296">Ise csatahajó</String>
+  <String id="34297">Katori romboló</String>
+  <String id="34298">Shikishima romboló</String>
+  <String id="34299">Fuji romboló</String>
+  <String id="34300">Chin Yen romboló</String>
+  <String id="34301">Tennessee cirkáló</String>
+  <String id="34302">Montana cirkáló</String>
+  <String id="34303">Osiris csatahajó</String>
+  <String id="34304">Nebuchadnezzar csatahajó</String>
+  <String id="34305">Brahma csatahajó</String>
+  <String id="34306">Caduceus csatahajó</String>
+  <String id="34307">Vigilant csatahajó</String>
+  <String id="34308">Ganesha csatahajó</String>
+  <String id="34309">Ikarus csatahajó</String>
+  <String id="34310">Artaxerxes csatahajó</String>
+  <String id="34311">Hammer csatahajó</String>
+  <String id="34312">Oregon csatahajó</String>
+  <String id="34313">Kentucky csatahajó</String>
+  <String id="34314">Cincinnati csatahajó</String>
+  <String id="34315">Rio-Grande csatahajó</String>
+  <String id="34316">Páncélozott szállítóhajó</String>
+  <String id="34317">Páncélozott szállítóhajó</String>
+  <String id="34318">Szállj fel</String>
+  <String id="34319">Repülj az ugrókapuhoz</String>
+  <String id="34320">Használd a kijelölt ugrókaput</String>
+  <String id="34321">Repülj az útvonalponthoz</String>
+  <String id="34322">Repülj az útvonalponthoz</String>
+  <String id="34323">Semmisítsd meg a műszaki hajókat</String>
+  <String id="34324">Repülj az útvonalponthoz</String>
+  <String id="34325">Repülj az útvonalponthoz</String>
+  <String id="34326">Repülj az útvonalponthoz</String>
+  <String id="34327">Repülj az útvonalponthoz</String>
+  <String id="34328">Repülj az útvonalponthoz</String>
+  <String id="34329">Repülj az útvonalponthoz</String>
+  <String id="34330">Semmisítsd meg a kusari csatahajók hajtóműveit</String>
+  <String id="34331">Repülj az Enterprise állomás kék gömbjébe</String>
+  <String id="34332">Repülj az útvonalponthoz</String>
+  <String id="34333">Repülj az útvonalponthoz</String>
+  <String id="34334">Repülj az útvonalponthoz</String>
+  <String id="34335">Repülj a Logos csatahajóhoz</String>
+  <String id="34336">Várd meg az Osiris csatahajó érkezését</String>
+  <String id="34337">Semmisítsd meg a Logos pajzsgenerátorát</String>
+  <String id="34338">Semmisítsd meg a Logos irányítótornyát</String>
+  <String id="34339">Semmisítsd meg a Logos reaktorát</String>
+  <String id="34340">Védd a szövetséges partraszálló hajókat</String>
+  <String id="34341">Várd meg Jamamoto elfogását</String>
+  <String id="34342">Várd meg, amíg Jamamotót az Osirisre szállítják</String>
+  <String id="34343">Dokkolj az Osirisnél</String>
+  <String id="34344">12. küldetés</String>
+  <String id="34345">FELADAT:
+Megelőzni az Enterprise állomás és az ASF főhadiszállása megsemmisítését.
+
+NEHÉZSÉG:
+Mentsd meg az emberiséget.
+
+JUTALOM:
+Túlélés</String>
+  <String id="34346">Hatcher</String>
+  <String id="34347">Darcy</String>
+  <String id="34348">Alaric</String>
+  <String id="34349">Mutsu csatahajó</String>
+  <String id="34350">Connecticut csatahajó</String>
+  <String id="34351">Amagi romboló</String>
+  <String id="34352">Congo romboló</String>
+  <String id="34353">Omaha cirkáló</String>
+  <String id="34354">Delaware cirkáló</String>
+  <String id="34355">Utah cirkáló</String>
+  <String id="34356">Nagato csatahajó</String>
+  <String id="34357">Kawachi csatahajó</String>
+  <String id="34358">Vermont csatahajó</String>
+  <String id="34359">Yamato csatahajó</String>
+  <String id="34360">Tosa csatahajó</String>
+  <String id="34361">Ise csatahajó</String>
+  <String id="34362">Katori romboló</String>
+  <String id="34363">Shikishima romboló</String>
+  <String id="34364">Fuji romboló</String>
+  <String id="34365">Chin Yen romboló</String>
+  <String id="34366">Tennessee cirkáló</String>
+  <String id="34367">Montana cirkáló</String>
+  <String id="34368">Osiris csatahajó</String>
+  <String id="34369">Nebuchadnezzar csatahajó</String>
+  <String id="34370">Brahma csatahajó</String>
+  <String id="34371">Caduceus csatahajó</String>
+  <String id="34372">Vigilant csatahajó</String>
+  <String id="34373">Ganesha csatahajó</String>
+  <String id="34374">Ikarus csatahajó</String>
+  <String id="34375">Artaxerxes csatahajó</String>
+  <String id="34376">Hammer csatahajó</String>
+  <String id="34377">Oregon csatahajó</String>
+  <String id="34378">Kentucky csatahajó</String>
+  <String id="34379">Cincinnati csatahajó</String>
+  <String id="34380">Rio-Grande csatahajó</String>
+  <String id="34381">Páncélozott szállítóhajó</String>
+  <String id="34382">Páncélozott szállítóhajó</String>
+  <String id="34383">Próba</String>
+  <String id="34384">Próba</String>
+  <String id="34385">Próba</String>
+  <String id="34386">Próba</String>
+  <String id="34387">Próba</String>
+  <String id="34388">Próba</String>
+  <String id="34389">Próba</String>
+  <String id="34390">Próba</String>
+  <String id="34391">Próba</String>
+  <String id="34392">Generátor</String>
+  <String id="34393">Generátor</String>
+  <String id="34394">Generátor</String>
+  <String id="34395">Generátor</String>
+  <String id="34396">Generátor</String>
+  <String id="34397">Generátor</String>
+  <String id="34398">Generátor</String>
+  <String id="34399">Generátor</String>
+  <String id="34400">Generátor</String>
+  <String id="34401">Generátor</String>
+  <String id="34402">Generátor</String>
+  <String id="34403">Generátor</String>
+  <String id="34404">Generátor</String>
+  <String id="34405">Generátor</String>
+  <String id="34406">Generátor</String>
+  <String id="34407">Generátor</String>
+  <String id="34408">Generátor</String>
+  <String id="34409">Generátor</String>
+  <String id="34410">Generátor</String>
+  <String id="34411">Generátor</String>
+  <String id="34412">Generátor</String>
+  <String id="34413">Generátor</String>
+  <String id="34414">Kijárat</String>
+  <String id="34415">Krieg</String>
+  <String id="34416">Krieg</String>
+  <String id="34417">Krieg</String>
+  <String id="34418">Krieg</String>
+  <String id="34419">Krieg</String>
+  <String id="34420">Találat!</String>
+  <String id="34421">Generátor</String>
+  <String id="34422">Generátor</String>
+  <String id="34423">Generátor</String>
+  <String id="34424">Fegyverplatform</String>
+  <String id="34425">Fegyverplatform</String>
+  <String id="34426">Fegyverplatform</String>
+  <String id="34427">Fegyverplatform</String>
+  <String id="34428">Fegyverplatform</String>
+  <String id="34429">Fegyverplatform</String>
+  <String id="34430">Fegyverplatform</String>
+  <String id="34431">Fegyverplatform</String>
+  <String id="34432">Fegyverplatform</String>
+  <String id="34433">Fegyverplatform</String>
+  <String id="34434">Fegyverplatform</String>
+  <String id="34435">Fegyverplatform</String>
+  <String id="34436">Fegyverplatform</String>
+  <String id="34437">Fegyverplatform</String>
+  <String id="34438">Fegyverplatform</String>
+  <String id="34439">Fegyverplatform</String>
+  <String id="34440">Fegyverplatform</String>
+  <String id="34441">Fegyverplatform</String>
+  <String id="34442">Fegyverplatform</String>
+  <String id="34443">Fegyverplatform</String>
+  <String id="34444">Fegyverplatform</String>
+  <String id="34445">Fegyverplatform</String>
+  <String id="34446">Fegyverplatform</String>
+  <String id="34447">Fegyverplatform</String>
+  <String id="34448">Fegyverplatform</String>
+  <String id="34449">Fegyverplatform</String>
+  <String id="34450">Fegyverplatform</String>
+  <String id="34451">Fegyverplatform</String>
+  <String id="34452">Fegyverplatform</String>
+  <String id="34453">Fegyverplatform</String>
+  <String id="34454">Fegyverplatform</String>
+  <String id="34455">Osiris csatahajó</String>
+  <String id="34456">Osiris csatahajó</String>
+  <String id="34457">A Gömb energiaárama</String>
+  <String id="34458">A Gömb energiaárama</String>
+  <String id="34459">Nomád csatahajó</String>
+  <String id="34460">Nomád csatahajó</String>
+  <String id="34461">Nomád csatahajó</String>
+  <String id="34462">Nomád csatahajó</String>
+  <String id="34463">Nomád csatahajó</String>
+  <String id="34464">Energiacellát tartalmazó konténer</String>
+  <String id="34465">A Gömb fala</String>
+  <String id="34466">A Gömb fala</String>
+  <String id="34467">A Gömb fala</String>
+  <String id="34468">A Gömb fala</String>
+  <String id="34469">Osiris csatahajó</String>
+  <String id="34470">Nomád mag</String>
+  <String id="34471">Nomád mag</String>
+  <String id="34472">Nomád mag</String>
+  <String id="34473">Nomád mag</String>
+  <String id="34474">Nomád mag</String>
+  <String id="34475">Nomád mag</String>
+  <String id="34476">Nomád mag</String>
+  <String id="34477">Nomád mag</String>
+  <String id="34478">Nomád mag</String>
+  <String id="34479">Nomád mag</String>
+  <String id="34480">Nomád mag</String>
+  <String id="34481">Nomád mag</String>
+  <String id="34482">Nomád mag</String>
+  <String id="34483">Nomád mag</String>
+  <String id="34484">Nomád mag</String>
+  <String id="34485">Nomád mag</String>
+  <String id="34486">Nomád mag</String>
+  <String id="34487">Nomád mag</String>
+  <String id="34488">Nomád mag</String>
+  <String id="34489">Nomád mag</String>
+  <String id="34490">Nomád mag</String>
+  <String id="34491">Nomád mag</String>
+  <String id="34492">Nomád mag</String>
+  <String id="34493">Nomád mag</String>
+  <String id="34494">Nomád mag</String>
+  <String id="34495">Nomád mag</String>
+  <String id="34496">Nomád mag</String>
+  <String id="34497">Nomád mag</String>
+  <String id="34498">Nomád mag</String>
+  <String id="34499">Nomád mag</String>
+  <String id="34500">Nomád mag</String>
+  <String id="34501">Nomád mag</String>
+  <String id="34502">Nomád mag</String>
+  <String id="34503">Nomád mag</String>
+  <String id="34504">Nomád mag</String>
+  <String id="34505">Nomád mag</String>
+  <String id="34506">Nomád mag</String>
+  <String id="34507">Nomád mag</String>
+  <String id="34508">Nomád mag</String>
+  <String id="34509">Nomád mag</String>
+  <String id="34510">Nomád mag</String>
+  <String id="34511">Nomád mag</String>
+  <String id="34512">Nomád mag</String>
+  <String id="34513">Nomád mag</String>
+  <String id="34514">Nomád mag</String>
+  <String id="34515">Nomád mag</String>
+  <String id="34516">Nomád mag</String>
+  <String id="34517">Nomád mag</String>
+  <String id="34518">Nomád mag</String>
+  <String id="34519">Nomád mag</String>
+  <String id="34520">Nomád mag</String>
+  <String id="34521">Nomád mag</String>
+  <String id="34522">Nomád mag</String>
+  <String id="34523">Nomád mag</String>
+  <String id="34524">Nomád mag</String>
+  <String id="34525">Nomád mag</String>
+  <String id="34526">Nomád mag</String>
+  <String id="34527">Nomád mag</String>
+  <String id="34528">Nomád mag</String>
+  <String id="34529">Nomád mag</String>
+  <String id="34530">Nomád mag</String>
+  <String id="34531">Nomád mag</String>
+  <String id="34532">Nomád mag</String>
+  <String id="34533">Nomád mag</String>
+  <String id="34534">Nomád mag</String>
+  <String id="34535">Nomád mag</String>
+  <String id="34536">Nomád mag</String>
+  <String id="34537">Nomád mag</String>
+  <String id="34538">Nomád mag</String>
+  <String id="34539">Nomád mag</String>
+  <String id="34540">Alagútzár</String>
+  <String id="34541">Alagútzár</String>
+  <String id="34542">Alagútzár</String>
+  <String id="34543">Alagútzár</String>
+  <String id="34544">Alagútzár</String>
+  <String id="34545">Alagútzár</String>
+  <String id="34546">Alagútzár</String>
+  <String id="34547">Alagútzár</String>
+  <String id="34548">Aszteroida</String>
+  <String id="34549">Aszteroida</String>
+  <String id="34550">Krieg</String>
+  <String id="34551">Nomád csatahajó</String>
+  <String id="34552">Nomád csatahajó</String>
+  <String id="34553">Nomád csatahajó</String>
+  <String id="34554">Nomád csatahajó</String>
+  <String id="34555">Nomád csatahajó</String>
+  <String id="34556">Nomád csatahajó</String>
+  <String id="34557">Nomád csatahajó</String>
+  <String id="34558">Nomád csatahajó</String>
+  <String id="34559">Nomád csatahajó</String>
+  <String id="34560">Fekete lyuk</String>
+  <String id="34561">Zsákmányláda</String>
+  <String id="34562">Nomád kinövés</String>
+  <String id="34563">Nomád kinövés</String>
+  <String id="34564">Nomád kinövés</String>
+  <String id="34565">Generátor</String>
+  <String id="34566">Generátor</String>
+  <String id="34567">Generátor</String>
+  <String id="34568">Generátor</String>
+  <String id="34569">Generátor</String>
+  <String id="34570">Generátor</String>
+  <String id="34571">Generátor</String>
+  <String id="34572">Fegyverplatform</String>
+  <String id="34573">Fegyverplatform</String>
+  <String id="34574">Fegyverplatform</String>
+  <String id="34575">Fegyverplatform</String>
+  <String id="34576">Fegyverplatform</String>
+  <String id="34577">Fegyverplatform</String>
+  <String id="34578">Fegyverplatform</String>
+  <String id="34579">Fegyverplatform</String>
+  <String id="34580">Fegyverplatform</String>
+  <String id="34581">Fegyverplatform</String>
+  <String id="34582">Fegyverplatform</String>
+  <String id="34583">Fegyverplatform</String>
+  <String id="34584">Missouri csatahajó</String>
+  <String id="34585">Tűz</String>
+  <String id="34586">Osiris csatahajó</String>
+  <String id="34587">Szállj fel</String>
+  <String id="34588">Repülj az útvonalponthoz</String>
+  <String id="34589">Repülj az útvonalponthoz</String>
+  <String id="34590">Semmisítsd meg a lézergenerátorokat</String>
+  <String id="34591">Repülj az útvonalponthoz</String>
+  <String id="34592">Repülj az útvonalponthoz</String>
+  <String id="34593">Repülj az útvonalponthoz</String>
+  <String id="34594">Repülj az útvonalponthoz</String>
+  <String id="34595">Repülj az útvonalponthoz</String>
+  <String id="34596">Repülj az útvonalponthoz</String>
+  <String id="34597">Repülj az útvonalponthoz</String>
+  <String id="34598">Repülj az útvonalponthoz</String>
+  <String id="34599">Repülj az útvonalponthoz</String>
+  <String id="34600">Repülj az útvonalponthoz</String>
+  <String id="34601">Semmisítsd meg az energiaáramot</String>
+  <String id="34602">Semmisítsd meg az energiaáramot</String>
+  <String id="34603">Repülj az útvonalponthoz</String>
+  <String id="34604">Repülj az útvonalponthoz</String>
+  <String id="34605">Semmisítsd meg az energiacella konténerét</String>
+  <String id="34606">Vedd fel az energiacellát</String>
+  <String id="34607">Repülj az útvonalponthoz</String>
+  <String id="34608">Repülj az útvonalponthoz</String>
+  <String id="34609">Dokkolj az Osirisnél</String>
+  <String id="34610">Repülj az útvonalponthoz</String>
+  <String id="34611">Repülj az útvonalponthoz</String>
+  <String id="34612">Repülj az útvonalponthoz</String>
+  <String id="34613">Repülj az útvonalponthoz</String>
+  <String id="34614">Repülj az útvonalponthoz</String>
+  <String id="34615">Repülj az útvonalponthoz</String>
+  <String id="34616">Repülj az útvonalponthoz</String>
+  <String id="34617">Repülj az útvonalponthoz</String>
+  <String id="34618">Repülj az útvonalponthoz</String>
+  <String id="34619">Repülj az útvonalponthoz</String>
+  <String id="34620">Repülj az útvonalponthoz</String>
+  <String id="34621">Repülj az útvonalponthoz</String>
+  <String id="34622">Repülj az útvonalponthoz</String>
+  <String id="34623">Repülj az útvonalponthoz</String>
+  <String id="34624">Repülj az útvonalponthoz</String>
+  <String id="34625">Repülj az útvonalponthoz</String>
+  <String id="34626">Repülj az útvonalponthoz</String>
+  <String id="34627">Repülj az útvonalponthoz</String>
+  <String id="34628">Repülj az útvonalponthoz</String>
+  <String id="34629">Repülj az útvonalponthoz</String>
+  <String id="34630">Repülj az útvonalponthoz</String>
+  <String id="34631">Repülj az útvonalponthoz</String>
+  <String id="34632">Repülj az útvonalponthoz</String>
+  <String id="34633">Repülj az útvonalponthoz</String>
+  <String id="34634">Repülj az útvonalponthoz</String>
+  <String id="34635">Repülj az útvonalponthoz</String>
+  <String id="34636">Repülj az útvonalponthoz</String>
+  <String id="34637">Semmisítsd meg az útzárat</String>
+  <String id="34638">Semmisítsd meg az útzárat</String>
+  <String id="34639">Semmisítsd meg a magot</String>
+  <String id="34640">Semmisítsd meg az útzárat</String>
+  <String id="34641">Semmisítsd meg az útzárat</String>
+  <String id="34642">Semmisítsd meg az útzárat</String>
+  <String id="34643">Semmisítsd meg az útzárat</String>
+  <String id="34644">Semmisítsd meg az útzárat</String>
+  <String id="34645">Semmisítsd meg az útzárat</String>
+  <String id="34646">Semmisítsd meg a nomád vadászgépeket</String>
+  <String id="34647">Semmisítsd meg a magot</String>
+  <String id="34648">Vedd fel az energiacellát</String>
+  <String id="34649">Repülj a fekete lyukhoz</String>
+  <String id="34650">Gyűjts nanorobotokat és pajzsakkumulátorokat a közelben</String>
+  <String id="34651">Repülj a Krieghez</String>
+  <String id="34652">Védd meg magad!</String>
+  <String id="34653">Gyűjtsd össze a fekete lyuk energiáját</String>
+  <String id="34654">Semmisítsd meg a nomád kinövéseket a Kriegen</String>
+  <String id="34655">Juss ki a Krieg belsejéből</String>
+  <String id="34656">13. küldetés</String>
+  <String id="34657">FELADAT:
+Állítsd le Rockford terveit Sphere-ről.
+
+NEHÉZSÉG:
+Mentsd meg az emberiséget.
+
+JUTALOM:
+Túlélés</String>
+  <String id="34658">Küldetés teljesítve</String>
+  <String id="34659">Sikeresen befejezted a Nomád Legacy kampányt! De a küldetésednek még nincs vége. Mi jöhet még? Egyelőre ismeretlen marad!
+
+A főszereplőt egy titokzatos megmentő mentette meg, és sokat fog tudni arról, mi történt a világban, amíg a Fekete Lyukban voltak. És sok minden történt, mert a játékosnak hasonló hatása volt, mint Miller bolygójára, és 10 évvel a Fekete Lyukba való belépése után került a jövőbe!
+
+Meg akarod tudni, mi történik a hőssel, és milyen kalandjaik lesznek még? A projekt támogatása a weboldalon vagy a projektindítóban felsorolt módszerek révén. Meg kell értenie, hogy a munka oroszlánrészét egy személy végezte, és ez jelentős erőfeszítés volt, így a szerző reméli, hogy segít nekik megtalálni a motivációt, hogy folytassák a projektet.
+
+Egyelőre folytathatod a repülést Sirius központi világaiban. Edge és Nomád világok jelenleg nem elérhető, sajnos. Fejlődés alatt állnak, és a jelenlegi állapotukban unalmasak lennének. Ezért folytathatod a központi világok felfedezését, frissítheted a hajódat, és várhatod a jövőbeli frissítéseket. Biztonságos repülést!</String>
+  <String id="34660">A fekete lyuk energiájának begyűjtése</String>
+  <String id="34661">Támadás az energia-rögök, és gyűjtsük össze a kapott koncentrátum tölteni a nomád energia mag energiáját az energia a fekete lyuk</String>
+  <String id="34662">A fekete lyuk energiája</String>
+  <String id="34663">Energiagömb</String>
+  <String id="34664">Energiagömb</String>
+  <String id="34665">Energiagömb</String>
+  <String id="34666">Energiagömb</String>
+  <String id="34667">Energiagömb</String>
+  <String id="34668">Energiagömb</String>
+  <String id="34669">Energiagömb</String>
+  <String id="34670">Energiagömb</String>
+  <String id="34671">Energiagömb</String>
+  <String id="34672">Energiagömb</String>
+  <String id="34673">Energiagömb</String>
+  <String id="34674">Energiagömb</String>
+  <String id="34675">Energiagömb</String>
+  <String id="34676">Energiagömb</String>
+  <String id="34677">Energiagömb</String>
+  <String id="34678">Energiagömb</String>
+  <String id="34679">Energiagömb</String>
+  <String id="34680">Energiagömb</String>
+  <String id="34681">Energiagömb</String>
+  <String id="34682">Energiagömb</String>
+  <String id="34683">Energiagömb</String>
+  <String id="34684">Energiagömb</String>
+  <String id="34685">Energiagömb</String>
+  <String id="34686">Energiagömb</String>
+  <String id="34687">Energiagömb</String>
+  <String id="34688">Energiagömb</String>
+  <String id="34689">Energiagömb</String>
+  <String id="34690">Energiagömb</String>
+  <String id="34691">Energiagömb</String>
+  <String id="34692">Energiagömb</String>
+  <String id="34693">Energiagömb</String>
+  <String id="34694">Energiagömb</String>
+  <String id="34695">Energiagömb</String>
+  <String id="34696">Energiagömb</String>
+  <String id="34697">Hatcher</String>
+  <String id="34698">Darcy</String>
+  <String id="34699">Alaric</String>
+  <String id="34700">Alpha 1</String>
+  <String id="34701">Alpha 2</String>
+  <String id="34702">Alpha 3</String>
+  <String id="34703">Alpha 4</String>
+  <String id="34704">Alpha 5</String>
+  <String id="34705">Edison Trent</String>
+  <String id="34706">Krieg</String>
+  <String id="34707">Krieg</String>
+  <String id="34708">Missouri csatahajó</String>
+  <String id="34709">Tűz</String>
+  <String id="34710">Osiris csatahajó</String>
+  <String id="33331">1. küldetés — Berlin, Brandenburg előőrs</String>
+  <String id="32000">1. küldetés — Sigma-13, Magdeburg gázkitermelő hajó</String>
+  <String id="33332">1. küldetés — Sigma-8, aszteroidamező</String>
+  <String id="32100">1. küldetés — Berlin bolygó</String>
+  <String id="33333">2. küldetés — Omega-15, roncsvadászok</String>
+  <String id="33334">2. küldetés — Omega-15, találkozó a Büntetőkkel</String>
+  <String id="33335">2. küldetés — Omega-15, a kalózbázis ostroma</String>
+  <String id="32200">2. küldetés — Bismarck, Scharnhorst csatahajó</String>
+  <String id="33336">3. küldetés — Königsberg közelében</String>
+  <String id="33337">3. küldetés — Königsberg pajzsa megsemmisült</String>
+  <String id="32300">3. küldetés — Sigma-8, Starke állomás</String>
+  <String id="33338">4. küldetés — Berlin, Köln állomás</String>
+  <String id="33339">4. küldetés — Sigma-8, ugrólyuk Forbes felé</String>
+  <String id="32400">4. küldetés — München, Nortorf bolygó</String>
+  <String id="33340">5. küldetés — Forbes, a csempészek raktára</String>
+  <String id="33341">5. küldetés — Sigma-17, Omega-9 szállítóhajó</String>
+  <String id="33342">5. küldetés — Sigma-17, a kutatóállomás felrobbanása</String>
+  <String id="33343">5. küldetés — Sigma-17, Griffin csatahajó</String>
+  <String id="32500">5. küldetés — Forbes bolygó</String>
+  <String id="33344">6. küldetés — A Gömb közelében</String>
+  <String id="33345">6. küldetés — A Gömb, az első légzsilip után</String>
+  <String id="33346">6. küldetés — A Gömb, nomád zóna</String>
+  <String id="33347">6. küldetés — A Gömb magja</String>
+  <String id="33348">6. küldetés — Laboratórium</String>
+  <String id="32600">6. küldetés — New York, Pittsburgh bolygó</String>
+  <String id="33349">7. küldetés — Málta, csata Ironside ellen</String>
+  <String id="33350">7. küldetés — Omicron Minor, a szabotázs előtt</String>
+  <String id="33351">7. küldetés — Omicron Minor, a szállítóhajó elfogása</String>
+  <String id="32700">7. küldetés — Málta, Trinidad szabadkikötő</String>
+  <String id="33352">8. küldetés — Liberty őrjárata</String>
+  <String id="32800">8. küldetés — Avalon bolygó</String>
+  <String id="33353">9. küldetés — Sirius, vadászgépek őrjárata</String>
+  <String id="33354">9. küldetés — Sirius, ágyúnaszádok őrjárata</String>
+  <String id="33355">9. küldetés — Sirius, rombolók</String>
+  <String id="32900">9. küldetés — Omega-3, Yokohama állomás</String>
+  <String id="33356">10. küldetés — Xenók, a fő köd belsejében</String>
+  <String id="33357">10. küldetés — Xenók, a bázis közelében</String>
+  <String id="33000">10. küldetés — A xenók rendszere, Musashi csatahajó</String>
+  <String id="33358">11. küldetés — A Rend főhadiszállása, csata a Babylon állomásnál</String>
+  <String id="33359">11. küldetés — Bécs állomás, Rockford ellopta az ereklyéket</String>
+  <String id="33100">11. küldetés — Omega-7, Musashi csatahajó</String>
+  <String id="33360">12. küldetés — Az ASF főhadiszállása, csata a Bush erőd térségében</String>
+  <String id="33361">12. küldetés — Prometheus, a Logos csatahajó semlegesítése</String>
+  <String id="33200">12. küldetés — Sirius, Sprague bolygó</String>
+  <String id="33362">13. küldetés — A Gömb, Krieg életre kelt</String>
+  <String id="33363">13. küldetés — Omega-13, a gubó</String>
+  <String id="33364">13. küldetés — Omega-13, a második gubó</String>
+  <String id="33365">13. küldetés — Omega-13, a második gubó után</String>
+  <String id="33366">13. küldetés — Fekete lyuk</String>
+  <String id="33300">13. küldetés — Osiris csatahajó, a Gömb közelében</String>
+  <String id="45001">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Itt az ideje a naplózásnak! Ez a divatos dolog a szabadúszók között. Az űr veszélyes, a hajójuk darabokra robbanhat. Legalább egy személyes naplóval marad valami. A fekete doboz mellett marad, hogy valaki elolvashassa. Próbáljunk írni valamit. Egy jó kifogás, hogy megváltoztassam az életem, főleg, hogy jelenleg egy szállítóhajóval várom a dokkolást.</String>
+  <String id="45002">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Talán ennek a naplónak szüksége van egy háttérsztorira. Őszintén, úgy érzem, mintha egy alternatív valóságban élnék. Megdolgozod a farkadat. Ránézel a nevekre, arcokra, és azon tűnődsz, hogy egy másik valóságban a dolgok kissé mások voltak-e... Vigyen engem, Edison Trent. Az anyám, akit még sosem láttam, a fejébe vette, hogy egy elfeledett háború hőséről nevezzen el. Sokáig azt hittük, hogy ezek csak mesék. 50 évvel ezelőtt élt egy Edison Trent, volt egy társa, Juni, és egy King nevű ember támogatta őket. Aztán valaki ott, ahol születtem, ránézett, és azt gondolta: "Hé, úgy néz ki, mint az a hős a holoszobából". És engem is pontosan így neveztek el. Most mindenki csak erről beszél. Kiderült, hogy a hasonlóság valódi. Szóval, állandóan dupla elfogást és biztonsági ellenőrzést kapok, te vagy a srác? Én nem ő vagyok. Az lennék? Naná!</String>
+  <String id="45003">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Nem ez az első esélyem, hogy szabadúszó legyek. Ahonnan én jövök, majdnem mindenki a szabadúszókkal végzi. A barátom, Alaric és én egyenesen a repülőiskolába mentünk, de a karrierje gyorsabban ment. Tisztességes pilóták voltunk, de sajnos elvesztettem egy rakományt, és adósságba kerültem. Elakadtam Kaliforniában, hogy kifizessem. Mostanában alkalmi munkákat gyűjtök a helyi csapos számára. Egyszerű futás, alacsony fizetés, de stabil. Most, hogy az adósság végre rendeződött, megpróbálhatom újrakezdeni. És így Alaric újra kapcsolatba lép vele. Azt mondja, érdekes munkája van. Nem meglepő, hogy mindig is szeretett együtt dolgozni... mondjuk úgy, hogy "különleges érdekekkel". De ezúttal érdemes lesz, ígért nekem egy hajót. Egy régit, persze. De legalább repülni kell vele.</String>
+  <String id="45004">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A charter repülés igazi öröm. Volt néhány gyanús, büdös alak, aki mellettem ült. Valami kétes dologról beszélgetek. Remélhetőleg ők csak csempészek, és nem valami Dixie Gang-os üzlettársak. De úgy tűnik, tiszta a terep. Nincs kalóz közbeszólás. Még egy rendőrségi letapogatás sem.</String>
+  <String id="45005">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Magdeburg. Micsoda lyuk. Hogy lehet egyáltalán itt élni? Szerencsére nem maradok sokáig. Alaric azt mondta, a helyi bárban találkozunk. Lássuk, milyen munkája van.</String>
+  <String id="45006">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Alaric gyanúsan nagylelkű ma. Átadta azt a régi vödröt, amiről mindig beszélt. A nagybátyja vezette ezt az izét. A "Gran Torino" -nak nevezte, nem tudom, miért. Még annak idején is egy rakás volt, és most... nos. De a motor és a generátor működőképesnek tűnik. Repülni fog. Megnézem, hogy kell-e valami, amit le kell cserélni. Talán egy erősebb hajtóművet, hogy kompenzálja a gyenge motort. Ha ez az ereklye eljut Berlinbe, átkozottul szerencsésnek fogom tartani magam.</String>
+  <String id="45007">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Sigma-13. A repülés normális. Nincsenek kalózok, kereskedelmi útvonalak zümmögve, ugrókapuk aktiválva. De Berlin megközelítése... valami nem stimmel. Terrorelhárító akció folyik. Mindenkit letapogatnak, megvizsgálnak. Tiszta vagyok, de még mindig nyugtalanító. Mi van, ha rám kennek valamit? Bizonyítsd be, hogy nem vagy Himalája Állomás.</String>
+  <String id="45008">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+És ott vannak a terroristák! Agresszív banda. Valamilyen oknál fogva, darabokra robbantottak egy egész cirkálót. És egy helyi nagyágyú vezeti őket. Vajon mi lehet a célja? Annak a cirkálónak teljes katonai legénysége volt. Ha előléptetni akarja magát, nem a "köszönöm" az, amit kapni fog. A terveinek mélyebbre kell hatolniuk.</String>
+  <String id="45009">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Megtaláltam a két fickót, akiket Bismarckba kell kísérnünk. Elég illedelmesnek tűnik. Rendszeres kereskedők. Az idősebbik kicsit dadog, de alig észrevehető. Nem láttam túl sokat Berlinből. Hatalmas ipari bolygó. Ne feledjétek, az itteni árak talán megérik, hogy vegyetek ipari felszerelést, hogy később máshol is megforduljanak.</String>
+  <String id="45010">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Beszéltünk a terroristáról, Dietrich-ről, és nem vagyok okosabb. Szörnyen agresszívnek tűnik egy "ellenzéki alakhoz" képest, de megkértek, hogy maradjak ki a helyi politikából, szóval megteszem. Ami jobban zavar, hogy a Corsairs ilyen mélyen működik a magtérben. Ez rossz jel.</String>
+  <String id="45011">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A vádjaink teljesen őrültek. Azt mondjuk: "Menjünk a kereskedelmi sávba. Biztonságos, vagy legalább gyorsan segítséget hívhatunk. 'Egyenesen az aszteroida mezőbe mennek! Vagy halkan hallgatnak a rakományukról, vagy tudják, hogy valaki várja őket Stark felé menet. A vicces az, hogy valaki az aszteroidákban várt. Elég meleg volt odakint, és az előőrs túl messze volt. De visszatartottuk őket, bár azt hittem, hogy a hajóm generátora bármelyik pillanatban feladja. Kitartott. Előre.</String>
+  <String id="45012">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Alaric üzent, hogy hiba volt Lutz-ot a rendőrségre küldeni erősítésért. Nem értek egyet. Lutz hajója jobban néz ki, mint az enyém, de a fickó szart sem tud repülni. Jobban féltem, hogy megver valakit, vagy gyorsabban felrobban, mint én. Adelmar jól van, van páncélja. De a legrosszabb mögöttünk van. Remélhetőleg. Mostantól a rendőrségnek mindenhol ott kell lennie. Senki sem olyan hülye, hogy fényes nappal támadjon. Kivéve, ha a terrorista haverjai újra felbukkannak.</String>
+  <String id="45013">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A konvoj megérkezett. A Bismarck bárban beszélgettem az emberekkel. A fizetés tisztességes volt, mindent figyelembe véve. Még mindig kíváncsi vagyok, mi volt a rakományuk. Lutz nem szerette a hajómat. Meg kéne tanulnia először a sajátját repülni! És kritizálja? Egyetértek Alaric-kal, hogy a vödröm sem sok. A lényeg, hogy ne felejtsük el, most már frissíthetem a hajó alkatrészeit. A generátor gyenge, de tudok egy jobbat. Ugyanez a pajzs. Meg kell próbálnom. De ne feledd, a generátor a hajó szíve. Ha rácsapok egy puccos motorra vagy pajzsra egy gyenge generátorral, nem jutok messzire a boldogsággal, szóval okosnak kell lennem a felszereléssel. Kifosztottam pár darabot azokból a kalózokból. Talán van benne valami használható. Csak előbb meg kell javítanom.</String>
+  <String id="45014">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Repülök, törődöm a saját dolgommal, amikor kapok egy furcsa üzenetet egy Wilhelm nevű fickótól. Egy Rheinland-i csatahajón akar munkát adni. Akkor a katonaság. És a hadsereg jól fizet.</String>
+  <String id="45015">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Ez a Wilhelm valamiféle kísértet. Játszik, törli az üzenetet a PDA-mból. De a munka egyszerűnek tűnik. Találj valamit, valahol, és hozd vissza Wilhelm-nek. Van egy informátor, aki tudja, hogy mi és hol. Az a dolgom, hogy titokban tartsam a Rheinland-szignijét. Nem lehet túl nehéz.</String>
+  <String id="45016">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Bányászati közösség. Ma aszteroida-krakkolást játszunk. Ezek a helyőrségek mindig átugráltatnak karikákon. Nem enged dokkolni, amíg nem hozol egy platina darabot. Elég egyszerű. Szét kell robbantani egy aszteroidát. Ha a HUD-m helyesen jelöli meg, addig üsd, amíg a platina mag ki nem ugrik. Akkor dokkolhatsz a bányász bárkával. Még mindig nem értem, miért csinálják ezt. Valószínűleg egy teszt, egy "bizonyítsd, hogy nem vagy komplett idióta" csekk. Távol tartja a csőcseléket. Ugyanaz a történet minden közösségi gázbányászról, hulladékfeldolgozóról. Akkor is. A hackelés sokkal érdekesebb. Feltörsz egy helyi panelt a jobb színű blokkok aktiválásával. A legkönnyebb, az én könyvemben, megtalálni egy kulcsot egy roncsban egy aknamezőn belül. Kevesen tudják, hogy a kulcs megjelenik a HUD-ján. Nagy hatótávolságú letapogatás, célpontok "T" -vel, megtalálni a vadászt egy kék komponenssel, odarepülni hozzá, megragadni a kulcsot, majd dokkolni a helyi bázison. Hallottam már kétségbeesett szabadúszókról, akik manuálisan ellenőriznek minden roncsot. A hírek szerint egy csapat fekete ásót felrobbantottak a bányák az "ásatásuk" alatt.</String>
+  <String id="45017">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Tipikus hacker típus laptoppal. Ez a mi Jacobo-nk. De igazi informátornak tűnik, és Wilhelm neve felkeltette a figyelmét. Gyorsan összepakolta a felszerelését, és elvezet a megfelelő harctéri roncsokhoz. Mozgás!</String>
+  <String id="45018">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Nem sokat törődött Jacobo megjegyzésével, miszerint Wilhelm szeret távol ülni, és hagyni, hogy mások végezzék a piszkos munkát. A munka mocskos volt! Motor iszappal tömve, mert a dögevők találkoztak velünk! Rengetegen vannak. De szétszórtam mindet. Megtaláltam a megfelelő hajót, elővettem a fekete dobozát, és most elviszem Wilhelm-nek. Jacobo kérte, hogy tartsam meg a kapcsolatomat a jövőbeli munkahelyeken. Ígéretesnek hangzik. Így működik a hálózat!</String>
+  <String id="45019">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Wilhelm fogig volt fegyverkezve, amikor találkoztunk. Egy teljes Rheinland katonai század, harcra készen. És okkal találtak valamit azon a fekete dobozon. Wilhelm felajánlott egy helyet az akcióban. Haboztam... De... Networking, igaz? Segítség most, kap dupla fizetést később. Szóval benne vagyok. Lássuk a Rheinlandereket akció közben.</String>
+  <String id="45020">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Rajtaütöttünk néhány raktáron. Egy csomó Corsair, szétszóródtak, mint a csótányok. Leszedtük a sültkrumplit, de egy nagy szállító elmenekült. Elcseszettnek tűnik. De Wilhelm nem bolond, egy felderítőt küldött a szállító után. A felderítő sikeresen követte, és talált egy bázist. Igen, csak így, egy Rheinland-i rendőr kiabál, 'Bázis! Látok egy bázist! "Mindannyian összegyűltünk, hogy támogassuk.</String>
+  <String id="45021">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A Corsairéknek szilárd bázisuk van itt. Puskaporokkal vonszoltam, és az volt a dolgom, hogy kiiktassam őket. Rengeteg ellenség, sűrű tornyok, nehéz tornyokkal. De megtartottuk. Wilhelm emberei torpedókat indítottak, és kozmikus porrá változtatták a bázist. A folyosók nem fogják zavarni az embereket ebben a rendszerben egyhamar. Küldetés teljesítve, azt hinné az ember. De Wilhelm megkért, hogy menjek vissza Scharnhorst-ba. Nem látom okát, hogy nemet mondjak.</String>
+  <String id="45022">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Scharnhorst-on egy teljes Rheinland Admiral Reichmann üdvözölt minket. Egy igazi nagykutya. Kopasz, beoltott idegi interfésszel. Valószínüleg valós időben adja ki a parancsokat az admiralitásának. Nagyon kedves volt, és a végén még Wilhelm-nek is azt mondta, hogy duplázza meg a fizetésem. Milyen édes! A hálózatépítés kifizetődő. Ha így megy tovább, nem csak egy Rheinland szabadúszó leszek, hanem tábornagy is! Miért nem? Ki az utolsó tábornagy? Senki? Akkor én leszek az első!</String>
+  <String id="45023">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Wilhelm újra jelentkezik. Felajánlok egy másik küldetést, ezúttal egy szokatlan helyen. Sigma-8 rendszer, Stark állomás. Valami érdekes készül.</String>
+  <String id="45024">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Wilhelm mutatott be a helyi honcho katonának, Hasslernek. Megtalálták Dietrich-et, és azt tervezik, hogy megrohamozzák a jelenlegi bázisát egy elhagyatott állomáson, amit Königsbergnek hívnak. Soha nem hallottam róla. Hallottam a Regensburg romokról. Rheinland egyszer csúnyán összeveszett a Kusarikkal. De Königsberg nem pusztult el, Dietrich most költözött ide. Az a dolgunk, hogy kifüstöljük.</String>
+  <String id="45025">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Kiderült, hogy egy egész Rheinland flotta van itt, egy csatahajóval! Nem rossz, ez egy nagy léptékű művelet. Hassler és én leszünk a mobil csapat. Próbálja megzavarni az állomást, mielőtt a flotta megérkezik. Őszintén, ez elég veszélyes munka. Remélem, nem csak ágyútölteléknek béreltek fel egy szabadúszót. De mikor is volt ez másképp?</String>
+  <String id="45026">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Hasslernek van egy szép eszköze, ami aktiválta az ugrást Königsbergbe. Vajon honnan szerezte? Vicces lenne, ha ugyanaz a rakomány lenne, amit Adelmar-ral kísértünk. De ez túl sok véletlen. Mégis, egy ilyen szerkentyű jól jöhet egy nap.</String>
+  <String id="45027">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+És ott van Königsberg. A rendszer védelmezőin keresztül kellett harcolnunk, hogy az ellenség tudja, hogy itt vagyunk, és feltölti a pajzsot. Königsberg pajzsa hatalmas. Vajon miért olyan hatalmas? Egy egész hadiflottát és néhány konvojt is elfér benne. Valószínűleg ezért olyan nagy a pajzs. Ez az ereje és gyengesége. Az első szakaszban a pajzs még mindig gyenge, és megtámadhatjuk a generátorait. Az Egyes Generátor felé tart, míg egy másik csapat a Kettes Generátorhoz. Dietrichnek rossz napja lesz.</String>
+  <String id="45028">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Kiiktattuk az első generátort, de Dietrich nem volt olyan könnyű, mint... Mindig is őrült cselszövő volt, ezért csapdát állított, és kiiktatta a második csapatunkat. Vicces, hogy a pletykákból úgy tűnik, Hasslerrel haverok voltak. Szerencsére Hassler nem akar disszidálni, ezért iderepülünk, hogy befejezzük a munkát. Egy csomó Corsair és Dietrich embere vár, de szétszórjuk őket, függetlenül attól.</String>
+  <String id="45029">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A generátornak annyi! És jön Wilhelm Reichmannnel. Amíg a pajzs nem működött, felmostuk a Corsairs-t, aztán elkezdődött a verseny. Az egész Königsberg helyőrség minden irányba elmenekült, beleértve Dietrich-et is. Az a dolgom, hogy elkapjam ezt a terroristát. Egy ponton, Dietrich megütötte a féket, megpördült, és ránk támadt. Eközben a csoport egyik szállítója folytatta. Nagyon furcsa, de Dietrich a legfontosabb. Van egy ideiglenes szuper-mega-pajzsa, szóval át kell törnünk. Amíg sebezhető, még mindig károsíthatom a hajó alkatrészeit. Üsd ki a spoilert, és elveszti a tornyot és a aknavetőt is. Így sokkal könnyebb lesz neki befejezni. Próbáljuk meg.</String>
+  <String id="45030">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Dietrich-nek vége! A csicsás védelmi rendszere nem mentette meg. De Reichmann egyértelműen boldogtalan volt, hogy az a szállító megszökött. Hasslert megrágták, és mi mind a szállító után gyalogoltunk. Nem hiszem, hogy elkaphatjuk, mert olyan sokáig voltunk Dietrich-csel, és senki sem tervezte, hogy elkapják a teherszállítót. Hiba volt!</String>
+  <String id="45031">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Igazam volt, a szállító megszökött. Most egy helyi bázis felé tartunk. Igen, egyenesen a kalózokhoz repülök. Hassler kapcsolatai nagyon jók, ha még a kalózok is félnek tőle.</String>
+  <String id="45032">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Ennyit a hálózatépítésről. Küldetés teljesítve, Dietrich halott. Hős lehetnék. De emiatt a szállító miatt, nem is tervezik, hogy a teljes összeget kifizetik nekem. Adtam mogyorót, és Hassler megígérte, hogy elintézi. Hadd intézze el ő, mert úgy tűnik, megint átvertek. Őszintén szólva, kezdem elveszíteni a hitem ezekben a kedves és gyengéd admirálisokban. Kapcsolatba kell lépnünk Alarickal, és érdekesebb munkát kell keresnünk. Már nem biztos, hogy sikeres karrier lesz Rheinland-ben.</String>
+  <String id="45033">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Bejövő üzenet Jacobótól. Sürgősen segítséget kér, a müncheni rendszer egyik bolygóján van. Máris megyek. Zaklatottnak tűnt. Ez furcsa.</String>
+  <String id="45034">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Most már értem Jacobo pánikját. A hatóságok megfigyelés alatt tartják. Amikor beléptem a bárba, tele volt Rheinland katonasággal. Sikerült megtalálnom Jacobót. Könyörgött, hogy segítsek neki kijutni Rheinland-ből és átadni néhány fontos dokumentumot. Viszonylag, de beleegyeztem. Fizetést ígért, és nem akartam, hogy a gyerek lógjon. Remélem, át tudunk csúszni a járőrökön.</String>
+  <String id="45035">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Jacobo egy született öngyilkosság. Vett egy Dromework-ot! Értem a logikáját. A régi hajója veszélybe került, és ez egy csendes, valótlan szállítmány. De legalább vehetett volna egy harcost!</String>
+  <String id="45036">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Énekeljük a dalunkat. Jacobo bolondságában úgy döntött, hogy nem megy Kusari-ba, hanem egyenesen a Rheinland űrbe vezet minket. Egyetértek, hogy a Honshu-i ugrókapukat lehet, hogy figyelik, de meg kellett volna győznöm, hogy keressen egy ugrólyukat. Ehelyett majdnem azonnal elkaptak minket Bismarck közelében. Egy Kreitmeier nevű fickó egyenesen a Köln állomásra kísér minket. Remélhetőleg nem a bitófára. Bár már semmi sem lep meg.</String>
+  <String id="45037">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Igen, az akasztófa volt! Szerencsére Hassler és Alaric felbukkant és kiiktatta a kíséretünket. Kár, hogy meg kellett semmisítenünk a régi Wotan csatahajót. Egy örökkévalóságig tartott, mire rájöttem, hova lőjek. A HUD jelzők nélkül egész nap ott lettem volna.</String>
+  <String id="45038">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Majdnem megszabadultunk Bismarcktól. A repülés alatt Hassler mesélt egy összeesküvésről, ami elrendelte, hogy tartóztassanak le vagy tartóztassanak le mindenkit, aki részt vett a Königsberg akcióban. Hassler megneszelte, és lenyomozta Alaric-ot. Eljöttek Kölnbe, tudván, hogy megtalálnak. Jó időzítés, különben a fekete dobozomat keresnék ezzel a farönkkel!</String>
+  <String id="45039">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Rajtaütés! A Sigma-8-on egy Rheinland-i cirkáló és kísérete várakozott! Most ki kell vennünk. Igen, ezt tanították nekünk a repülőiskolában. Célozd meg a gyenge pontjait, a tornyokat és a motort. Gyorsan le fog esni! A HUD megjelöli őket, de gyakran könnyebb kézzel célba venni. Akkor még a rakéták is oda mennek, ahova kell!</String>
+  <String id="45040">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Cruiser eltűnt, majdnem legyőztük őket. De aztán a Rheinlanders elfogta Jacobo-t. Tudtam, hogy Dromedia egy lyukas vödör! Sajnos Jacobo helyesen cselekedett azzal, hogy lemásolta a hajóm számítógépét. Hassler reakciója a hírekre... túl nyugodt volt. Azt hiszi, hogy ezek ugyanazok a dokumentumok Dietrich fuvarozójától? Lehet. De most már nincs visszaút. Ha megállok, a hadsereg gyorsan elkap. El kell jutnunk Liberty-be, méghozzá gyorsan.</String>
+  <String id="45041">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Most Forbes-ban vagyunk, a Corsairs zaklat minket az út során, aztán Hassler a funky eszközével küldött minket Liberty-be egy aktivált ugró lyukon keresztül. Hassler maga nem akart jönni, ami furcsa, de remélem, rendbe jön. Most már az ő dolga. Forbes-ban kapcsolatba léptünk Jacobo adataival, egy Hatcher nevű emberrel. Meghívott, hogy találkozzunk a Planet Forbes bárjában. Nem mondhatok nemet!</String>
+  <String id="45042">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A Jacobo halála miatti szomorúság ellenére, az út megérte. Messze vagyok Rheinland-től és a "relatív biztonságától", és Alaric-tól, és jól megfizettek a futásért. Először még tetszett is, de aztán megkérdeztem Alarictól, miért vigyorog. Kiderült, hogy Hatcher egy helyi hírszerző ügynökségnek dolgozik! Egy másik cselszövő, mint Wilhelm. Szerencsém van, hogy egy poklot megúszok, azt hiszem, békésen tudok élni, és egy újabb manipulátor mester tapad rám. De Alaric esküszik, hogy Hatcher egy nagyon titkos ügynökségnek dolgozik. Talán köze van a Rendhez az Edison Trent történetekből? Bár mindenki azt mondja, hogy a rend aranykora lejárt, most már csak egy név a régi mesékben. Vagy talán nem. Az idő majd megmondja.</String>
+  <String id="45043">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Hatcher újra jelentkezik. Azt mondja, tanulmányozta a dokumentumokat, nagyon jók, de az emberei túl sűrűek ahhoz, hogy felfogják a teljes képet. Szóval azt akarja, hogy találjak valami agyas tudóst, aki mindent megért. Legalább most már tudom, kinek dolgozik. Ez nem a Rend, hanem valami szövetségi biztonsági iroda. Igen, még a Liberty Security sem. De talán még mindig kapcsolódik a Rendhez? Meglátjuk. Hatcher biztosított róla, hogy az ASF jelvénye bármelyik ajtón bejuttat, ha baj van. Ezúttal legalább nem kell terroristákat ölnöm, a küldetés egyszerűnek és vonzónak hangzik. Egy próbát megér.</String>
+  <String id="45044">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Első útlezárás. Detroit állomás, ahol dokkolnom kell, le van zárva. Nem kapok engedélyt. Hívtam Alaricot, hogy segítsen. Azt javasolta, hogy menjünk a kalózokhoz, hogy kiderítsük a kulcsot. Elmentem a Montgomery Depotba. Álmos hely. Valaminek ott kell lennie.</String>
+  <String id="45045">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A Montgomery-n találtam egy drogost, aki mindent tud a kulcsokról. Úgy tettem, mintha egy zacskó fűszert hagytam volna Detroiton, és át kellett mennem a biztonsági szkenneren, hogy visszaszerezzem. A drogos kedvesen megadta a haverjai rejtekhelyének koordinátáit. Megkönnyíti a dolgokat. A kérdés az, mennyire gonoszak ezek a haverok?</String>
+  <String id="45046">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+És a haverok nagyon gonoszak voltak! Kiderült, hogy a drogos haverjuk már korábban is elcseszte. Nem örültek, hogy látnak, de Hatcher maga jött el, és felajánlotta, hogy segít a kalózokkal. De még meg kell szereznem a kulcsot. Egy csempészárut látok itt. Hogy feltörjem, fel kell robbantanom az ajtaját. Először lőjenek ki három raktárat a bázison, aztán repüljenek a magba, és robbantsák fel. Nincs más választásunk, csináljuk.</String>
+  <String id="45047">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A mag felrobbant! Megvan a kulcs. Elrepült Hatcherrel Detroitba. Azt hiszem, átmentem ezen a kis alkalmassági teszten. Nem értette a célzást, de jegyezzük fel, hogy túlhajszolták. Most már csak meg kell találnunk a tudóst, és el kell juttatnunk a dokumentumokhoz, hogy megvizsgálhassuk.</String>
+  <String id="45048">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Az ASF jelvény tényleg működik! A helyi csapos nehéz volt, de egy pillantás a jelvény, és kiöntötte mindent professzor Mandrake. A professzor a Clarke állomáson lakik Sigma-17-ben. Szomszédos rendszer. Kapjátok el Hatchert és indulás!</String>
+  <String id="45049">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Déjà vu érzés, és fekete macskák futnak el mellettem. Clarke Állomás le van zárva! Ki kell találnunk, hogy jutunk be. Akkor segélyhívást kaptunk egy szállítmánytól, ami egy közeli rajtaütésbe került. Megyek segíteni. Nem tudom, hogy ez segít-e Clarke-nak, de egy fickó megmentése a helyes döntés!</String>
+  <String id="45050">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Bingó! A szállító hajlandó segíteni a dokkolási engedélyben. Most már csak Clarke-hoz kell kísérnünk. A hálózatépítés, a kedvesség és a lovagiasság mindig kifizetődő. Nem kell mindig fegyverrel hadonászni.</String>
+  <String id="45051">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Fogalmam sincs, mi folyik itt, de a szállítmány valami rosszat hozott az állomásra, és az a pokolra jutott! A roncstelepek mindenhol ott vannak, és a mentőkabinok csapdába estek a roncsok között. Remélem, Mandrake elérte a kabint! Egyszerű feladat: robbantsd fel a törmeléket, szabadítsd ki a tartályokat, és juttasd be őket a raktérbe. Szerintem meg kellene próbálnunk megmenteni az összes tudóst, nem csak Mandrake-t.</String>
+  <String id="45052">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Most már értem, miért aggódott Hatcher a Liberty-i érdekellentétek miatt. Megpróbáltak elfogni és letartóztatni! Most már értem, miért a Szövetség Biztonsági Irodája. Mert a Liberty le se szarja! Nem hiszem, hogy köze lenne a Rendhez, ha rongyként kezelnék. Hála a nomád isteneknek, a Rheinlanderek megmentettek. Ahogy meg akartak bilincselni, a Rheinland-i hajók szétbomlottak, és megpróbáltak megölni. És mivel én is a Liberty pilóták szaftos célpontja voltam, nem akartak elengedni. Amíg mi a Rheinlanderekkel harcoltunk, Tilton parancsnok kapott egy hívást a feletteseitől. Ez azt jelenti, hogy az ASF-nek van egy kis befolyása, ezért Hatcher sürgősen utasított, hogy tűnjek el, mielőtt Tilton meggondolta magát. Teljesen egyetértek.</String>
+  <String id="45053">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Tehát az ASF-nek mégis köze van a Rendhez. Jobb, ha maradványnak nevezem, bár a mai nap után szánalmas maradványnak. Úgy érzem, még Rheinland-ben is, a hírszerző ügynökségeknek több befolyása van, mint az ASF-nek Liberty-ben. De még mindig össze vannak keverve Nomádokkal, műtárgyakkal és idegen dolgokkal. Őszintén szólva, még nem értek sokat, de kaptam fizetést. Megint bebizonyította, hogy a névrokonomról szóló mesék nem viccesek. Ez biztató, de sosem vettem észre, hogy milyen életveszélyesek lesznek ezek a kalandok.</String>
+  <String id="45054">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Hatcher újra kommunikál. Azt hiszem, megoldották a dolgokat a tudósaikkal. Meghívott a Pittsburgh bolygóra a manhattani rendszerbe.</String>
+  <String id="45055">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A Pittsburgh bárban nem csak Hatchert találtam, hanem Alaricot is. Azt javasolta, hogy zárjunk le egy 'Gömböt', hogy a Rheinlanderek ne tehessenek túl veszélyes dolgokat az idegenekkel. Hajlok rá, hogy egyetértsek; ez egy Rheinland expedíció volt, ami a Nomád problémáját okozta. Eddig minden rendben.</String>
+  <String id="45056">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Hatcher úgy hazudik, mintha lélegezne. Először is, ez csak egy egyszerű "zárd be az ajtót" meló volt. Megváltoztatta a dallamot, és újra nindzsát és bérgyilkost játszunk. Ezúttal nem csak egy bérgyilkosról van szó, hanem egy nagyon veszélyes álcázó eszközről is, át kell csúsznom a Rheinlanders hordáin, és a pokol tudja hol kell megölnöm a pokol tudja kit. Alaric szerint ez egy nagyon jövedelmező akció, azt hiszem, túl vagyunk a célon. Őszintén fontolgattam, hogy összepakolok, de Alaric kedvéért, nem megyek el. Hatcher már így is túl sok titkos információt adott át nekünk, így az egyetlen út előre vezet. A pénz, amit felajánl, csillagászati. De nem vagyok biztos benne, hogy megérem, hogy begyűjtsem.</String>
+  <String id="45057">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Egy nagyon hátborzongató rendszerben vagyunk. Az információ szerint Hatcher Alaric-nak adta, be kell lépnünk néhány idegen kockákból készült furcsa gömbbe. Úgy néz ki, mint egy ősi fáraó sírja. Van egy piramis, egy átjáró a belső kamrába. Csakhogy ezúttal a piramis bejáratát egy rainlandi tömeg őrzi. Hatcher azt javasolta, hogy speciális "stratégiákat" alkalmazzanak előre megtervezett módon a nehéz helyzetek kezelésére. De mindig megpróbálhatom a nyers erő megközelítését. Például, itt járőröznek. Ha elkerülöd az őrjáratokat, gond nélkül megúszhatod. Öt járőr összesen. Egy a Gömb belsejében, kettő a Hamburg Hajógyár körül, kettő az alagúton járőrözik a Gömbbe.</String>
+  <String id="45058">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Átjutottunk az alagúton. Ez a hely egyenesen hátborzongató. Reszket a hideg ezektől a hatalmas idegen szerkezetektől. Megtaláltuk a Rheinland labort, de először meg kell ölnünk Professzort. Hosszú az út befelé. Ez a munkám, míg Alaric kitalálja, hogyan hatoljon be a labor pajzsába.</String>
+  <String id="45059">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+És most a hősiesség. Nomádok! Sok Nomádot. Valamiféle maggal hemzsegnek, és emiatt a mag miatt a helyi védelmi rendszer nem enged tovább. Micsoda kellemetlenség. Feltölthetek és felrobbanthatom a nomád hajókat, vagy használhatok egy stratégiát. Van lent egy generátor, ami meggyengíti a nomádokat. Csak ne keveredj bele magam az energiakibocsátásba. Amikor megtámadjuk a magot, ne feledjük, hogy több Nomád hajót tud ivartalanítani. Minél gyorsabban elpusztítom, annál kevesebbet kell harcolnom.</String>
+  <String id="45060">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Seed megsemmisült, ideje továbblépni. Az átjáró nyitva van, és a célhoz kell vezetnie. Vajon mi lehet a Gömb magjában? Hatcher adatai szerint két helyőrség van. Az egyik ház, a másik az asszisztenseié. Ha elijeszteném, biztosan küldenének segítséget. Itt túl vastag a fal a vészjelzéshez. Meg kell akadályoznom, hogy az asszisztens elérje a barátait, vagy Alaric-kal nem lesz időnk kiüríteni a labort. Cselekednem kell. Ha kell, bármikor visszaeshetsz egy stratégiára.</String>
+  <String id="45061">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Bérgyilkos küldetés teljesítve. Ideje újra összeállni Alaric-kal. A mag most már csendes. Nem egy lélek... csak egy furcsa gömb alakú dolog, lézerrel körülvéve.</String>
+  <String id="45062">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Elhagytuk a labort. Alaric gyorsan elhelyezte a tölteteket, én pedig megragadtam az ereklyéket. Egy furcsa kulcs és a híres Proteus Tome. A kulcs nyilvánvaló, hogy kinyitotta a gömböt. De miért a kötetet? De ez egy értékes műtárgy, és felrobbantottuk a labort, szóval nem kockáztatok. Megtartom. Hatcher örülni fog.</String>
+  <String id="45063">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Azt hittem, a küldetésnek vége, de nem. Riasztás a bejövő ellenséges torpedók bombázóiról. Fel kell szerelni hajós diszruptorokat vagy bármilyen rakétát. Könnyen fel tudják robbantani a torpedókat.</String>
+  <String id="45064">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Furcsa dolgok történnek. Eltávolítottuk a torpedókat, de a Missouri még nem hagyhatja el a Gömböt. Parancsot kaptam, hogy távozzak a Delta Csoporttal a saját hatalmamban, hogy ne veszítsük el az ereklyéket.</String>
+  <String id="45065">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Elkaptam... Végeztünk.</String>
+  <String id="45066">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Hosszú távollét után vissza a naplóba. Egy egész sor esemény történt. Találkoztam a Renddel. Mint fogoly. Csoda történt. De sorrendben: először elkaptak minket, hogy elhagytuk a Gömb rendszert. Valami Nabukodonozor nevű csatahajó. Beszálltak a hajónkba, bedobtak egy cellába. Aztán megjelent egy Sid kapitány, aki azt állította, hogy kettős ügynök. Ruhákat adott nekünk, és hagyta, hogy a hajómon hagyjuk, de megtartotta a leleteket. Különben lebukna. Még mindig jobb, mint örökre eltűnni. A Delta Csoport nem nyűgözött le. Nem csak, hogy nincs jutalom, most már én vagyok a persona non grata. Ha visszatérek Liberty-be, élve megnyúznak. Szóval tennem kell valamit. Szedd össze a leleteket, és vidd el Hatchernek. De hogyan? Nem tudom, hol vannak. Ezért most helyi állásokat vállalok, és krediteket gyűjtök. Kaptam egy újabb bérletet Bill Ironside-tól. Ha jól emlékszem, egy féllegális Liberty PMC-nek dolgozik. De ők is a Szabadság ellenségei, szóval ne aggódj. Öld meg, és fizess érte!</String>
+  <String id="45067">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Igazuk volt, hogy nem bíztak a szabadtéri bárokban, különösen a Edge Worlds-ban. Mogyorót fizettek azért a Bill Ironside slágerért. Szinte nem is érdemes említeni. Épp azon voltam, hogy a kocsmárosnak adjak egy szeletet, amikor egy Rockford nevű fickó kapcsolatba lépett velem. Azt mondja, az ASF-től van, és segíthet visszaszerezni a leleteket. Megbízhatok benne? Fogalmam sincs, de nincs más választásom. Vagy ez, vagy semmi.</String>
+  <String id="45068">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Ez a Rockford egy helyi szupersztár. Amint beléptem a máltai bárba, a bérgyilkosok nem miattam jöttek, hanem Rockfordért! Még egy kicsit, és elkezdték volna kínozni az infót. Aztán Rockford besétál, mindenkit a pokolra repít, és azt mondja: "Repüljünk!" Mi mást tehettem volna?</String>
+  <String id="45069">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Ez non-stop akció. Elszórtunk egy rendőrséget Málta pályáján, és az Omicron Minor felé tartottunk. Rockford szerint az ereklyék ott vannak. Az Omicron Minor-ban bombákat adott, hogy szabotáljam a Tortuga Bázist, ahol az ereklyéket tárolják. Fura bombák. Hatalmas robbanási sugár, szóval el kell helyeznem őket, és olyan messziről kell felrobbantanom, amennyire csak lehet. Jobb, ha teljesen elhagyod a bázist, különben a robbanás engem is megöl.</String>
+  <String id="45070">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Rockfordnak igaza volt. Tortuga konvojt küldött, hogy átszállítsák a leleteket egy közeli bázisra. Épp időben érkeztem. De ez valami szupermodern szállítmány. Egy EMP ágyút lő ki, és erős pajzsa van. Közel kell maradnom, hogy túlterheljem a generátort. Veszélyes, de nincs más választás. Ha elrepülök, a generátor újraindul.</String>
+  <String id="45071">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A munkának vége. A Proteus Tome az enyém, és Rockford elvette a Nomád kulcsot. Rockford szerint van egy közeli bázisa Omega-13-ban. Ott kilélegezhetünk, és kitalálhatjuk, hogyan juttassuk el az ereklyéket az ASF-hez.</String>
+  <String id="45072">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Élek? Még egyszer, úgy közelítem meg ezt a naplót, hogy azt hiszem, a történetem valami csoda által folytatódik. Rockford nem volt ASF ügynök. Egyszer úgy döntött, hogy megöl, de megmagyarázhatatlan módon, az egyik műtárgy, amit aktiváltam és teleportáltam a Szíriusz szektoron keresztül az utolsó pillanatban. Fogalmam sincs, hogy működik. De most, úgy tűnik, Bretoniában vagyok. Van egy csatahajó a közelben, talán az emberek segíthetnek.</String>
+  <String id="45073">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A walesi csatahajón találkoztam Darcyval. Megígérte, hogy segít megtalálni az ASF-et, feltéve, hogy a Proteus Tome valódi. Igazolásra, van egy cafka dílere az Avalon bolygón. Oda tudok menni, bár vehetnék egy másik hajót ennek a hadihajónak a dílerétől. Olcsó, de jobb, mint a mostani. És a furcsa teleport mellékhatásai nélkül.</String>
+  <String id="45074">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Igen, a szemét díler ismeri a cuccait. A gyűjteménye elképesztő. Jabba megerősítette, hogy a köcsögök hitelesek, de Darcynak nem tetszett a reakciója. Vajon miért? Most már biztosan tudja, hogy nem hazudtam.</String>
+  <String id="45075">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+És ez az oka Darcy szenvedésének. Jabba emberei az űrben vártak ránk. Bár ezúttal úgy tűnt, Darcy boldogan letartóztatja Jabba-t, és kísérettel viszi el. Azt hiszem, Jabba egy tüske volt a hatóságok oldalán, és én adtam nekik a mentséget. Remélem, nem árverezik el a gyűjteményét. Talán egy múzeumot. Valami olyasmi.</String>
+  <String id="45076">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Darcy hívott. Meetup az Avalon bolygón. Remélem, megtalálta a módját, hogy segítsen kapcsolatba lépni az ASF-el.</String>
+  <String id="45077">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Darcyt az Avalon bárban találtam. Két érdekes figurát mutatott be: Caitlin hercegnőt és Brighton admirálist. A hercegnő furcsának tűnik, mintha nem érdekelné, mit csinálunk. De Brighton beszélt nekünk a helyi terroristákról, akik tiltott rendszerben tevékenykednek. És ez a rendszer kapcsolódik a Rendhez és az idegenekhez. Ezért neveztek engem "Rendszakértő" -nak. Mióta? De nem bűn megtagadni? Kiváló fizetést ajánlottak "keresők őrzői" alapon. Bármit is találunk, nagy összeget kapok.</String>
+  <String id="45078">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Tau-44 okkal hátborzongató. Csak egy terrorista bázis maradványait és egy elhagyatott labort találtunk. Tanulmányoztam... egy lemezt? Egy hatalmas lemez, ami szerintem egy Nomád Kaptár. A Kaptár bejáratánál, Darcy és én rábukkantunk egy Liberty őrjáratra. Azonnal elindultak, semmi figyelmeztetés. Ezután azt a parancsot kaptuk, hogy hatoljunk be a Kaptárba. Voltam már a Gömbben, és eléggé megijedtem, de ez egy teljesen más szint. Ha a nomádoknak itt kellene lenniük, sokan lehetnek.</String>
+  <String id="45079">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Ez az egész küldetés tiszta őrület. Csak most érek a hajónaplóhoz, miután elhagytam Ozirist. Beléptünk a Kaptárba, ott találtuk Tiltont, aki elfogott minket, és istennek képzelte magát. A Kaptár magjára lőtt a cirkálójából, láncreakciót váltva ki, ami elpusztította a Kaptárt, Tiltont és a bandáját. Darcyval alig menekültünk meg a bőrünkkel. Odakint egyre rosszabb lett a teljes Liberty flotta, míg Brighton megérkezett, hogy segítsen nekünk. Megpróbáltuk megállítani a Kaptár pusztulását, de a láncreakció felerősödött és megbénította Brighton hajóját. Mindenkit evakuálásra utasítottak, de Brighton úgy döntött, hogy a hajójával marad, és hősként halt meg. Darcy le volt sújtva, de ez még nem a vég. A Kaptár robbanásának "hangja" vonzotta Ms. Hatcher. Egyrészt elértem a célomat, és megtaláltam az ASF-et. Másrészt megint megbilincseltek, és kísérettel küldtek, hogy beszéljek az ASF-el. Hatcher nagyon örült, hogy rám talált. Boldogabb lett volna, ha megfojt. Elhozott minket az ASF vezetőségéhez, a legendás King tábornokhoz. Igen, valóban létezik, és jelenleg ő vezeti az ASF-et. Hány éves? Közel száz. Elmondtam neki, hogy találkoztam Rockforddal, és elvesztettem az ereklyéket. Azt hinné az ember, hogy elengednek, de ezek a fickók is elkezdtek cselszövni. Őszintén szólva, már nem érdekel, ki milyen politikai cselszövést követ el. De aztán azt mondják, hogy Alaric-ot elfogta a Rend, és mint mindig, csak én menthetem meg. Nem hagytak más választást. A következő megálló: beszivárogni a Rendbe. Hogyan? Ismeretlen. Hatcher hamarosan elmondja.</String>
+  <String id="45080">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Hívás Hatcher-től. Megtalálták a módját, hogy kapcsolatba lépjenek a Renddel. A találkozóhely a Yokohama állomás Omega-3-ban, és Darcy már várja. Máris megyek.</String>
+  <String id="45081">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A felszínen, Yokohama csak egy rendszeres, bár nagy, kereskedelmi állomás. A valóságban ez a Rend főhadiszállása. A Sirius kellős közepén! Gyakran jártam itt, és soha nem vettem észre. Ez az ellenkezője. Mindenki észrevett! Bámulva, a szemeim átégtek rajtam. Hassler ekkor közeledett Darcyhoz és hozzám. Szóval most már Rendőr ügynök. Logikus, már nem dolgozhat Rheinland-nek. Meghívott, hogy találkozzak a Rend vezetőjével, valami Yamamotóval. Hassler biztonságos utat ígért, és nincs okom rá, hogy ne bízzak benne. Szóval elmentünk az igazi Yokohama bárba. És... hűha, igen, a bár elegáns. Tánc, szórakozás. Kár, hogy nem vagyok vicces hangulatban. Leültettek egy asztalhoz Yamamotóval, és ez a szokásos: elkezdett szőni. Beleegyezett, hogy segít Rockforddal, de cserébe valamit tennem kellett az ASF ellen. Nem tűnik túl bűnözőnek, de Darcy komolyan megijedt. De van más választásom?</String>
+  <String id="45082">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A felszínen ezek a Rendesek nem is olyan rosszak. Motivált, mind a saját céljaival és meggyőződésével. Az ASF-nek dolgozni olyan volt, mintha az emberek nem tudnák, mit csinálnak. "Ne tedd le, ne vedd fel". És a Rend is ezt mondja. Azt hiszem, az ASF 'kezek le' politikája is az idegeire megy. De valami azt súgja, hogy a rendet nem csak ez motiválja.</String>
+  <String id="45083">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Ezek a fickók tényleg vakmerőek! Lehetőségünk volt csendben távozni, és egy helyi mérnök most robbantotta fel és robbantotta fel a helyi csatahajót. Fogalmam sincs, milyen hazafias filmeket adnak nekik. Született kamikázok. Most már értem, Hassler miért dolgozik nekik. Bár van egy gyanús üzlete egy Kym nevű új karakterrel. Ez a Kym egy vad harcos, aki keresztbe tesz neki, és te elveszted a kezed. A reakciójából ítélve Hassler tervelte ki ezt az akciót, és Hassler meggyőzte a Rend-et, hogy vállalják ezt a kockázatot. Miért? Mit terveztek az Enterprise-ról szóló adatokkal? Rejtély.</String>
+  <String id="45084">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A mai "reggel" egy Kusari rendbeli csatahajó erős falain belül van. Találkoztam Darcyval, és elmentem Hassler bárjába. Végre elkezdett beszélni arról, hogy valójában mire van szükségem, hogyan mentsem meg Alaric-ot. Kiderült, hogy a régi haverom egy furcsa Xenos börtönben van. Hogy és miért került oda, az ismeretlen. Ebből a börtönből, ki kell mentenem valaki mást, és Alaric-ot bónuszként dobják be. Mondjuk, változásként. Persze, kíváncsi vagyok, mi lett volna Alaric-kal, ha nem tűzik ki ezt a célt nekem. De nyilvánvaló, hogy ez a másik fontos fogoly annyira értékes, hogy a Rend hajlandó komoly forrásokat is elkövetni. Érdekes.</String>
+  <String id="45085">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A hajómat előkészítik a kilövésre. Egy speciális mikrofonnal vonták be. Pár óráig fog tartani, úgyhogy gyorsan kell dolgoznom. Ennek a ködnek különböző gázsűrűsége van, vastagon és vékonyan. A sűrű gázban teljesen láthatatlan leszek. Fontos nézni a HUD és a hajóm teljesítményét. Amíg a HUD nem mondja, hogy elhagytam a felhőt, láthatatlan vagyok. A motor teljesítménye is kisebb vastag gázban, így a sebesség lassabb. Óvatosnak kell lennem, nem kapkodnom. Ha minden jól megy, gyorsan túljutok rajta.</String>
+  <String id="45086">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Átjutott a vékony gázzónán. Most a főködfelhőben vagyunk. A Xenos aknákkal teletömte, át kell navigálnom anélkül, hogy felrobbannék. A lényeg, hogy ne siessünk. Oldalra tudok állni, és megvárom, amíg a pajzsok feltöltődnek. Akkor haladjunk simán.</String>
+  <String id="45087">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Újabb panel hackelési feladat. Mint mindig, csak meg kell találnom a megfelelő színt. A "maximum" szó jelzi. Óvatosnak kell lennem, és pontosan a megfelelő színekre kell céloznom, különben kiváltja a helyi védelmi rendszert.</String>
+  <String id="45088">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A Xenos bázis elleni támadás erőteljes volt. Berohantunk a központi zónába, megtisztítottuk a tornyokat, és a bázist tűz alatt tartottuk. Aztán egy páncélozott szállítmány érkezett katonákkal. Ezek a fickók gyorsan elbántak a helybéliekkel seperc alatt, és foglyokkal kerültek elő. Csak el kell kísérnem Musashi-ba, hogy lássam, ki ez a fontos személy, akit kihoztak.</String>
+  <String id="45089">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Ez aztán a műsor. Kiderült, hogy nem csak Alaric-ot mentettem meg, hanem az eredeti Edison Trent-et is! Persze nem olyan menő, mint King. A Xenos börtönökben nincsenek plasztikai sebészek, mint az Enterprise-on. A külseje... nos, én renegátnak nevezném. Csak egy gondolat. De lenyűgöző volt találkozni vele. Csak magabiztosság és függetlenség. Nyilvánvaló, hogy a kormányok és ügynökségek évek óta tüskék az oldalán, mint most én is. Kár, hogy nem tudtunk többet beszélni, mert Hassler újabb hírekkel érkezett. A Rend megtalálta Rockfordot. Egy Omega-7-es állomáson lóg. Nem tudom, mit keres ott. Csak lazítok? Az én feladatom, hogy eltereljem a figyelmét, amíg a Rend csapdába csalja. Nagyon kockázatos, és komolyan fontolóra vettem, hogy visszautasítom. Mi van, ha Rockford csak előhúz egy revolvert és bumm-bumm? Mint abban a máltai kocsmában. De Alaric meggyőzött, hogy kockáztassam meg. Gyenge a fogság után, de jogosan mondta, hogy ha nem segítek Rockfordban, valaki később segít a Rendnek. Talán az a Kym fickó. Vagy Hatcher? Hátulról jön, és azt mondja: Yamamoto üdvözletét küldi, és luprával löki rám. Nem fogom tesztelni ezt az elméletet.</String>
+  <String id="45090">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Elszúrtam. Nem sikerült feltartani Rockfordot, túl korán hagyta el a bárt. De én élek, és ő nem ment "bang-bang". Úgy tűnik, nem én vagyok a célpont. De miért volt abban a bárban, és miért ment el ilyen hirtelen? Azt hiszem, várt valamire, és megkapta. Ha korábban érkeztünk volna, felkészülhettünk volna. Szóval valami más történt. A hajóm most indul az űrbe, Kym és én megpróbáljuk elkapni Rockfordot odakint. Ha nem öljük meg, legalább kitaláljuk a tervét, és szólunk a lovasságnak.</String>
+  <String id="45091">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Mi a fene. Először is, fogalmam sem volt, hogy egy egész Rend központ van ebben a rendszerben. Másodszor, támadás alatt áll. Egy teljes Rheinland flotta jelent meg, és elkezdett egy hatalmas verekedést! Sikerült eltéríteniük egy generátort, és Yamamoto nem volt boldog. Egy nyugodt japán fickóhoz képest elég agresszív volt. Kym-nak ez a reakció normális lenne. A rendszer a Rend Főhadiszállással elég érdekes. Van egy hatalmas mega-bázis, Babylon, plusz terraformáló állomások. Feldolgozzák a helyi bolygót, feltehetően a jövőbeli gyarmatosításhoz. Szépen berendezkedtek, csak pár milliárd embert kell ideköltöztetniük.</String>
+  <String id="45092">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Most már értem, mire várt Rockford. Vagy szólt nekik, vagy csak tudta, de abban a pillanatban, hogy megtaláltuk a generátort a Rheinlanderekkel, Rockford megjelent, megölte a futárt, és ellopta a generátort! A Rend elvesztett egy fontos ereklyét, Rockford megkapta, amit akart, és megúszta. Őszintén, elegem van. Ez nem az én dolgom. Időről időre, valami elcsúszik, és el tudom képzelni, ahogy egy csapat rendőr megjelenik holnap, megbilincselnek, azt mondják: "Gyere velünk", és kivégeznek egy újabb kudarc miatt! Yamamoto ezúttal igazi haragban volt. Ahogy Rockford ellopta a generátort, Reichmann megjelent a zöld űrhajójában, motyogott valamit, és Yamamoto hirtelen megparancsolta, hogy robbantsuk fel a Gneisenau-i csatahajót. A pokolba is, a Rheinlanders készen állt a megadásra, de Yamamoto azt akarta, hogy elpusztítsák, mint egy leckét! Ez őrület. Őszintén, nem akarok részt venni ebben a politikai civakodásban. Elegem van.</String>
+  <String id="45093">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+A terveim megint megváltoztak. Amikor már nagyon be akartam rúgni, megjelent a névrokonom, és arról kezdett beszélni, hogy túl korai még pánikolni. Hogy minden sokkal komolyabb, mint gondoltuk. Rockford nem a semmiért lopta el a generátort; van valami "megmenti a világot" terve, amit meg kell állítani. Minden kulcs megvan hozzá. Elég egyszerű feladatnak hangzik, csak meg kell győznünk a megfelelő embereket, hogy hozzák meg a helyes döntéseket. Még csak meg sem kell ölnöm senkit. Majdnem kíváncsi vagyok, hogy megpróbáljam!</String>
+  <String id="45094">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Minden barátomat Sprague-ba hívtam. A repülés alatt Kym emlékezett rám. Mielőtt Mr. Trent, Kym megkért, hogy nyugodjak le és várjak a jelre. Aztán elmentem. A jel valami Yamamoto hadműveletről szólt. A pokolba vele. Hadd vezessék a saját különleges alakulatukat. Vannak fontosabb dolgok is.</String>
+  <String id="45095">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+És még egy terv: rájöttem, hogy milyen műveletre gondolnak! Az a menyét Hassler információkat gyűjtött az ASF főhadiszállásáról, és az egész Rend maffia megrohamozza az Enterprise-t, hogy felrobbantsa! Nem volt időm meggyőzni Hatchert, hogy segítsen Rockfordban! Hirtelen mindenki elment az Enterprise-ra, hogy megállítsák a Rend tervét. Most teljes gőzzel repülünk oda. Darcy próbálta elérni Bretoniát, de azok a rohadékok nem akarnak segíteni. Úgy tűnik, ha a Rend áttör és legyőzi Királyt, Bretonia békét köt és befolyásos szférákról tárgyal. Jó kis helyzet. Most már csak mi vagyunk a Rend ellen. És biztos vagyok benne, hogy a Rend birkák nem törődnek Rockforddal. Van egy vad gondolat, mi lenne, ha a Rend tényleg segítene nekem Rockford ellen? De gyanítom, hogy a Rend okkal hozta ki a nevem Edison Trent a börtönből. Valaki tudta, hogy ez fog történni, és a kísérlet, hogy meggyőzzük Yamamotót, már megtörtént. Most meg kell győznöm King-et. És ezért életben kell tartanom Királyt.</String>
+  <String id="45096">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Ez egy nagyon agresszív művelet volt, de megoldottuk. Yamamoto a foglyunk, és meggyőztük King-et, hogy Rockford terveit meg kell állítani. A Gömb felé tartunk. Kiderült, hogy a Gömb nem csak egy rakás kocka, hanem valami nagy és veszélyes, ami úgy robbanhat fel, hogy senki sem fogja élvezni. Egy helyi szupernóva.</String>
+  <String id="45097">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Ozirisz csatahajó. Elhagytuk a Gömböt. Az események gyorsan történtek. Sikerült tönkretennünk Rockford emitterét, de már túl késő volt. Sikerült eltalálnia azt a gömböt a Gömb közepén. Mandrake úgy hívta, hogy egy szörnyű, szörnyű idegen, akit Krieg-nek hívnak, majdnem olyan, mint a kör, de Krieg. Megakadályoztuk, hogy Krieg teljesen feltöltődjön, de úgy döntött, hogy barátkozik a nomádokkal, és ránk uszítja őket. Ekkor segített a névrokonom. Kinyitott egy másik átjárót, és elrepültünk az Oziriszbe. Most használnunk kell a Nomád generátort, amit bemértem, és kilőni a fekete lyukba, hogy Krieg-et végleg odaküldjük. Nem tudom, hogy működik. Ha jól értem, a generátor nagyon ízletes Krieg-nek, és ha jobbra van hangolva, akkor különleges Dom 'Kavash feromonokat bocsát ki. Mandrake szerint Krieg megőrül a csaliért, és követi a generátort a fekete lyukba. Gyakorlatilag egyenesen a pokolba.</String>
+  <String id="45098">*SZEMÉLYES NAPLÓBEJEGYZÉS:
+Mint mindig, semmi sem ment a terv szerint. Egyszerű műveletnek tűnt átrepülni egy aszteroida övén, és elérni a fekete lyukat. De a nomádok mindent a magjaikkal bányásztak, és Krieg felerősítette őket. A hajóm ellenállt a terhelésnek, de a névrokonom hajója lerobbant. Jól van, és evakuálást kértem, de nem fog repülni. A generátort a fekete lyukba vinni az én dolgom. És mivel a hajómnak nincs katapultja a generátorhoz, nekem kell elrepülnöm vele. Elméletileg nincs esélyem élve belépni egy fekete lyukba, nemhogy kijönni. Szóval nem dobom ki ezt a naplót, hanem magamnál tartom. Ha valahogy túlélem egy fekete lyukban, érdekes lelet lesz a következő idiótának, mint én. Ég veled, világ!</String>
+  <String id="150001">Alaric</String>
+  <String id="150002">Alaric</String>
+  <String id="150003">Alaric</String>
+  <String id="150004">Alaric</String>
+  <String id="150005">Informátor</String>
+  <String id="150006">Trent</String>
+  <String id="150007">Alaric</String>
+  <String id="150008">Alaric</String>
+  <String id="150009">Trent</String>
+  <String id="150010">Brandenburg</String>
+  <String id="150011">Alaric</String>
+  <String id="150012">Brandenburg</String>
+  <String id="150013">Alaric</String>
+  <String id="150014">Dietrich</String>
+  <String id="150015">Dietrich</String>
+  <String id="150016">Cirkáló</String>
+  <String id="150017">Dietrich</String>
+  <String id="150018">Trent</String>
+  <String id="150019">Alaric</String>
+  <String id="150020">Brandenburg</String>
+  <String id="150021">Brandenburg</String>
+  <String id="150022">Alaric</String>
+  <String id="150023">Alaric</String>
+  <String id="150024">Alaric</String>
+  <String id="150025">Adelmar</String>
+  <String id="150026">Adelmar</String>
+  <String id="150027">Lutz</String>
+  <String id="150028">Lutz</String>
+  <String id="150029">Alaric</String>
+  <String id="150030">Trent</String>
+  <String id="150031">Lutz</String>
+  <String id="150032">Alaric</String>
+  <String id="150033">Lutz</String>
+  <String id="150034">Adelmar</String>
+  <String id="150035">Adelmar</String>
+  <String id="150036">Lutz</String>
+  <String id="150037">Lutz</String>
+  <String id="150038">Alaric</String>
+  <String id="150039">Lutz</String>
+  <String id="150040">Alaric</String>
+  <String id="150041">Alaric</String>
+  <String id="150042">Alaric</String>
+  <String id="150043">Lutz</String>
+  <String id="150044">Alaric</String>
+  <String id="150045">Lutz</String>
+  <String id="150046">Trent</String>
+  <String id="150047">Lutz</String>
+  <String id="150048">Trent</String>
+  <String id="150049">Lutz</String>
+  <String id="150050">Alaric</String>
+  <String id="150051">Alaric</String>
+  <String id="150052">Lutz</String>
+  <String id="150053">Adelmar</String>
+  <String id="150054">Trent</String>
+  <String id="150055">Alaric</String>
+  <String id="150056">Trent</String>
+  <String id="150057">Adelmar</String>
+  <String id="150058">Trent</String>
+  <String id="150059">Alaric</String>
+  <String id="150060">Adelmar</String>
+  <String id="150061">Alaric</String>
+  <String id="150062">Adelmar</String>
+  <String id="150063">Adelmar</String>
+  <String id="150064">Lutz</String>
+  <String id="150065">Lutz</String>
+  <String id="150066">Trent</String>
+  <String id="150067">Alaric</String>
+  <String id="150068">Alaric</String>
+  <String id="150069">Wilhelm</String>
+  <String id="150070">Trent</String>
+  <String id="150071">Wilhelm</String>
+  <String id="150072">Wilhelm</String>
+  <String id="150073">Wilhelm</String>
+  <String id="150074">Trent</String>
+  <String id="150075">Wilhelm</String>
+  <String id="150076">Wilhelm</String>
+  <String id="150077">Jacobo</String>
+  <String id="150078">Trent</String>
+  <String id="150079">Jacobo</String>
+  <String id="150080">Jacobo</String>
+  <String id="150081">Jacobo</String>
+  <String id="150082">Jacobo</String>
+  <String id="150083">Trent</String>
+  <String id="150084">Trent</String>
+  <String id="150085">Jacobo</String>
+  <String id="150086">Jacobo</String>
+  <String id="150087">Trent</String>
+  <String id="150088">Roncsvadász</String>
+  <String id="150089">Roncsvadász</String>
+  <String id="150090">Roncsvadász</String>
+  <String id="150091">Roncsvadász</String>
+  <String id="150092">Jacobo</String>
+  <String id="150093">Trent</String>
+  <String id="150094">Trent</String>
+  <String id="150095">Jacobo</String>
+  <String id="150096">Trent</String>
+  <String id="150097">Jacobo</String>
+  <String id="150098">Trent</String>
+  <String id="150099">Jacobo</String>
+  <String id="150100">Trent</String>
+  <String id="150101">Wilhelm</String>
+  <String id="150102">Wilhelm</String>
+  <String id="150103">Trent</String>
+  <String id="150104">Wilhelm</String>
+  <String id="150105">Büntető</String>
+  <String id="150106">Wilhelm</String>
+  <String id="150107">Trent</String>
+  <String id="150108">Wilhelm</String>
+  <String id="150109">Trent</String>
+  <String id="150110">Büntető</String>
+  <String id="150111">Wilhelm</String>
+  <String id="150112">Büntető</String>
+  <String id="150113">Wilhelm</String>
+  <String id="150114">Büntető</String>
+  <String id="150115">Büntető</String>
+  <String id="150116">Wilhelm</String>
+  <String id="150117">Wilhelm</String>
+  <String id="150118">Wilhelm</String>
+  <String id="150119">Wilhelm</String>
+  <String id="150120">Büntető</String>
+  <String id="150121">Wilhelm</String>
+  <String id="150122">Büntető</String>
+  <String id="150123">Wilhelm</String>
+  <String id="150124">Wilhelm</String>
+  <String id="150125">Trent</String>
+  <String id="150126">Wilhelm</String>
+  <String id="150127">Trent</String>
+  <String id="150128">Wilhelm</String>
+  <String id="150129">Neurális háló</String>
+  <String id="150130">Neurális háló</String>
+  <String id="150131">Neurális háló</String>
+  <String id="150132">Neurális háló</String>
+  <String id="150133">Neurális háló</String>
+  <String id="150134">Wilhelm</String>
+  <String id="150135">Hassler</String>
+  <String id="150136">Wilhelm</String>
+  <String id="150137">Hassler</String>
+  <String id="150138">Wilhelm</String>
+  <String id="150139">Reichmann</String>
+  <String id="150140">Reichmann</String>
+  <String id="150141">Reichmann</String>
+  <String id="150142">Reichmann</String>
+  <String id="150143">Reichmann</String>
+  <String id="150144">Hassler</String>
+  <String id="150145">Fosztogató</String>
+  <String id="150146">Hassler</String>
+  <String id="150147">Hassler</String>
+  <String id="150148">Hassler</String>
+  <String id="150149">Hassler</String>
+  <String id="150150">Fosztogató</String>
+  <String id="150151">Hassler</String>
+  <String id="150152">Hassler</String>
+  <String id="150153">Fosztogató</String>
+  <String id="150154">Hassler</String>
+  <String id="150155">Hassler</String>
+  <String id="150156">Fosztogató</String>
+  <String id="150157">Hassler</String>
+  <String id="150158">Reichmann</String>
+  <String id="150159">Dietrich</String>
+  <String id="150160">Hassler</String>
+  <String id="150161">Dietrich</String>
+  <String id="150162">Hassler</String>
+  <String id="150163">Hassler</String>
+  <String id="150164">Reichmann</String>
+  <String id="150165">Wilhelm</String>
+  <String id="150166">Hassler</String>
+  <String id="150167">Hassler</String>
+  <String id="150168">Trent</String>
+  <String id="150169">Hassler</String>
+  <String id="150170">Reichmann</String>
+  <String id="150171">Hassler</String>
+  <String id="150172">Hassler</String>
+  <String id="150173">Trent</String>
+  <String id="150174">Hassler</String>
+  <String id="150175">Büntető</String>
+  <String id="150176">Hassler</String>
+  <String id="150177">Reichmann</String>
+  <String id="150178">Hassler</String>
+  <String id="150179">Reichmann</String>
+  <String id="150180">Hassler</String>
+  <String id="150181">Büntető</String>
+  <String id="150182">Hassler</String>
+  <String id="150183">Trent</String>
+  <String id="150184">Hassler</String>
+  <String id="150185">Neurális háló</String>
+  <String id="150186">Neurális háló</String>
+  <String id="150187">Neurális háló</String>
+  <String id="150188">Neurális háló</String>
+  <String id="150189">Neurális háló</String>
+  <String id="150190">Neurális háló</String>
+  <String id="150191">Neurális háló</String>
+  <String id="150192">Neurális háló</String>
+  <String id="150193">Neurális háló</String>
+  <String id="150194">Neurális háló</String>
+  <String id="150195">Neurális háló</String>
+  <String id="150196">Jacobo</String>
+  <String id="150197">Trent</String>
+  <String id="150198">Jacobo</String>
+  <String id="150199">Trent</String>
+  <String id="150200">Jacobo</String>
+  <String id="150201">Trent</String>
+  <String id="150202">Jacobo</String>
+  <String id="150203">Jacobo</String>
+  <String id="150204">Trent</String>
+  <String id="150205">Jacobo</String>
+  <String id="150206">Trent</String>
+  <String id="150207">Kreitmaier</String>
+  <String id="150208">Kreitmaier</String>
+  <String id="150209">Trent</String>
+  <String id="150210">Kreitmaier</String>
+  <String id="150211">Jacobo</String>
+  <String id="150212">Kreitmaier</String>
+  <String id="150213">Trent</String>
+  <String id="150214">Reichmann</String>
+  <String id="150215">Reichmann</String>
+  <String id="150216">Kreitmaier</String>
+  <String id="150217">Reichmann</String>
+  <String id="150218">Hassler</String>
+  <String id="150219">Alaric</String>
+  <String id="150220">Reichmann</String>
+  <String id="150221">Kreitmaier</String>
+  <String id="150222">Trent</String>
+  <String id="150223">Hassler</String>
+  <String id="150224">Hassler</String>
+  <String id="150225">Hassler</String>
+  <String id="150226">Hassler</String>
+  <String id="150227">Hassler</String>
+  <String id="150228">Alaric</String>
+  <String id="150229">Trent</String>
+  <String id="150230">Hassler</String>
+  <String id="150231">Trent</String>
+  <String id="150232">Hassler</String>
+  <String id="150233">Hassler</String>
+  <String id="150234">Hassler</String>
+  <String id="150235">Hassler</String>
+  <String id="150236">Jacobo</String>
+  <String id="150237">Trent</String>
+  <String id="150238">Hassler</String>
+  <String id="150239">Jacobo</String>
+  <String id="150240">Hassler</String>
+  <String id="150241">Hassler</String>
+  <String id="150242">Alaric</String>
+  <String id="150243">Cirkáló</String>
+  <String id="150244">Jacobo</String>
+  <String id="150245">Jacobo</String>
+  <String id="150246">Trent</String>
+  <String id="150247">Hassler</String>
+  <String id="150248">Hassler</String>
+  <String id="150249">Trent</String>
+  <String id="150250">Hassler</String>
+  <String id="150251">Trent</String>
+  <String id="150252">Hassler</String>
+  <String id="150253">Trent</String>
+  <String id="150254">Hassler</String>
+  <String id="150255">Alaric</String>
+  <String id="150256">Hassler</String>
+  <String id="150257">Trent</String>
+  <String id="150258">Hassler</String>
+  <String id="150259">Trent</String>
+  <String id="150260">Hassler</String>
+  <String id="150261">Előőrs</String>
+  <String id="150262">Hassler</String>
+  <String id="150263">Előőrs</String>
+  <String id="150264">Trent</String>
+  <String id="150265">Alaric</String>
+  <String id="150266">Hassler</String>
+  <String id="150267">Alaric</String>
+  <String id="150268">Hassler</String>
+  <String id="150269">Hassler</String>
+  <String id="150270">Alaric</String>
+  <String id="150271">Trent</String>
+  <String id="150272">Hassler</String>
+  <String id="150273">Hassler</String>
+  <String id="150274">Alaric</String>
+  <String id="150275">Trent</String>
+  <String id="150276">Hassler</String>
+  <String id="150277">Alaric</String>
+  <String id="150278">Trent</String>
+  <String id="150279">Trent</String>
+  <String id="150280">Alaric</String>
+  <String id="150281">Hatcher</String>
+  <String id="150282">Trent</String>
+  <String id="150283">Hatcher</String>
+  <String id="150284">Trent</String>
+  <String id="150285">Trent</String>
+  <String id="150286">Hatcher</String>
+  <String id="150287">Trent</String>
+  <String id="150288">Hatcher</String>
+  <String id="150289">Hatcher</String>
+  <String id="150290">Trent</String>
+  <String id="150291">Trent</String>
+  <String id="150292">Detroit</String>
+  <String id="150293">Trent</String>
+  <String id="150294">Detroit</String>
+  <String id="150295">Trent</String>
+  <String id="150296">Trent</String>
+  <String id="150297">Trent</String>
+  <String id="150298">Alaric</String>
+  <String id="150299">Trent</String>
+  <String id="150300">Trent</String>
+  <String id="150301">Csempész</String>
+  <String id="150302">Csempész</String>
+  <String id="150303">Trent</String>
+  <String id="150304">Csempész</String>
+  <String id="150305">Csempész</String>
+  <String id="150306">Hatcher</String>
+  <String id="150307">Trent</String>
+  <String id="150308">Hatcher</String>
+  <String id="150309">Trent</String>
+  <String id="150310">Hatcher</String>
+  <String id="150311">Trent</String>
+  <String id="150312">Hatcher</String>
+  <String id="150313">Trent</String>
+  <String id="150314">Hatcher</String>
+  <String id="150315">Trent</String>
+  <String id="150316">Trent</String>
+  <String id="150317">Hatcher</String>
+  <String id="150318">Trent</String>
+  <String id="150319">Hatcher</String>
+  <String id="150320">Trent</String>
+  <String id="150321">Hatcher</String>
+  <String id="150322">Trent</String>
+  <String id="150323">Hatcher</String>
+  <String id="150324">Trent</String>
+  <String id="150325">Trent</String>
+  <String id="150326">Clark állomás</String>
+  <String id="150327">Trent</String>
+  <String id="150328">Kereskedő</String>
+  <String id="150329">Clark állomás</String>
+  <String id="150330">Trent</String>
+  <String id="150331">Hatcher</String>
+  <String id="150332">Kereskedő</String>
+  <String id="150333">Trent</String>
+  <String id="150334">Kereskedő</String>
+  <String id="150335">Kereskedő</String>
+  <String id="150336">Kereskedő</String>
+  <String id="150337">Clark állomás</String>
+  <String id="150338">Kereskedő</String>
+  <String id="150339">Mandrake</String>
+  <String id="150340">Kereskedő</String>
+  <String id="150341">Mandrake</String>
+  <String id="150342">Kereskedő</String>
+  <String id="150343">Clark állomás</String>
+  <String id="150344">Clark állomás</String>
+  <String id="150345">Clark állomás</String>
+  <String id="150346">Hatcher</String>
+  <String id="150347">Hatcher</String>
+  <String id="150348">Trent</String>
+  <String id="150349">Hatcher</String>
+  <String id="150350">Tiszt</String>
+  <String id="150351">Trent</String>
+  <String id="150352">Tiszt</String>
+  <String id="150353">Hatcher</String>
+  <String id="150354">Tilton</String>
+  <String id="150355">Tilton</String>
+  <String id="150356">Trent</String>
+  <String id="150357">Tilton</String>
+  <String id="150358">Hatcher</String>
+  <String id="150359">Tiszt</String>
+  <String id="150360">Bérgyilkos</String>
+  <String id="150361">Tiszt</String>
+  <String id="150362">Tilton</String>
+  <String id="150363">Tilton</String>
+  <String id="150364">Hatcher</String>
+  <String id="150365">Tilton</String>
+  <String id="150366">Hatcher</String>
+  <String id="150367">Tilton</String>
+  <String id="150368">Hatcher</String>
+  <String id="150369">Tilton</String>
+  <String id="150370">Trent</String>
+  <String id="150371">Hatcher</String>
+  <String id="150372">Trent</String>
+  <String id="150373">Trent</String>
+  <String id="150374">Hatcher</String>
+  <String id="150375">Trent</String>
+  <String id="150376">Hatcher</String>
+  <String id="150377">Trent</String>
+  <String id="150378">Hatcher</String>
+  <String id="150379">Trent</String>
+  <String id="150380">Hatcher</String>
+  <String id="150381">Hatcher</String>
+  <String id="150382">Trent</String>
+  <String id="150383">Hatcher</String>
+  <String id="150384">Trent</String>
+  <String id="150385">Hatcher</String>
+  <String id="150386">Trent</String>
+  <String id="150387">Hatcher</String>
+  <String id="150388">Hatcher</String>
+  <String id="150389">Trent</String>
+  <String id="150390">Hatcher</String>
+  <String id="150391">Trent</String>
+  <String id="150392">Hatcher</String>
+  <String id="150393">Hatcher</String>
+  <String id="150394">Hatcher</String>
+  <String id="150395">Alaric</String>
+  <String id="150396">Előőrs</String>
+  <String id="150397">Alaric</String>
+  <String id="150398">Trent</String>
+  <String id="150399">Alaric</String>
+  <String id="150400">Alaric</String>
+  <String id="150401">Trent</String>
+  <String id="150402">Alaric</String>
+  <String id="150403">Trent</String>
+  <String id="150404">Alaric</String>
+  <String id="150405">Alaric</String>
+  <String id="150406">Alaric</String>
+  <String id="150407">Trent</String>
+  <String id="150408">Alaric</String>
+  <String id="150409">Trent</String>
+  <String id="150410">Asszisztens</String>
+  <String id="150411">Alaric</String>
+  <String id="150412">Alaric</String>
+  <String id="150413">Hatcher</String>
+  <String id="150414">Kapitány</String>
+  <String id="150415">Kapitány</String>
+  <String id="150416">Hatcher</String>
+  <String id="150417">Hatcher</String>
+  <String id="150418">Trent</String>
+  <String id="150419">Hatcher</String>
+  <String id="150420">Alaric</String>
+  <String id="150421">Trent</String>
+  <String id="150422">Delta-1</String>
+  <String id="150423">A Rend pilótája</String>
+  <String id="150424">Ceed</String>
+  <String id="150425">Trent</String>
+  <String id="150426">Delta-1</String>
+  <String id="150427">Trent</String>
+  <String id="150428">Delta-3</String>
+  <String id="150429">Delta-1</String>
+  <String id="150430">Delta-1</String>
+  <String id="150431">Reitherman</String>
+  <String id="150432">Finn</String>
+  <String id="150433">Finn</String>
+  <String id="150434">Finn</String>
+  <String id="150435">Finn</String>
+  <String id="150436">Finn</String>
+  <String id="150437">Előőrs</String>
+  <String id="150438">Hatcher</String>
+  <String id="150439">Hatcher</String>
+  <String id="150440">Kapitány</String>
+  <String id="150441">Trent</String>
+  <String id="150442">Csapos</String>
+  <String id="150443">Csapos</String>
+  <String id="150444">Csapos</String>
+  <String id="150445">Trent</String>
+  <String id="150446">Trent</String>
+  <String id="150447">Rockford</String>
+  <String id="150448">Rockford</String>
+  <String id="150449">Rockford</String>
+  <String id="150450">Trent</String>
+  <String id="150451">Rockford</String>
+  <String id="150452">Trent</String>
+  <String id="150453">Rockford</String>
+  <String id="150454">Trent</String>
+  <String id="150455">Rockford</String>
+  <String id="150456">Trent</String>
+  <String id="150457">Rockford</String>
+  <String id="150458">Trent</String>
+  <String id="150459">Rockford</String>
+  <String id="150460">Rockford</String>
+  <String id="150461">Trent</String>
+  <String id="150462">Rockford</String>
+  <String id="150463">Rockford</String>
+  <String id="150464">Rockford</String>
+  <String id="150465">Trent</String>
+  <String id="150466">Rockford</String>
+  <String id="150467">Trent</String>
+  <String id="150468">Rockford</String>
+  <String id="150469">Rockford</String>
+  <String id="150470">Rockford</String>
+  <String id="150471">Trent</String>
+  <String id="150472">Rockford</String>
+  <String id="150473">Rockford</String>
+  <String id="150474">Tortuga</String>
+  <String id="150475">Tortuga</String>
+  <String id="150476">Trent</String>
+  <String id="150477">Rockford</String>
+  <String id="150478">Rockford</String>
+  <String id="150479">Rockford</String>
+  <String id="150480">Rockford</String>
+  <String id="150481">Trent</String>
+  <String id="150482">Rockford</String>
+  <String id="150483">Rockford</String>
+  <String id="150484">Trent</String>
+  <String id="150485">Rockford</String>
+  <String id="150486">Rockford</String>
+  <String id="150487">Rockford</String>
+  <String id="150488">Rockford</String>
+  <String id="150489">Trent</String>
+  <String id="150490">Rockford</String>
+  <String id="150491">Trent</String>
+  <String id="150492">Rockford</String>
+  <String id="150493">Trent</String>
+  <String id="150494">Rockford</String>
+  <String id="150495">Rockford</String>
+  <String id="150496">Trent</String>
+  <String id="150497">Darcy</String>
+  <String id="150498">Darcy</String>
+  <String id="150499">Darcy</String>
+  <String id="150500">Bandita</String>
+  <String id="150501">Darcy</String>
+  <String id="150502">Darcy</String>
+  <String id="150503">Darcy</String>
+  <String id="150504">Darcy</String>
+  <String id="150505">Darcy</String>
+  <String id="150506">Brighton</String>
+  <String id="150507">Brighton</String>
+  <String id="150508">Brighton</String>
+  <String id="150509">Trent</String>
+  <String id="150510">Brighton</String>
+  <String id="150511">Darcy</String>
+  <String id="150512">Trent</String>
+  <String id="150513">Darcy</String>
+  <String id="150514">Trent</String>
+  <String id="150515">Darcy</String>
+  <String id="150516">Trent</String>
+  <String id="150517">Darcy</String>
+  <String id="150518">Trent</String>
+  <String id="150519">Trent</String>
+  <String id="150520">Darcy</String>
+  <String id="150521">Trent</String>
+  <String id="150522">Darcy</String>
+  <String id="150523">Trent</String>
+  <String id="150524">Darcy</String>
+  <String id="150525">Brighton</String>
+  <String id="150526">Darcy</String>
+  <String id="150527">Trent</String>
+  <String id="150528">Brighton</String>
+  <String id="150529">Darcy</String>
+  <String id="150530">Trent</String>
+  <String id="150531">Darcy</String>
+  <String id="150532">Darcy</String>
+  <String id="150533">Trent</String>
+  <String id="150534">Trent</String>
+  <String id="150535">Brighton</String>
+  <String id="150536">Brighton</String>
+  <String id="150537">Trent</String>
+  <String id="150538">Darcy</String>
+  <String id="150539">Darcy</String>
+  <String id="150540">Trent</String>
+  <String id="150541">Darcy</String>
+  <String id="150542">Trent</String>
+  <String id="150543">Darcy</String>
+  <String id="150544">Trent</String>
+  <String id="150545">Darcy</String>
+  <String id="150546">Trent</String>
+  <String id="150547">Darcy</String>
+  <String id="150548">Trent</String>
+  <String id="150549">Tilton</String>
+  <String id="150550">Trent</String>
+  <String id="150551">Tilton</String>
+  <String id="150552">Darcy</String>
+  <String id="150553">Trent</String>
+  <String id="150554">Tilton</String>
+  <String id="150555">Warfish</String>
+  <String id="150556">Tilton</String>
+  <String id="150557">Tilton</String>
+  <String id="150558">Tilton</String>
+  <String id="150559">Tilton</String>
+  <String id="150560">Tilton</String>
+  <String id="150561">Warfish</String>
+  <String id="150562">Tilton</String>
+  <String id="150563">Darcy</String>
+  <String id="150564">Trent</String>
+  <String id="150565">Tilton</String>
+  <String id="150566">Warfish</String>
+  <String id="150567">Tilton</String>
+  <String id="150568">Darcy</String>
+  <String id="150569">Trent</String>
+  <String id="150570">Darcy</String>
+  <String id="150571">Darcy</String>
+  <String id="150572">Darcy</String>
+  <String id="150573">Darcy</String>
+  <String id="150574">Darcy</String>
+  <String id="150575">Darcy</String>
+  <String id="150576">Brighton</String>
+  <String id="150577">Darcy</String>
+  <String id="150578">Brighton</String>
+  <String id="150579">Trent</String>
+  <String id="150580">Brighton</String>
+  <String id="150581">Trent</String>
+  <String id="150582">Brighton</String>
+  <String id="150583">Brighton</String>
+  <String id="150584">Brighton</String>
+  <String id="150585">Brighton</String>
+  <String id="150586">Trent</String>
+  <String id="150587">Darcy</String>
+  <String id="150588">Brighton</String>
+  <String id="150589">Trent</String>
+  <String id="150590">Darcy</String>
+  <String id="150591">Brighton</String>
+  <String id="150592">Darcy</String>
+  <String id="150593">Brighton</String>
+  <String id="150594">Darcy</String>
+  <String id="150595">Brighton</String>
+  <String id="150596">Brighton</String>
+  <String id="150597">Darcy</String>
+  <String id="150598">Trent</String>
+  <String id="150599">Hatcher</String>
+  <String id="150600">Trent</String>
+  <String id="150601">Hatcher</String>
+  <String id="150602">Trent</String>
+  <String id="150603">Hatcher</String>
+  <String id="150604">Vörös vezér</String>
+  <String id="150605">Hatcher</String>
+  <String id="150606">Darcy</String>
+  <String id="150607">Darcy</String>
+  <String id="150608">Hatcher</String>
+  <String id="150609">Hatcher</String>
+  <String id="150610">Vörös vezér</String>
+  <String id="150611">Hatcher</String>
+  <String id="150612">Darcy</String>
+  <String id="150613">Hatcher</String>
+  <String id="150614">Trent</String>
+  <String id="150615">Hatcher</String>
+  <String id="150616">Darcy</String>
+  <String id="150617">Hatcher</String>
+  <String id="150618">Darcy</String>
+  <String id="150619">Hatcher</String>
+  <String id="150620">Trent</String>
+  <String id="150621">Darcy</String>
+  <String id="150622">Trent</String>
+  <String id="150623">Hatcher</String>
+  <String id="150624">Trent</String>
+  <String id="150625">Hatcher</String>
+  <String id="150626">Trent</String>
+  <String id="150627">Hatcher</String>
+  <String id="150628">Hatcher</String>
+  <String id="150629">Hatcher</String>
+  <String id="150630">Hatcher</String>
+  <String id="150631">Darcy</String>
+  <String id="150632">Trent</String>
+  <String id="150633">Darcy</String>
+  <String id="150634">Hatcher</String>
+  <String id="150635">Kym</String>
+  <String id="150636">Kym</String>
+  <String id="150637">Matome</String>
+  <String id="150638">Trent</String>
+  <String id="150639">Kym</String>
+  <String id="150640">Trent</String>
+  <String id="150641">Kym</String>
+  <String id="150642">Kym</String>
+  <String id="150643">Trent</String>
+  <String id="150644">Darcy</String>
+  <String id="150645">Darcy</String>
+  <String id="150646">Kym</String>
+  <String id="150647">Matome</String>
+  <String id="150648">Trent</String>
+  <String id="150649">Kym</String>
+  <String id="150650">Kym</String>
+  <String id="150651">Kym</String>
+  <String id="150652">Kym</String>
+  <String id="150653">Kym</String>
+  <String id="150654">Kym</String>
+  <String id="150655">Trent</String>
+  <String id="150656">Darcy</String>
+  <String id="150657">Trent</String>
+  <String id="150658">Kym</String>
+  <String id="150659">Trent</String>
+  <String id="150660">Matome</String>
+  <String id="150661">Matome</String>
+  <String id="150662">Trent</String>
+  <String id="150663">Matome</String>
+  <String id="150664">Sakura</String>
+  <String id="150665">Kym</String>
+  <String id="150666">Darcy</String>
+  <String id="150667">Kym</String>
+  <String id="150668">Sakura</String>
+  <String id="150669">Kym</String>
+  <String id="150670">Kym</String>
+  <String id="150671">Kym</String>
+  <String id="150672">Kym</String>
+  <String id="150673">Matome</String>
+  <String id="150674">Sakura</String>
+  <String id="150675">Kym</String>
+  <String id="150676">Kym</String>
+  <String id="150677">Kym</String>
+  <String id="150678">Krizantém</String>
+  <String id="150679">Kym</String>
+  <String id="150680">Trent</String>
+  <String id="150681">Kym</String>
+  <String id="150682">Kym</String>
+  <String id="150683">Kym</String>
+  <String id="150684">Krizantém</String>
+  <String id="150685">Kym</String>
+  <String id="150686">Kym</String>
+  <String id="150687">Kym</String>
+  <String id="150688">Kym</String>
+  <String id="150689">Kym</String>
+  <String id="150690">Krizantém</String>
+  <String id="150691">Krizantém</String>
+  <String id="150692">Krizantém</String>
+  <String id="150693">Krizantém</String>
+  <String id="150694">Krizantém</String>
+  <String id="150695">Krizantém</String>
+  <String id="150696">Krizantém</String>
+  <String id="150697">Krizantém</String>
+  <String id="150698">Kym</String>
+  <String id="150699">Kym</String>
+  <String id="150700">Matome</String>
+  <String id="150701">Matome</String>
+  <String id="150702">Matome</String>
+  <String id="150703">Matome</String>
+  <String id="150704">Kym</String>
+  <String id="150705">Kym</String>
+  <String id="150706">Kym</String>
+  <String id="150707">Sakura</String>
+  <String id="150708">Matome</String>
+  <String id="150709">Kym</String>
+  <String id="150710">Matome</String>
+  <String id="150711">Kym</String>
+  <String id="150712">Matome</String>
+  <String id="150713">Matome</String>
+  <String id="150714">Kym</String>
+  <String id="150715">Darcy</String>
+  <String id="150716">Kym</String>
+  <String id="150717">Hassler</String>
+  <String id="150718">Kym</String>
+  <String id="150719">Hassler</String>
+  <String id="150720">Hassler</String>
+  <String id="150721">Trent</String>
+  <String id="150722">Hassler</String>
+  <String id="150723">Hassler</String>
+  <String id="150724">Darcy</String>
+  <String id="150725">Trent</String>
+  <String id="150726">Trent</String>
+  <String id="150727">Darcy</String>
+  <String id="150728">Darcy</String>
+  <String id="150729">Trent</String>
+  <String id="150730">Darcy</String>
+  <String id="150731">Darcy</String>
+  <String id="150732">Darcy</String>
+  <String id="150733">Darcy</String>
+  <String id="150734">Trent</String>
+  <String id="150735">Trent</String>
+  <String id="150736">Darcy</String>
+  <String id="150737">Trent</String>
+  <String id="150738">Darcy</String>
+  <String id="150739">Darcy</String>
+  <String id="150740">Darcy</String>
+  <String id="150741">Darcy</String>
+  <String id="150742">Darcy</String>
+  <String id="150743">Darcy</String>
+  <String id="150744">Darcy</String>
+  <String id="150745">Darcy</String>
+  <String id="150746">Tor</String>
+  <String id="150747">Hassler</String>
+  <String id="150748">Darcy</String>
+  <String id="150749">Tor</String>
+  <String id="150750">Darcy</String>
+  <String id="150751">Hassler</String>
+  <String id="150752">Darcy</String>
+  <String id="150753">Darcy</String>
+  <String id="150754">Kym</String>
+  <String id="150755">Kym</String>
+  <String id="150756">Trent</String>
+  <String id="150757">Kym</String>
+  <String id="150758">Trent</String>
+  <String id="150759">Kym</String>
+  <String id="150760">Kym</String>
+  <String id="150761">Yamamoto</String>
+  <String id="150762">Kym</String>
+  <String id="150763">Yamamoto</String>
+  <String id="150764">Kym</String>
+  <String id="150765">Trent</String>
+  <String id="150766">Kym</String>
+  <String id="150767">Kym</String>
+  <String id="150768">Kym</String>
+  <String id="150769">Kapitány</String>
+  <String id="150770">Kym</String>
+  <String id="150771">Kapitány</String>
+  <String id="150772">Kym</String>
+  <String id="150773">Trent</String>
+  <String id="150774">Kym</String>
+  <String id="150775">Kym</String>
+  <String id="150776">Kapitány</String>
+  <String id="150777">Yamamoto</String>
+  <String id="150778">Yamamoto</String>
+  <String id="150779">Kym</String>
+  <String id="150780">Trent</String>
+  <String id="150781">Kym</String>
+  <String id="150782">Trent</String>
+  <String id="150783">Kym</String>
+  <String id="150784">Kym</String>
+  <String id="150785">Kym</String>
+  <String id="150786">Trent</String>
+  <String id="150787">Kym</String>
+  <String id="150788">Yamamoto</String>
+  <String id="150789">Kym</String>
+  <String id="150790">Trent</String>
+  <String id="150791">Kym</String>
+  <String id="150792">Yamamoto</String>
+  <String id="150793">Trent</String>
+  <String id="150794">Yamamoto</String>
+  <String id="150795">Reichmann</String>
+  <String id="150796">Yamamoto</String>
+  <String id="150797">Reichmann</String>
+  <String id="150798">Yamamoto</String>
+  <String id="150799">Reichmann</String>
+  <String id="150800">Kym</String>
+  <String id="150801">Yamamoto</String>
+  <String id="150802">Yamamoto</String>
+  <String id="150803">Kym</String>
+  <String id="150804">Trent</String>
+  <String id="150805">Edison Trent</String>
+  <String id="150806">Edison Trent</String>
+  <String id="150807">Trent</String>
+  <String id="150808">Edison Trent</String>
+  <String id="150809">Edison Trent</String>
+  <String id="150810">Trent</String>
+  <String id="150811">Edison Trent</String>
+  <String id="150812">Edison Trent</String>
+  <String id="150813">Edison Trent</String>
+  <String id="150814">Edison Trent</String>
+  <String id="150815">Edison Trent</String>
+  <String id="150816">Edison Trent</String>
+  <String id="150817">Trent</String>
+  <String id="150818">Edison Trent</String>
+  <String id="150819">Trent</String>
+  <String id="150820">Edison Trent</String>
+  <String id="150821">Trent</String>
+  <String id="150822">Edison Trent</String>
+  <String id="150823">Edison Trent</String>
+  <String id="150824">Trent</String>
+  <String id="150825">Edison Trent</String>
+  <String id="150826">Edison Trent</String>
+  <String id="150827">Trent</String>
+  <String id="150828">Edison Trent</String>
+  <String id="150829">Trent</String>
+  <String id="150830">Hatcher</String>
+  <String id="150831">Trent</String>
+  <String id="150832">Hatcher</String>
+  <String id="150833">Trent</String>
+  <String id="150834">Darcy</String>
+  <String id="150835">Trent</String>
+  <String id="150836">Darcy</String>
+  <String id="150837">Trent</String>
+  <String id="150838">Alaric</String>
+  <String id="150839">Trent</String>
+  <String id="150840">Alaric</String>
+  <String id="150841">Trent</String>
+  <String id="150842">Alaric</String>
+  <String id="150843">Trent</String>
+  <String id="150844">Alaric</String>
+  <String id="150845">Trent</String>
+  <String id="150846">Kym</String>
+  <String id="150847">Trent</String>
+  <String id="150848">Kym</String>
+  <String id="150849">Kym</String>
+  <String id="150850">Trent</String>
+  <String id="150851">Kym</String>
+  <String id="150852">Trent</String>
+  <String id="150853">Kym</String>
+  <String id="150854">Hatcher</String>
+  <String id="150855">Hatcher</String>
+  <String id="150856">Kruger</String>
+  <String id="150857">Kruger</String>
+  <String id="150858">Hatcher</String>
+  <String id="150859">Hatcher</String>
+  <String id="150860">Darcy</String>
+  <String id="150861">Trent</String>
+  <String id="150862">Darcy</String>
+  <String id="150863">Trent</String>
+  <String id="150864">Hatcher</String>
+  <String id="150865">Hatcher</String>
+  <String id="150866">Kruger</String>
+  <String id="150867">Hatcher</String>
+  <String id="150868">Omaha</String>
+  <String id="150869">Hatcher</String>
+  <String id="150870">Hatcher</String>
+  <String id="150871">Hatcher</String>
+  <String id="150872">Bush erőd</String>
+  <String id="150873">Hatcher</String>
+  <String id="150874">King</String>
+  <String id="150875">Bush erőd</String>
+  <String id="150876">Trent</String>
+  <String id="150877">Hatcher</String>
+  <String id="150878">Hatcher</String>
+  <String id="150879">Darcy</String>
+  <String id="150880">Hatcher</String>
+  <String id="150881">King</String>
+  <String id="150882">Hatcher</String>
+  <String id="150883">King</String>
+  <String id="150884">Hatcher</String>
+  <String id="150885">King</String>
+  <String id="150886">King</String>
+  <String id="150887">Hatcher</String>
+  <String id="150888">King</String>
+  <String id="150889">King</String>
+  <String id="150890">Hatcher</String>
+  <String id="150891">Alaric</String>
+  <String id="150892">Hatcher</String>
+  <String id="150893">Hatcher</String>
+  <String id="150894">Darcy</String>
+  <String id="150895">Hatcher</String>
+  <String id="150896">Alaric</String>
+  <String id="150897">Hatcher</String>
+  <String id="150898">Hatcher</String>
+  <String id="150899">King</String>
+  <String id="150900">Cincinnati</String>
+  <String id="150901">Rio-Grande</String>
+  <String id="150902">Hatcher</String>
+  <String id="150903">King</String>
+  <String id="150904">Hatcher</String>
+  <String id="150905">Hatcher</String>
+  <String id="150906">Hatcher</String>
+  <String id="150907">Alaric</String>
+  <String id="150908">Cincinnati</String>
+  <String id="150909">Hatcher</String>
+  <String id="150910">King</String>
+  <String id="150911">Alaric</String>
+  <String id="150912">Hatcher</String>
+  <String id="150913">Hatcher</String>
+  <String id="150914">King</String>
+  <String id="150915">Hatcher</String>
+  <String id="150916">Hatcher</String>
+  <String id="150917">Trent</String>
+  <String id="150918">Mandrake</String>
+  <String id="150919">Alaric</String>
+  <String id="150920">Darcy</String>
+  <String id="150921">Mandrake</String>
+  <String id="150922">Hatcher</String>
+  <String id="150923">Mandrake</String>
+  <String id="150924">Mandrake</String>
+  <String id="150925">Mandrake</String>
+  <String id="150926">Mandrake</String>
+  <String id="150927">Mandrake</String>
+  <String id="150928">Trent</String>
+  <String id="150929">Mandrake</String>
+  <String id="150930">Hatcher</String>
+  <String id="150931">Darcy</String>
+  <String id="150932">Trent</String>
+  <String id="150933">Mandrake</String>
+  <String id="150934">Mandrake</String>
+  <String id="150935">Trent</String>
+  <String id="150936">Rockford</String>
+  <String id="150937">Hatcher</String>
+  <String id="150938">Rockford</String>
+  <String id="150939">Alaric</String>
+  <String id="150940">Rockford</String>
+  <String id="150941">Alaric</String>
+  <String id="150942">Darcy</String>
+  <String id="150943">Alaric</String>
+  <String id="150944">Darcy</String>
+  <String id="150945">King</String>
+  <String id="150946">Alaric</String>
+  <String id="150947">Darcy</String>
+  <String id="150948">Hatcher</String>
+  <String id="150949">Hatcher</String>
+  <String id="150950">Alaric</String>
+  <String id="150951">Hatcher</String>
+  <String id="150952">King</String>
+  <String id="150953">Mandrake</String>
+  <String id="150954">Trent</String>
+  <String id="150955">King</String>
+  <String id="150956">Hatcher</String>
+  <String id="150957">King</String>
+  <String id="150958">Hatcher</String>
+  <String id="150959">King</String>
+  <String id="150960">Hatcher</String>
+  <String id="150961">King</String>
+  <String id="150962">Hatcher</String>
+  <String id="150963">Hatcher</String>
+  <String id="150964">Alaric</String>
+  <String id="150965">Mandrake</String>
+  <String id="150966">Mandrake</String>
+  <String id="150967">Mandrake</String>
+  <String id="150968">Trent</String>
+  <String id="150969">King</String>
+  <String id="150970">Hatcher</String>
+  <String id="150971">Trent</String>
+  <String id="150972">Hatcher</String>
+  <String id="150973">Alaric</String>
+  <String id="150974">Mandrake</String>
+  <String id="150975">Darcy</String>
+  <String id="150976">Mandrake</String>
+  <String id="150977">Alaric</String>
+  <String id="150978">Mandrake</String>
+  <String id="150979">Trent</String>
+  <String id="150980">Trent</String>
+  <String id="150981">Hatcher</String>
+  <String id="150982">Edison Trent</String>
+  <String id="150983">Hatcher</String>
+  <String id="150984">Darcy</String>
+  <String id="150985">Hatcher</String>
+  <String id="150986">Trent</String>
+  <String id="150987">Mandrake</String>
+  <String id="150988">Hatcher</String>
+  <String id="150989">Alaric</String>
+  <String id="150990">Edison Trent</String>
+  <String id="150991">Edison Trent</String>
+  <String id="150992">Mandrake</String>
+  <String id="150993">Mandrake</String>
+  <String id="150994">Edison Trent</String>
+  <String id="150995">Mandrake</String>
+  <String id="150996">King</String>
+  <String id="150997">King</String>
+  <String id="150998">Edison Trent</String>
+  <String id="150999">King</String>
+  <String id="151000">Edison Trent</String>
+  <String id="151001">Edison Trent</String>
+  <String id="151002">Trent</String>
+  <String id="151003">Edison Trent</String>
+  <String id="151004">Edison Trent</String>
+  <String id="151005">Edison Trent</String>
+  <String id="151006">Edison Trent</String>
+  <String id="151007">Edison Trent</String>
+  <String id="151008">Edison Trent</String>
+  <String id="151009">Edison Trent</String>
+  <String id="151010">Edison Trent</String>
+  <String id="151011">Edison Trent</String>
+  <String id="151012">Trent</String>
+  <String id="151013">Trent</String>
+  <String id="151014">Trent</String>
+  <String id="151015">Edison Trent</String>
+  <String id="151016">Edison Trent</String>
+  <String id="151017">Trent</String>
+  <String id="151018">Edison Trent</String>
+  <String id="151019">Edison Trent</String>
+  <String id="151020">Edison Trent</String>
+  <String id="151021">King</String>
+  <String id="151022">Edison Trent</String>
+  <String id="151023">Edison Trent</String>
+  <String id="151024">Edison Trent</String>
+  <String id="151025">Edison Trent</String>
+  <String id="151026">Edison Trent</String>
+  <String id="151027">Trent</String>
+  <String id="151028">Edison Trent</String>
+  <String id="151029">Edison Trent</String>
+  <String id="151030">Edison Trent</String>
+  <String id="151031">Trent</String>
+  <String id="151032">Edison Trent</String>
+  <String id="151033">Edison Trent</String>
+  <String id="151034">Edison Trent</String>
+  <String id="151035">Edison Trent</String>
+  <String id="151036">Trent</String>
+  <String id="151037">Edison Trent</String>
+  <String id="151038">Edison Trent</String>
+  <String id="151039">Trent</String>
+  <String id="151040">Edison Trent</String>
+  <String id="151041">Trent</String>
+  <String id="151042">Edison Trent</String>
+  <String id="151043">Trent</String>
+  <String id="151044">Edison Trent</String>
+  <String id="151045">Trent</String>
+  <String id="151046">Edison Trent</String>
+  <String id="151047">Trent</String>
+  <String id="151048">Edison Trent</String>
+  <String id="151049">Mandrake</String>
+  <String id="151050">Trent</String>
+  <String id="151051">Edison Trent</String>
+  <String id="151052">Trent</String>
+  <String id="151053">Edison Trent</String>
+  <String id="151054">Trent</String>
+  <String id="151055">Hatcher</String>
+  <String id="151056">Trent</String>
+  <String id="151057">Hatcher</String>
+  <String id="151058">Trent</String>
+  <String id="151059">Hatcher</String>
+  <String id="151060">Trent</String>
+  <String id="151061">Hatcher</String>
+  <String id="151062">Trent</String>
+  <String id="151063">Hatcher</String>
+  <String id="151064">Hatcher</String>
+  <String id="151065">Trent</String>
+  <String id="151066">Hatcher</String>
+  <String id="151067">Trent</String>
+  <String id="151068">Trent</String>
+  <String id="151069">Hatcher</String>
+  <String id="151070">Trent</String>
+  <String id="151071">Trent</String>
+  <String id="151072">Neurális háló</String>
+  <String id="151073">Trent</String>
+  <String id="151074">Neurális háló</String>
+  <String id="151075">Trent</String>
+  <String id="151076">Trent</String>
+  <String id="151077">Trent</String>
+  <String id="151078">Neurális háló</String>
+  <String id="151079">Trent</String>
+  <String id="151080">Neurális háló</String>
+  <String id="151081">Trent</String>
+  <String id="151082">Neurális háló</String>
+  <String id="151083">Trent</String>
+  <String id="151084">Trent</String>
+  <String id="151085">Neurális háló</String>
+  <String id="151086">Trent</String>
+  <String id="151087">Trent</String>
+  <String id="151088">Neurális háló</String>
+  <String id="151089">Trent</String>
+  <String id="151090">Trent</String>
+  <String id="151091">Neurális háló</String>
+  <String id="151092">Trent</String>
+  <String id="151093">Neurális háló</String>
+  <String id="151094">Trent</String>
+  <String id="151095">Trent</String>
+  <String id="151096">Neurális háló</String>
+  <String id="151097">Trent</String>
+  <String id="151098">Neurális háló</String>
+  <String id="151099">Trent</String>
+  <String id="151100">Neurális háló</String>
+  <String id="151101">Trent</String>
+  <String id="151102">Trent</String>
+  <String id="151103">Neurális háló</String>
+  <String id="151104">Neurális háló</String>
+  <String id="151105">Neurális háló</String>
+  <String id="151106">Trent</String>
+  <String id="151107">Neurális háló</String>
+  <String id="151108">Trent</String>
+  <String id="151109">Neurális háló</String>
+  <String id="151110">Trent</String>
+  <String id="807">Az összes saját útvonalpont törlése.</String>
+  <String id="943">Saját vagy küldetési útvonalpont.</String>
+  <String id="1045">Küldetési útvonalpont megtekintése</String>
+  <String id="1090">Útvonalpont</String>
+  <String id="1091">Küldetési útvonalpont</String>
+  <String id="1092">%d. saját útvonalpont</String>
+  <String id="1101">Küldetési útvonalpont</String>
+  <String id="1102">Saját útvonalpont</String>
+  <String id="1125">SAJÁT ÚTVONALPONT</String>
+  <String id="1239">Útvonalpont kijelölése</String>
+  <String id="1240">Útvonalpont törlése</String>
+  <String id="1280">Útvonalpontok megjelenítése</String>
+  <String id="1347">A célpontlista rendezése útvonalpontok szerint.</String>
+  <String id="1354">Saját útvonalpontok</String>
+  <String id="1355">%d. saját útvonalpont</String>
+  <String id="1368">Küldetési útvonalpontok</String>
+  <String id="89999">Figyelem!</String>
+  <String id="90000">Nem aktiváltad a kereskedelmi útvonal gyűrűjét.</String>
+  <String id="90001">Nem érted el az úti célt.</String>
+  <String id="90002">Elhagytad a harci zónát.</String>
+  <String id="90003">Nem aktiváltad az ugrókaput.</String>
+  <String id="90004">Nem dokkoltál az állomáson.</String>
+  <String id="987">SIKERTELEN KÜLDETÉS:
+</String>
+  <String id="1039">Nincs információ a küldetésről</String>
+  <String id="1042">A küldetés eredménye:
+Kudarc</String>
+  <String id="1231">A KÜLDETÉS EREDMÉNYE:
+Siker</String>
+  <String id="1552">NEURÁLIS NAPLÓ — EDISON TRENT</String>
+  <String id="1574">CÉL:
+</String>
+  <String id="1575">KÜLDETÉSI ELIGAZÍTÁS</String>
+  <String id="1576">KÜLDETÉS</String>
+  <String id="1577">NAPLÓ</String>
+  <String id="1827">Meghaltál.
+Legközelebb talán több szerencséd lesz.</String>
+</Strings>

@@ -43,7 +43,6 @@ class MunchRawText(MunchMember, main_objects.RawText):
 name = rh_mnh
 space_color = 5, 8, 10
 local_faction = li_p_grp
-space_farclip = 100000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

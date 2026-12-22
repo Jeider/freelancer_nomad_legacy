@@ -44,7 +44,6 @@ class Om15RawText(Omega15Member, main_objects.RawText):
 name = om15
 space_color = 30, 15, 5
 local_faction = rh_grp
-space_farclip = 50000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

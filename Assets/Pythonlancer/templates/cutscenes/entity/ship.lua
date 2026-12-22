@@ -14,6 +14,9 @@
     },
     userprops={
         category="Spaceship"
+        {%- if wings is defined and wings %}
+        , wings="{{ wings }}"
+        {%- endif %}
         {% if loadout %}
 			, loadout="{{ loadout }}"
 		{% endif %}

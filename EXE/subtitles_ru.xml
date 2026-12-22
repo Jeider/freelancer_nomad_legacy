@@ -391,7 +391,7 @@
 <Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0650_jacobo">А-а-а-ргхх...</Static>
 <Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_9300_hassler">Скорее уходим!</Static>
 <Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0670_hassler">Очень интересно.</Static>
-<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0690_hassler">Вражеский отряд вёл концентрированный огонь по самому безобидному кораблю из нашей команды. Это выглядит весь странно, герр Трент, не находите?</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0690_hassler">Вражеский отряд вёл концентрированный огонь по самому безобидному кораблю из нашей команды. Это выглядит весьма странно, герр Трент, не находите?</Static>
 <Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0720_hassler">Вот и я о том же. Документы. Кстати, герр Трент, документов теперь нет? Конец истории?</Static>
 <Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0740_hassler">Ха-ха-ха, герр Трент, с вами очень приятно и интересно работать. Я не завидую вашим врагам.</Static>
 <Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0750_alaric">А знаете что... Было бы еще интереснее завершить эту миссию. Джакобо убит, но у нас есть координаты заказчика и есть то, что ему нужно. Думаю, это будет не только интересно, но и прибыльно.</Static>

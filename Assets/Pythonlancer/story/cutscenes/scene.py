@@ -18,6 +18,7 @@ def automarker_name(name):
 
 class Scene:
     SCENE_AMBIENT = [0, 0, 0]
+    SCENE_WINGS = None
     MIN_DURATION = 1
     POINT_ROTATE_OVERRIDES = {}
     DEFAULT_POINT_NAME = 'default_point'
@@ -237,10 +238,13 @@ class Scene:
         return STRING_DIVIDER.join(s.get_thorn() for s in sounds.values())
 
     def get_root_params(self):
+        if self.SCENE_WINGS not in (None, 'folded', 'extended'):
+            raise ValueError(f'Invalid scene wings pose: {self.SCENE_WINGS}')
         return {
             'scene_name': self.get_scene_name(),
             'scene_duration': self.get_duration(),
             'scene_ambient': self.get_scene_ambient(),
+            'scene_wings': self.SCENE_WINGS,
             'entities': self.get_entities_content(),
             'events': self.get_events_content(),
             'script_sounds': self.get_script_sounds(),

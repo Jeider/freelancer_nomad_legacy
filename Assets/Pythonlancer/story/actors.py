@@ -191,7 +191,7 @@ class Hatcher(Actor):
     RU_NAME = MS('Хетчер', 'Hatcher')
     TYPE = ACTOR_FEMALE
     NAME = 'hatcher'
-    COMM_APPEARANCE = 'pl_female2_head, li_hatcher_body, comm_li_hatcher_female'
+    COMM_APPEARANCE = 'li_hatcher_head_hat, li_hatcher_body, comm_li_hatcher_female'
     CUTSCENE_APPEARANCE = 'hatcher'
     STEOS_ID = 217
     STEOS_PITCH = -1
@@ -212,7 +212,7 @@ class Darcy(Actor):
     RU_NAME = MS('Дерси', 'Darcy')
     TYPE = ACTOR_FEMALE
     NAME = 'darcy'
-    COMM_APPEARANCE = 'ge_female1_head, br_darcy_body, comm_br_darcy_female'
+    COMM_APPEARANCE = 'br_darcy_head_hat, br_darcy_body, comm_br_darcy_female'
     CUTSCENE_APPEARANCE = 'darcy'
     STEOS_ID = 219
     STEOS_PITCH = 0

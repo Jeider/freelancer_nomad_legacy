@@ -355,6 +355,9 @@ class UniverseManager:
             content = self.core.tpl_manager.get_result(f'room/{room.get_subfolder()}/{room.get_template()}.ini', context)
             data_folder.sync_interior_room(room.get_name(), content)
 
+        from tools.rpg_contacts import CONTACT_CATALOG
+        data_folder.sync_data_file('RPG/contacts.ini', CONTACT_CATALOG)
+
         from managers.parking_commandants import sync_from_universe
         sync_from_universe(self, data_folder)
 

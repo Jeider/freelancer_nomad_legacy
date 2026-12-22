@@ -9,16 +9,6 @@ def value(block, key):
     return m[1].strip() if m else ''
 
 
-def insert(block, line):
-    newline = '\r\n' if '\r\n' in block else '\n'
-    key = line.split('=')[0].strip()
-    if key == 'hp_type' and value(block, key):
-        raise ValueError('Equipment already has hp_type: ' + value(block, 'nickname'))
-    at = re.search(r'(?im)^nickname\s*=[^\r\n]*\r?\n', block)
-    if not at: raise ValueError('Missing nickname')
-    return block[:at.end()] + line + newline + block[at.end():]
-
-
 def ships(text, report):
     result = []
     for b in blocks(text):
@@ -35,8 +25,6 @@ def ships(text, report):
             report['hulls'][nick] = dict(max_class=tier, hardpoints=[h.strip() for h in hps.split(',')])
             return newline.join(f'hp_type = hp_thruster_special_{i}, {hps}' for i in range(1, tier+1))
         b = re.sub(r'(?im)^hp_type\s*=\s*hp_thruster\s*,\s*([^\r\n]*)', thruster, b)
-        if not re.search(r'(?im)^equipment_slot\s*=\s*HpHardware01\s*,', b):
-            b = insert(b, 'equipment_slot = HpHardware01, hardware, 1')
         result.append(b)
     return ''.join(result)
 

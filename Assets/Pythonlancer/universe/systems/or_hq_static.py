@@ -21,7 +21,6 @@ class OrdHQRawText(OrdHQMember, main_objects.RawText):
     SPACE_CONTENT = '''[SystemInfo]
 name = or_hq
 space_color = 10, 10, 10
-space_farclip = 55000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

@@ -21,7 +21,6 @@ class ViennaRawText(ViennaMember, main_objects.RawText):
     SPACE_CONTENT = '''[SystemInfo]
 name = rh_vien
 space_color = 10, 10, 10
-space_farclip = 55000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

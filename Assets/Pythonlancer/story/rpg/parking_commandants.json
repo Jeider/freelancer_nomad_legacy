@@ -440,8 +440,8 @@
         "head": "rh_captain_head",
         "body": "rh_male_elite_body"
       },
-      "spot": "Zg/NPC/mTable4/05/A/SitLow",
-      "posture": "sit"
+      "spot": "Zg/NPC/mFloor1/01/A/Stand",
+      "posture": "stand"
     },
     {
       "base": "om7_03_base",

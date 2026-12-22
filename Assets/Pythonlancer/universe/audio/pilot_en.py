@@ -1,5 +1,6 @@
 from audio.delivery import HIGH_PITCH
 from universe.audio.base_pilot import EnglishSystemIdentifiedVoice
+from universe.audio.static.lines_vanilla_en import LINES as story_lines
 
 
 class EnglishShipVoice(EnglishSystemIdentifiedVoice):
@@ -12,6 +13,9 @@ class EnglishShipVoice(EnglishSystemIdentifiedVoice):
     def __init_subclass__(cls, **kwargs):
         super().__init_subclass__(**kwargs)
         cls.subclasses.append(cls)
+
+    def get_story_lines(self):
+        return list(story_lines.get(self.FOLDER, []))
 
 
 class EngMilitaryOne(EnglishShipVoice):

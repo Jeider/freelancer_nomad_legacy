@@ -59,7 +59,6 @@ class Sig42StaticText(Sig42Member, main_objects.RawText):
 name = sig42
 space_color = 0, 0, 0
 local_faction = br_grp
-space_farclip = 10000000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini
@@ -191,18 +190,20 @@ class Sig42RewardAsteroids2(Sig42Member, Sig42BaseAsteroidRewardField):
     INDEX = 2
 
 
-class Sig42BaseBretoniaSolarPlant(Sig42Bretonia, main_objects.HackableSolarPlant):
+class Sig42BaseBretoniaSolarPlant(Sig42Bretonia, main_objects.SolarPlant):
     ALIAS = 'solar'
     LOADOUT = 'solar_plant_br'
-    HACKABLE_SOLAR_CLASS = hackable.HackableSolarPlantRot90
     INTERIOR_CLASS = interior.EquipDeckInterior
+    DEFENCE_LEVEL = None
+    LOCKED_DOCK = True
 
 
-class Sig42BaseKusariSolarPlant(Sig42Kusari, main_objects.HackableSolarPlant):
+class Sig42BaseKusariSolarPlant(Sig42Kusari, main_objects.SolarPlant):
     ALIAS = 'solar'
     LOADOUT = 'solar_plant_ku'
-    HACKABLE_SOLAR_CLASS = hackable.HackableSolarPlantRot90
     INTERIOR_CLASS = interior.EquipDeckInterior
+    DEFENCE_LEVEL = None
+    LOCKED_DOCK = True
 
 
 class Sig42SolarPlant1(Sig42Member, Sig42BaseBretoniaSolarPlant):

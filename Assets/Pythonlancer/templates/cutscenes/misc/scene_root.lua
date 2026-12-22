@@ -16,6 +16,9 @@ entities={
 		},
 		up=Y_AXIS,
 		front=Z_AXIS,
+		{%- if scene_wings is defined and scene_wings %}
+		userprops={wings="{{ scene_wings }}"},
+		{%- endif %}
 		ambient={
 		    {{ scene_ambient.0 }},
 		    {{ scene_ambient.1 }},

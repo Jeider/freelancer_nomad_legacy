@@ -36,5 +36,4 @@ class Up2StaticText(Up2Member, main_objects.RawText):
 name = co_mad
 space_color = 5, 5, 5
 local_faction = co_grp
-space_farclip = 80000
 '''

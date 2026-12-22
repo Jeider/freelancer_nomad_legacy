@@ -35,6 +35,8 @@ class NNVoiceEng(PilotVoice):
         L('mod_hacker_destroy', 'Attack blocks by your weapons. After hit block will say his position relatively to maximal block. Find block marked as maximal. Destroy all blocks with such color', RuleNNVoice),
 
         L('mod_cloak_patrol', 'Patrol is near', RuleNNVoice),
+        L('must_have_mounted_cloak_to_launch', 'You must mount a cloaking device before launch.', RuleNNVoice),
+        L('must_have_mounted_tractor_to_launch', 'You must mount a tractor beam before launch.', RuleNNVoice),
         L('mod_hacked_complete', 'Panel is hacked out', RuleNNVoice),
         L('mod_door_hacked', 'Door of station is hacked and locked', RuleNNVoice),
     ]

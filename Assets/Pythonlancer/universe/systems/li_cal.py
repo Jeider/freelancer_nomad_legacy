@@ -45,7 +45,6 @@ name = li_cal
 ;space_color = 10, 50, 60
 space_color = 10, 50, 60
 local_faction = li_grp
-space_farclip = 50000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

@@ -1,0 +1,1847 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<Subtitles language="zh-Hans">
+
+<Static AudioFile="MOD\m01\m01_intro_0010_trent.wav" TextArea="Cinematic">各位好啊。</Static>
+<Static AudioFile="MOD\m01\m01_intro_0020_jameson.wav" TextArea="Cinematic">哟，特伦特，又来领活儿了？</Static>
+<Static AudioFile="MOD\m01\m01_intro_0030_trent.wav" TextArea="Cinematic">不了，谢谢。詹姆森先生，我是来辞职的！</Static>
+<Static AudioFile="MOD\m01\m01_intro_0040_jameson.wav" TextArea="Cinematic">怎么了？又在工地上跟人吵架了？</Static>
+<Static AudioFile="MOD\m01\m01_intro_0050_trent.wav" TextArea="Cinematic">没有，这回我是认真的。您看。</Static>
+<Static AudioFile="MOD\m01\m01_intro_0070_alaric.wav" TextArea="Cinematic">嘿，特伦特，我是阿拉里克！好消息！你手头紧的事儿，我看有办法了。咱们在西格玛-13星系的马格德堡号上碰头。回头见！</Static>
+<Static AudioFile="MOD\m01\m01_intro_0080_jameson.wav" TextArea="Cinematic">嚯，阿拉里克那滑头，居然还没把命丢在边境星域？</Static>
+<Static AudioFile="MOD\m01\m01_intro_0090_trent.wav" TextArea="Cinematic">他活蹦乱跳的呢！我给人打工也打够了。干脆学学跟我同名的那位大英雄，当个自由枪骑兵。有什么不行的？</Static>
+<Static AudioFile="MOD\m01\m01_intro_0100_trent.wav" TextArea="Cinematic">我能挣到的钱，您做梦都梦不到！</Static>
+<Static AudioFile="MOD\m01\m01_intro_0110_jameson.wav" TextArea="Cinematic">行啊，可别忘了去领枚孤星勋章。到时候可别真把自己当大明星啊，星际大英雄！</Static>
+<Static AudioFile="MOD\m01\m01_intro_0120_barman.wav" TextArea="Cinematic">来，特伦特，恭喜你要开始新生活了！总算弄到张离开这烂泥潭的船票了！</Static>
+<Static AudioFile="MOD\m01\m01_intro_0130_trent.wav" TextArea="Cinematic">那你自己怎么不飞出这烂泥潭呢？</Static>
+<Static AudioFile="MOD\m01\m01_intro_0140_barman.wav" TextArea="Cinematic">算了，特伦特。闯荡的事儿留给你们年轻人吧。我还得留下来，给这帮迷了路的灵魂指指道。哪能人人都像你这么有志气啊！</Static>
+<Static AudioFile="MOD\m01\m01_intro_0150_trent.wav" TextArea="Cinematic">也是，老兄。这里要是少了你，可就真没意思了。得，我那班船快到了。该走了。</Static>
+<Static AudioFile="MOD\m01\m01_intro_0160_barman.wav" TextArea="Cinematic">去吧，特伦特，祝你好运！</Static>
+<Static AudioFile="MOD\m01\m01_cityscape_0010_stuard.wav" TextArea="Cinematic">先生，请出示船票和证件。</Static>
+<Static AudioFile="MOD\m01\m01_cityscape_0020_stuard.wav" TextArea="Cinematic">特伦特？您难道是……</Static>
+<Static AudioFile="MOD\m01\m01_cityscape_0030_trent.wav" TextArea="Cinematic">不是，碰巧同姓。</Static>
+<Static AudioFile="MOD\m01\m01_cityscape_0040_trent.wav" TextArea="Cinematic">烦死了。跟你同名的那位忙着拯救宇宙，你呢？给人当牛做马，累死累活地还债。</Static>
+<Static AudioFile="MOD\m01\m01_offer_0010_alaric.wav" TextArea="Cinematic">嘿，老伙计！见到你真高兴！</Static>
+<Static AudioFile="MOD\m01\m01_offer_0020_trent.wav" TextArea="Cinematic">嗨，阿拉里克。</Static>
+<Static AudioFile="MOD\m01\m01_offer_0030_alaric.wav" TextArea="Cinematic">听说你那摊子事儿都摆平了？不欠谁钱，也没什么牵挂了吧？</Static>
+<Static AudioFile="MOD\m01\m01_offer_0040_trent.wav" TextArea="Cinematic">嗯，也没钱，没船。倒有一样好，行李省了。我全部家当都穿在身上了。</Static>
+<Static AudioFile="MOD\m01\m01_offer_0050_alaric.wav" TextArea="Cinematic">那不正好从头来过吗？</Static>
+<Static AudioFile="MOD\m01\m01_offer_0060_alaric.wav" TextArea="Cinematic">我手上正好有桩肥差，缺个搭档。</Static>
+<Static AudioFile="MOD\m01\m01_offer_0070_alaric.wav" TextArea="Cinematic">船我给你。老是老了点儿，再飞个两趟，撑到下次例行保养还是没问题的。</Static>
+<Static AudioFile="MOD\m01\m01_offer_0080_alaric.wav" TextArea="Cinematic">咱们得护送两个莱茵兰人从柏林去俾斯麦。他们出手挺大方。</Static>
+<Static AudioFile="MOD\m01\m01_offer_0090_trent.wav" TextArea="Cinematic">怪了，莱茵兰人从自家一个星系飞到另一个星系，也得雇人护航？</Static>
+<Static AudioFile="MOD\m01\m01_offer_0100_trent.wav" TextArea="Cinematic">不过……你刚才说，送我一艘船？阿尔，你这叫我怎么拒绝啊！</Static>
+<Static AudioFile="MOD\m01\m01_offer_0110_alaric.wav" TextArea="Cinematic">那就这么定了。船在机库里，你去瞧瞧有没有毛病。我在太空等你。</Static>
+<Static AudioFile="MOD\m01\m01_berlin_0010_alaric.wav" TextArea="Cinematic">两位好。这就是我跟你们提过的朋友，特伦特。</Static>
+<Static AudioFile="MOD\m01\m01_berlin_0020_adelmar.wav" TextArea="Cinematic">太好了，幸会。我们星系最近出了点状况，没给二位添什么麻烦吧？</Static>
+<Static AudioFile="MOD\m01\m01_berlin_0030_trent.wav" TextArea="Cinematic">哪儿的话。我能活着飞到这儿，已经很高兴了。</Static>
+<Static AudioFile="MOD\m01\m01_berlin_0040_luc.wav" TextArea="Cinematic">那就好。人到齐了，咱们就开始吧。</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0010_adelmar.wav" TextArea="Cinematic">多谢二位一路护送！钱已经打到你们账上了！</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0020_trent.wav" TextArea="Cinematic">不客气。</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0070_luc.wav" TextArea="Cinematic">还有……特伦特，免费送你一句忠告。趁早换艘新式飞船吧。别见怪，这种老古董该摆在博物馆里，哪能开出来飞啊。</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0080_trent.wav" TextArea="Cinematic">我会考虑的。</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0090_alaric.wav" TextArea="Cinematic">新生活滋味怎么样，特伦特？</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0100_trent.wav" TextArea="Cinematic">够刺激的。不过……我现在有自己的船了。就冲这个，哪怕是魔鬼的血盆大口，我也敢往里闯。</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0110_alaric.wav" TextArea="Cinematic">现在你连保养费和改装费都有了。仔细算算，买艘新的都够。说起来，卢茨也有几分道理。</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0120_trent.wav" TextArea="Cinematic">去他的吧。他也许有钱一年换一艘，我可还没当上百万富翁呢。</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0125_alaric.wav" TextArea="Cinematic">那就琢磨琢磨怎么升级你手头这艘吧。</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0130_alaric.wav" TextArea="Cinematic">在小行星群里交手那会儿，我看你有好几回都供不上电了。真该换台功率大点的发电机。别的部件也看看。这船改起来方便，几乎每个模块都能换成更好的……</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0140_alaric.wav" TextArea="Cinematic">好了，特伦特，有件急事我得赶紧去办。我不在，你自己能摸清这儿的门道吧？</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0150_trent.wav" TextArea="Cinematic">我试试吧……祝你好运，阿拉里克！</Static>
+<Static AudioFile="MOD\m01\m01_bizmark_0160_alaric.wav" TextArea="Cinematic">回头见！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0010_alaric">嘿，特伦特！没忘了上驾驶座该先迈哪条腿吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0020_alaric">咱们得去通往柏林的跃迁门。贸易航道的坐标我已经传到你的神经网络里了。走吧！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0030_alaric">贸易航道已启动。全速前进！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0040_alaric">就差最后一步了，启动通往柏林的跃迁门。来吧，特伦特，你先。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0050_informer">欢迎来到柏林星系！近期本星系海盗活动异常频繁，所有入境船只均须前往勃兰登堡前哨站，接受检查并登记。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0070_alaric">别多想，特伦特。莱茵兰有个将军跟私掠者勾搭上了。这也就罢了，偏偏这家伙在莱茵兰军方是个数一数二的大人物。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0080_alaric">他能接触到的机密，一般当兵的想都别想。现在这儿乱成一锅粥了，又是换呼号，又是改权限，懂了吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0100_outpost">欢迎来到柏林星系！由于本星系海盗活动异常频繁，请接受检查并办理登记。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0110_alaric">知道了，知道了。你们查吧。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0120_outpost">感谢配合！检查完毕。已为您签发柏林星系通行证，反恐行动期间可随时出入。给您带来不便，敬请谅解。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0130_alaric">我去……那又是什么鬼东西？！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0140_deidrich">莱茵兰的勇士们，好好想想！你们在保护谁？在维护谁的统治？</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0150_deidrich">当今皇帝手下那帮烂透了的权贵吗？他们在位的日子不多了。到我们这边来！莱茵兰真正的爱国者都在这里！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0160_cruiser">莱茵兰的“真爱国者”怎么老爱雇私掠者来卖命啊？可惜啊，雇来这点儿人，三两下就打光了。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0170_deidrich">谁笑到最后，谁才笑得最好！这下我看你还笑不笑得出来！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0190_alaric">反正别问我。我他妈也没弄明白！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0200_outpost">各位飞行员，我谨代表莱茵兰政府，感谢各位协助我们消灭恐怖分子。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0210_outpost">依照《莱茵兰法典》第六章第三条第八款关于在境内居留的外国公民的规定，自即日起，各位在莱茵兰境内享有相应特权。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0220_alaric">到柏林了。咱们先降落，再去酒吧碰头。人家早就等急了。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0230_alaric">就差你了，特伦特。快跟阿德尔马尔编队，咱们出发。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0240_alaric">特伦特，没时间等了。马上入队！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0250_adelmar">卢茨，听说了吗？今天勃兰登堡一带闹得天翻地覆。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0260_adelmar">听说私掠者吃了豹子胆，出动了将近一整支舰队，要把空间站轰个稀烂，再从残骸里捞上一把。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0270_luc">得，你就信那帮蠢记者吧。为了抢头条，他们什么都编得出来。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0280_luc">有人在厕所里放了个屁，见了报就成了“空间站发生爆炸”。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0290_alaric">这回还真让他们说中了。今天私掠者跟你们那个叛军将领一起袭击了勃兰登堡。我们来找你们，正好一头扎进了战场。对吧，特伦特？</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0310_luc">唉，迪特里希这下算是彻底疯了……</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0320_alaric">这个迪特里希到底是什么人？</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0330_luc">一个手眼通天的王八蛋。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0340_adelmar">就在不久前，他还是仅次于皇帝的二号人物。后来……</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0350_adelmar">我也不知道出了什么事，他突然跟所有人翻了脸，铁了心要跟政府对着干。再后来……唉，你们也都看见了。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0360_luc">反正外头传什么的都有。我劝你一句，离这摊子政治上的破事儿远点。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0370_luc">越远越好。省得哪天谁正在气头上，顺手拿你开刀。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0380_alaric">两位，特伦特刚问了我个问题，这会儿问你们正合适。你们运的到底是什么，连在莱茵兰境内都得雇自由枪骑兵护航？</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0390_luc">货很值钱。眼馋的人很多。你们拿了我们的钱。这话就说到这儿，行吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0400_alaric">顾客永远是对的。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0410_alaric">人齐了。准备编队。特伦特，你也加入阿德尔马尔的小队。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0420_alaric">好，我这就设定去施塔克的航线……</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0430_luc">不。我们不走施塔克。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0440_alaric">呃，您说什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0450_luc">要是有人想拦截我们，肯定会挑我们最可能走的航线设伏。比如施塔克附近。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0470_luc">别忘了，勃兰登堡也曾经戒备森严。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0490_luc">走直线，穿过小行星带。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0500_alaric">就算没人专程在那儿等着你们，咱们也可能一头撞上海盗、矿工、拾荒者，还有天知道什么人。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0510_alaric">小行星带里什么事儿都可能发生。你们是认真的？</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0520_luc">当然。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0530_adelmar">朋友们，我们花钱请你们护航，总得有个用处吧。有巡逻队的航道，我们自己也能飞。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0550_alaric">该死，是圈套！开火！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0570_adelmar">卢茨，他们说得对，快去叫支援！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0590_alaric">可不是嘛。我都以为自己死定了，还不止一回呢。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0600_adelmar">谢谢你们，朋友们。干得太漂亮了！</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0610_alaric">阿德尔马尔，咱们去警察前哨站，好吗？可不能再闹着玩了。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0620_adelmar">卢茨，刚才那一仗，你真该看看咱们请的这两位。幸亏当初选了他们。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0630_adelmar">特伦特开着他那堆老掉牙的破铜烂铁，竟能飞出那种花样……有那么几回，我简直看见女武神在他船旁伴飞。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0640_luc">我磨破了嘴皮子，那窝警察愣是不肯挪一下屁股。他们那套官僚作风，真是铁板一块。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0650_luc">有时我觉得，就算有人在他们门口要杀你，他们也得先管你要张证明，证明这事儿不是你情我愿的……</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0670_alaric">好，都到了。编好队，出发吧。就剩最后一小段了。</Static>
+<Static TextArea="Ingame" Voice="echo_m01" Msg="dx_m01_0680_alaric">到地方了。咱们赶紧降落，剩下的事儿去酒吧谈。</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0060_trent">他妈的，出什么事了？</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0090_trent">怪了，他怎么会有这念头……</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0180_trent">谁能告诉我，刚才那算怎么回事？先是私掠者，接着传说中的秩序团飞船就杀了出来，在莱茵兰的地盘上，把一艘莱茵兰巡洋舰轰成了他妈的莱茵兰牌灰尘！</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0300_trent">嗯，开了个好头啊。</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0460_trent">不管他想干什么，施塔克都是座政府直属的空间站，守卫森严。整条航线也一样。</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0480_trent">那你们说怎么走？</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0540_trent">啧，我看这事儿不妙啊……</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0560_trent">我们撑不住了！卢茨，阿德尔马尔，小行星带把信号挡住了，呼叫发不出去！得有人飞去最近的警用空间站求援！</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0580_trent">吓我一身冷汗！</Static>
+<Static TextArea="Ingame" Voice="echo_m01_player" Msg="dx_m01_0660_trent">两位，下一站是哪儿？去俾斯麦的跃迁门？那就赶紧走吧，趁还没出别的岔子。这趟该死的差事，别的不多，就数岔子多。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0010_trent.wav" TextArea="Cinematic">威廉先生吧？</Static>
+<Static AudioFile="MOD\m02\m02_offer_0020_wilham.wav" TextArea="Cinematic">正是，特伦特先生。很高兴您答应跟我们合作。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0030_trent.wav" TextArea="Cinematic">还没答应呢。倒是挺感兴趣。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0040_wilham.wav" TextArea="Cinematic">那请坐，我来说明情况。不过咱们先说好，无论最后谈得怎么样，今天说过的每一个字都只能留在你我之间。可以吗？</Static>
+<Static AudioFile="MOD\m02\m02_offer_0050_trent.wav" TextArea="Cinematic">行，该保密就保密。你们当兵的就爱吓唬人……</Static>
+<Static AudioFile="MOD\m02\m02_offer_0060_wilham.wav" TextArea="Cinematic">那就说正事。莱茵兰军方一直在监控欧米伽-15星系的动向。我们一名特工拿到了重要情报，本应送到矿区的警察前哨站。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0070_wilham.wav" TextArea="Cinematic">可不知什么原因，他始终没到约定的接头地点。很可能是途中遭到拦截，已经遇害了。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0080_trent.wav" TextArea="Cinematic">我很遗憾。可这跟我有什么关系？</Static>
+<Static AudioFile="MOD\m02\m02_offer_0090_wilham.wav" TextArea="Cinematic">您的任务就是找到那艘船，取回我们需要的数据。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0100_wilham.wav" TextArea="Cinematic">我们有个外围人员会协助您。他痴迷电子技术，在当地的矿工聚居点工作。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0110_wilham.wav" TextArea="Cinematic">他帮矿工寻找富含珍贵矿石的小行星。凡是我们可能感兴趣的飞船残骸，资料也都在他手里。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0120_trent.wav" TextArea="Cinematic">就这么点事？我可以开工了？</Static>
+<Static AudioFile="MOD\m02\m02_offer_0210_wilham.wav" TextArea="Cinematic">不是“我”，是“我们”，特伦特先生。这次任务，上头派我给您当搭档。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0220_trent.wav" TextArea="Cinematic">监视我的一举一动？</Static>
+<Static AudioFile="MOD\m02\m02_offer_0230_wilham.wav" TextArea="Cinematic">不。我负责支援和联络当地政府。行动怎么谋划、具体怎么执行，全由您决定，特伦特先生。</Static>
+<Static AudioFile="MOD\m02\m02_offer_0240_trent.wav" TextArea="Cinematic">多谢信任……在哪儿签字？</Static>
+<Static AudioFile="MOD\m02\m02_offer_0250_wilham.wav" TextArea="Cinematic">哈哈哈，何必讲究这些形式呢？太空见，特伦特先生！</Static>
+<Static AudioFile="MOD\m02\m02_miner_0010_trent.wav" TextArea="Cinematic">你好啊！</Static>
+<Static AudioFile="MOD\m02\m02_miner_0020_jacobo.wav" TextArea="Cinematic">彼此彼此。什么风把您吹来了？</Static>
+<Static AudioFile="MOD\m02\m02_miner_0030_trent.wav" TextArea="Cinematic">威廉那股风。</Static>
+<Static AudioFile="MOD\m02\m02_miner_0040_jacobo.wav" TextArea="Cinematic">还真是躲不过去。</Static>
+<Static AudioFile="MOD\m02\m02_miner_0045_jacobo.wav" TextArea="Cinematic">威廉先生这回又想要什么？</Static>
+<Static AudioFile="MOD\m02\m02_miner_0050_trent.wav" TextArea="Cinematic">一艘失事飞船的坐标。</Static>
+<Static AudioFile="MOD\m02\m02_miner_0060_jacobo.wav" TextArea="Cinematic">嗨！小事一桩。这就把上个月所有飞船受损事故的坐标发给您。定位误差正负二十毫米。想找什么，自己设条件筛选就行。不用谢。</Static>
+<Static AudioFile="MOD\m02\m02_miner_0070_trent.wav" TextArea="Cinematic">咱俩一起去。</Static>
+<Static AudioFile="MOD\m02\m02_miner_0080_jacobo.wav" TextArea="Cinematic">那又是为什么？</Static>
+<Static AudioFile="MOD\m02\m02_miner_0090_trent.wav" TextArea="Cinematic">威廉说了，你负责指出事发地点，我负责找到那艘船。我怎么知道你不会随便拿堆假数据糊弄我，半小时后就溜之大吉？当兵的有当兵的怪癖，自由枪骑兵也有自己的讲究。</Static>
+<Static AudioFile="MOD\m02\m02_miner_0100_jacobo.wav" TextArea="Cinematic">我当初怎么就答应帮威廉了呢？那天我都咒了不下一百遍了。</Static>
+<Static AudioFile="MOD\m02\m02_miner_0110_jacobo.wav" TextArea="Cinematic">他自己现在在哪儿？在最近的贸易站酒吧里坐着吧？</Static>
+<Static AudioFile="MOD\m02\m02_miner_0120_jacobo.wav" TextArea="Cinematic">出了什么事，他准能撇得一干二净，咱俩倒成了头号嫌犯。</Static>
+<Static AudioFile="MOD\m02\m02_done_0010_reichman.wav" TextArea="Cinematic">这位就是大名鼎鼎的特伦特吧。</Static>
+<Static AudioFile="MOD\m02\m02_done_0020_trent.wav" TextArea="Cinematic">我出了什么名啊，呃……您是？</Static>
+<Static AudioFile="MOD\m02\m02_done_0030_reichman.wav" TextArea="Cinematic">赖希曼。劳驾，叫我赖希曼上将。</Static>
+<Static AudioFile="MOD\m02\m02_done_0040_trent.wav" TextArea="Cinematic">向您致敬，赖希曼上将！所以，我到底出了什么名？</Static>
+<Static AudioFile="MOD\m02\m02_done_0050_reichman.wav" TextArea="Cinematic">哦，特伦特先生，最近有些圈子里，大家开口闭口都是您！威廉先生付给您的酬劳还算优厚吧？</Static>
+<Static AudioFile="MOD\m02\m02_done_0060_trent.wav" TextArea="Cinematic">没什么好抱怨的。</Static>
+<Static AudioFile="MOD\m02\m02_done_0070_reichman.wav" TextArea="Cinematic">谦虚是值得称道的美德，特伦特先生。不过美德可填不饱肚子，哈哈。我会吩咐他们，把您上次任务的酬金加倍。祝您一切顺利，特伦特先生！</Static>
+<Static AudioFile="MOD\m02\m02_done_0080_reichman.wav" TextArea="Cinematic">这么说，您认为他就是我们要找的人？</Static>
+<Static AudioFile="MOD\m02\m02_done_0090_wilham.wav" TextArea="Cinematic">毫无疑问，上将阁下。您知道的那些任务，有他相助，都能完成。</Static>
+<Static AudioFile="MOD\m02\m02_done_0100_reichman.wav" TextArea="Cinematic">您敢担保？</Static>
+<Static AudioFile="MOD\m02\m02_done_0110_wilham.wav" TextArea="Cinematic">我敢保证！</Static>
+<Static AudioFile="MOD\m02\m02_done_0120_reichman.wav" TextArea="Cinematic">好，就按您的方案办。看看结果如何。</Static>
+<Static AudioFile="MOD\m02\m02_done_0130_wilham.wav" TextArea="Cinematic">感谢您的信任。</Static>
+<Static AudioFile="MOD\m02\m02_done_0140_reichman.wav" TextArea="Cinematic">不耽误您的时间了，威廉先生。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0010_wilham">特伦特先生，我是威廉中尉。我们想请您做件事，详情面谈。我在俾斯麦星系沙恩霍斯特号战列舰的酒吧等您。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0040_wilham">顺带把过去的线人暴露了，再把我们关心什么，统统摆到世人眼前。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0050_wilham">通过第三方或独立机构跟线人打交道，避免直接接触，这是古人传下来的智慧。特伦特先生，这场游戏，我们可以玩，也可以不玩。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0055_wilham">唯一必须做的，就是遵守规则。顺便说一句，特伦特先生，有条规矩得让您知道。万一您遇到什么不幸，本部门从没听说过您。您呢，也从没听说过本部门。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0070_wilham">特伦特先生，前面就是当地的矿工聚居点。他们从小行星里开采稀有金属。我们要找的人在马蒂尔达号采矿船上，呼号“雅科博”。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0075_wilham">告诉他是威廉派您来的就行。我不能在这个星区露面，尤其不能开着这艘船。所以我就先退场了。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1030_jacobo">最近那艘失事飞船的坐标已经发给您了。请尽快检查残骸，我们时间不多。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0110_jacobo">你们这些核心星系来的少爷，真是不知民间疾苦。起初，拾荒者确实只管收垃圾，分门别类，再把各种废料卖出去。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0112_jacobo">这行当实在太赚钱了。有一阵子，拾荒者的队伍几乎是一眨眼就壮大一圈。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0115_jacobo">如今嘛，随便哪艘飞船，只要碰巧闯进他们的地盘，又没多少人护着，他们就能把它当垃圾。拆成零件，当废品卖掉。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0120_jacobo">到了。这里是第一处可能的失事地点。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0150_jacobo">还有两处失事飞船的坐标，也有可能是我们要找的……</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0155_jacobo">哪来的干扰？雷达上哪来这么多干扰？！</Static>
+<Static TextArea="Cinematic" Voice="echo_m02" Msg="dx_m02_0170_junker1">哟！啥玩意儿在咱们的地盘上乱动呢？</Static>
+<Static TextArea="Cinematic" Voice="echo_m02" Msg="dx_m02_0180_junker2">好像是一堆废铁……</Static>
+<Static TextArea="Cinematic" Voice="echo_m02" Msg="dx_m02_0190_junker3">得，又得给垃圾分类了。</Static>
+<Static TextArea="Cinematic" Voice="echo_m02" Msg="dx_m02_0200_junker1">你们愁啥，五分钟的事儿。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0210_jacobo">特伦特，这可能就是您要找的那艘船。扫一下看看。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0250_jacobo">特伦特，你是雇佣兵吧？雇佣兵嘛，原则上谁给钱就替谁办事，对吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0270_jacobo">那要是有需要，你能替我干活吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0290_jacobo">那我跟几个认识的矿工商量商量。你要是愿意，我们想雇你。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0310_wilham">特伦特先生，在通往俾斯麦星系的跃迁门旁碰头。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0320_wilham">很高兴您顺利完成了任务。请把数据传给惩戒者1号。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0340_wilham">不能。那超出了我的职权范围。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0350_punisher">注意，这里是惩戒者1号！我们在迈森星云内发现了一座非法军火库。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0360_wilham">发来坐标！特伦特，想不想参加一次联邦级别的行动？</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0380_wilham">哈哈哈！没有！</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1050_punisher">发现仓库。看见敌人了！</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1060_wilham">惩戒者4号，货船交给你们，拦住它们！其余各机，消灭敌方战机。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1070_catcher">收到，立即执行。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0410_wilham">惩戒者4号，货船那边什么情况？</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0420_catcher">货船还在前进。不，等等，货船停下了！货船停下了！</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0430_catcher">基地！我看见基地了！</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0440_wilham">惩戒者小队，进入行动区域！</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0450_wilham">特伦特！命令你支援惩戒者小队！攻击炮台！</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1080_wilham">漂亮，特伦特先生。还剩一座。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1090_wilham">惩戒者1号，可以动手摧毁基地了吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1100_punisher">报告，还不行。敌舰太多了。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1110_wilham">明白。特伦特，收拾掉剩下的私掠者。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1120_punisher">本星区已清空，鱼雷准备就绪！</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1130_wilham">目标摧毁，任务完成。惩戒者小队，封锁这片区域，检查基地残骸。特伦特先生，请前往沙恩霍斯特号。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0460_wilham">特伦特先生，刚接到通知，莱茵兰的一位上将想跟您谈谈。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_0480_wilham">一只手就数得过来。你可真是荣幸之至。</Static>
+<Static TextArea="Ingame" Voice="echo_m02" Msg="dx_m02_1140_wilham">特伦特先生，您先。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_female" Msg="dx_m02_7000_nn">要停靠采矿船，你需要先取得钥匙。钥匙藏在小行星里。请用舰炮射击附近小行星内部的空腔。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_female" Msg="dx_m02_7010_nn">如果空腔被击毁时爆出绿光，说明这颗小行星里有钥匙。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_female" Msg="dx_m02_7020_nn">逐一击毁这颗小行星的空腔，直到钥匙掉落。将钥匙收进货舱后，即可获得停靠许可。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_female" Msg="dx_m02_7030_nn">如果空腔被击毁时爆出白光，说明这颗小行星里没有钥匙。请前往下一颗小行星，再试一次。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_female" Msg="dx_m02_7040_nn">在天狼星区，不同空间站需要用不同的方式解锁。具体方法请查看目标设施的资料卡。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0030_trent">你们干吗非要找自由枪骑兵？莱茵兰军方自己有什么搞不定的？封锁星区，找到残骸，取出数据……</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0060_trent">懂了。你们这些专捅人背后刀子的……哦，抱歉，专在幕后工作的。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0100_trent">雅科博，这儿的人怎么都这么怕拾荒者？他们要捡垃圾就让他们捡呗，也算做好事了。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0130_trent">开始扫描……</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0140_trent">不，不是这艘。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0160_trent">我猜，干扰来自这五艘……不，七艘……九艘对咱们不太友好的飞船。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0230_trent">中了！就是它。正在读取航行日志……</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0240_trent">搞定。可以回去了。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0260_trent">也得看人。不过基本上是这么回事，我就靠这个吃饭。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0280_trent">当然！</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0300_trent">没问题。</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0330_trent">威廉，我的好搭档！我跟拾荒者拼命，替你们拿那些绝密数据的时候，你就不能搭把手？</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0370_trent">我有得选吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0390_trent">那我还是参加吧！</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0470_trent">你们上将多吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m02_player" Msg="dx_m02_0490_trent">我靠。这下老了有得吹了。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0010_trent.wav" TextArea="Cinematic">二位好啊。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0020_wilham.wav" TextArea="Cinematic">特伦特先生来了。介绍一下，这位是哈斯勒先生。这次任务需要二位密切合作。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0030_trent.wav" TextArea="Cinematic">哈斯勒先生，久仰。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0040_trent.wav" TextArea="Cinematic">那这次任务具体要干什么？</Static>
+<Static AudioFile="MOD\m03\m03_offer_0070_wilham.wav" TextArea="Cinematic">情报部门查明了迪特里希的藏身之处。就在原来的柯尼斯堡军事基地。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0075_wilham.wav" TextArea="Cinematic">我们正在集结突击舰队，准备进攻基地。但正面强攻，正中对方防御系统的下怀。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0077_wilham.wav" TextArea="Cinematic">所以我们组建了一支机动破坏小组，要赶在主力抵达前，先给柯尼斯堡致命一击。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0080_trent.wav" TextArea="Cinematic">也就是找人替你们火中取栗。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0090_wilham.wav" TextArea="Cinematic">一点不错，特伦特先生。顺便说一句，这次可是赖希曼上将亲自点的将，非您不可。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0100_trent.wav" TextArea="Cinematic">我能问问吗？这么一座顶尖的军事基地，怎么就没人管了，最后还落到了叛军和私掠者手里？</Static>
+<Static AudioFile="MOD\m03\m03_offer_0110_hassler.wav" TextArea="Cinematic">特伦特先生，柯尼斯堡空间站曾是慕尼黑防线的一环。对库萨里军方来说，这条防线简直就是扎在他们屁股上的一根刺。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0115_hassler.wav" TextArea="Cinematic">后来跟库萨里开战，我们一败涂地。根据和约，防线停建，整个慕尼黑星系彻底非军事化。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0120_hassler.wav" TextArea="Cinematic">此后柯尼斯堡空间站一直处于封存状态。直到最近，迪特里希用旧钥匙和通行权限，把这里变成了他的据点。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0130_trent.wav" TextArea="Cinematic">我看这时候要是再问“我有得选吗”这种蠢问题，就有点不识趣了吧。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0140_wilham.wav" TextArea="Cinematic">您是聪明人，特伦特先生。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0150_hassler.wav" TextArea="Cinematic">特伦特先生，这份差事，本地大多数自由枪骑兵做梦都求不来。</Static>
+<Static AudioFile="MOD\m03\m03_offer_0155_hassler.wav" TextArea="Cinematic">怎么还跟毕业舞会上的小女生一样扭扭捏捏的？起飞吧。太空见。</Static>
+<Static AudioFile="MOD\m03\m03_reward_0010_hassler.wav" TextArea="Cinematic">我问过本地人了，他们屁都不知道。不管怎么说，多谢了，特伦特。你的活儿到此为止。货船我们会通过自己的渠道去找。</Static>
+<Static AudioFile="MOD\m03\m03_reward_0015_hassler.wav" TextArea="Cinematic">可惜，货船这事咱们搞砸了，赖希曼把酬金砍了好大一截。</Static>
+<Static AudioFile="MOD\m03\m03_reward_0020_trent.wav" TextArea="Cinematic">怪事。基地炸了，迪特里希也宰了，赖希曼却为了一艘货船大发雷霆。我看这事不对劲。</Static>
+<Static AudioFile="MOD\m03\m03_reward_0030_hassler.wav" TextArea="Cinematic">我也这么觉得……钱已经打到你账上了。回头见。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0000_wilhelm">特伦特先生，又有事得请您帮忙了。详情到西格玛-8星系的施塔克空间站面谈。威廉。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1010_hassler">前往集结点。特伦特先生，坐标已经发到您的机载电脑上了。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1020_wilham">我已向赖希曼上将报告，我们正在路上。他要开始介绍作战计划了。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1030_hassler">把简报转到公共频道。特伦特先生，仔细听。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1040_wilham">稍等……好了，请听。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0020_reichman">重申作战部署。空间站的主要防御设施是一层能量护盾，分为上下两个半球。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0030_reichman">即便我方战列舰主炮直接命中，这层护盾也能支撑很长时间。它的弱点是充能缓慢。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0035_reichman">一旦充能完毕，护盾足以撑到我们的突击舰队被打散。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0040_reichman">为瓦解护盾，我们组建了两支机动作战小组，由哈斯勒和格雷韦分别指挥。一组摧毁上半球的护盾发生器，另一组负责下半球。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0050_reichman">两组将穿越异常区抵达目的地。异常区由哈斯勒先生在船上激活。基本情况就是这样。开始行动！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1050_hassler">都听明白了吗，伙计们？出发。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1060_marauder">异常区就在正前方。扫描结果显示，它还处于活跃状态。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1070_hassler">收到，开始准备装置。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0060_hassler">惩戒者各机，这里是惩戒者1号。正在激活异常区。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0065_hassler">成了。进入异常区。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0070_hassler">注意！发现私掠者舰船！展开战斗队形！消灭敌方战机！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1100_marauder">本星区安全。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1110_hassler">惩戒者、劫掠者，前往柯尼斯堡空间站。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0080_hassler">空间站的发生器已经开始为护盾充能！务必在充能完毕前摧毁发生器！重复，首要目标是发生器！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1130_marauder">遵命，惩戒者1号。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0090_hassler">上半球护盾发生器已摧毁！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0100_hassler">劫掠者1号，这里是惩戒者1号！撤回来，我们掩护！重复，撤到惩戒者小队的掩护范围内！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0110_marauder">我们没法摧毁发生器！敌方抵抗太……</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0120_hassler">塔台，这里是惩戒者1号。劫掠者小队全军覆没。我们现在去摧毁下半球的发生器。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0130_reichman">收到，惩戒者1号。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0140_deidrich">惩戒者，劫掠者，多么生动的呼号啊！可惜得把你们全消灭掉。劫掠者已经解决了，下一个就轮到惩戒者了。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0150_hassler">去死吧，迪特里希！你对莱茵兰人民犯下的每一桩罪，都得付出代价！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0160_deidrich">谁啊？哈斯勒？别再给这腐败透顶的政府卖命了！到莱茵兰真正的爱国者这边来！只要投降，我就饶你和你手下一命。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0170_hassler">先想办法保住你自己的命吧，叛徒！等着你的可是死刑。趁我还没逮着你，赶紧投降！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0180_hassler">这里是惩戒者1号！下半球发生器已摧毁！重复，护盾发生器已摧毁！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0190_reichman">收到，惩戒者1号。开始攻击基地。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1150_wilham">舰队已抵达。惩戒者小队，肃清区域内残余敌舰。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1160_hassler">这里是惩戒者1号，收到。全体听令，消灭所有敌方战机！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1170_hassler">护盾瓦解。惩戒者小队，向基地进发。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0210_hassler">啊，该死。塔台，这里是惩戒者1号。迪特里希好像打算带着一小队护卫溜走！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0220_reichman">惩戒者1号，不惜一切代价拦住他们！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0230_hassler">惩戒者小队，展开战斗队形！目标是正在撤离的那队飞船，中间有艘货船。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0240_hassler">干掉迪特里希！马上！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0260_hassler">一会儿再管它。先收拾迪特里希。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1200_punisher">迪特里希启动了某种额外护盾！现在怎么打都伤不了他！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1210_hassler">继续向迪特里希开火。管他船上装了什么，都不可能一直撑下去。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0270_reichman">我是赖希曼上将。空间站已摧毁。各位辛苦了。哈斯勒，报告情况。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0280_hassler">迪特里希和护卫队已被消灭。他编队中的货船脱离战场，去向不明。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0290_reichman">哈斯勒，你他妈的！怎么能让它跑了？！马上给我找到那艘货船，摧毁它！</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0300_hassler">惩戒者小队，跟我来。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1180_punisher">热迹一路延伸到一座未知的跃迁门，在那里消失了。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_1190_hassler">跟过去。说不定还追得上。</Static>
+<Static TextArea="Ingame" Voice="echo_m03" Msg="dx_m03_0320_hassler">算了，去维戈基地。也许那儿有人知道点什么……</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9010_nn">距柯尼斯堡护盾启动还有10分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9020_nn">距柯尼斯堡护盾启动还有9分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9030_nn">距柯尼斯堡护盾启动还有8分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9040_nn">距柯尼斯堡护盾启动还有7分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9050_nn">距柯尼斯堡护盾启动还有6分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9060_nn">距柯尼斯堡护盾启动还有5分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9070_nn">距柯尼斯堡护盾启动还有4分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9080_nn">距柯尼斯堡护盾启动还有3分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9090_nn">距柯尼斯堡护盾启动还有两分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9100_nn">距柯尼斯堡护盾启动还有一分钟。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_female" Msg="dx_m03_9110_nn">距柯尼斯堡护盾启动还有30秒。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_player" Msg="dx_m03_0200_trent">哈斯勒，那是什么？九点钟方向，好几个信号。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_player" Msg="dx_m03_0250_trent">货船要跑了。</Static>
+<Static TextArea="Ingame" Voice="echo_m03_player" Msg="dx_m03_0310_trent">这是跃迁门。每天那么多船从这儿过，咱们没法追踪了。</Static>
+<Static AudioFile="MOD\m04\m04_offer_0010_jacobo.wav" TextArea="Cinematic">特伦特先生，是您吗？</Static>
+<Static AudioFile="MOD\m04\m04_offer_0020_jacobo.wav" TextArea="Cinematic">特伦特先生，谢谢您肯来一趟。我惹上麻烦了。莱茵兰当局正在通缉我。</Static>
+<Static AudioFile="MOD\m04\m04_offer_0030_trent.wav" TextArea="Cinematic">这我已经看出来了。我又有那种熟悉的感觉了，有人巴不得把我也拖下水。</Static>
+<Static AudioFile="MOD\m04\m04_offer_0040_jacobo.wav" TextArea="Cinematic">特伦特先生，您不明白，这件事非同小可。我必须把一批重要文件送到自由邦。</Static>
+<Static AudioFile="MOD\m04\m04_offer_0050_trent.wav" TextArea="Cinematic">我怎么又摊上谍战这档子事了……雅科博，你知不知道，我眼下的雇主恰好就是在通缉你的莱茵兰当局？</Static>
+<Static AudioFile="MOD\m04\m04_offer_0060_jacobo.wav" TextArea="Cinematic">特伦特先生，您是自由枪骑兵，又没向谁宣过誓。任务一结束，您跟雇主就两清了。</Static>
+<Static AudioFile="MOD\m04\m04_offer_0062_jacobo.wav" TextArea="Cinematic">特伦特先生，只要把这批极其重要的文件送到自由邦的福布斯星系，我们就能拿到好大一笔钱。大得吓人，您明白吗？</Static>
+<Static AudioFile="MOD\m04\m04_offer_0065_jacobo.wav" TextArea="Cinematic">单靠我自己，多半送不到。可要是您肯帮忙……</Static>
+<Static AudioFile="MOD\m04\m04_offer_0067_jacobo.wav" TextArea="Cinematic">要是您不帮我，我恐怕就没命了……</Static>
+<Static AudioFile="MOD\m04\m04_offer_0070_trent.wav" TextArea="Cinematic">我早晚得后悔……好吧，什么计划？</Static>
+<Static AudioFile="MOD\m04\m04_offer_0080_jacobo.wav" TextArea="Cinematic">特伦特先生，谢谢您！您不会后悔的！您先起飞，我找朋友帮忙，悄悄溜上起飞平台。咱们在轨道上见。</Static>
+<Static AudioFile="MOD\m04\m04_offer_0090_trent.wav" TextArea="Cinematic">那回头见。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0010_hatcher.wav" TextArea="Cinematic">两位先生。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0020_trent.wav" TextArea="Cinematic">哈彻小姐。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0030_alaric.wav" TextArea="Cinematic">哈彻小姐，您的双眼如此美丽，深邃得让我……</Static>
+<Static AudioFile="MOD\m04\m04_reward_0040_hatcher.wav" TextArea="Cinematic">让您赶紧收起这套花言巧语，不然我要生气了。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0045_hatcher.wav" TextArea="Cinematic">说正事。两位干得无可挑剔。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0050_hatcher.wav" TextArea="Cinematic">带着这样的文件逃出莱茵兰，二位吃了多少苦头，我就不问了。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0055_hatcher.wav" TextArea="Cinematic">我这姑娘胆子小，怕听完会晕过去。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0060_trent.wav" TextArea="Cinematic">我们尽力了。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0070_hatcher.wav" TextArea="Cinematic">呵，你们自己也有好处嘛。说起来，我们正需要二位这样身手好、脑子活的人，执行一些……姑且说是不太常规的任务。两位最近忙吗？</Static>
+<Static AudioFile="MOD\m04\m04_reward_0080_alaric.wav" TextArea="Cinematic">只要是为了您，我们随时……</Static>
+<Static AudioFile="MOD\m04\m04_reward_0090_trent.wav" TextArea="Cinematic">闭嘴，阿拉里克。不忙。自从成了莱茵兰的国家公敌，我们的活儿就少多了。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0100_hatcher.wav" TextArea="Cinematic">这么说，如果我们有一两份适合二位的差事，报酬又合适……</Static>
+<Static AudioFile="MOD\m04\m04_reward_0110_trent.wav" TextArea="Cinematic">那我们倒是愿意接。前提是，干完别又让我们在自由邦也成了通缉犯。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0120_hatcher.wav" TextArea="Cinematic">哦，不会，我想还不至于。</Static>
+<Static AudioFile="MOD\m04\m04_reward_0130_trent.wav" TextArea="Cinematic">我当初也是这么想的……</Static>
+<Static AudioFile="MOD\m04\m04_final_0010_alaric.wav" TextArea="Cinematic">行啊，特伦特。你还真会给自己找雇主、找靠山。</Static>
+<Static AudioFile="MOD\m04\m04_final_0020_trent.wav" TextArea="Cinematic">还会招仇人，招杀手。</Static>
+<Static AudioFile="MOD\m04\m04_final_0030_alaric.wav" TextArea="Cinematic">得了吧。你当自由枪骑兵才几天啊，已经能接到政府级别的任务，拿政府级别的报酬了。</Static>
+<Static AudioFile="MOD\m04\m04_final_0040_trent.wav" TextArea="Cinematic">是啊，已经有个政府悬赏买我的脑袋了。我可不觉得那个政府忘性有多大。</Static>
+<Static AudioFile="MOD\m04\m04_final_0050_alaric.wav" TextArea="Cinematic">放心。有这么硬的后台，莱茵兰人就是把腰累断了也碰不着咱们。</Static>
+<Static AudioFile="MOD\m04\m04_final_0060_trent.wav" TextArea="Cinematic">什么后台？来，阿拉里克，说说，有什么事是我不知道的？</Static>
+<Static AudioFile="MOD\m04\m04_final_0070_alaric.wav" TextArea="Cinematic">这位哈彻小姐，你知道她是什么人吗？</Static>
+<Static AudioFile="MOD\m04\m04_final_0080_trent.wav" TextArea="Cinematic">当然知道。都认识整整三个钟头了，能不知道吗？阿拉里克，你他妈说重点！</Static>
+<Static AudioFile="MOD\m04\m04_final_0090_alaric.wav" TextArea="Cinematic">她是自由邦某个情报机关的军官。</Static>
+<Static AudioFile="MOD\m04\m04_final_0100_trent.wav" TextArea="Cinematic">老天爷！别啊……又来……</Static>
+<Static AudioFile="MOD\m04\m04_final_0110_alaric.wav" TextArea="Cinematic">你不懂。这个机关厉害到什么地步？别的情报机关连它的存在都不知道。</Static>
+<Static AudioFile="MOD\m04\m04_final_0120_trent.wav" TextArea="Cinematic">那阿拉里克，你是怎么知道的？</Static>
+<Static AudioFile="MOD\m04\m04_final_0130_alaric.wav" TextArea="Cinematic">啊……呃……</Static>
+<Static AudioFile="MOD\m04\m04_final_0140_trent.wav" TextArea="Cinematic">得，完蛋。又栽进去了。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0000_jacobo">特伦特先生，我是雅科博！特伦特先生，还记得我吗？特伦特先生，我们急需您的帮助。您说过，有需要您愿意帮忙，还记得吗？特伦特先生，求您尽快赶到慕尼黑星系的诺托夫星！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0020_jacobo">我原来的船暴露了，时时刻刻都有人盯着。仓促之间，又不能引人注意，我只能买到这个。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0040_jacobo">我没得选。可您说得对，特伦特先生，文件一定要送到雇主手里。我现在传一份副本给您，请打开频道。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0060_jacobo">莱茵兰当局对我的一举一动了如指掌。他们上门抓我的时候，我差一点儿就没逃掉。所以，近路走不得。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0070_jacobo">本州跃迁门那儿十有八九有人等着我们。试试绕道莱茵兰境内。航向，俾斯麦星系。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0090_jacobo">要是您有别的建议……</Static>
+<Static TextArea="Cinematic" Voice="echo_m04" Msg="dx_m04_0110_officer">我是黑森雄狮特别行动队指挥官，马库斯·克赖特迈尔。</Static>
+<Static TextArea="Cinematic" Voice="echo_m04" Msg="dx_m04_0120_officer">立即关闭武器系统，接受押送，跟我们走。如有抵抗，我们有权将你们击毁。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0140_officer">在我方押送下，前往科隆空间站。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0150_jacobo">那可是莱茵兰最重要的军事基地！我们到底干了什么？凭什么抓我们？总得告诉我们犯了什么罪吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0160_officer">你们没资格提问。照我们的指示做。</Static>
+<Static TextArea="Cinematic" Voice="echo_m04" Msg="dx_m04_0180_reichman">克赖特迈尔先生，我是赖希曼上将。感谢您顺利完成任务。</Static>
+<Static TextArea="Cinematic" Voice="echo_m04" Msg="dx_m04_0190_reichman">把那艘“单峰骆驼”型货船押回基地搜查。至于同行的护航船，我命令你们将其击毁。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0200_officer">击毁？上将，他已经接受押送了。怎么能击毁？</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0210_reichman">手脚麻利点，嘴闭紧点。还有，别跟上级顶嘴！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0220_hassler">克赖特迈尔先生，您被骗了！这是阴谋！快放了他们！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0230_alaric">说话太费工夫。鱼雷快多了。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0240_reichman">战斗警报！消灭来犯之敌！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0250_officer">战斗警报！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0270_hassler">别急，特伦特。看见旁边那艘战列舰了吗？咱们一飞离空间站，它的舰炮就能把咱们轰成原子。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0280_hassler">只要咱们紧贴科隆，它就怕误伤空间站，不敢开火。不过我倒有个主意。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0290_hassler">流放者那边的朋友送了我个小惊喜，一枚超大威力鱼雷。特伦特，战列舰已经遭到重创，可我没有第二枚了。你得给反应堆补上最后一击，让它失控！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0300_hassler">这艘战列舰正在检修，偏巧坏的就是冷却系统。动作尽量快！我和阿拉里克对付战机！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0310_hassler">这回真该溜了。快！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0320_alaric">开巡航！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0340_hassler">特伦特先生，您来错了地方，也来得不是时候。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0360_hassler">您还记得吧，柯尼斯堡那次任务，结局怎么看都蹊跷。于是我决定往深里查一查。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0410_hassler">我查到，迪特里希当年从莱茵兰总参谋部窃取了一批极其重要的绝密文件。整场行动的目的，就是把这批文件拿回来。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0420_hassler">只要赖希曼拿回文件，哪怕迪特里希跑了，这场行动也算成功。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0560_hassler">顺便问一句，特伦特先生，在我们赶到之前，您到底在干什么？您当时可是跟一名危害国家安全的重犯一起被押送的。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0570_jacobo">这一定是场误会。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0600_hassler">有意思。那这位不错的小伙子，为什么需要人护送他去自由邦呢？</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0610_jacobo">我急着把一批重要文件送到福布斯星系。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0620_hassler">您说，重要文件……送去自由邦……无论如何，各位，咱们得尽快离开莱茵兰。老拿自己的运气开玩笑可不好。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0630_hassler">有埋伏！他们怎么找到我们的？</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_9150_alaric">好家伙，整整一艘巡洋舰，我的弹药却打光了！特伦特，瞄准巡洋舰的弱点！照样能把它轰成渣！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_9200_cruiser">停止抵抗！你们逃不掉的！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0640_jacobo">救命！他们要把我烧成灰了！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0650_jacobo">啊——呃……</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_9300_hassler">快撤！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0670_hassler">有意思。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0690_hassler">对方整支小队，集中火力打的却是我们当中威胁最小的那艘船。特伦特先生，您不觉得奇怪吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0720_hassler">我也是这个意思。文件。对了，特伦特先生，文件这下也没了吧？故事到此为止？</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0740_hassler">哈哈哈，特伦特先生，跟您共事实在是件愉快又有意思的事。您的敌人可真够倒霉的。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0750_alaric">要我说……把这趟差事干完，岂不是更有意思？雅科博死了，可雇主的坐标还在，他要的东西也在。我看这事儿既有意思，又有钱赚。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0760_hassler">反正咱们也没别的去处了。对吧，特伦特先生？</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0780_hassler">悉听尊便，特伦特先生。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0800_hassler">再简单不过了。用我那台装置激活异常区，抄条小路离开莱茵兰。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0910_hassler">不必理会。他们没有足够的兵力拦下我们。瞧，连一架拦截的战机都没派出来。继续前进。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0940_alaric">哈哈哈！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0860_hassler">不过朋友们，我得提醒你们，异常区通往自由邦境内，具体通到哪儿，我也不知道。刚过去的时候，你们恐怕得把当年学过的辨向本事全拿出来了。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0870_alaric">什么叫“你们”？你不跟我们走？</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0875_hassler">不了，谢谢。我还是在莱茵兰边陲躲躲风头更自在。再说，我以前是情报官，在自由邦露面太危险了。我知道的事太多了。</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0960_hassler">异常区到了。正在激活……</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0970_alaric">该死，私掠者！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0990_hassler">但愿这次没人打扰。正在激活异常区……</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_0995_hassler">成了！快，朋友们！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_1000_alaric">谢谢你为我们做的一切，哈斯勒。祝你好运！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_1020_hassler">这可难说，特伦特。您走到哪儿，麻烦就跟到哪儿。不过，祝您一路顺风！</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_1030_alaric">呼，总算过来了。特伦特，咱们在哪儿？</Static>
+<Static TextArea="Ingame" Voice="echo_m04" Msg="dx_m04_1060_alaric">走！</Static>
+<Static TextArea="Ingame" Voice="echo_m04_female" Msg="dx_m04_0900_outpost">注意，你们已进入奥格斯堡前哨站辖区。立即关闭武器系统，前往气闸区！</Static>
+<Static TextArea="Ingame" Voice="echo_m04_female" Msg="dx_m04_0920_outpost">这里是奥格斯堡前哨站，重复，立即……</Static>
+<Static TextArea="Ingame" Voice="echo_m04_female" Msg="dx_m04_1070_hatcher">想必是特伦特先生？</Static>
+<Static TextArea="Ingame" Voice="echo_m04_female" Msg="dx_m04_1090_hatcher">我们一直在等您和……这位不是雅科博先生！</Static>
+<Static TextArea="Ingame" Voice="echo_m04_female" Msg="dx_m04_1120_hatcher">当然！非常感兴趣！</Static>
+<Static TextArea="Ingame" Voice="echo_m04_female" Msg="dx_m04_1140_hatcher">叫我哈彻就行，特伦特先生。我们信得过您，特伦特先生。请到福布斯星上交接，酒吧见。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0010_trent">雅科博，“单峰骆驼”？你从哪儿弄来这么个破桶？</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0030_trent">可你知道吧，真打起来，人家吐口唾沫它就得散架。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0050_trent">传输成功。咱们怎么闯进自由邦？</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0080_trent">有道理。被莱茵兰当局通缉，往哪儿飞最合适？答对了，首都……</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0100_trent">没有，雅科博。我就是自言自语。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0130_trent">好景不长啊……雅科博，没戏了。马库斯，这局你赢了。我们投降。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0170_trent">雅科博，消停点。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0260_trent">谢了，伙计们！现在快溜吧！</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0330_trent">现在麻烦谁跟我解释一下，这他妈到底是怎么回事？雅科博惹了什么祸，连我也搭进去了？</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0350_trent">哦，这我倒在行。就好这一口。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0590_trent">雅科博请我护送他去自由邦。他人不错。以前我给您那位老熟人威廉先生办差时，跟他打过交道。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0660_trent">他妈的！</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0680_trent">有什么事让您这么感兴趣啊，哈斯勒先生？</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0710_trent">说明他们追的就是那艘船，还有船上的东西。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0730_trent">也不尽然。我这儿还有副本。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0770_trent">听我说，哈斯勒。在莱茵兰，您这一口一个“先生”的，我都听腻了。叫我特伦特就行，好吗？何况咱们这都要去自由邦了。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0790_trent">这会儿可不是逗乐的时候。倒是给出个主意，怎么进自由邦最省事？咱们还在莱茵兰地盘上呢，人家八成已经把咱们全列为国家公敌了。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0930_trent">奥格斯堡前哨站，滚一边去。立即，重复，立即滚一边去。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_0980_trent">攻击！</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_1010_trent">谢了，哈斯勒。希望还有机会见面！</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_1040_trent">说出来你可能不信，好像就在福布斯星系。穿过异常区，导航系统都乱套了，得给它点时间缓过来。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_1050_trent">眼下嘛……费城船厂就在附近。先去那儿吧。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_1080_trent">您猜对了。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_1100_trent">对，这位不是雅科博先生。莱茵兰军方把我们逼入绝境的时候，雅科博先生遇难了。</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_1110_trent">不过他运送的文件，我船上有一份副本。您对这些文件还感兴趣吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m04_player" Msg="dx_m04_1130_trent">我可以交给您。对了，请问尊姓大名？</Static>
+<Static AudioFile="MOD\m05\m05_offer_0010_hatcher.wav" TextArea="Cinematic">特伦特先生，近来可好？一切都顺利吗？</Static>
+<Static AudioFile="MOD\m05\m05_offer_0020_trent.wav" TextArea="Cinematic">好得很，哈彻小姐。就是吧，昨天脚磨起了泡，今天早上洗完澡出来，腰里又猛地一抽。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0030_hatcher.wav" TextArea="Cinematic">特伦特先生，例行寒暄两句，咱们就别演成马戏了吧。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0040_trent.wav" TextArea="Cinematic">那要不免了寒暄，直接说正事？</Static>
+<Static AudioFile="MOD\m05\m05_offer_0050_hatcher.wav" TextArea="Cinematic">看来跟您打交道还真不容易……</Static>
+<Static AudioFile="MOD\m05\m05_offer_0060_hatcher.wav" TextArea="Cinematic">您带回来的文件我们分析过了，对我们无疑极有价值。不过有个问题。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0070_trent.wav" TextArea="Cinematic">每回都有问题。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0080_hatcher.wav" TextArea="Cinematic">里面的科学推演太多，理论又太超前。我们那帮大脑袋各执一词，争论数据该怎么解读，最后竟然动起手来了。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0090_hatcher.wav" TextArea="Cinematic">特伦特先生，您知道吗？站在旁边看科学家打架，还真挺有意思。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0100_trent.wav" TextArea="Cinematic">可惜没赶上。那要我干吗？总不会是去给你们的科学家拉架吧？</Static>
+<Static AudioFile="MOD\m05\m05_offer_0110_hatcher.wav" TextArea="Cinematic">我们需要的是一位天才，一位学界泰斗。普通科学家可不够。得有人能对这些数据给出明确无误的解释。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0120_hatcher.wav" TextArea="Cinematic">我就知道这么一个人，跟他还有些交情。曼德雷克教授。他肯定能弄明白。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0130_trent.wav" TextArea="Cinematic">可您又不能直接给他打个电话，请他帮忙。原因是……</Static>
+<Static AudioFile="MOD\m05\m05_offer_0140_hatcher.wav" TextArea="Cinematic">因为他在深空工程公司任职，眼下随队出去考察了。这趟考察看来极其重要，他们防范商业间谍的部门都快忙疯了。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0150_trent.wav" TextArea="Cinematic">所以我的任务是……</Static>
+<Static AudioFile="MOD\m05\m05_offer_0160_hatcher.wav" TextArea="Cinematic">飞去……特伦特先生，够了。您要飞到深空工程公司的总部底特律空间站，问出曼德雷克教授的下落，找到他，把他接到我这里来。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0170_hatcher.wav" TextArea="Cinematic">给您一张我的名片。万一深空公司的安保人员找麻烦，就说您是代表我办事的。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0180_trent.wav" TextArea="Cinematic">联盟安全局？从来没听说过。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0190_hatcher.wav" TextArea="Cinematic">这不重要，特伦特先生。这趟差事的酬劳会让您非常满意。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0200_trent.wav" TextArea="Cinematic">好吧。听您的。</Static>
+<Static AudioFile="MOD\m05\m05_offer_0210_hatcher.wav" TextArea="Cinematic">好了，自由枪骑兵，这就来看看你有多少斤两。嘴皮子倒是挺溜，看看脑子转得怎么样。我会盯着你的……远远地盯着。</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0010_trent.wav" TextArea="Cinematic">嘿，哥们儿！有货没？我刚跑完一趟长途，脑子都快馊了，想松快松快……</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0020_smith.wav" TextArea="Cinematic">哪儿有啊。我自己都吃了上顿没下顿的。</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0030_trent.wav" TextArea="Cinematic">深空公司那帮穿西装的真他妈不是东西。活儿给他们干完了，连底特律都不让我上。嫌我脸长得不对，说我没通行证。</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0040_trent.wav" TextArea="Cinematic">我在那儿可藏着一批好货，够快活一个月的。在奥密克戎那边做了笔买卖，顺手带回来的。</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0050_trent.wav" TextArea="Cinematic">这下好，赶上这该死的战备戒严，只能坐在这儿灌本地的毒酒……鬼知道什么时候才解禁……</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0055_trent.wav" TextArea="Cinematic">唉，要是能弄到张通行证，把我那口小箱子拎出来，咱俩就能好好过把瘾了……</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0060_smith.wav" TextArea="Cinematic">哎，我说，哥们儿……你叫什么来着？</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0070_trent.wav" TextArea="Cinematic">特伦特。你呢？</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0080_smith.wav" TextArea="Cinematic">史密斯。史密斯先生。</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0090_trent.wav" TextArea="Cinematic">幸会。史密斯先生，你刚才好像有话要说？</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0100_smith.wav" TextArea="Cinematic">有吗？有。啊，有！我知道哪儿能弄到通行证。</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0110_trent.wav" TextArea="Cinematic">真的？哪儿？</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0120_smith.wav" TextArea="Cinematic">看这儿。有座秘密仓库。那帮兄弟手里肯定留了两张，以防万一。我知道。你找他们商量商量。不过这事儿……跟谁都别说啊。那可是秘密仓库！</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0130_trent.wav" TextArea="Cinematic">说定了，哥们儿！</Static>
+<Static AudioFile="MOD\m05\m05_piratebar_0140_smith.wav" TextArea="Cinematic">拿到箱子记得来找我啊……</Static>
+<Static AudioFile="MOD\m05\m05_detroit_0010_trent.wav" TextArea="Cinematic">伙计，我在找一位姓曼德雷克的教授。听说过吗？</Static>
+<Static AudioFile="MOD\m05\m05_detroit_0020_barman.wav" TextArea="Cinematic">没见过，没听过，没说过话。</Static>
+<Static AudioFile="MOD\m05\m05_detroit_0030_trent.wav" TextArea="Cinematic">哟，你可真热情。劳驾，看看这个，伙计。我是酒保工会的。</Static>
+<Static AudioFile="MOD\m05\m05_detroit_0040_barman.wav" TextArea="Cinematic">该死，你是他们的人……把那玩意儿朝那边的摄像头亮一下，回头我也好有个交代。</Static>
+<Static AudioFile="MOD\m05\m05_detroit_0045_barman.wav" TextArea="Cinematic">行，谢了。西格玛-17的研究站。</Static>
+<Static AudioFile="MOD\m05\m05_detroit_0050_trent.wav" TextArea="Cinematic">具体是哪座站？</Static>
+<Static AudioFile="MOD\m05\m05_detroit_0060_barman.wav" TextArea="Cinematic">研、究、站。懂了没？奇怪，你们的人平时脑子都挺灵光的啊。</Static>
+<Static AudioFile="MOD\m05\m05_detroit_0070_trent.wav" TextArea="Cinematic">好，谢了。瞧，破个冰，互相理解一下，有多难？</Static>
+<Static AudioFile="MOD\m05\m05_detroit_0080_trent.wav" TextArea="Cinematic">人类缺的就是这个，互相理解。</Static>
+<Static AudioFile="MOD\m05\m05_equip_0010_mandrake.wav" TextArea="Cinematic">哈彻，见到你真高兴。你和这位自由枪骑兵来得太及时了。</Static>
+<Static AudioFile="MOD\m05\m05_equip_0020_hatcher.wav" TextArea="Cinematic">教授，真对不起。都是蒂尔顿那个蠢货，害您在救生舱里多待了一个钟头。</Static>
+<Static AudioFile="MOD\m05\m05_equip_0030_mandrake.wav" TextArea="Cinematic">蒂尔顿这回又怎么了？又想夺联盟安全局的权，好插手你们的研究？</Static>
+<Static AudioFile="MOD\m05\m05_equip_0040_hatcher.wav" TextArea="Cinematic">他做梦！我绝不会让他得逞！</Static>
+<Static AudioFile="MOD\m05\m05_equip_0050_mandrake.wav" TextArea="Cinematic">是啊，我知道。你从不退让。可你找我有什么事？</Static>
+<Static AudioFile="MOD\m05\m05_equip_0060_hatcher.wav" TextArea="Cinematic">我们拿到了有关莱茵兰科学家研究项目的机密情报。他们在巨球里搞什么研究，进展已经相当大了。</Static>
+<Static AudioFile="MOD\m05\m05_equip_0070_mandrake.wav" TextArea="Cinematic">怎么……你们怎么能让这种事发生？舰队呢？守卫呢？怎么会这样？</Static>
+<Static AudioFile="MOD\m05\m05_equip_0080_hatcher.wav" TextArea="Cinematic">这个……蒂尔顿开始拉到盟友了。我们的力量削弱了……所以才需要您帮忙。</Static>
+<Static AudioFile="MOD\m05\m05_equip_0090_mandrake.wav" TextArea="Cinematic">当然，哈彻！我们得尽快行动。</Static>
+<Static AudioFile="MOD\m05\m05_equip_0100_trent.wav" TextArea="Cinematic">咳，咳。容我插一句？</Static>
+<Static AudioFile="MOD\m05\m05_equip_0110_hatcher.wav" TextArea="Cinematic">怎么了，特伦特？</Static>
+<Static AudioFile="MOD\m05\m05_equip_0120_trent.wav" TextArea="Cinematic">我有两个问题。第一，咱们谈谈真金白银的事。</Static>
+<Static AudioFile="MOD\m05\m05_equip_0130_hatcher.wav" TextArea="Cinematic">啊，对了。钱马上就转到你……账上。还有呢？</Static>
+<Static AudioFile="MOD\m05\m05_equip_0140_trent.wav" TextArea="Cinematic">第二，你们这联盟安全局让自由邦想怎么摆布就怎么摆布，看来也没传说中那么神通广大嘛。</Static>
+<Static AudioFile="MOD\m05\m05_equip_0150_hatcher.wav" TextArea="Cinematic">听着，特伦特，有什么不满意，你大可以把这话再去问蒂尔顿一遍。还是说，你想让我把打到狮鹫号上那通电话给撤了？</Static>
+<Static AudioFile="MOD\m05\m05_equip_0160_trent.wav" TextArea="Cinematic">别，我都明白了。回头联系。</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0070_alaric">试试蒙哥马利基地。那地方三教九流，什么人都有。</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0110_smuggler1">哎哟我操，这又是个什么玩意儿？</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0120_smuggler2">我说，老兄，你这副尊容是打哪儿冒出来的？迷路了？</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0140_smuggler3">我他妈……今天我非宰了那个死瘾君子不可。脑子都给他抽没了。</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0150_smuggler2">先收拾这个小童子军。</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0400_clark">自由枪骑兵阿尔法1号，对接请求驳回！立即离开对接区，否则我们将被迫开火！</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0430_clark">无法支援。所有作战单位均在执行任务，请自行应对。</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0510_clark">商船欧米伽-9号，准许在二号船坞对接。</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0530_mandrake">见鬼，你们送来的是什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0550_mandrake">我向斯图加特的老供应商订的是激光器部件。眼前这堆来路不明的箱子，上面印的都是什么乱七八糟的标记？</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0570_clark">技术人员注意，派工程队前往二号船坞。仓储区温度急剧上升。</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0580_clark">二号船坞发生爆炸性失压！空间站结构受损！</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0590_clark">全体人员立即前往最近的救生舱！重复，全体人员立……前往……近……</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0720_police">自由枪骑兵阿尔法1号，锁定武器系统，跟我们去狮鹫号战列舰。</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0740_police">自由枪骑兵阿尔法1号，重复，锁定武器系统，跟我们去狮鹫号战列舰。这是蒂尔顿指挥官的命令。如有抵抗，格杀勿论。</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0760_tilton">哈彻，好久不见。你们安插的那些人让我们吃尽了苦头，可这回你算是彻底栽了！</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0765_tilton">这名自由枪骑兵涉嫌炸毁克拉克研究站！我想怎么处置他，就有权怎么处置他！</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0785_tilton">闭嘴，自由枪骑兵。</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0810_police">注意，雷达发现敌方目标！</Static>
+<Static TextArea="Cinematic" Voice="echo_m05" Msg="dx_m05_0820_assassin">幸会啊，特伦特先生！您知道按莱茵兰的法律，叛国罪该怎么判吗？答对了，死刑！全队准备战斗！</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0830_police">全队准备战斗！</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0840_tilton">舰长，用副炮压制敌方目标！消灭来犯之敌！</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0850_tilton">特伦特先生，看来您交朋友很有一套啊。</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0870_tilton">你指什么，哈彻？</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0890_tilton">我好像是收到了点什么。等我读一读……</Static>
+<Static TextArea="Ingame" Voice="echo_m05" Msg="dx_m05_0910_tilton">特伦特先生，鉴于刚刚掌握的新情况，您可以走了……</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0000_hatcher">特伦特先生，如果您还有兴趣接份高薪差事，请到福布斯星太空港的酒吧跟我见面。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0010_dispatcher">自由枪骑兵阿尔法1号，对接请求驳回。重复，禁止对接。你没有特别通行证。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0030_dispatcher">自由枪骑兵阿尔法1号，立即离开对接区！</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0160_hatcher">特伦特先生，遇上麻烦了？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0180_hatcher">特伦特先生，这几位绅士交给我。您去找通行证，应该就在这几座仓库里的某一座。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0200_hatcher">漂亮。现在去底特律！</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0220_hatcher">您指的是……</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0240_hatcher">对，过关了。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0320_hatcher">我实在无法拒绝您，特伦特先生。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0340_hatcher">有个问题，特伦特先生。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0360_hatcher">这个星系里有一艘自由邦军方的战列舰。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0380_hatcher">我们之间存在某种……利益冲突。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0420_trader">SOS！附近的船请注意！这里是商船欧米伽-9号！我们遭到海盗袭击！急需支援！克拉克，救命！</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0450_hatcher">特伦特……该死！</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0460_trader">谢谢您，自由枪骑兵！我们欠您一个人情！有什么能帮上忙的……</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0480_trader">好办，加入我们的编队。我们正给那座站送货呢。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0490_trader">就说二位是护航船，反正也差不离。我这就把你们添进名册。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0500_trader">自由枪骑兵，请在空间站附近等我们。等我们在船坞卸完货，就来解决二位的问题。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0520_trader">收到，正在对接。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0540_trader">您订的是什么，我们送的就是什么啊。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0560_trader">我们就是从您的老供应商那儿提的货。您跟他怎么谈的我不清楚，他交给我们什么，我们就送来了什么。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0600_hatcher">救生舱没弹出来！特伦特，得救出曼德雷克！快把救生舱从基地残骸里弄出来！</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0605_hatcher">曼德雷克救出来了！现在尽量多救些科学家！</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_1310_hatcher">该回基地了。飞往福布斯星系。</Static>
+<Static TextArea="Cinematic" Voice="echo_m05_female" Msg="dx_m05_0750_hatcher">嘿，小伙子们！他归我管，放松点。这是我们的人，听明白了吗？！</Static>
+<Static TextArea="Cinematic" Voice="echo_m05_female" Msg="dx_m05_0790_hatcher">别说了，特伦特。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0860_hatcher">蒂尔顿，你他妈少磨蹭。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0880_hatcher">我指的是那道命令。应该已经通过加密专线，直接送到你狮鹫号的舰桥上了。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0900_hatcher">蒂尔顿，你他妈再过五秒还不……我就亲自当着你全体部下的面收拾你。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_0930_hatcher">快撤，马上！这盘棋里下棋的人太多，谁知道再过五分钟，那个长不大的圣骑士又会接到什么命令！</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_1030_hatcher">你想问的是，这回你在替哪家情报机关卖命吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_1050_hatcher">好吧，特伦特。你听过秩序团的故事吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_1070_hatcher">对，就是他们。简单说，联盟安全局原是秩序团的一部分。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_1090_hatcher">秩序团曾经发展成了一个庞大的情报机构，监控着整个天狼星区。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_1100_hatcher">后来内部不和，分裂成了新秩序团和联盟安全局。起初双方还合作，日子一长就成了对手。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_1120_hatcher">算是吧。不过联盟安全局的规模大得多。我们要保护人类，抵御外星威胁。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_female" Msg="dx_m05_1140_hatcher">说话可得当心，自由枪骑兵。这些事不能往外传。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0002_trent">底特律是吧？才这么点路。哪儿算什么任务，小菜一碟。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0005_trent">底特律空间站，这里是自由枪骑兵阿尔法1号，请求对接。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0020_trent">真棒。上哪儿弄去？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0040_trent">走了走了，别激动。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0050_trent">在我老家，想弄张去哪儿的通行证，要么找当局，花大价钱再耗上大把时间。要么找走私犯，转眼就能拿到，价钱嘛，贵上天了。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0060_trent">嘿！帮我个忙！底特律空间站附近的走私犯，你有什么门路？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0080_trent">那就去那儿。就算白跑一趟，至少还能喝两口润润嗓子。</Static>
+<Static TextArea="Cinematic" Voice="echo_m05_player" Msg="dx_m05_0100_trent">各位好啊！有人在家吗？</Static>
+<Static TextArea="Cinematic" Voice="echo_m05_player" Msg="dx_m05_0130_trent">有位史密斯先生透了个口风，说你们这儿能弄到去底特律的通行证，价钱公道。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0170_trent">就一点儿。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0190_trent">通行证到手。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0210_trent">怎么样，考核算过关了吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0230_trent">别跟我装傻，哈彻。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0300_trent">哈彻小姐，我诚邀您共赴西格玛-17星系，来一趟浪漫之旅。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0310_trent">就是到了还得找座什么站。研、究、站。不过我看，咱们能行。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0330_trent">要是跟女人打交道回回都这么顺利就好了。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0350_trent">每回都有问题。这次又是什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0370_trent">怎么，你们联盟安全局跟自由邦军方不合作吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0390_trent">听着真让人放心……</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0395_trent">克拉克空间站，这里是自由枪骑兵阿尔法1号，请求对接。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0410_trent">这叫什么事啊。一个个跟商量好似的。哈彻小……</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0440_trent">这帮蠢货！你让他们拿什么应对？那儿坐的到底是人还是机器？哈彻，跟我来！</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0470_trent">您自己提出来就好办了。克拉克不让我们停靠，偏偏我们又有十万火急的事，非进去不可。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_1300_trent">好了，曼德雷克在我船上。接下来去哪儿？</Static>
+<Static TextArea="Cinematic" Voice="echo_m05_player" Msg="dx_m05_0730_trent">什么鬼……我只是要去福布斯跃迁门啊，出什么事了？</Static>
+<Static TextArea="Cinematic" Voice="echo_m05_player" Msg="dx_m05_0780_trent">这跟我有什么关系？空间站是从里面炸开的。我当时还在外头等……</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_0920_trent">哦，谢谢，指挥官……</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_1010_trent">哈彻，我搞不懂。你明明站在自由邦这边，怎么跟军方这么不对付？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_1020_trent">可你的名片一亮，平民立马就跟我称兄道弟。有什么秘诀？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_1040_trent">对对，差不多这个意思。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_1060_trent">就是讲我那位同名英雄、淳子·赞恩他们的故事？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_1080_trent">那怎么就分家了？</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_1110_trent">也就是说，阿拉里克说对了。你们是这儿的大人物。跟我在莱茵兰碰上的那帮人差不多。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_1130_trent">听起来你们还真挺有来头。</Static>
+<Static TextArea="Ingame" Voice="echo_m05_player" Msg="dx_m05_1150_trent">懂了，懂了。老规矩。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0010_trent.wav" TextArea="Cinematic">哈彻小姐。阿拉里克？没想到你已经到了。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0020_alaric.wav" TextArea="Cinematic">你一联系我，我就直奔哈彻小姐这儿来了。看来我比你近。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0030_hatcher.wav" TextArea="Cinematic">好了，两位，既然大家都弄清楚了彼此什么时候、从哪儿、怎么来的，可以说正事了吗？</Static>
+<Static AudioFile="MOD\m06\m06_offer_0040_hatcher.wav" TextArea="Cinematic">很好！正如你们所知，有个叫“巨球”的东西。早年间秩序团就发现了它。可当时没人弄得清它是什么，干什么用，又是怎么运转的。慢慢地，人们就把它忘了。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0050_hatcher.wav" TextArea="Cinematic">现在我们得知，莱茵兰人找到了打开巨球的钥匙，正在里面做研究。我们有充分的理由相信，这么下去不会有好结果。所以这些研究嘛，怎么说呢……得叫它们关门。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0060_trent.wav" TextArea="Cinematic">哈哈哈，妙啊。你们自己配不上钥匙，别人也不许配。谁要配上了，就得赶紧毁掉钥匙，或者毁掉巨球，再不然就干掉配钥匙的人。精彩！我得不到，谁也别想得到！</Static>
+<Static AudioFile="MOD\m06\m06_offer_0070_hatcher.wav" TextArea="Cinematic">您这番挖苦我可笑不出来，特伦特先生。上回也发生过类似的事。另一批莱茵兰科学家在奥密克戎发现了什么东西。唉，这些莱茵兰人，真是一刻也闲不住。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0080_hatcher.wav" TextArea="Cinematic">结果就引发了那场危机。我当着曼德雷克教授的面跟您提过。您明白我在说什么了吧？</Static>
+<Static AudioFile="MOD\m06\m06_offer_0090_trent.wav" TextArea="Cinematic">明白。潘多拉的盒子，可开不得玩笑。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0100_hatcher.wav" TextArea="Cinematic">很好，咱们为什么这么做已经说清楚了。现在谈谈能得到什么。二位将获得平时三倍的酬金，还有联盟安全局编外特工证。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0110_alaric.wav" TextArea="Cinematic">好家伙，我干！在哪儿签字？签血书都行！</Static>
+<Static AudioFile="MOD\m06\m06_offer_0120_trent.wav" TextArea="Cinematic">阿拉里克，冷静点。哈彻小姐，具体要我们做什么？毁掉巨球？杀掉科学家？这种事我可不乐意干。我毕竟不是职业杀手。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0130_hatcher.wav" TextArea="Cinematic">您确定？放心，事情没您描绘的那么血腥可怕。教授在我们收到的文件里找到了一个办法，能让巨球不再受外界干扰。用他的话说，就是让它“关上门”。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0140_hatcher.wav" TextArea="Cinematic">至于细节，等二位答应了再谈。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0150_trent.wav" TextArea="Cinematic">这情形怎么这么熟悉。只不过上次人家叫我“Herr 特伦特”，这回换成了“Mister 特伦特”……话说回来，有时倒也挺好玩……行，算我一个。</Static>
+<Static AudioFile="MOD\m06\m06_offer_0160_hatcher.wav" TextArea="Cinematic">那咱们在轨道上碰头，到时接着谈。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0010_hatcher.wav" TextArea="Cinematic">好了，两位。首要任务是除掉一名莱茵兰科学家，罗特曼教授。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0020_trent.wav" TextArea="Cinematic">该死，我就知道。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0030_hatcher.wav" TextArea="Cinematic">别打岔，特伦特！您就知道。怎么，您还以为这么高的酬金，是请您送寿司吗？</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0040_hatcher.wav" TextArea="Cinematic">该长大了，特伦特先生。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0050_hatcher.wav" TextArea="Cinematic">言归正传。除掉罗特曼教授，带回两件遗物，游牧者水晶和《普罗透斯之书》。东西应该就在教授身上，或是他身边。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0060_hatcher.wav" TextArea="Cinematic">这两件东西原本藏在秩序团的一处密库里，后来在所谓的“动乱年代”下落不明。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0070_hatcher.wav" TextArea="Cinematic">取走遗物，带离现场，巨球就会关闭。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0080_alaric.wav" TextArea="Cinematic">秩序团？动乱年代？</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0090_trent.wav" TextArea="Cinematic">回头再说，阿拉里克。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0100_hatcher.wav" TextArea="Cinematic">该死，能不能别再打断我了！我们正在讨论一项至关重要的任务！</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0110_trent.wav" TextArea="Cinematic">您这辈子最重要的任务吗，哈彻小姐？可别忘了，动手的是我们。既然要我们动手，我们就想听听，在干掉教授之前，具体还得过哪几关。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0120_hatcher.wav" TextArea="Cinematic">好，先说怎么潜入巨球。那里的守卫之严密前所未有。我怀疑就连莱茵兰皇帝也享受不到这种待遇。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0130_hatcher.wav" TextArea="Cinematic">巨球旁边就是一座军事基地，确切说是座船厂，能同时容纳两艘战列舰和四艘中型舰。想象得出那里的兵力了吧？所以，硬闯行不通。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0140_hatcher.wav" TextArea="Cinematic">还记得停靠密苏里号之前，我交给你们的货箱吗？里面的装置就是潜入的关键。它们能让你们的飞船彻底隐形，肉眼看不见，任何雷达也探测不到。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0150_hatcher.wav" TextArea="Cinematic">装置会让飞船周围的空间发生局部扭曲。可以说，你们的飞船就从我们的现实中消失了。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0160_hatcher.wav" TextArea="Cinematic">把装置装到各自的飞船上。耐压密封舱里找个位置固定好，接通电源，再把控制按钮装在仪表板上顺手的地方。就一个按钮，错不了。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0170_hatcher.wav" TextArea="Cinematic">按一下，飞船隐形。再按一下，飞船现形。问题在于，这东西只能用一次。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0180_hatcher.wav" TextArea="Cinematic">我不是科学家，简单说吧，关闭时里面有个什么东西会烧断。剩下的就是一小盒烧焦的塑料和金属。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0190_trent.wav" TextArea="Cinematic">要备几个灭火器吗？</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0200_hatcher.wav" TextArea="Cinematic">不用，很安全。整个过程都在装置内部完成，连焦味都闻不到。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0210_hatcher.wav" TextArea="Cinematic">再说使用时长。机会只有一次，请尽量用在刀刃上。我们那帮大脑袋保证能用三十分钟。也许能撑到四十分钟，再久恐怕就难了。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0220_hatcher.wav" TextArea="Cinematic">如果三十分钟还不够，你们可以冒险继续隐形。风险自负。万一装置在运转中烧毁，扭曲的局部空间就会连同飞船一起坍缩。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0230_alaric.wav" TextArea="Cinematic">那飞船会去哪儿？另一个维度？</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0240_hatcher.wav" TextArea="Cinematic">我也不知道。想亲自试试吗，阿拉里克先生？看您的眼神就知道，不想。对了，还有一点。隐形时开火是白费力气。炮弹飞不出那片空间扭曲区。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0250_hatcher.wav" TextArea="Cinematic">这是巨球的三维图，以及我们能搜集到的全部相关资料。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0260_alaric.wav" TextArea="Cinematic">好家伙，这么大个玩意儿……</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0270_hatcher.wav" TextArea="Cinematic">很高兴您也被震撼到了，阿拉里克先生。把资料全部载入您的电脑。行动期间，特伦特先生需要什么数据，就由您来传给他。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0280_hatcher.wav" TextArea="Cinematic">最后一点。进入莱茵兰境内后，严禁与我或自由邦境内的任何人进行无线电通信。他们的雷达站会锁定你们的位置。到时任务还没开始，就已经结束了。</Static>
+<Static AudioFile="MOD\m06\m06_briefing_0290_hatcher.wav" TextArea="Cinematic">就这些。两位，上马吧。</Static>
+<Static AudioFile="MOD\m06\m06_mount_0010_trent.wav" TextArea="Cinematic">阿拉里克，你这一天到晚给自己招麻烦的本事，真是世间少有。</Static>
+<Static AudioFile="MOD\m06\m06_mount_0020_alaric.wav" TextArea="Cinematic">你指什么？</Static>
+<Static AudioFile="MOD\m06\m06_mount_0030_trent.wav" TextArea="Cinematic">指咱们马上就要碰上的那些事。</Static>
+<Static AudioFile="MOD\m06\m06_mount_0040_alaric.wav" TextArea="Cinematic">你说这次任务？</Static>
+<Static AudioFile="MOD\m06\m06_mount_0050_trent.wav" TextArea="Cinematic">我说这次送死的任务。</Static>
+<Static AudioFile="MOD\m06\m06_mount_0060_alaric.wav" TextArea="Cinematic">可要是成了，好处有多大啊！再说，你也可以不接嘛。</Static>
+<Static AudioFile="MOD\m06\m06_mount_0070_trent.wav" TextArea="Cinematic">我怕我要是不接，这会儿已经没穿宇航服就在太空里飘了。</Static>
+<Static AudioFile="MOD\m06\m06_mount_0080_alaric.wav" TextArea="Cinematic">特伦特，既然接了就得干。走吧，特伦特，咱们出发。我保证，下回雇主由你来挑。</Static>
+<Static AudioFile="MOD\m06\m06_mount_0090_trent.wav" TextArea="Cinematic">前提是，咱俩还有下回。</Static>
+<Static AudioFile="MOD\m06\m06_lab_land_0010_alaric.wav" TextArea="Cinematic">特伦特，时间不多了。炸药我已经装好了，正在倒计时。</Static>
+<Static AudioFile="MOD\m06\m06_lab_land_0020_trent.wav" TextArea="Cinematic">不是说只把巨球关上吗？</Static>
+<Static AudioFile="MOD\m06\m06_lab_land_0030_alaric.wav" TextArea="Cinematic">是要关啊。哈彻想多加一道保险。我们得炸掉实验室。</Static>
+<Static AudioFile="MOD\m06\m06_lab_land_0040_trent.wav" TextArea="Cinematic">懂了。</Static>
+<Static AudioFile="MOD\m06\m06_lab_room_0010_trent.wav" TextArea="Cinematic">我的天……</Static>
+<Static AudioFile="MOD\m06\m06_lab_room_0020_alaric.wav" TextArea="Cinematic">特伦特，快跑！回头再看。</Static>
+<Static AudioFile="MOD\m06\m06_torpedo_alert_0010_hatcher.wav" TextArea="Cinematic">特伦特，情况危急！莱茵兰人派出了鱼雷炮艇，目标是密苏里号！</Static>
+<Static AudioFile="MOD\m06\m06_torpedo_alert_0020_hatcher.wav" TextArea="Cinematic">我们来不及启动超空间引擎，战列舰的防空系统也拦不住全部鱼雷。</Static>
+<Static AudioFile="MOD\m06\m06_torpedo_alert_0040_trent.wav" TextArea="Cinematic">可得先把遗物卸下来啊。</Static>
+<Static AudioFile="MOD\m06\m06_torpedo_alert_0050_hatcher.wav" TextArea="Cinematic">眼下遗物留在您的船上，比放在密苏里号上安全。起飞！快！</Static>
+<Static AudioFile="MOD\m06\m06_order_deck_0010_orderpilot.wav" TextArea="Cinematic">西德上尉，在这名自由枪骑兵的飞船上发现了遗物。</Static>
+<Static AudioFile="MOD\m06\m06_order_deck_0020_syd.wav" TextArea="Cinematic">很好。辛苦了，小伙子们。遗物送仓库，俘虏带去军官休息室。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0010_syd.wav" TextArea="Cinematic">稍息，列兵。你去调度室，让他们准备一艘船，把俘虏送去我们的基地。我先开始审讯。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0020_guard.wav" TextArea="Cinematic">长官，可万一……</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0030_syd.wav" TextArea="Cinematic">没有万一。他们都戴着电击项圈，敢乱动就让他们试试。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0040_guard.wav" TextArea="Cinematic">是，长官。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0050_syd.wav" TextArea="Cinematic">放松点，各位，我又不咬人。你们运气不错，赶上我当班了。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0060_syd.wav" TextArea="Cinematic">忘了自我介绍。哈里·西德，秩序团上尉，联盟安全局中尉。我在这儿卧底。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0065_syd.wav" TextArea="Cinematic">咱们先等一会儿，然后我就帮各位离开尼布甲尼撒号。这里待客可不怎么周到。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0070_delta3.wav" TextArea="Cinematic">伙计们，我看这又是秩序团设的圈套。这位和蔼可亲的上尉准会领着我们，走到一排端着突击步枪的士兵面前。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0080_delta1.wav" TextArea="Cinematic">怎么，你有更好的主意？不管怎么说，面对一排枪口也比落到秩序团那帮审讯专家手里强。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0090_trent.wav" TextArea="Cinematic">那遗物呢，上尉？</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0100_syd.wav" TextArea="Cinematic">正飞往秩序团的基地。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0110_delta1.wav" TextArea="Cinematic">您就这么让他们拿走了？</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0120_syd.wav" TextArea="Cinematic">不然呢？我要是敢给秩序团使绊子，现在就跟你们一块儿坐着了。只不过手里没烟，脖子上倒能跟你们一样，多条可爱的项圈。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0130_trent.wav" TextArea="Cinematic">那您打算怎么帮我们逃走？</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0140_syd.wav" TextArea="Cinematic">首先，试试这身行头……</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0145_syd.wav" TextArea="Cinematic">然后大摇大摆地走进机库，到特伦特先生的飞船那儿去。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0150_syd.wav" TextArea="Cinematic">很遗憾，其他飞船已经在拆零件了。好在特伦特这艘还完好无损。俗话说，人多挤一挤，谁也别嫌谁。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0160_trent.wav" TextArea="Cinematic">我们逃走之后……您会怎么样？您不会也得坐在这儿，手里的香烟换成脖子上跟我们一样的项圈吧？</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0170_syd.wav" TextArea="Cinematic">哦，不会。是你们把我打晕了嘛。到时候会有铁证的。</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0180_syd.wav" TextArea="Cinematic">再说，我给秩序团弄到了整个天狼星区都在找的遗物。跟这份功劳比，跑几个俘虏算什么？</Static>
+<Static AudioFile="MOD\m06\m06_order_prison_0190_trent.wav" TextArea="Cinematic">有理。还真没法反驳。</Static>
+<Static AudioFile="MOD\m06\m06_freeport_0010_delta1.wav" TextArea="Cinematic">特伦特先生，感谢您的付出。害您陷入困境，责任在我们。我们会尽力补救。</Static>
+<Static AudioFile="MOD\m06\m06_freeport_0020_trent.wav" TextArea="Cinematic">话说得都挺好。可我现在到底该怎么办？</Static>
+<Static AudioFile="MOD\m06\m06_freeport_0030_delta1.wav" TextArea="Cinematic">低调行事。暂时可以在本地基地接些委托，千万别回政府管辖的星系。</Static>
+<Static AudioFile="MOD\m06\m06_freeport_0040_delta1.wav" TextArea="Cinematic">我会设法联系联盟安全局总部，商定下一步的行动计划。</Static>
+<Static AudioFile="MOD\m06\m06_freeport_0050_delta1.wav" TextArea="Cinematic">为了答谢您这次的工作，我现在就给您转五千信用点。之前说好的任务酬金依然算数，稍后另付。</Static>
+<Static AudioFile="MOD\m06\m06_freeport_0070_trent.wav" TextArea="Cinematic">那我的精神损失费呢？</Static>
+<Static AudioFile="MOD\m06\m06_freeport_0080_delta1.wav" TextArea="Cinematic">现实点，特伦特先生。眼下得先保住您的命，哪还顾得上多要几个钱。</Static>
+<Static AudioFile="MOD\m06\m06_freeport_0090_delta1.wav" TextArea="Cinematic">那么……一有消息，我们就联系您。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0070_alaric">特伦特，咱们分头行动吧。这样成功的把握大些。巨球里面见。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0080_outpost">最后一座前哨站已接入。外围防线已闭合。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0090_alaric">成了，特伦特。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0110_alaric">特伦特，前面这个大厅就是莱茵兰人建实验室的地方。遗物应该就在里面。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0120_alaric">你试试从气闸溜进去，找到罗特曼。我来想办法关掉护盾，实在不行就先削弱它。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0140_alaric">特伦特，还有条路，走维修隧道。坐标发给你。</Static>
+<Static TextArea="Cinematic" Voice="echo_m06" Msg="dx_m06_0160_alaric">联盟安全局的资料里把这种水晶叫“游牧者种子”。一旦游牧者发现了你，种子就会源源不断地放出战机。</Static>
+<Static TextArea="Cinematic" Voice="echo_m06" Msg="dx_m06_0170_alaric">出口应该就在附近，可种子一激活，出口就自动封闭了。要让安保系统解锁，得清除大厅里的一切威胁。也就是说，种子和游牧者飞船得全部消灭。</Static>
+<Static TextArea="Cinematic" Voice="echo_m06" Msg="dx_m06_0180_alaric">麻烦的是，动静要是闹大了，莱茵兰的朋友们恐怕会激动过头。所以动作得快。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0200_alaric">特伦特，快点！莱茵兰人察觉到大厅里不对劲，正打算派行动小组过去！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0220_scient">芬恩，立刻飞去实验室！拉响警报！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0225_alaric">特伦特，还得磨蹭多久啊？快来帮忙！护盾已经弱了不少，撑不了多久了。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0230_alaric">大功告成，撤！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0300_captain">炮艇已进入射程！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0310_captain">注意，炮艇齐射了！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0360_alaric">特伦特，我留下来帮忙。</Static>
+<Static TextArea="Cinematic" Voice="echo_m06" Msg="dx_m06_0380_delta1">我是德尔塔小队长。正在发送通往西格玛-17的跃迁孔坐标。</Static>
+<Static TextArea="Cinematic" Voice="echo_m06" Msg="dx_m06_0390_orderpilot">西德上尉，已成功截获目标。</Static>
+<Static TextArea="Cinematic" Voice="echo_m06" Msg="dx_m06_0400_syd">控制住他们，押到尼布甲尼撒号上来。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0420_delta1">这个星系我认识。这里是马耳他，流放者的地盘。有个自由港，谁有本事飞到那儿，谁就能进去。叫特立尼达自由港。我们可以去躲一阵子。坐标给你。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0440_delta3">队长，不考虑找个稍微正经点儿的地方吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0450_delta1">去正经地方，一露面就得因为丢失遗物被关起来。往轻了说，也得扣顶间谍的帽子。到时候跳进黄河也洗不清。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_0460_delta1">出发时五架战机，带着遗物。回来时五个人全活着，却只剩一架战机，遗物也没了。西德上尉那套故事，说出去谁信啊？</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_1010_professor">芬恩，立刻飞往主基地，有人非法闯入！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_1020_runner">不明飞行员请注意，立即报出你的识别码。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_1030_runner">教授，有人闯入！不明飞船拒绝应答！我这就拉响全面警报！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_1040_runner">教授，我的前哨站遭到不明飞行员攻击。全面警报！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_1050_runner">教授，有人闯入！一艘不明飞船正飞往您所在的区域，快逃！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_1060_runner">门打不开了……全体人员注意，全面警报！有人非法闯入！</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_1100_outpost">欧米伽4号巡逻队，这里是汉堡空间站。有一台望远镜发生故障。过去检查一下，可能是发电机没电了。</Static>
+<Static TextArea="Ingame" Voice="echo_m06" Msg="dx_m06_1220_captain">炮艇已耗尽弹药，正在撤离战场。密苏里号安全了。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0000_hatcher">特伦特先生，我在纽约星系匹兹堡星太空港的酒吧，等您和您的搭档。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0010_hatcher">两位，航向密苏里号战列舰。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0030_hatcher">您再往大了猜，特伦特先生。他们在那儿建了一座军事基地。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0050_hatcher">不行。那个还在做台架试验。我这就给两位各投一个货箱。收好之后，跟密苏里号对接。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0055_hatcher">军事分析员为这次任务制定了几套行动方案，已经载入你们的飞船。必要时可以调用。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0060_hatcher">祝好运，二位。再提醒一句，进入莱茵兰境内后，禁止与我进行无线电通信。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0240_hatcher">两位，离任务圆满完成只差最后一步了。密苏里号战列舰已经赶到巨球附近。赶快对接！</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0320_hatcher">特伦特，密苏里号无法跃迁。引擎受损，需要维修。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0330_hatcher">这里越来越危险了。遗物得由您亲自送到我们在西格玛-17的基地。我派德尔塔小队掩护您。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_0350_hatcher">谢谢，特伦特。相信我，您比我们更需要好运。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_1200_hatcher">我们被鱼雷击中了！</Static>
+<Static TextArea="Ingame" Voice="echo_m06_female" Msg="dx_m06_1210_hatcher">损伤严重！密苏里号急需支援！命令所有战机拦截鱼雷！</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0020_trent">莱茵兰人什么脾气我知道。为了守住巨球和那些科学家，怕是每颗小行星上都塞了兵，还得调艘战列舰进来。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0040_trent">那请问，您打算让我和搭档两个人怎么对付他们？给我们一人发个袖珍黑洞？</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0100_trent">可外围这么一封，咱们就没退路了。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0130_trent">阿拉里克，这儿封得死死的。过不去。</Static>
+<Static TextArea="Cinematic" Voice="echo_m06_player" Msg="dx_m06_0150_trent">阿拉里克，这儿有个怪东西。像是块水晶，周围飞着一群游牧者的船。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0190_trent">该死……好吧，我这就解除隐形，干掉种子。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0210_trent">我靠。这又是什么要命的鬼机器？</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0340_trent">明白，我这就出发。祝你们好运。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0370_trent">你小子可别给我死在这儿啊。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0410_trent">现在就差弄清楚咱们在哪儿了。</Static>
+<Static TextArea="Ingame" Voice="echo_m06_player" Msg="dx_m06_0430_trent">好，就去那儿。</Static>
+<Static AudioFile="MOD\m07\m07_offer_0010_barman.wav" TextArea="Cinematic">喝点什么？</Static>
+<Static AudioFile="MOD\m07\m07_offer_0020_trent.wav" TextArea="Cinematic">来份差事吧。工钱越高越好。</Static>
+<Static AudioFile="MOD\m07\m07_offer_0030_barman.wav" TextArea="Cinematic">咱们这儿本地的自由枪骑兵可就够多了。您也知道，这是什么星系。</Static>
+<Static AudioFile="MOD\m07\m07_offer_0040_trent.wav" TextArea="Cinematic">那我……给你打个大折！哥们儿，帮个忙吧，我都快揭不开锅了。</Static>
+<Static AudioFile="MOD\m07\m07_offer_0050_barman.wav" TextArea="Cinematic">好吧，您贵姓……</Static>
+<Static AudioFile="MOD\m07\m07_offer_0060_trent.wav" TextArea="Cinematic">特伦特。</Static>
+<Static AudioFile="MOD\m07\m07_offer_0070_barman.wav" TextArea="Cinematic">好，特伦特先生。还真有件事能交给您。</Static>
+<Static AudioFile="MOD\m07\m07_offer_0080_barman.wav" TextArea="Cinematic">自由邦来了一帮流窜犯，自称斯塔莱恩帮。</Static>
+<Static AudioFile="MOD\m07\m07_offer_0090_barman.wav" TextArea="Cinematic">找到他们，干掉他们的头儿比尔·艾恩赛德。我会把他们可能藏身的地方标给您。</Static>
+<Static AudioFile="MOD\m07\m07_offer_0100_barman.wav" TextArea="Cinematic">不过咱们可说好了，报酬得比平时低点儿……</Static>
+<Static AudioFile="MOD\m07\m07_offer_0110_trent.wav" TextArea="Cinematic">听着挺诱人。这活儿我接了。</Static>
+<Static AudioFile="MOD\m07\m07_cadiz_0010_enemy1.wav" TextArea="Cinematic">哟，老乡！洛克福德在哪儿？</Static>
+<Static AudioFile="MOD\m07\m07_cadiz_0020_trent.wav" TextArea="Cinematic">我哪儿知道。</Static>
+<Static AudioFile="MOD\m07\m07_cadiz_0030_enemy2.wav" TextArea="Cinematic">我说老乡，脾气挺横啊？哥几个好声好气地问你呢，洛克福德在哪儿？</Static>
+<Static AudioFile="MOD\m07\m07_cadiz_0040_enemy1.wav" TextArea="Cinematic">看来得好好沟通沟通了。</Static>
+<Static AudioFile="MOD\m07\m07_cadiz_0050_enemy1.wav" TextArea="Cinematic">洛克福德在哪儿，瘪三？</Static>
+<Static AudioFile="MOD\m07\m07_cadiz_0060_rockford.wav" TextArea="Cinematic">我就是洛克福德。</Static>
+<Static AudioFile="MOD\m07\m07_cadiz_0065_rockford.wav" TextArea="Cinematic">跟我走！快！</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0010_trent.wav" TextArea="Cinematic">见鬼，洛克福德，我动不了了！</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0015_trent.wav" TextArea="Cinematic">见鬼，洛克福德，我动不了了！</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0020_rockford.wav" TextArea="Cinematic">我知道。</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0030_trent.wav" TextArea="Cinematic">洛克福德，怎么回事？你可是联盟安全局的特工，你得帮我啊！</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0035_trent.wav" TextArea="Cinematic">洛克福德，怎么回事？你可是联盟安全局的特工，你得帮我啊！</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0040_rockford.wav" TextArea="Cinematic">我不是安全局的人。</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0050_trent.wav" TextArea="Cinematic">你会把遗物也炸掉的！</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0055_trent.wav" TextArea="Cinematic">你会把遗物也炸掉的！</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0060_rockford.wav" TextArea="Cinematic">船炸了，遗物也坏不了。</Static>
+<Static AudioFile="MOD\m07\m07_omega13_0100_trent.wav" TextArea="Cinematic">快、给、我、动！你这艘破船！</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0010_trent.wav" TextArea="Cinematic">我需要帮忙！事关国家大事！</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0020_barman.wav" TextArea="Cinematic">嘿……还国家大事呢。那您得去找国家的代表了。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0030_barman.wav" TextArea="Cinematic">瞧，达西警官就在那儿坐着呢。独此一家，别无分号。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0040_trent.wav" TextArea="Cinematic">我叫特伦特，效力于一个跟秩序团有关的秘密组织。我得马上跟组织取得联系。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0050_darcy.wav" TextArea="Cinematic">又来一个……这位先生，您知不知道，买卖外星遗物是违法的？</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0060_darcy.wav" TextArea="Cinematic">前两天我们刚抓了两个跟您一样的贩子。关进牢房的时候，那两位也一口咬定自己是秩序团的特工。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0070_darcy.wav" TextArea="Cinematic">您想去陪陪他们？还是说，想去精神病院陪陪他们那位朋友，威灵顿公爵？</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0080_trent.wav" TextArea="Cinematic">我只想尽快把一件极其重要的遗物送到我们组织的总部。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0090_trent.wav" TextArea="Cinematic">要不然他们会扒了我的皮，接下来没准儿还得扒您的。对了，说到遗物……</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0100_darcy.wav" TextArea="Cinematic">哟……有点儿意思。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0110_darcy.wav" TextArea="Cinematic">可谁知道您这东西是不是在哪家旅游纪念品店买的？</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0120_trent.wav" TextArea="Cinematic">见鬼……</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0130_darcy.wav" TextArea="Cinematic">行了，我认识个人，专门研究这些稀奇古怪的玩意儿。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0140_darcy.wav" TextArea="Cinematic">先让他看一眼。要真像您说的那样，我保证全力协助您。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0150_darcy.wav" TextArea="Cinematic">可要真是件纪念品，爱开玩笑的先生，今晚就请您上精神病院，陪那位威灵顿公爵喝茶去吧！</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0160_trent.wav" TextArea="Cinematic">有个麻烦。我船上的电子设备几乎全烧了，连我自己都不知道是怎么活着飞到这儿的。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0170_darcy.wav" TextArea="Cinematic">好吧，我拨一艘我们的船给您。</Static>
+<Static AudioFile="MOD\m07\m07_battleship_0180_darcy.wav" TextArea="Cinematic">可您要是想开着它溜之大吉，别忘了，我们每艘船上都装了追踪信标。您跑到哪儿我都找得到。</Static>
+<Static AudioFile="MOD\m07\m07_check_artifact_0010_trent.wav" TextArea="Cinematic">好家伙，这位的爱好还挺广泛啊。</Static>
+<Static AudioFile="MOD\m07\m07_check_artifact_0020_jabba.wav" TextArea="Cinematic">我只爱稀罕货。买进来能占个便宜，卖出去还能多赚一笔的那种。</Static>
+<Static AudioFile="MOD\m07\m07_check_artifact_0030_jabba.wav" TextArea="Cinematic">嗨，达西。</Static>
+<Static AudioFile="MOD\m07\m07_check_artifact_0040_darcy.wav" TextArea="Cinematic">嗨，贾巴。帮我看看这件小玩意儿。</Static>
+<Static AudioFile="MOD\m07\m07_check_artifact_0050_jabba.wav" TextArea="Cinematic">嚯！这东西可有意思了。一看就知道是外星人的东西。</Static>
+<Static AudioFile="MOD\m07\m07_check_artifact_0060_jabba.wav" TextArea="Cinematic">这位先生手头要是正好有点儿紧，我现在就能出一万买下它。</Static>
+<Static AudioFile="MOD\m07\m07_check_artifact_0070_darcy.wav" TextArea="Cinematic">真见鬼……我不就来酒吧喝杯啤酒吗，瞧这事闹的。走吧，特伦特。</Static>
+<Static AudioFile="MOD\m07\m07_check_artifact_0080_darcy.wav" TextArea="Cinematic">贾巴，你是个聪明人，对吧？知道该把嘴闭严实吧？</Static>
+<Static AudioFile="MOD\m07\m07_check_artifact_0090_jabba.wav" TextArea="Cinematic">当然了，达西，当然。</Static>
+<Static AudioFile="MOD\m07\m07_reward_0010_darcy.wav" TextArea="Cinematic">谢了，特伦特。我知道欠了人情就得还，容我缓一缓，行吗？闹了半天，那混蛋手里的货还真不全是“买”来的。</Static>
+<Static AudioFile="MOD\m07\m07_reward_0020_darcy.wav" TextArea="Cinematic">碰上特别不好说话的买家，他就让咱们在空间站旁边轰掉的那帮小子出面。我们得把这事查个清楚……</Static>
+<Static AudioFile="MOD\m07\m07_reward_0030_darcy.wav" TextArea="Cinematic">对了，这是布列塔尼亚政府正式发给您的酬金，感谢您的协助。一万信用点。</Static>
+<Static AudioFile="MOD\m07\m07_reward_0040_trent.wav" TextArea="Cinematic">那我也不把遗物卖给你。</Static>
+<Static AudioFile="MOD\m07\m07_reward_0050_darcy.wav" TextArea="Cinematic">哈，哈。你可真逗，特伦特。回头见。</Static>
+<Static AudioFile="MOD\m07\m07_reward_0060_trent.wav" TextArea="Cinematic">劳驾快着点儿，达西。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0020_barman">是艾恩赛德，特伦特先生，比尔·艾恩赛德。要是他不在这儿，就去另一个可能的藏身地点看看吧。坐标发给您了。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_2000_barman">斯塔莱恩帮最后一次露面的坐标已经传到您的神经网络里了。比尔·艾恩赛德可能就在那儿。请找到他。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_2010_barman">艾恩赛德死了，这帮混蛋有一阵子不会来烦我们了。酬金这就转给您。通话完毕。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0040_rockford">特伦特先生，我叫洛克福德。联盟安全局派我来协助您寻找遗物。我在马耳他星的酒吧等您。请尽快赶来，我们得争分夺秒。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0060_rockford">特伦特，想活命就搭把手！</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0070_rockford">特伦特，现在进贸易航道！我们得赶到小奥密克戎。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0090_rockford">免了，叫我洛克福德就好。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0110_rockford">秩序团的特工。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0130_rockford">说什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0150_rockford">我是安全局特工洛克福德。德尔塔小队和你，特伦特，摊上了麻烦，所以上头派我来帮忙。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0170_rockford">我一到马耳他星系就联络了德尔塔队长。他向我通报了情况，还说只有你手里有一艘能打的船。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0180_rockford">我查遍了这个星系里自由枪骑兵接过的所有委托，就找到了你。话说，特伦特，给这么点儿钱你也肯干？</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0200_rockford">我知道秩序团的特工在盯着你。他们还怀疑我也在这个星系。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0210_rockford">我就决定给他们下个套，发消息约你在离他们主力最远的地方见面，也就是马耳他星。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0220_rockford">他们只来得及派一小队人去马耳他截击，咱俩就把他们干掉了。至于接下来干什么，这还用问吗？去拿遗物。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0240_rockford">当然，没计划怎么出发？</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0260_rockford">遗物存放在小奥密克戎星系的托尔图加基地。名义上那是座海盗基地，实际是秩序团特工的据点，防守非常严密。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0270_rockford">空间站上有一座发射器，跟秩序团总部保持着全天候双向通信。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0280_rockford">发射器一旦失灵，按规定，他们必须把所有重要物品转移到最近的另一座基地。我们先炸掉发射器，再伏击运送遗物的船队。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0310_rockford">我这就把装有定向炸药的货箱投出去。特伦特，你把它们收起来，布置在发射器四周，然后引爆。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0320_rockford">安放炸药时要关闭护盾，否则炸药会提前爆炸。发射器的坐标已经传到你的电脑里了。动手！</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0330_tortuga">自由枪骑兵阿尔法1号，立即离开禁区……</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0340_tortuga">自由枪骑兵阿尔法1号，你再不离开，我们就只好启动外围防御系统了！</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0355_rockford">看出来了。听他们频道里的动静，整个空间站都炸开了锅。现在看他们怎么做吧。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0360_rockford">看到一支船队正从托尔图加出发。我跟上去。坐标发给你了。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0370_rockford">我正在拦截货船。需要支援。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0380_rockford">特伦特，攻击货船！</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0395_rockford">特伦特，攻击货船！这是重防护型号，它的护盾打不穿。不过有办法突破这层防御。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0400_rockford">频繁使用电磁炮会使发电机过热，护盾就会关闭。靠近运输船，让驾驶员有机会向你开火。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0420_rockford">对。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0430_rockford">护盾没了。特伦特，干掉货船！瞄准薄弱部位！</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0440_rockford">他们在呼叫增援。用不了多久，这一带到处都会是秩序团的飞行员。击毁运输船！快！</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0445_rockford">运输船炸了，快回收遗物！</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0460_rockford">我在欧米伽-13有个藏身处。咱们去那儿检修一下飞船，再商量怎么把遗物送到安全局总部。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0480_rockford">对。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0495_rockford">早在秩序团还没分裂、还如日中天的时候，我就是团里的特工了。我知道的太多。自打分裂那天起，我睡觉都得睁着一只眼。</Static>
+<Static TextArea="Ingame" Voice="echo_m07" Msg="dx_m07_0498_rockford">就是现在也得留个神。我们随时都可能撞上巡逻队。</Static>
+<Static TextArea="Cinematic" Voice="echo_m07" Msg="dx_m07_0550_bandit">自由枪骑兵，你手上有件东西，我们急着要。识相的就交出来！</Static>
+<Static TextArea="Ingame" Voice="echo_m07_female" Msg="dx_m07_0510_darcy">走吧，秘密特工，进贸易航道。没多远。</Static>
+<Static TextArea="Ingame" Voice="echo_m07_female" Msg="dx_m07_0520_darcy">见了他，你可别什么都往外说。那家伙的底细，深着呢。</Static>
+<Static TextArea="Ingame" Voice="echo_m07_female" Msg="dx_m07_0530_darcy">他常能帮上我们的忙，平时那点儿小动作，我们也就睁一只眼闭一只眼。不过我有预感，好日子快到头了。他迟早要栽。</Static>
+<Static TextArea="Cinematic" Voice="echo_m07_female" Msg="dx_m07_0560_darcy">小子们，胆子够肥的啊？这是我的辖区，这儿的警察归我管。特伦特，咱们收拾了这帮小混混。</Static>
+<Static TextArea="Ingame" Voice="echo_m07_female" Msg="dx_m07_0570_darcy">贾巴，你个王八蛋，这回你算是玩到头了。特伦特，我回去再跟咱们那位朋友谈谈。贾巴店里见。</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0010_trent">我收拾了一帮小混混，没见着那个什么铁屁股。</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0030_trent">到账多少？五百信用点？这帮人疯了吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0035_trent">还不如别转呢，光银行手续费都得搭进去更多。看来得再去问那酒保几个问题。比如说，“钱呢，勒博斯基？”</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0080_trent">幸会，洛克福德先生。</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0100_trent">洛克福德，那帮人是谁？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0120_trent">能说得再详细点儿吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0140_trent">那可多了。简单说吧，你是谁？我这回又摊上什么事了？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0160_trent">我去你大爷的……好吧，那麻烦你详细说说，你怎么找到我的？为什么有人在马耳他等着你，呃，等着咱们？咱们接下来到底打算怎么办？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0190_trent">这个就别提了。后来呢？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0230_trent">那咱们已经有计划了？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0250_trent">能不能也让我听听？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0290_trent">呃……行吧，这事你在行，听你的。</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0350_trent">成了。发射器已经炸掉了。</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0390_trent">货船的护盾根本打不穿。这可怎么办？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0410_trent">什么？让我当诱饵？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0450_trent">可真捏了把汗。现在去哪儿？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0470_trent">好极了！你带路。对了，你捞到什么了？我这儿有几样游牧者的小玩意儿，还有《普罗透斯之书》……这么说钥匙在你手上？</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0490_trent">说起来，洛克福德，秩序团的特工为什么这么想要你的命？你刚跟我联系上，见面的地方就来了一整支大军。</Static>
+<Static TextArea="Ingame" Voice="echo_m07_player" Msg="dx_m07_0500_trent">得赶到最近的基地去。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0010_darcy.wav" TextArea="Cinematic">嗨。待会儿咱们要进一间屋子，里面有两位来头大得吓人的人物。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0020_darcy.wav" TextArea="Cinematic">拜托你，一会儿说话尽量收着点儿。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0030_trent.wav" TextArea="Cinematic">一句也没听懂，不过我尽量。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0040_brighton.wav" TextArea="Cinematic">这位就是达西小姐，我们的漂亮姑娘，也是我们未来的希望。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0050_kaitlyn.wav" TextArea="Cinematic">那么，没猜错的话，这位就是你们常跟我提起的那位秩序团问题专家了。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0060_darcy.wav" TextArea="Cinematic">没错，这位是特伦特先生。特伦特，这两位是布莱顿上将和凯特琳公主。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0070_brighton.wav" TextArea="Cinematic">特伦特先生，我们有件极其要紧的事想请您帮忙。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0080_trent.wav" TextArea="Cinematic">啥？又来？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0090_brighton.wav" TextArea="Cinematic">特伦特先生，请稍微严肃一点。这关系到布列塔尼亚的国家安全。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0100_trent.wav" TextArea="Cinematic">我尽量。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0110_brighton.wav" TextArea="Cinematic">特伦特先生，我们有个小任务要交给您，正好是您的专长。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0120_trent.wav" TextArea="Cinematic">我的专长？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0130_brighton.wav" TextArea="Cinematic">秩序团啊，特伦特先生，秩序团。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0140_trent.wav" TextArea="Cinematic">啊……哦！</Static>
+<Static AudioFile="MOD\m08\m08_offer_0150_brighton.wav" TextArea="Cinematic">特伦特先生，我可以向您保证，布列塔尼亚的最高层正在亲自过问这次行动。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0160_brighton.wav" TextArea="Cinematic">单凭凯特琳公主亲临与您会面，您就该知道这件事的分量了。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0170_trent.wav" TextArea="Cinematic">千灾万祸都好躲，最怕老爷动怒，更怕老爷垂青……</Static>
+<Static AudioFile="MOD\m08\m08_offer_0180_brighton.wav" TextArea="Cinematic">我实在不懂您何必如此怀疑，特伦特先生。眼光稍微放远一点嘛。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0190_brighton.wav" TextArea="Cinematic">今天您帮我们一个忙，将来有机会，我们也会帮您一个忙。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0200_trent.wav" TextArea="Cinematic">就算是吧。什么任务？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0210_brighton.wav" TextArea="Cinematic">这才像谈正事的样子，特伦特先生。殿下？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0215_kaitlyn.wav" TextArea="Cinematic">嗯……</Static>
+<Static AudioFile="MOD\m08\m08_offer_0220_brighton.wav" TextArea="Cinematic">特伦特先生，早年间，布列塔尼亚政府曾与秩序团签过一份协议。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0230_brighton.wav" TextArea="Cinematic">大意是说，布列塔尼亚……咳……</Static>
+<Static AudioFile="MOD\m08\m08_offer_0235_brighton.wav" TextArea="Cinematic">特伦特先生，您听说过游牧者带来的威胁吗？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0240_trent.wav" TextArea="Cinematic">大致听说过。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0250_brighton.wav" TextArea="Cinematic">好极了。稍微谨慎一点总没坏处，您能理解吧？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0260_brighton.wav" TextArea="Cinematic">依照协议，布列塔尼亚放弃了在所谓“游牧者遗产”各星区的权益。游牧者，就是那些四处游荡的家伙。您明白我的意思吗，特伦特先生？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0270_trent.wav" TextArea="Cinematic">一点点。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0280_brighton.wav" TextArea="Cinematic">咳，很好。作为交换，秩序团承诺限制所有人进入那些星系。换句话说，谁都不许进。您明白吗，特伦特先生？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0290_brighton.wav" TextArea="Cinematic">我们还天真地以为，联盟安全局既然直接继承了秩序团的衣钵，就会遵守当初的约定。可现在我们看到了什么？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0300_trent.wav" TextArea="Cinematic">什么？……</Static>
+<Static AudioFile="MOD\m08\m08_offer_0310_brighton.wav" TextArea="Cinematic">爱尔兰共和军那帮混蛋都在陶-44大搞开发了！</Static>
+<Static AudioFile="MOD\m08\m08_offer_0320_trent.wav" TextArea="Cinematic">真不是东西。爱尔兰共和军是哪位？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0330_brighton.wav" TextArea="Cinematic">不是哪一位，是一个组织。一群狂热分子，里头还有宗教狂热分子，要求爱尔兰脱离英国王室独立。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0340_trent.wav" TextArea="Cinematic">还挺有意思。天狼星区既没有爱尔兰，也没有英国王室。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0350_kaitlyn.wav" TextArea="Cinematic">特伦特先生……</Static>
+<Static AudioFile="MOD\m08\m08_offer_0360_trent.wav" TextArea="Cinematic">怎么了？据我所知，可没有爱尔兰这么个国家。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0370_kaitlyn.wav" TextArea="Cinematic">可惜，爱尔兰人倒是有的……</Static>
+<Static AudioFile="MOD\m08\m08_offer_0380_brighton.wav" TextArea="Cinematic">特伦特先生，您现在明白这件事有多荒唐了吧？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0390_trent.wav" TextArea="Cinematic">算是吧。要我做什么？</Static>
+<Static AudioFile="MOD\m08\m08_offer_0400_brighton.wav" TextArea="Cinematic">稍微帮我们一点小忙。随特遣队飞往陶-44，把爱尔兰共和军从那个星系彻底清除出去。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0410_brighton.wav" TextArea="Cinematic">此外，我们怀疑安全局直接插手了此事。这就用得上您了。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0420_trent.wav" TextArea="Cinematic">要我干吗？伸手随便一指，说一句“那家伙是安全局的”？听着可没什么说服力。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0430_kaitlyn.wav" TextArea="Cinematic">唉……</Static>
+<Static AudioFile="MOD\m08\m08_offer_0435_kaitlyn.wav" TextArea="Cinematic">那么，五万信用点够有说服力吗？您只管下水游一程，没让您非得游个第一。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0440_trent.wav" TextArea="Cinematic">奥林匹克精神，重在参与？还给五万？看来我说天狼星区没有英国王室，实在是言之过早。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0450_kaitlyn.wav" TextArea="Cinematic">您还算聪明，知道承认这一点。这次行动由布莱顿上将直接指挥，具体事宜您和他商量吧……</Static>
+<Static AudioFile="MOD\m08\m08_offer_0460_kaitlyn.wav" TextArea="Cinematic">两位，失陪了……</Static>
+<Static AudioFile="MOD\m08\m08_offer_0470_brighton.wav" TextArea="Cinematic">特伦特先生，我的战列舰威尔士亲王号就在这颗行星的轨道上。请前去对接，所需的一切通行许可我都会签发给您。</Static>
+<Static AudioFile="MOD\m08\m08_offer_0480_darcy.wav" TextArea="Cinematic">特伦特，威尔士亲王号上见。</Static>
+<Static AudioFile="MOD\m08\m08_prince_wales_0010_darcy.wav" TextArea="Cinematic">特伦特，快去准备飞船，马上就到出击地点了。</Static>
+<Static AudioFile="MOD\m08\m08_prince_wales_0020_trent.wav" TextArea="Cinematic">怎么，连个任务简报都没了？</Static>
+<Static AudioFile="MOD\m08\m08_prince_wales_0030_darcy.wav" TextArea="Cinematic">陶-44传来的情报互相矛盾。我们只能见机行事。</Static>
+<Static AudioFile="MOD\m08\m08_prince_wales_0040_trent.wav" TextArea="Cinematic">也就是说，临场发挥？</Static>
+<Static AudioFile="MOD\m08\m08_prince_wales_0050_darcy.wav" TextArea="Cinematic">正是。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0010_hatcher.wav" TextArea="Cinematic">少……呃……抱歉，金将军，斯克鲁少校，特伦特带到了。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0020_king.wav" TextArea="Cinematic">谢谢，哈彻小姐。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0030_king.wav" TextArea="Cinematic">特伦特先生，我知道您最近这……咳……几天过得很不容易……</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0040_trent.wav" TextArea="Cinematic">几个星期……</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0050_king.wav" TextArea="Cinematic">哪怕是几个月吧。有些事比我们个人的身心状况更要紧。眼下的当务之急，是查明您所熟悉的那本《普罗透斯之书》和那把钥匙的下落。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0060_king.wav" TextArea="Cinematic">所以，请您从哈彻小姐命令您随德尔塔小队前往西格玛-17那一刻讲起。此后发生的一切，我都想听听详情。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0070_trent.wav" TextArea="Cinematic">我们在大奥密克戎遭到了拦截，压根儿没到西格玛-17。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0080_king.wav" TextArea="Cinematic">谁拦截的你们？</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0090_trent.wav" TextArea="Cinematic">鬼知道。一艘叫尼布甲尼撒号的战列舰上下来的一帮好汉。后来西德上尉帮我们从舰上逃了出来。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0100_king.wav" TextArea="Cinematic">西德上尉……</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0110_major.wav" TextArea="Cinematic">西德上尉……</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0120_trent.wav" TextArea="Cinematic">然后有个洛克福德特工联系上了我。还是我联系上了他来着……</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0130_king.wav" TextArea="Cinematic">洛克福德？</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0140_trent.wav" TextArea="Cinematic">洛克福德。他帮我夺回了遗物。后来才发现，原来他是想夺回去据为己有，还想连我一块儿干掉。差一点就让他得手了。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0145_trent.wav" TextArea="Cinematic">总之，最后关头我从他手里溜了，还保住了这个。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0150_king.wav" TextArea="Cinematic">这么说，洛克福德已经知情了。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0160_major.wav" TextArea="Cinematic">而且已经入局了……</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0170_king.wav" TextArea="Cinematic">已经入局了……暂时而已……这事得处理一下。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0180_major.wav" TextArea="Cinematic">他现在很可能就在新秩序团里任职。我们需要在新秩序团安插一名特工，查出他的下落。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0190_king.wav" TextArea="Cinematic">这人您能安排吗？</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0200_major.wav" TextArea="Cinematic">不能。我在秩序团里的特工已经屈指可数了。他们在那儿就像靶场上的活鸽子，一个个挨枪子儿。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0210_king.wav" TextArea="Cinematic">说不定能帮我们这个忙的……就是特伦特先生呢？</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0220_hatcher.wav" TextArea="Cinematic">特伦特把两件遗物和一整个掩护小队都给弄丢了，咱们还打算让他干什么？去秩序团给我们当卧底？金将军，您没疯吧？！</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0230_major.wav" TextArea="Cinematic">何况他本人多半就是秩序团的特工。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0240_king.wav" TextArea="Cinematic">我倒是信得过这小子。特伦特，这样吧，你帮我们一把，我们把你在安全局的案底全清了，再付你三倍酬金。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0250_trent.wav" TextArea="Cinematic">这么跟您说吧，金将军，您他妈哪儿凉快哪儿待着去。我这阵子整天就忙着洗清名声、挣笔大钱。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0260_trent.wav" TextArea="Cinematic">可每回到头来，我都得被人追杀，扣到我头上的罪名还一次比一次重。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0270_major.wav" TextArea="Cinematic">金将军，劳驾提醒我一下，特伦特之前，我们派去打入秩序团的那个特工叫什么来着？</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0280_king.wav" TextArea="Cinematic">有什么关系？我们跟他失去了联系，他多半已经死了。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0290_major.wav" TextArea="Cinematic">还是请您说一下，将军。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0300_king.wav" TextArea="Cinematic">阿拉里克。我记得是阿拉里克。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0310_trent.wav" TextArea="Cinematic">混蛋！阿拉里克怎么了？你们这群混蛋！</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0320_major.wav" TextArea="Cinematic">我们不知道。最后一次跟他联系上，是在库萨里境内的某个地方。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0330_hatcher.wav" TextArea="Cinematic">他差一点就成功了。他原本该把一份数据库传给我们，可到了时候却没来联络。我们不知道阿拉里克和他手里的情报落到了谁手上。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0340_king.wav" TextArea="Cinematic">你既能帮我们，也能帮你的朋友。找到他，把他没来得及传的情报传回来，你就自由了。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0345_king.wav" TextArea="Cinematic">别想着耍花招，老弟。想都别想。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0350_trent.wav" TextArea="Cinematic">好吧……算你们赢了……</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0360_king.wav" TextArea="Cinematic">哈彻小姐，把阿拉里克特工的所有资料都调出来，交给特伦特先生查阅。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0370_king.wav" TextArea="Cinematic">接下来，你的任务是跟特伦特和达西小姐一起，把《普罗透斯之书》护送到研究基地。</Static>
+<Static AudioFile="MOD\m08\m08_osiris_0380_hatcher.wav" TextArea="Cinematic">是！</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0010_mandrake.wav" TextArea="Cinematic">很高兴又见到您，特伦特先生！</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0020_mandrake.wav" TextArea="Cinematic">幸好您至少把《普罗透斯之书》送到了我们手上。这下它可算安全了。</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0030_trent.wav" TextArea="Cinematic">乐意效劳，教授。我也很高兴见到您。</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0040_mandrake.wav" TextArea="Cinematic">对了，特伦特先生，秩序团手里还有别的遗物吗？</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0050_trent.wav" TextArea="Cinematic">倒是有块什么水晶，让我给弄碎了。然后我就到了天狼星区的另一头，在布列塔尼亚。</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0060_mandrake.wav" TextArea="Cinematic">啊，原来它是这么用的！</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0070_trent.wav" TextArea="Cinematic">有什么不对吗，教授？</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0080_mandrake.wav" TextArea="Cinematic">我们做过几次实验，那件遗物总是一眨眼就消失了。后来我们找人试了试。结果人也跟着遗物一起消失了……</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0090_mandrake.wav" TextArea="Cinematic">您运气真好，落在了一个有人居住的星系里。要是落在离文明世界一千光年外的太空深处，那可就……</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0100_trent.wav" TextArea="Cinematic">那我运气可真够好的。简直算是两回大难不死了。</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0110_hatcher.wav" TextArea="Cinematic">见鬼，特伦特，你能活下来还真是个奇迹。</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0120_trent.wav" TextArea="Cinematic">哈彻，接下来秩序团那边怎么办？</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0130_hatcher.wav" TextArea="Cinematic">暂时没动静，我会去打听。等一切就绪我就通知你。趁这段时间去玩玩吧。我会拨给你一点精神损失费。</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0140_trent.wav" TextArea="Cinematic">那说好的二十五万呢？</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0150_hatcher.wav" TextArea="Cinematic">得看你能不能从洛克福德手里拿回第二件遗物。要是一切顺利，我保证再给你加笔奖金。</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0160_trent.wav" TextArea="Cinematic">又是保证……天知道这回又得把我们几个坑到哪儿去……</Static>
+<Static AudioFile="MOD\m08\m08_sprague_0170_trent.wav" TextArea="Cinematic">行了，各位回见。我去找点实实在在的活儿干。等你电话。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_7010_brighton">你们的任务有一点小调整。情报部门刚送来了新消息。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_7020_brighton">爱尔兰共和军在陶-44的基地已经被毁。我们怀疑有人在废墟里给我们留了份惊喜。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_7030_brighton">鉴于眼下的情况，现命你和达西以私人身份前往该星区，查明究竟发生了什么。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_7050_brighton">我会派一支快速反应小队掩护你们。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0150_brighton">达西，靠近目标，进行扫描。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0180_brighton">我们发现了一个入口。达西，特伦特，进入目标内部，见机行事。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0250_brighton">我们得进去探查一下。目标的外壳很可能会大幅削弱所有传入和传出的信号。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0260_brighton">掩护小队留在入口中继信号，顺便守住入口，防着点儿不速之客。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0390_tilton">特伦特？！你怎么跑这儿来了？还带着个布列塔尼亚军官。我可没邀请你们啊。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0410_tilton">我会告诉你的，特伦特。先说好，都别轻举妄动，要不我的人转眼就能把你和你那位布列塔尼亚妞儿烧成灰。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0440_tilton">对，达西，听你小情郎的话，保你平安。我这边的炮可比你们多。沃菲什舰长，巡洋舰的炮准备好了吗？</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0450_captain">储能器充能百分之四十三。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0460_tilton">咱们还有两分钟，特伦特。你问这儿是哪儿？这儿是游牧者的巢穴。再问我是怎么来的？奉我国政府之命。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0470_tilton">秩序团背叛了我们。秩序团初创时，没有哪个政府像自由邦政府那样卖力扶持他们。可他们一朝得势，就把这一切忘得干干净净。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0480_tilton">秩序团高层收走了游牧者技术的全部资料，列为机密。秩序团分裂后，我们的特工设法弄到了安全局档案中有关游牧者巢穴的那部分资料。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0490_tilton">这是一座巨型工厂，专门生产游牧者的突击战机编队。只要我能启动它，它就会源源不断地生产游牧者种子。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0500_tilton">每一颗这样的种子射向敌方后，都会绽开，化作一整群战机……</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0510_captain">储能器充能完毕。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0520_tilton">而你们有幸亲眼见证这历史性的一刻。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0550_tilton">沃菲什舰长，开火。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0560_captain">呃……蒂尔顿指挥官，您真的想清楚了？</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0570_tilton">是！他妈的，想清楚了！沃菲什，你要是还不开火，我发誓，我这就上舰桥，就近找块舱壁，把你的脑袋撞个稀烂！</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0600_brighton">真高兴看见你们俩都安然无恙。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0620_brighton">我们决定稍微帮你们一把，把你们从这摊子麻烦里捞出来。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0640_brighton">跟自由邦那帮人交涉的事就交给我吧。你们倒是说说，那里面隔一会儿就飞出来的恶心玩意儿是什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0660_brighton">这下麻烦大了……不过我们的能源工程师说，有办法让它消停下来。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0670_brighton">那东西的能量早就过载了，而且还在不断上升。鬼知道自由邦那帮白痴弄坏了什么。得赶快处理好，不然谁都别想好过……</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0680_brighton">特伦特，仔细听着。那东西靠几根特别的支柱给核心输送能量。摧毁支柱，切断核心的能量供应，就能释放掉多余的能量。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0690_brighton">特伦特，达西，立即摧毁那些立柱。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0720_brighton">这可麻烦了……全员弃舰！！！我们稍微被击沉了一点儿……</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0750_brighton">达西，船要沉了，舰长必须最后一个离舰。跟着特伦特走，这是命令。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0770_brighton">达西，有时候，舰长宁愿和他的船一起沉下去。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0790_brighton">因为八十年战争时，我父亲就是这么做的。再上一次战争时，我祖父也是。还有我曾祖父，他打的那场仗，早就没人记得了。</Static>
+<Static TextArea="Ingame" Voice="echo_m08" Msg="dx_m08_0800_brighton">孩子们，快走吧，走得越远越好。我看这儿马上就要稍微炸一下了……</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0880_red">收到。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08" Msg="dx_m08_0940_red">遵命！</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0000_darcy">嗨，特伦特！你托我的那件事……我们在阿瓦隆星见，详情见面再说。回见。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0010_darcy">特伦特，战列舰的坐标已经传到你的神经网络里了。快点儿。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0015_darcy">一对接就去准备飞船，准备好了就出击。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_7060_darcy">明白，上将。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0030_darcy">得先侦察一下。我把航路点标在你的神经网络里。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0050_darcy">特伦特，跟我来！我好像找到基地了……</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0070_darcy">一样。残骸挤得密密麻麻的。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0100_darcy">这么说，他们是接到战斗警报才紧急起飞的。而且事发突然，根本来不及准备。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0120_darcy">看着像个研究实验室。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0140_darcy">话说回来，这是什么东西？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0160_darcy">正在接近……</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0190_darcy">收到。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0210_darcy">身份不明的船只请注意！我是……</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0220_darcy">啊，该死！</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0280_darcy">行啊，这么好的屁股，不看着多可惜。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0290_darcy">专家先生，看这地方，想起什么没有？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0310_darcy">没错。这是游牧者的东西。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0330_darcy">特伦特，咱们得穿过这道门。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0350_darcy">那你就开一道呗。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0370_darcy">核心？啊，见鬼……</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0420_darcy">“布列塔尼亚妞儿”？你算老几……</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0530_darcy">丧心病狂的混蛋。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0580_darcy">特伦特，咱们是不是该开溜了？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_4900_darcy">我的引擎功率都快掉了一半了。这儿的引力可真强。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_4910_darcy">特伦特，小心，别让那怪风车的叶片扫着！</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_5000_darcy">这鬼地方马上就要炸上天了！特伦特，快点儿！跟上！</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_5010_darcy">该死！路封死了！特伦特，瞧！左边还有条隧道！走那边！</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_5020_darcy">当心，特伦特，这儿也有那种转个不停的风车。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_5030_darcy">搞什么鬼！前面居然是双重风车！</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0610_darcy">布莱顿……威尔士亲王号战列舰？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0710_darcy">遵命！</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0740_darcy">特伦特，我跟着你。布莱顿，快弃舰，我们来接你！</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0760_darcy">布莱顿，你已经是最后一个了！其他人都撤了！</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0780_darcy">为什么，布莱顿？</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0810_darcy">特伦特，布莱顿是唯一……唯一一个……在那帮人里，只有他才配叫个人……</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0830_hatcher">你们得给我待在原地，连大气都别喘。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0850_hatcher">特伦特先生。还没忘了我吧？</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0870_hatcher">你可真是个混蛋，特伦特。红队1号，给我瞄准这位仁兄。他敢动一下，准许当场击毙。人跑了，拿你的脑袋来见我……</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0890_hatcher">说吧，这儿怎么回事？还有，特伦特，怎么每回我一看见哪儿粪水决了堤，你准在边上？你是掏粪的？通下水道的？你他妈到底是干什么的？！</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0900_darcy">还是我来说吧。你们的人，蒂尔顿指挥官，打算启动一座游牧者生产战机的工厂。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0910_darcy">结果他弄得工厂过载失控，赔上了自己的巡洋舰、赶来救我们的威尔士亲王号战列舰，还有双方那么多条人命。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0920_hatcher">蒂尔顿……那个自命不凡的疯子……但愿那混蛋死前吃了不少苦头。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_female" Msg="dx_m08_0930_hatcher">好吧。你们跟我回基地。红队1号，你留在残骸附近，先做初步勘察。我会从基地派几个书呆子来帮你。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0950_hatcher">达西，在那东西启动之前，你们进过里面吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0960_darcy">进过。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0970_hatcher">你在里面看到的东西，有没有让你联想到……</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_0990_hatcher">我？用不着。基地里有一群比我在行得多的人等着审你。放心，一定会让你尝尝他们的手段。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1000_darcy">我们到哪儿了？企业号？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1010_hatcher">对。联盟安全局的总基地。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1020_darcy">看来他们肯放我活着离开这儿的可能性已经接近零了。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1030_hatcher">那就看你自己了。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1050_darcy">我还以为企业号只是座空间站，原来是整整一个星系。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1070_hatcher">别理特伦特，他又在那儿耍宝了。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1090_hatcher">要是我说了算，肯定杀。至于现在嘛，就看你们的表现了。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1110_hatcher">可以，不过你听了肯定不高兴。你那次不知所踪以后，阿拉里克就跟着了魔似的。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1120_hatcher">成天说他朋友是个英雄，他也不能给朋友丢脸。于是上头决定让他去秩序团当卧底。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1130_hatcher">何况他这么个愣头青，一进去就跟那帮人打成了一片。失联前，他说要传一批机密文件给我们，可我们始终没收到。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1140_hatcher">我们已抵达天狼星星系，正飞往斯普拉格星。达西小姐，能不能请您联络一下贵方总部，汇报陶-44的战斗情况？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1150_darcy">已经报过了。上司同意我跟安全局合作，尤其是跟您合作。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_female" Msg="dx_m08_1170_darcy">特伦特，别耍小孩子脾气。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_7040_trent">既然是命令嘛……</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0020_trent">这地方真绝……</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0040_trent">静得有点儿不对劲。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0060_trent">这儿简直是个战机坟场。我的雷达上除了一堆废铁，什么都没有。你呢？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0080_trent">看样子他们没按规矩一架一架放飞战机，而是每道闸门一次放两架。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0090_trent">这招够冒险的。不过只要配合得当，动作利索，战机编队的部署速度就能快上将近一倍。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0110_trent">达西，瞧，那儿不远还有座前哨站……以前有过……</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0130_trent">他们研究的就是这玩意儿……</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0170_trent">鬼知道是什么。看起来像只巨型飞碟。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_player" Msg="dx_m08_0200_trent">这又是谁？这儿怎么会有自由邦的船？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0230_trent">看来他们可不怎么友好啊。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0240_trent">嚯，这个星系的人还真不爱废话。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0270_trent">明白。达西，我打头阵，帮我看好屁股。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0300_trent">游牧者的巨球。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0320_trent">死胡同。你有什么高见？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0340_trent">可这儿没门啊。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0360_trent">女人，我开始有点怕你了。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0380_trent">咱们来得还真是时候。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_player" Msg="dx_m08_0400_trent">蒂尔顿。你自己又是怎么跑这儿来的？还有，这儿到底是哪儿？</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_player" Msg="dx_m08_0430_trent">达西，先别。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_player" Msg="dx_m08_0540_trent">蒂尔顿，你敢保证“启动”之后一切都跟你说的一样？保证不会炸？保证游牧者的战机不会反过来攻击我们？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0590_trent">我举双手赞成。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0630_trent">可自由邦那帮人好像有些不同意见……</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0650_trent">游牧者种子。他们把这玩意儿一刺激，它就开始到处喷种了。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0700_trent">明白，这就动手。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0730_trent">达西，快走，这里马上就要炸了！</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_player" Msg="dx_m08_0820_trent">我明白，达西，可我们得……</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_player" Msg="dx_m08_0840_trent">哈彻。</Static>
+<Static TextArea="Cinematic" Voice="echo_m08_player" Msg="dx_m08_0860_trent">哈彻小姐，您可真叫人没齿难忘。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_0980_trent">哈彻，你怎么不问问我呢？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_1040_trent">那得看哈彻小姐的主子们怎么说。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_1060_trent">这话你可不该说。现在他们肯定不会放你活着出去了。</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_1080_trent">怎么，连我们都不杀了？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_1100_trent">哈彻，这下总能好好跟我说说，阿拉里克到底怎么了吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m08_player" Msg="dx_m08_1160_trent">多亲热啊。我没碍着二位吧？</Static>
+<Static AudioFile="MOD\m09\m09_deck_0010_darcy.wav" TextArea="Cinematic">特伦特，准备好了？</Static>
+<Static AudioFile="MOD\m09\m09_deck_0020_trent.wav" TextArea="Cinematic">准备什么？</Static>
+<Static AudioFile="MOD\m09\m09_deck_0030_darcy.wav" TextArea="Cinematic">见线人啊！谁知道这儿有多少新秩序团的特工！</Static>
+<Static AudioFile="MOD\m09\m09_deck_0040_trent.wav" TextArea="Cinematic">不是有你给咱们撑腰吗？怎么，布列塔尼亚王室到了库萨里，就没那么神通广大了？</Static>
+<Static AudioFile="MOD\m09\m09_deck_0050_darcy.wav" TextArea="Cinematic">嘿，我们王室好着呢！可王室也挡不住激光炮啊！所以你还是乖一点儿吧！</Static>
+<Static AudioFile="MOD\m09\m09_deck_0060_trent.wav" TextArea="Cinematic">遵命，达西小姐！</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0010_trent.wav" TextArea="Cinematic">老实说，酒吧里上到酒保下到酒客，全都只盯着我一个人看，我心里还真有点发毛。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0020_darcy.wav" TextArea="Cinematic">你也注意到了？</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0030_trent.wav" TextArea="Cinematic">想不注意都难。哪儿是看啊，眼神都快把我盯出个窟窿了。总之，再过半小时那位谈判代表还不来，我就走人。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0040_darcy.wav" TextArea="Cinematic">我完全同意。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0050_hassler.wav" TextArea="Cinematic">特伦特先生，您真以为自己是不死之身？</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0060_trent.wav" TextArea="Cinematic">哈斯勒先生？真高兴见到您。今天怎么穿便装了？</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0070_hassler.wav" TextArea="Cinematic">我在莱茵兰的军旅生涯已经结束了，特伦特先生。您有幸亲眼见证了我戎马生涯的谢幕。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0080_hassler.wav" TextArea="Cinematic">好了，不谈我了。您在我们这儿可是大明星。有人花大价钱悬赏您这颗脑袋呢……</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0090_trent.wav" TextArea="Cinematic">哟……我何德何能啊？</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0100_hassler.wav" TextArea="Cinematic">您竟然还蒙在鼓里。哈哈。很多人说您是有意为之，我倒觉得您纯属不知情。您三番五次坏了新秩序团的好事，高层那几位气得眼皮跳都不够，浑身都开始抽搐了。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0110_hassler.wav" TextArea="Cinematic">最妙的是，您回回都能全身而退。岂止全身而退，简直是身后腾起一朵蘑菇云，怀里还抱着位美人，潇洒而去。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0120_trent.wav" TextArea="Cinematic">所以这儿的人才这么盯着我看？</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0130_hassler.wav" TextArea="Cinematic">当然。干完这些丰功伟绩，居然还敢大摇大摆地走进新秩序团总部。不过，正如我们承诺的那样，您此刻绝对安全。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0140_trent.wav" TextArea="Cinematic">哈斯勒，我现在有几个问题想问。头一个，也是最要紧的，阿拉里克在哪儿？他怎么样了？</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0150_hassler.wav" TextArea="Cinematic">那您要找的人就不是我了，特伦特先生。您得跟新秩序团的首领山本先生谈。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0160_trent.wav" TextArea="Cinematic">您能安排我们见面？</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0170_hassler.wav" TextArea="Cinematic">正是！而且现在就能见！</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0180_darcy.wav" TextArea="Cinematic">这么做稳妥吗，特伦特？</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0190_hassler.wav" TextArea="Cinematic">二位都已经进了新秩序团总部，真要害怕，早该怕了。山本先生为人传统，最敬重军人的英勇气概。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0200_hassler.wav" TextArea="Cinematic">我跟他讲过我们一同出生入死的经历。依我看，他对您颇为敬重。我想您不会有什么危险。</Static>
+<Static AudioFile="MOD\m09\m09_yokohama_0210_trent.wav" TextArea="Cinematic">好，就这么办！</Static>
+<Static AudioFile="MOD\m09\m09_order_0010_hassler.wav" TextArea="Cinematic">山本先生，这两位是特伦特先生和达西女士。</Static>
+<Static AudioFile="MOD\m09\m09_order_0020_yamamoto.wav" TextArea="Cinematic">特伦特先生，我原以为，到了我这把年纪，已经没什么事能让我吃惊了。您可真叫我大开眼界。您的经历足够写一部冒险小说了。也许还不止一部。</Static>
+<Static AudioFile="MOD\m09\m09_order_0030_yamamoto.wav" TextArea="Cinematic">昨天您还是个无名小卒，转眼间就为一国的情报机关卖命，接着又成了这个国家的公敌。您也没闲着，立刻投奔另一国的情报机关，没多久又跟他们闹出了大麻烦。</Static>
+<Static AudioFile="MOD\m09\m09_order_0040_yamamoto.wav" TextArea="Cinematic">顺手还把一个凌驾于各国政府之上的组织酝酿已久的计划扔进了废纸篓。如今您却站在这里，心平气和地和这个组织的首领喝着清酒。</Static>
+<Static AudioFile="MOD\m09\m09_order_0050_yamamoto.wav" TextArea="Cinematic">对了，来杯清酒吗，特伦特先生？达西小姐？</Static>
+<Static AudioFile="MOD\m09\m09_order_0060_darcy.wav" TextArea="Cinematic">多谢，山本先生。</Static>
+<Static AudioFile="MOD\m09\m09_order_0070_trent.wav" TextArea="Cinematic">谢了，山本先生。我有事找您。</Static>
+<Static AudioFile="MOD\m09\m09_order_0080_yamamoto.wav" TextArea="Cinematic">不然您就不会来了。</Static>
+<Static AudioFile="MOD\m09\m09_order_0090_trent.wav" TextArea="Cinematic">我得找到阿蒂克斯·洛克福德。</Static>
+<Static AudioFile="MOD\m09\m09_order_0100_yamamoto.wav" TextArea="Cinematic">找他做什么？</Static>
+<Static AudioFile="MOD\m09\m09_order_0110_trent.wav" TextArea="Cinematic">我和他有笔私账要算。</Static>
+<Static AudioFile="MOD\m09\m09_order_0120_yamamoto.wav" TextArea="Cinematic">看来金将军也有一笔。</Static>
+<Static AudioFile="MOD\m09\m09_order_0130_yamamoto.wav" TextArea="Cinematic">别跟我打哑谜了，特伦特先生。我可不是个听人倒苦水的酒保。</Static>
+<Static AudioFile="MOD\m09\m09_order_0140_yamamoto.wav" TextArea="Cinematic">再说，我看金将军对您似乎也没什么好感。</Static>
+<Static AudioFile="MOD\m09\m09_order_0150_yamamoto.wav" TextArea="Cinematic">……要不怎么会派您去送死呢……</Static>
+<Static AudioFile="MOD\m09\m09_order_0160_trent.wav" TextArea="Cinematic">送死？！</Static>
+<Static AudioFile="MOD\m09\m09_order_0170_yamamoto.wav" TextArea="Cinematic">想除掉洛克福德，光靠一个人可不够。哪怕是像您这么走运的人，特伦特先生。</Static>
+<Static AudioFile="MOD\m09\m09_order_0180_trent.wav" TextArea="Cinematic">管他金将军怎么想，山本先生……还是该入乡随俗，叫您一声山本桑？我必须宰了那个混蛋，把他从我这儿偷走的东西夺回来。</Static>
+<Static AudioFile="MOD\m09\m09_order_0190_yamamoto.wav" TextArea="Cinematic">我有点羡慕您，特伦特先生。您还年轻，胸口还有一团火……</Static>
+<Static AudioFile="MOD\m09\m09_order_0200_yamamoto.wav" TextArea="Cinematic">我愿意帮您。洛克福德对我们来说也是……怎么说的来着，“眼中钉”，对吧？</Static>
+<Static AudioFile="MOD\m09\m09_order_0210_yamamoto.wav" TextArea="Cinematic">不过，您要我帮您，也请替我们办一件事。</Static>
+<Static AudioFile="MOD\m09\m09_order_0220_trent.wav" TextArea="Cinematic">什么事？</Static>
+<Static AudioFile="MOD\m09\m09_order_0230_yamamoto.wav" TextArea="Cinematic">我们需要部署一批特制的扫描器，并确保它们长时间正常运转。</Static>
+<Static AudioFile="MOD\m09\m09_order_0240_trent.wav" TextArea="Cinematic">嚯，这差事有意思……能说得具体点儿吗？</Static>
+<Static AudioFile="MOD\m09\m09_order_0250_yamamoto.wav" TextArea="Cinematic">我们感兴趣的是企业号星系，以及秩序团分裂之后安全局在那里部署的所有防御措施。我们有设备能获取所需的情报。</Static>
+<Static AudioFile="MOD\m09\m09_order_0260_yamamoto.wav" TextArea="Cinematic">这些设备需要安放在天狼星星系，还得在那里守上一阵子。而巡逻那里的，是……</Static>
+<Static AudioFile="MOD\m09\m09_order_0270_trent.wav" TextArea="Cinematic">安全局……</Static>
+<Static AudioFile="MOD\m09\m09_order_0280_yamamoto.wav" TextArea="Cinematic">那么，特伦特先生，您答应吗？</Static>
+<Static AudioFile="MOD\m09\m09_order_0290_trent.wav" TextArea="Cinematic">有何不可？</Static>
+<Static AudioFile="MOD\m09\m09_order_0320_yamamoto.wav" TextArea="Cinematic">那就请二位升空吧。基姆中尉会与二位联络。这次行动由他指挥。</Static>
+<Static AudioFile="MOD\m09\m09_order_0350_darcy.wav" TextArea="Cinematic">特伦特，你疯了？这次行动可是冲着安全局去的！</Static>
+<Static AudioFile="MOD\m09\m09_order_0360_trent.wav" TextArea="Cinematic">达西，我早就觉得我是在跟全世界作对了。身边剩下的都是临时盟友。</Static>
+<Static AudioFile="MOD\m09\m09_reward_0010_kim.wav" TextArea="Cinematic">这次行动太鲁莽了。</Static>
+<Static AudioFile="MOD\m09\m09_reward_0020_hassler.wav" TextArea="Cinematic">基姆，冷静点儿。</Static>
+<Static AudioFile="MOD\m09\m09_reward_0030_kim.wav" TextArea="Cinematic">现在该你把分内的事办好了。别让我们白白牺牲。</Static>
+<Static AudioFile="MOD\m09\m09_reward_0040_hassler.wav" TextArea="Cinematic">一定办到。我保证。</Static>
+<Static AudioFile="MOD\m09\m09_reward_0100_trent.wav" TextArea="Cinematic">嘿，哈斯勒，这儿都这么玩命？</Static>
+<Static AudioFile="MOD\m09\m09_reward_0110_hassler.wav" TextArea="Cinematic">并非人人如此，特伦特先生。不过这些人认准了目标就一往无前，确实鼓舞人心。</Static>
+<Static AudioFile="MOD\m09\m09_reward_0120_trent.wav" TextArea="Cinematic">那倒是。现在怎么办？</Static>
+<Static AudioFile="MOD\m09\m09_reward_0130_hassler.wav" TextArea="Cinematic">先休息吧。舰上为您和达西女士各安排了一间单人舱，有人会带二位过去。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0200_kim">特伦特先生，我是基姆中尉。这次行动由我指挥。这位是马托梅，负责指挥工程部队。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0210_kim">我们要赶到天狼星星系的集结地点。我已经把航路点标在您的神经网络里了。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0300_matome">能与您并肩作战是我的荣幸，特伦特先生。大家都说您为人正直，尽管您曾经替安全局办过事。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0325_kim">我们听得懂您的弦外之音，特伦特先生。秩序团的确在跟他们合作。我们要在天狼星区建立共荣圈。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0328_kim">正是。比如说，自从我们来到外围星域，文明之光才终于照到了那里。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0330_kim">我们兴建基础设施，把马耳他改造成了宜居星球，还根除了卡达明的生产。西班牙人的日子现在好过多了。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0360_kim">事情得一件件来，达西小姐。我们没法一下子化解所有矛盾。尤其是眼下，安全局还在大搞保护主义。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0370_matome">比起真正帮百姓解决难处，安全局更热衷于看守那个传说中的潘多拉魔盒。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0390_kim">尽管放心，特伦特先生。何况今天您就要来助我们一臂之力了。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0450_kim">特伦特先生，达西小姐，我们得去跟运输船队会合。我已在二位的神经网络里标出会合点。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0500_kim">听好，行动安排如下。首先，我们跟运输船一起抵达扫描器部署地点。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0510_kim">警戒区外围布有探测敌舰的浮标，能替我们从远处测定敌舰方位。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0520_kim">每个浮标都有一小队人掩护。我的小队和二位组成机动部队。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0530_kim">哪个方向威胁最大，我们就赶往哪里，消灭威胁。都明白了吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0620_kim">现在不会。但菊花号一启动，他们就能测出它的方位。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0640_matome">我的部下都是行家。我们很快就能干完。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0650_matome">菊花号运转期间，你们得想尽一切办法把安全局的注意力从它身上引开。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0680_matome">抵达指定位置。开始组装菊花号。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0700_sakura">这里是樱花。扫描器发现一支巡逻队正在接近。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0710_kim">他们来了。来得太快了。特伦特先生，跟我去支援樱花。达西小姐，掩护工程队。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0730_kim">樱花，报告情况。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0740_sakura">他们正朝我们这边飞来。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0750_kim">尽量让他们过去。特伦特先生，我们得把船尽量贴近传感器，免得被发现。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0760_kim">特伦特，你干什么呢？这样我们会暴露的！马上靠近传感器！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0765_kim">别动！原地待命！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0770_kim">飞过去了。好险。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0800_matome">菊花号组装完毕。开始扫描。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0810_sakura">注意！巡逻队掉头了！我们很可能已经暴露！他们正飞向菊花号！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0820_kim">啊，去他的！把他们的位置发来，我们去拦截。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0830_kim">消灭安全局巡逻队！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0840_kim">菊花号，报告情况。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0860_kim">前去拦截。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0880_kim">没错，他们显然在集结清剿部队。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0890_kim">攻击炮艇的薄弱部位！绝不能让它们靠近菊花号！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0900_kim">炮艇已被摧毁。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0920_kim">敌人的骑兵到了。菊花号，报告离我们最近的敌舰坐标。争取半路截住他们。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0950_kim">攻击驱逐舰！必须在它们进入射击位置前将其击伤！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0960_kim">打引擎，打支架，打哪儿都行！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0980_kim">驱逐舰开始进入战斗位置了。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_0985_kim">特伦特，拦截鱼雷。我们必须不惜一切代价保住菊花号。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1080_kim">不……扫描还没完成，我们就失去了菊花号。任务失败了。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1100_kim">马托梅，扫描进度如何？</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1110_matome">完成百分之五十。我们还需要时间。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1120_matome">扫描完成百分之七十。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1140_matome">扫描完成百分之九十。再坚持一下！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1170_matome">扫描完成！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1200_kim">菊花号，启动自毁程序，立即撤离。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1210_kim">特伦特，回收菊花号的逃生舱。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1250_kim">撤！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1300_sakura">敌方战列舰到了！退路被切断了！我们被包围了！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1310_matome">基姆，得有人引开敌军。这份数据对秩序团太重要了。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1320_kim">你有什么打算？</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1330_matome">我们发动自杀式攻击，把敌军引开。你们趁机撤退，亲自把数据送到武藏号上。</Static>
+<Static TextArea="Cinematic" Voice="echo_m09" Msg="dx_m09_1340_kim">马托梅，你个白痴，快住手！</Static>
+<Static TextArea="Cinematic" Voice="echo_m09" Msg="dx_m09_1350_matome">这是我们唯一的机会！永别了，朋友！</Static>
+<Static TextArea="Cinematic" Voice="echo_m09" Msg="dx_m09_1355_matome">万岁！</Static>
+<Static TextArea="Cinematic" Voice="echo_m09" Msg="dx_m09_1360_kim">停下！不！</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1410_kim">没错，达西小姐。飞往指定航路点。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1420_hassler">这里是武藏号。基姆，报告我方情况。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1430_kim">数据成功到手。可是掩护部队全军覆没。</Static>
+<Static TextArea="Ingame" Voice="echo_m09" Msg="dx_m09_1500_hassler">他们为秩序团的荣耀献出了生命。在武藏号上降落吧。我们得赶快离开这里。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_0000_hatcher">特伦特，我们联系上了新秩序团的代表。他们愿意见面，也保证你的安全。不过为保险起见，你得和达西一起去。见面地点在欧米伽-3星系的横滨空间站。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_0350_darcy">毒品问题也没从根子上解决。我就认识那么几位公主，特别爱往小鼻子上扑粉。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_0355_darcy">主要是往鼻子里扑。懂我的意思吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_0550_darcy">明白。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_0720_darcy">明白，我守在这儿。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_0850_chrys">传感器发现又有一支巡逻队接近。这回他们叫来了重型舰艇。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_0910_chrys">注意！大批敌军正在接近！是驱逐舰！</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_1000_chrys">又有一队驱逐舰正在接近。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_1010_chrys">发现敌方新一批援军。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_1020_chrys">新一队驱逐舰正在准备齐射。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_1030_chrys">又有一队驱逐舰准备就绪。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_1035_chrys">敌方又有一支驱逐舰编队抵达。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_1050_chrys">我们被鱼雷击中了！掩护小队，快想想办法！</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_1060_chrys">菊花号受损！</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_1070_chrys">菊花号严重受损！请求支援！</Static>
+<Static TextArea="Ingame" Voice="echo_m09_female" Msg="dx_m09_1400_darcy">看来我们该走了。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_player" Msg="dx_m09_0310_trent">安全局哪儿得罪你们了？人家好歹是正经官方机构，又不跟海盗勾结。不像某些……</Static>
+<Static TextArea="Ingame" Voice="echo_m09_player" Msg="dx_m09_0326_trent">共荣圈？</Static>
+<Static TextArea="Ingame" Voice="echo_m09_player" Msg="dx_m09_0340_trent">可私掠者还是照样四处劫掠，搅得整个天狼星区人心惶惶。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_player" Msg="dx_m09_0380_trent">我真心希望你们说的都是实话。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_player" Msg="dx_m09_0540_trent">很清楚。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_player" Msg="dx_m09_0610_trent">躲在星系这么偏的角落，你觉得他们还能发现我们？</Static>
+<Static TextArea="Ingame" Voice="echo_m09_player" Msg="dx_m09_0630_trent">这么说，咱们时间不多。拼起这么个大家伙得多久？</Static>
+<Static TextArea="Ingame" Voice="echo_m09_player" Msg="dx_m09_0660_trent">我尽力。</Static>
+<Static TextArea="Ingame" Voice="echo_m09_player" Msg="dx_m09_0870_trent">这队人马可不好对付了。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0010_hassler.wav" TextArea="Cinematic">特伦特先生，达西女士，二位准备好参加下一次行动了吗？</Static>
+<Static AudioFile="MOD\m10\m10_offer_0020_darcy.wav" TextArea="Cinematic">又打算派我们去跟我的盟友开战了？嗯，哈斯勒？</Static>
+<Static AudioFile="MOD\m10\m10_offer_0030_hassler.wav" TextArea="Cinematic">这次不会。行动范围要小得多。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0040_darcy.wav" TextArea="Cinematic">那就别卖关子了，哈斯勒。说正事吧。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0060_hassler.wav" TextArea="Cinematic">好！我们前不久的……嗯……军事演习，加上莱茵兰武装力量突然频繁出动，使得整个局势朝着不利的方向发展。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0070_trent.wav" TextArea="Cinematic">谁能想到呢？就挑了一个星系跟安全局打了场局部战争，局势居然会朝着不利的方向发展？</Static>
+<Static AudioFile="MOD\m10\m10_offer_0080_hassler.wav" TextArea="Cinematic">那是必要之举，特伦特先生……现在形势变了，我们必须有所应对。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0090_trent.wav" TextArea="Cinematic">这回要杀谁？</Static>
+<Static AudioFile="MOD\m10\m10_offer_0100_hassler.wav" TextArea="Cinematic">不，特伦特先生，恰恰相反。这回得从排外者的监狱里救出一位好人，一位抗击游牧者的战争英雄。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0110_trent.wav" TextArea="Cinematic">官方可不认那场战争。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0120_hassler.wav" TextArea="Cinematic">这并不妨碍那场战争中有人立下赫赫战功。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0130_trent.wav" TextArea="Cinematic">好吧，可这跟我有什么关系？</Static>
+<Static AudioFile="MOD\m10\m10_offer_0140_hassler.wav" TextArea="Cinematic">您并不是第一个试图营救此人的人。第一个去的是您的朋友阿拉里克。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0150_trent.wav" TextArea="Cinematic">阿拉里克搞砸了……</Static>
+<Static AudioFile="MOD\m10\m10_offer_0160_hassler.wav" TextArea="Cinematic">很遗憾，正是如此。如今他也关在那座监狱里。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0170_trent.wav" TextArea="Cinematic">所以你们想让我再来这么一回，好让牢里凑齐三个人？阿拉里克也不闷了，正好仨人斗个地主。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0180_hassler.wav" TextArea="Cinematic">我很敬重阿拉里克先生，但论本事，他比您差得远，特伦特先生。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0190_trent.wav" TextArea="Cinematic">好吧……既然您这么看，哈斯勒先生。唉，我是真他妈受够了……受够了！</Static>
+<Static AudioFile="MOD\m10\m10_offer_0200_trent.wav" TextArea="Cinematic">行吧，什么计划？</Static>
+<Static AudioFile="MOD\m10\m10_offer_0210_hassler.wav" TextArea="Cinematic">监狱在欧米伽-38。星系的大部分区域都笼罩在尘埃云中。武藏号将悄悄驶抵星系边缘，避免引起当地人的注意。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0220_hassler.wav" TextArea="Cinematic">特伦特先生，您和达西女士将率领一支突袭小队。我们会为二位的船加装拟态伪装，让二位悄悄潜入监狱附近。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0230_hassler.wav" TextArea="Cinematic">二位的任务是瘫痪监狱的防御系统。随后，搭载突击队的运输船和掩护小队便会出动。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0240_hassler.wav" TextArea="Cinematic">等突击队办完了事，大家就热热闹闹地放着烟花，一路杀回武藏号。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0250_trent.wav" TextArea="Cinematic">听着挺诱人。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0260_darcy.wav" TextArea="Cinematic">真干起来怎么样，走着瞧吧。</Static>
+<Static AudioFile="MOD\m10\m10_offer_0270_hassler.wav" TextArea="Cinematic">那么，请二位准备出击吧。我会在武藏号舰桥上协调整个行动。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0010_alaric.wav" TextArea="Cinematic">老伙计，见到你太好了！你救了我们！我还以为得死在那鬼地方了呢。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0020_trent.wav" TextArea="Cinematic">没人肯去把你从那帮邪教徒手里捞出来，只好我来了……不过我还真想过干脆把你留在那儿，让你长长记性。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0030_alaric.wav" TextArea="Cinematic">老伙计，我在里头认识了个好人。说出来吓死你。来……特伦特先生，容我介绍一下，特伦特先生。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0040_trent.wav" TextArea="Cinematic">幸会。能这么随随便便地跟传奇人物闲聊，机会可不多。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0050_edison.wav" TextArea="Cinematic">您是想说，传奇人物也有栽了跟头、深陷泥潭，得靠您来捞的时候吧。依我看，您前途无量。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0060_trent.wav" TextArea="Cinematic">怎么，难道我还能混进政府？</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0070_edison.wav" TextArea="Cinematic">别逗了，谁稀罕那些政府啊？</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0080_hassler.wav" TextArea="Cinematic">特伦特先生，赞恩女士传话说，山本大人急需您帮忙！</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0090_edison.wav" TextArea="Cinematic">既然是赞恩女士，那就是找我的了。幸会，特伦特先生！</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0100_hassler.wav" TextArea="Cinematic">特伦特先生，基姆中尉找到洛克福德了。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0110_trent.wav" TextArea="Cinematic">既然是基姆中尉，那就该是找我的了。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0120_darcy.wav" TextArea="Cinematic">最近这几位特伦特，可真容易把人绕糊涂。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0130_trent.wav" TextArea="Cinematic">洛克福德在哪儿？</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0140_hassler.wav" TextArea="Cinematic">在欧米伽-7星系的原宿空间站。我们计划炸掉洛克福德先生的船，不过，要让行动成功，还得请您把洛克福德的注意力引到自己身上。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0150_trent.wav" TextArea="Cinematic">哈斯勒，你管谁都叫“先生”吗？连洛克福德这种混蛋也叫？</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0160_hassler.wav" TextArea="Cinematic">很遗憾……全怪这该死的家教。</Static>
+<Static AudioFile="MOD\m10\m10_rescued_0170_trent.wav" TextArea="Cinematic">好，我干。</Static>
+<Static AudioFile="MOD\m10\m10_final_0010_trent.wav" TextArea="Cinematic">怎么样了，伊夫堡的囚徒，荣誉的奴隶？</Static>
+<Static AudioFile="MOD\m10\m10_final_0020_alaric.wav" TextArea="Cinematic">现在好极了。可在里头的时候……我都准备好跟这辈子说再见了。</Static>
+<Static AudioFile="MOD\m10\m10_final_0030_trent.wav" TextArea="Cinematic">那你干吗非得蹚这摊浑水？</Static>
+<Static AudioFile="MOD\m10\m10_final_0040_alaric.wav" TextArea="Cinematic">要不还能怎么办？换你有个这么牛的朋友，把好几个国家的情报机关耍得团团转，一批又一批地干掉敌人，自己回回都能全身而退。</Static>
+<Static AudioFile="MOD\m10\m10_final_0050_alaric.wav" TextArea="Cinematic">总不能给他丢人吧……我就想……人家既然找上门了……干脆我也过一把特工瘾。</Static>
+<Static AudioFile="MOD\m10\m10_final_0060_trent.wav" TextArea="Cinematic">你个傻小子，阿拉里克……哎，我是真受够这一切了。要不咱俩悄悄溜吧？</Static>
+<Static AudioFile="MOD\m10\m10_final_0070_alaric.wav" TextArea="Cinematic">怎么溜？</Static>
+<Static AudioFile="MOD\m10\m10_final_0080_trent.wav" TextArea="Cinematic">咱俩上自己的船，学学英国人，不辞而别。我就不信刚一离舰他们就会朝咱俩开火。</Static>
+<Static AudioFile="MOD\m10\m10_final_0090_trent.wav" TextArea="Cinematic">然后直奔边境星域，接点儿寻常差事，挣几个小钱。这些政治把戏，我看得都快吐了。到底谁在跟谁斗，我现在又算哪边的，我自己都搞不清了！</Static>
+<Static AudioFile="MOD\m10\m10_final_0100_alaric.wav" TextArea="Cinematic">现在才想脚底抹油，晚啦。你前脚飞到边境星域，过个礼拜就得有个什么哈斯勒之类的人跟过去，客客气气地把你干掉。</Static>
+<Static AudioFile="MOD\m10\m10_final_0105_alaric.wav" TextArea="Cinematic">咱俩陷得太深了，老伙计。知道的太多了。</Static>
+<Static AudioFile="MOD\m10\m10_final_0110_trent.wav" TextArea="Cinematic">是啊……最要命的是，我还真想接着看下去，看看到底怎么收场。</Static>
+<Static AudioFile="MOD\m10\m10_final_0120_alaric.wav" TextArea="Cinematic">嗯……</Static>
+<Static AudioFile="MOD\m10\m10_final_0130_trent.wav" TextArea="Cinematic">行了，别这么看我，我哪儿也不跑。没我在，你肯定又得惹上什么麻烦……</Static>
+<Static AudioFile="MOD\m10\m10_final_0140_trent.wav" TextArea="Cinematic">这部动作片咱们就看到最后吧。至于最后完蛋的是谁，还不好说！</Static>
+<Static AudioFile="MOD\m10\m10_final_0200_edison.wav" TextArea="Cinematic">这小子不错，是块好料。你觉得呢？</Static>
+<Static AudioFile="MOD\m10\m10_final_0210_juni.wav" TextArea="Cinematic">跟你一样不知死活。居然去帮本地这群狂热分子。他该想办法阻止他们才对。</Static>
+<Static AudioFile="MOD\m10\m10_final_0220_edison.wav" TextArea="Cinematic">谁拦得住他们？你觉得我能说服山本？他比奥里利安和金俩人加起来还倔。</Static>
+<Static AudioFile="MOD\m10\m10_final_0230_juni.wav" TextArea="Cinematic">又倔，又贪，还一肚子阴谋诡计。偏偏奥里利安已经不在了，没人能拦住他了。</Static>
+<Static AudioFile="MOD\m10\m10_final_0240_edison.wav" TextArea="Cinematic">是啊。所以我才不敢按你的甲方案行事。不过嘛，我自己还有个乙方案……</Static>
+<Static TextArea="Ingame" Voice="echo_m10" Msg="dx_m10_0020_hassler">各位，我们已为你们的飞船加装了特制的拟态面板。只要留在星云里，敌方雷达就很难发现你们。</Static>
+<Static TextArea="Ingame" Voice="echo_m10" Msg="dx_m10_0060_hassler">只能如此。排外者非常不喜欢外人。尤其是不请自来，打算从本地监狱里偷走两个囚犯的外人。</Static>
+<Static TextArea="Ingame" Voice="echo_m10" Msg="dx_m10_0070_hassler">特伦特，你带领洛基小队。摧毁防御系统，得手之后给我们发信号。当地的地图已经载入达西的电脑了。</Static>
+<Static TextArea="Ingame" Voice="echo_m10" Msg="dx_m10_0550_tor">索尔和护航队正在赶来。请确保我们的安全。</Static>
+<Static TextArea="Ingame" Voice="echo_m10" Msg="dx_m10_0570_hassler">奥丁和索尔已就位。特伦特，洛基小队，掩护运输船。</Static>
+<Static TextArea="Ingame" Voice="echo_m10" Msg="dx_m10_0600_tor">这里是索尔，货物已打包。</Static>
+<Static TextArea="Ingame" Voice="echo_m10" Msg="dx_m10_0650_hassler">索尔已脱离战区。特伦特，达西，洛基小队，撤出战区。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0080_darcy">对，我给你指路。特伦特，你先飞！我们跟着你。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0210_darcy">我们还在路上。你先把这儿的安保系统关掉。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0220_darcy">控制前哨站的坐标刚发给你了。小心点儿，这里到处都是太空雷。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0320_darcy">特伦特，你三岁小孩啊？那儿不是有扇门吗？这种门你早就会炸了。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0350_darcy">多久没练过你的黑客手艺了？用单发点射彩色方块，找出正确的颜色。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0360_darcy">你的神经网络会提示你击中的颜色有多接近目标色。打中正确的颜色，会听到“最高”。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0370_darcy">找出这个颜色，把所有同色的方块全打掉。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0410_darcy">成了！快来跟小队会合。我们已经准备好进攻了。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0430_darcy">守着无雷通道的重型炮塔。走那儿最方便，也最安全。当然，前提是炮塔关了。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0450_darcy">来吧，特伦特，该你发号施令了。咱们迅速逼近基地，把周围的火炮平台全轰掉。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0470_darcy">向火炮平台开火！赶在排外者叫来增援之前！</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0490_darcy">干掉一座平台。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0500_darcy">还有三座！</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0510_darcy">还剩两座平台！</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0520_darcy">最后一座了！</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0530_darcy">索尔，平台已经全部摧毁。向我们靠拢！</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0580_darcy">索尔降落了！特伦特，咱们得收拾掉这些排外者，好让索尔安全离开基地！</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0620_darcy">好极了！继续压制排外者的战机！</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0670_darcy">遵命，哈斯勒！特伦特，飞往指定航路点。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_female" Msg="dx_m10_0700_darcy">任务完成！全体返回武藏号降落。特伦特，你先降落。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_player" Msg="dx_m10_0050_trent">咱们要扮忍者？</Static>
+<Static TextArea="Ingame" Voice="echo_m10_player" Msg="dx_m10_0110_trent">面板还真管用，连隐形装置都省了。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_player" Msg="dx_m10_0200_trent">我过来了。接下来呢？</Static>
+<Static TextArea="Ingame" Voice="echo_m10_player" Msg="dx_m10_0300_trent">我到前哨站了。门关着呢。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_player" Msg="dx_m10_0390_trent">行吧，让我回忆回忆当年怎么干的。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_player" Msg="dx_m10_0400_trent">系统破解了。</Static>
+<Static TextArea="Ingame" Voice="echo_m10_player" Msg="dx_m10_0420_trent">这儿到底有什么防御系统，非得费劲破解不可？</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0010_trent.wav" TextArea="Cinematic">洛克福德！</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0030_rockford.wav" TextArea="Cinematic">特伦特？……哦，当然，请坐。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0040_trent.wav" TextArea="Cinematic">洛克福德，把游牧者钥匙还给我。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0050_rockford.wav" TextArea="Cinematic">干什么？好让你交给安全局？还是秩序团？或者你现在又替谁卖命了？</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0060_trent.wav" TextArea="Cinematic">这些遗物的破坏力太大了。万一落到不该拿到它们的人手里……</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0070_trent.wav" TextArea="Cinematic">前不久，一个叫蒂尔顿的疯子就差点让陶-44单独过了回世界末日。这些东西得交给安全局、秩序团这样的组织保管。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0080_rockford.wav" TextArea="Cinematic">你对秩序团和安全局究竟了解多少？又是听谁说的？</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0090_rockford.wav" TextArea="Cinematic">买卖遗物早就成了门赚钱的生意。而且说实话，风险也算不上多大。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0100_rockford.wav" TextArea="Cinematic">外患一除，这些机构就开始争权夺利。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0110_rockford.wav" TextArea="Cinematic">他们争的是支配整个世界，连各国政府都可以不放在眼里的权力。游牧者钥匙、《普罗透斯之书》之类的东西，在这场牌局里无非是几张王牌。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0120_rockford.wav" TextArea="Cinematic">真到了有必要的时候，无论安全局还是秩序团，都会毫不犹豫地动用它们，让某个星系像你说的那样，单独过一回世界末日。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0130_trent.wav" TextArea="Cinematic">嚯……洛克福德，咱俩认识这么久，你说过的话加起来都没刚才多。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0150_rockford.wav" TextArea="Cinematic">莱茵兰那帮人，还有安全局，不过是一群在沙坑里捡到颗真手榴弹，当玩具耍的小孩。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0160_rockford.wav" TextArea="Cinematic">现在，他们已经开始好奇，拽一下这个小拉环会怎么样了。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0170_rockford.wav" TextArea="Cinematic">而我知道怎么结束这一切。就在现在。永绝后患。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0180_rockford.wav" TextArea="Cinematic">在我要创造的未来里，没有游牧者，也没有他们的遗产。只有人类。再也不必害怕这些垃圾伤害我们。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0200_rockford.wav" TextArea="Cinematic">想不想帮我一起创造这样的世界？……</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0205_trent.wav" TextArea="Cinematic">我……我也说不准……你到底在说什么？</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0210_rockford.wav" TextArea="Cinematic">他们居然连你都瞒着……有意思。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0220_rockford.wav" TextArea="Cinematic">那至少别挡我的路，特伦特。失陪了。</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0230_trent.wav" TextArea="Cinematic">这他妈都是些什么破事，到底有什么意义……</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0250_trent.wav" TextArea="Cinematic">糟了……基姆还没发消息来！</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0260_kim.wav" TextArea="Cinematic">特伦特，洛克福德要跑了！快起飞！</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0270_trent.wav" TextArea="Cinematic">咱们的人呢？</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0280_kim.wav" TextArea="Cinematic">都被杀了……</Static>
+<Static AudioFile="MOD\m11\m11_ambush_0290_trent.wav" TextArea="Cinematic">见鬼……</Static>
+<Static AudioFile="MOD\m11\m11_drink_0010_trent.wav" TextArea="Cinematic">基姆，山本怎么了？赖希曼都投降了。他哪来那么大的恨意？</Static>
+<Static AudioFile="MOD\m11\m11_drink_0020_trent.wav" TextArea="Cinematic">还有巴比伦，防守怎么那么松懈？战列舰呢？铺天盖地的战机呢？……</Static>
+<Static AudioFile="MOD\m11\m11_drink_0030_trent.wav" TextArea="Cinematic">基姆，你倒是说话啊？！</Static>
+<Static AudioFile="MOD\m11\m11_drink_0040_kim.wav" TextArea="Cinematic">我……不行……现在还不行。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0050_kim.wav" TextArea="Cinematic">这么着，你先消消火。马上就有活儿干了。缓口气吧。我很快会联系你。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0060_trent.wav" TextArea="Cinematic">行吧，你忙你的去。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0110_edison.wav" TextArea="Cinematic">今天不太顺？</Static>
+<Static AudioFile="MOD\m11\m11_drink_0120_trent.wav" TextArea="Cinematic">这辈子都不太顺。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0130_edison.wav" TextArea="Cinematic">嗯。要我说，你运气简直好得出奇。就连对付洛克福德，你也差点就成了。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0140_trent.wav" TextArea="Cinematic">我累了，真的，什么都受够了。接个简简单单的差事，等结账的时候，人家非得搭个人给你，这人还非你帮忙不可。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0150_trent.wav" TextArea="Cinematic">他许你金山银山，然后砰砰两下，你就一头栽进情报机关的阴谋里，连脑袋都挂上了个挺不错的价码。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0160_trent.wav" TextArea="Cinematic">你拼了命地想脱身，结果越挣扎，陷得越深。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0170_trent.wav" TextArea="Cinematic">到头来你连自己在帮谁、在对付谁都弄不清楚了。最要紧的是，干这一切到底图什么？</Static>
+<Static AudioFile="MOD\m11\m11_drink_0180_edison.wav" TextArea="Cinematic">都这样，老本家。你可是个自由枪骑兵。要么开艘破得掉锈的船，在自由星域收拾几个小毛贼，挣仨瓜俩枣。要么就像现在这样……</Static>
+<Static AudioFile="MOD\m11\m11_drink_0190_edison.wav" TextArea="Cinematic">你就知足吧。你账户上的数，后面有六个零了吧？开的什么船？最新款，专门为你改装的吧？挂的也全是最新式的武器吧？</Static>
+<Static AudioFile="MOD\m11\m11_drink_0200_edison.wav" TextArea="Cinematic">要给船添点什么，你连账户都懒得查。反正知道钱够花，还能剩下不少。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0210_edison.wav" TextArea="Cinematic">最要紧的是，仇家固然越来越多，可你也交到了朋友。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0220_edison.wav" TextArea="Cinematic">朋友没几个，比仇家少得多。可他们是真朋友，都是跟你并肩打过仗，出生入死，有苦同吃、有福同享过的。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0230_edison.wav" TextArea="Cinematic">你心里有底，无论出什么事，他们都靠得住。有这样的朋友，远比账上那六位数，或者一艘配齐了顶尖装备的最新款飞船值钱。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0240_edison.wav" TextArea="Cinematic">就是这么回事。人有时候确实特想可怜可怜自己，我也有过。别上瘾就行，容易把人给养废了。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0250_trent.wav" TextArea="Cinematic">您也不会让我上瘾的，对吧？</Static>
+<Static AudioFile="MOD\m11\m11_drink_0260_edison.wav" TextArea="Cinematic">我只管把情况摆出来，主意你自己拿……</Static>
+<Static AudioFile="MOD\m11\m11_drink_0270_trent.wav" TextArea="Cinematic">我洗耳恭听。</Static>
+<Static AudioFile="MOD\m11\m11_drink_0280_edison.wav" TextArea="Cinematic">这儿不方便。咱们得起飞了，路上我全告诉你。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0010_kim">特伦特先生，洛克福德目前就在原宿空间站的酒吧里。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0015_kim">请您拖住他，让我们的人有机会对他的船动手。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0030_kim">自己想个办法吧。还用我提醒您吗？前不久，为了给您打掩护，几十名飞行员踏上了有去无回的航程。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0050_kim">对。我们也立刻动手。等技术人员完工，我就往您的通讯器上发消息。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0060_kim">雷达上还能看到洛克福德。咱们还追得上。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0065_yamamoto">我是山本。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0070_kim">在洛克福德船上安放炸弹的行动失败了。目前正在追击……</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0080_yamamoto">莱茵兰部队正在攻击巴比伦空间站！全体立即回防！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0090_kim">啧！特伦特，我们的总部遇袭，马上回去增援。我把跃迁门的坐标发给你。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0105_kim">让他见鬼去吧。我们别处出大事了。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0110_kim">特伦特先生，飞过隧道。您的通行许可已获批准，防御系统已关闭。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0120_kim">我是基姆中尉。守备部队，报告情况。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0125_captain">敌人已经攻入内层防线。巴比伦空间站遭到攻击，请求支援！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0130_kim">我们马上到！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0140_captain">敌人已经突入巴比伦空间站内部！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0150_kim">大事不好了……</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0170_kim">秩序团的档案都在巴比伦。还有遗物。看来莱茵兰人就是冲着这些来的。得拦住他们。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0180_kim">好像解决了。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0190_captain">这里是巴比伦，报告战况。敌军闯入主库房，抢走了游牧者能量核心。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0200_yamamoto">全体听令。所有部队追击莱茵兰舰船。决不能让他们把能量核心带走！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0210_yamamoto">能量核心正被运往维也纳空间站。突击小队和武藏号战列舰已经出发。基姆，你们自行赶往维也纳。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0240_kim">遵命，已经在路上了。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0260_kim">那颗核心，是当年游牧者战争中，跟你同名的那位从游牧者巢穴里取出来的。技术含量极高，价值连城。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0280_kim">所以我们绝不能给莱茵兰人动用它的机会。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0290_kim">听好，特伦特。我们在基地周围的科研货箱里探测到了特征信号。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0300_kim">摧毁这些货箱。核心多半就在其中一个里面。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0320_kim">放心，它在我们实验室里受过的折腾比这厉害多了。快找，别磨蹭。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0330_yamamoto">注意！在一艘正在驶离的船上发现了发电机的特征信号！趁它还没到跃迁孔，马上拦住它！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0340_kim">特伦特，快想办法！</Static>
+<Static TextArea="Cinematic" Voice="echo_m11" Msg="dx_m11_0360_kim">他劫走了能量核心！</Static>
+<Static TextArea="Cinematic" Voice="echo_m11" Msg="dx_m11_0370_yamamoto">拦住他！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0390_yamamoto">怎么能让他得手！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0400_reichman">秩序团的将士们，我是赖希曼上将！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0410_yamamoto">赖希曼？干掉他！全体听令，攻击格奈森瑙号战列舰！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0450_reichman">我们投降！我投降！山本！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0500_yamamoto">投降？想得美！摧毁格奈森瑙号战列舰！</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0510_reichman">山本，我都投降了，你这卑鄙的杂种……</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0520_kim">莱茵兰各部均已停止抵抗。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0530_yamamoto">这就好多了。派接收队登上维也纳。押送莱茵兰舰船。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0540_yamamoto">你们这帮狗屁“先生”要敢轻举妄动，就等着去陪你们那臭气熏天的上将吧。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_0550_kim">特伦特，回武藏号降落。我们在这儿的任务完成了。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_2100_alaric">啊，特伦特，正好，我还想……</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_2120_alaric">去斯普拉格？</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_2140_alaric">明白。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_2160_alaric">可是……</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_2180_kim">特伦特，你跑哪儿去了？</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_2200_kim">我们正在筹备一次特别行动，需要动用所有能调动的力量。集结地点在欧米伽-3，你过来吧。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_2210_kim">山本保证，凡是参加的人都有重赏。你可以叫上朋友，能叫多少叫多少。</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_2230_kim">又急又重要，连山本的面子都不给了？</Static>
+<Static TextArea="Ingame" Voice="echo_m11" Msg="dx_m11_2250_kim">那随你吧……</Static>
+<Static TextArea="Ingame" Voice="echo_m11_female" Msg="dx_m11_2020_hatcher">听得见，特伦特，出什么事了？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_female" Msg="dx_m11_2040_hatcher">是吗？好吧，这就出发。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_female" Msg="dx_m11_2060_darcy">达西在。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_female" Msg="dx_m11_2080_darcy">又有什么好玩的了？我这就来！</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_0020_trent">你打算让我怎么拖？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_0040_trent">好吧，那我降落之后就直奔酒吧？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_0100_trent">那洛克福德可就跑了……</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_0160_trent">怎么了？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_0250_trent">莱茵兰人要那玩意儿干什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_0270_trent">哦，对了。游牧者巢穴。我见识过自由邦那帮人是怎么玩这套技术的。好家伙，一碰就炸。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_0310_trent">那不会把能量核心也给炸了吗？</Static>
+<Static TextArea="Cinematic" Voice="echo_m11_player" Msg="dx_m11_0350_trent">该死，是洛克福德！</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_0380_trent">晚了，他跑了。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1170_trent">好了，到底什么事？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1180_edison">长话短说，情况糟透了。你也看出来了，洛克福德决心要“拯救”全人类。如今安全局和秩序团谁也拦不住他了。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1190_edison">倒是你，凭你那好得有点病态的运气，没准儿还真行。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1200_trent">这洛克福德到底是什么人？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1210_edison">一个突然哪根筋搭错了，立志要给全人类谋幸福的人。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1220_edison">问题是，寻常小职员犯了这毛病，顶多抱着永动机图纸去趟专利局。洛克福德这种分量的人物，救着救着，没准儿就把全人类给灭了。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1230_trent">能说得再具体点儿吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1240_edison">阿蒂克斯·洛克福德是秩序团的元老。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1250_edison">当年那场变故中，秩序团没能阻止游牧者扩张。他一直为此耿耿于怀，转而研究起了那些遗物，也就是所谓的游牧者遗产。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1260_edison">那座巨球就是他发现的。不知怎么，他看出了那是个类似潘多拉魔盒的东西，里面藏着足以致人于死地的力量。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1270_edison">我俩一起研究过巨球。他找到了摧毁它的办法，可秩序团高层坚决反对。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1280_edison">那时候，他那股不达目的誓不罢休的疯劲儿就露了头。而我也弄明白了，游牧者钥匙能操控巨球。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1290_edison">所以我决定躲得远远的。被排外者俘虏那件事，是我自己一手安排的。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1300_trent">那现在怎么办？钥匙在洛克福德手里，他想拿巨球干什么都行。谁也拦不住。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1350_edison">不尽然。还有一把钥匙。我自愿跑去排外者那儿流放的时候，顺手带上了。跟洛克福德手里那把一模一样。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1360_trent">那我拿它干什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1370_edison">你自己拿主意。换作我年轻那会儿，我会召集秩序团或者安全局的人马，直奔巨球。趁还来得及，设法拦住洛克福德。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1380_trent">那你为什么不自己去？为什么是我？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1390_edison">因为此时此刻，你的朋友比我多。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1400_edison">我那个时代早就过去了。如今我说的话，他们不会信。你说的，他们信。所以你有本事改变历史的进程。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1440_trent">那你觉得，我那些朋友肯帮我的把握有多大？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1450_edison">想知道，只有一个办法。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1460_edison">收下这个货箱。里面有游牧者钥匙，还有你可能用得上的全部通行权限。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1500_trent">好，这下应该能成。很高兴见到你！</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_1510_edison">瞧，愁云一下就散了。唉，我那十六岁的好年华都去哪儿了？祝你好运，老本家！</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2010_trent">哈彻，听得见吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2030_trent">马上飞到斯普拉格星来，详情见面再说！</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2050_trent">达西！</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2070_trent">飞到斯普拉格星来。现在就走，见了面我全告诉你。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2090_trent">阿拉里克！</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2110_trent">停！阿拉里克，先闭嘴。马上飞到斯普拉格星来！</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2130_trent">闭着嘴飞！阿拉里克，听明白没？</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2150_trent">那就好。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2170_trent">闭嘴，阿拉里克，闭嘴。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2190_trent">我飞走了。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2220_trent">不了，基姆。我突然有件事要办，十万火急，而且非常重要。</Static>
+<Static TextArea="Ingame" Voice="echo_m11_player" Msg="dx_m11_2240_trent">没错。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0010_hatcher.wav" TextArea="Cinematic">好了，特伦特，但愿你叫我来是有要紧事。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0020_trent.wav" TextArea="Cinematic">十万火急的大事。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0030_hatcher.wav" TextArea="Cinematic">那就劳驾你说说到底是什么事。你在天狼星星系搞的那些小动作我可都看见了。我现在又有权逮捕你了。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0040_alaric.wav" TextArea="Cinematic">嘿，特伦特！出什么事了？这么着急？</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0050_trent.wav" TextArea="Cinematic">洛克福德拿到了遗物，正在赶往巨球。他要毁掉全人类！我们得阻止他！</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0060_hatcher.wav" TextArea="Cinematic">你说什么胡话呢？他打算怎么干？拿炸药去炸巨球？特伦特，编个有意思点的故事吧。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0070_trent.wav" TextArea="Cinematic">洛克福德还在秩序团效力、秩序团还没分裂的时候，就已经谋划好了这次行动。这里肯定有相关的文件、计划书，总得有点什么。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0080_hatcher.wav" TextArea="Cinematic">不可能有这种东西。安全局才不会干这种蠢事！</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0090_mandrake.wav" TextArea="Cinematic">其实……</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0100_hatcher.wav" TextArea="Cinematic">教授？您知道些什么？</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0110_mandrake.wav" TextArea="Cinematic">也许吧。我在档案库里见过类似的文件，不过都列为绝密了。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0120_mandrake.wav" TextArea="Cinematic">必须有最高级别的权限才能查阅。只有两个人有这种权限，一个是金将军，另一个是谁，我也不知道。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0130_trent.wav" TextArea="Cinematic">我想，有这把权限密钥应该就够了。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0140_darcy.wav" TextArea="Cinematic">我靠，真的假的？</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0150_alaric.wav" TextArea="Cinematic">你还有多少事瞒着我？</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0160_hatcher.wav" TextArea="Cinematic">好吧，特伦特。就算我信你。可你打算怎么进巨球？你手上又没有钥匙。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0170_trent.wav" TextArea="Cinematic">巨球的钥匙，我也有。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0180_darcy.wav" TextArea="Cinematic">特伦特，老实交代，谁把你掉包了？</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0190_alaric.wav" TextArea="Cinematic">这又是怎么回事？</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0250_hatcher.wav" TextArea="Cinematic">联盟安全局总部遭到袭击。命令安全局全体部队赶回总部。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0260_hatcher.wav" TextArea="Cinematic">敌方兵力占优……到底是谁？</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0270_trent.wav" TextArea="Cinematic">糟了……基姆说过有场特别行动……妈的……他们还真敢干。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0280_hatcher.wav" TextArea="Cinematic">谁敢干了？干什么？你到底在说什么？</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0290_trent.wav" TextArea="Cinematic">秩序团想让大家看看谁才是老大，干掉跟自己争权的对手。秩序团对安全局动手了，明白吗？</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0300_trent.wav" TextArea="Cinematic">他们想把安全局彻底抹掉，独霸天狼星区。偏偏挑了这么个节骨眼。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0310_trent.wav" TextArea="Cinematic">去他妈的。哪儿还用得着游牧者啊，咱们自己就能咬断彼此的喉咙。就为了满足那点儿野心。</Static>
+<Static AudioFile="MOD\m12\m12_sprague_0320_hatcher.wav" TextArea="Cinematic">我绝不让他们得逞！出发！</Static>
+<Static AudioFile="MOD\m12\m12_captured_0010_king.wav" TextArea="Cinematic">山本怎么样了？</Static>
+<Static AudioFile="MOD\m12\m12_captured_0020_hatcher.wav" TextArea="Cinematic">正在审讯。您想来旁听吗？</Static>
+<Static AudioFile="MOD\m12\m12_captured_0030_king.wav" TextArea="Cinematic">哦，当然！这位不要命的武士这回可真是超常发挥了。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0040_king.wav" TextArea="Cinematic">我倒很想看看他脑子里都装了些什么。最好是把他那副脑子装进罐子，拿酒精泡起来看。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0050_trent.wav" TextArea="Cinematic">金将军，得马上阻止洛克福德！</Static>
+<Static AudioFile="MOD\m12\m12_captured_0060_king.wav" TextArea="Cinematic">又是洛克福德……他在哪儿闹事，我们的人就去哪儿收拾残局。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0070_king.wav" TextArea="Cinematic">至于他本人，我们会把他当兔子一样，一路撵到边境星域深处。您瞧着吧，他自己就会来投降。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0080_hatcher.wav" TextArea="Cinematic">金将军，曼德雷克教授请求通话。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0090_king.wav" TextArea="Cinematic">接到主屏幕上。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0100_mandrake.wav" TextArea="Cinematic">金将军，特伦特先生，哈彻小姐。哦，看来都到齐了。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0110_mandrake.wav" TextArea="Cinematic">我看过那份所谓的洛克福德计划了。作为一名科学家，我得说，这计划很出色。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0120_mandrake.wav" TextArea="Cinematic">洛克福德组装了一台大功率射线发射装置，又用游牧者能量核心增强了它的功率。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0130_mandrake.wav" TextArea="Cinematic">他打算把产生的射束对准巨球，将它连同所有那些所谓的游牧者遗产一并摧毁。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0140_trent.wav" TextArea="Cinematic">那会怎么样？</Static>
+<Static AudioFile="MOD\m12\m12_captured_0150_mandrake.wav" TextArea="Cinematic">简单来说，巨球将不复存在。一起消失的还有……天狼星区的二分之一到三分之二。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0160_darcy.wav" TextArea="Cinematic">手笔还真不小。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0170_trent.wav" TextArea="Cinematic">必须！阻止！洛克福德！现在你们总该明白了吧！</Static>
+<Static AudioFile="MOD\m12\m12_captured_0180_alaric.wav" TextArea="Cinematic">我跟你去，老伙计！</Static>
+<Static AudioFile="MOD\m12\m12_captured_0190_darcy.wav" TextArea="Cinematic">这么精彩的好戏，我可不能错过。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0200_king.wav" TextArea="Cinematic">我手头的资源随您调遣。我会把我们最精锐的特遣队派给您。</Static>
+<Static AudioFile="MOD\m12\m12_captured_0210_hatcher.wav" TextArea="Cinematic">由我亲自带队。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_0310_kruger">情况危急。他们已经突破了第一道防线。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_0320_kruger">敌军工程部队正在清除雷区。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_0510_kruger">我方星区内有一支敌军工程部队，由长门号战列舰掩护。正在发送坐标。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_0530_omaha">这里是奥马哈号巡洋舰。哈彻小姐，请集中火力攻击工程部队。战列舰交给我们。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_0610_bush">注意！这里是布什堡！我方星区出现突破口！敌人已经突破外围防线！</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_0630_king">命令所有部队撤回防线以内。代码一一三八。总部告急。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_0700_bush">注意！全员撤离！所有人……滋……滋……</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_0810_king">我们正在奥西里斯号上掩护企业号。已经进入你们的星区。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_0830_king">我们别无选择……</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1000_king">注意！收到报告，秩序团部队正从普罗米修斯空间站方向逼近。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1010_king">哈彻，带上你的小队赶往普罗米修斯星系。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1030_king">哈彻，情况有变。我们发现了敌人的旗舰。据我方特工报告，山本正在逻各斯号战列舰上指挥作战。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1040_king">我命令你们执行代号66的行动。奥西里斯号很快就会抵达战场。在我们赶到之前，务必围住逻各斯号。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1060_alaric">66号行动是什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1110_alaric">打得够狠！到底来了多少！</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1140_king">奥西里斯号正在赶来。格兰德河号和辛辛那提号开始实施包夹。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1150_promdread1">这里是辛辛那提号，机动完成。我们已经困住逻各斯号，但敌人火力非常猛烈。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1160_promdread2">敌方开始回防！伊卡洛斯号和战锤号正转向逻各斯号！</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1180_king">奥西里斯号已抵达。全体准备，释放电磁脉冲。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1220_alaric">逻各斯号反应堆已摧毁！</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1230_promdread1">注意，发现危险辐射源！</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1250_king">哈彻，我们派出了一艘登陆舰。掩护它，直到它抵达逻各斯号。</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1260_alaric">这下山本可有苦头吃了！</Static>
+<Static TextArea="Ingame" Voice="echo_m12" Msg="dx_m12_1290_king">干得漂亮，哈彻小姐。把俘虏押到奥西里斯号上来。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0010_hatcher">快飞往通向安全局总部的跃迁门。我们时间不多了！</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0300_hatcher">总部，情况如何？</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0330_hatcher">见鬼！他们来真的了。撑住！我们马上到。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0340_hatcher">达西，布列塔尼亚能派兵支援我们吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0350_darcy">我刚收到消息……皇家舰队不会赶来增援。他们还在观望。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0370_darcy">差不多吧……</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0390_hatcher">那这一仗我们非赢不可了。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0500_hatcher">杰斐逊堡，我们已进入你方星区。报告情况。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0520_hatcher">收到，杰斐逊。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0540_hatcher">明白，奥马哈号。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0550_hatcher">特伦特，摧毁采矿船。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0600_hatcher">采矿船已瘫痪。杰斐逊，情况如何？</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0620_hatcher">该死！特伦特，立刻赶往布什堡。一秒都耽搁不得。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0720_hatcher">这下糟了，那座堡垒可是这一翼的最后一道防线。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0730_hatcher">特伦特，不能让战列舰靠近企业号。打掉它们的引擎！拖住它们！</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0740_darcy">战列舰每损失一台引擎，速度都会下降。特伦特，打引擎也得讲究策略！</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0800_hatcher">金将军，原布什堡所在区域急需预备队增援。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0820_hatcher">你这是在冒险。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_0850_hatcher">成了！战列舰停下了！</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1020_hatcher">遵命，金将军！特伦特，走企业号核心里的传送门。那样就能到普罗米修斯空间站。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1050_hatcher">明白，金将军。特伦特，马上出发。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1070_hatcher">我们用战列舰围住逻各斯号，等奥西里斯号赶来释放电磁脉冲。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1080_hatcher">挨了电磁脉冲，逻各斯号就会失去防护。我们得抓紧机会，先打掉护盾发生器，再摧毁反应堆，然后派突击队登舰，活捉山本。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1090_darcy">可电磁脉冲不会连我们的防护系统也一起损坏吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1100_hatcher">会。可我们别无选择。奥西里斯级战列舰的护盾太强了，别的办法根本破不了。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1120_hatcher">别分心！我们的目标是逻各斯号。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1130_hatcher">金将军，我们已经接近逻各斯号。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1170_hatcher">妈的，金，奥西里斯号呢？</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1190_hatcher">特伦特，朝护盾发生器开火！时间不多了！快打掉逻各斯号的护盾！就是舰顶上那块带棱的东西！</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1200_hatcher">成了！逻各斯号的护盾失效了。现在攻击反应堆。先打碎防护带，再打中心棒。上！动作快！</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1210_hatcher">防护带已摧毁！现在打掉中心棒！</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1240_hatcher">见鬼，这疯武士打算用核爆切腹自尽！特伦特，攻击逻各斯号的舰桥！不然这儿一炸，谁也别想活！</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1270_hatcher">很好！突击队还在向前推进。马上就好了。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1280_hatcher">金将军，突击队发来消息。山本已经被我们俘虏了。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_female" Msg="dx_m12_1300_hatcher">山本已押上奥西里斯号。任务完成。特伦特，来奥西里斯号降落。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_player" Msg="dx_m12_0360_trent">观望什么？看看到底该帮我们，还是帮山本？</Static>
+<Static TextArea="Ingame" Voice="echo_m12_player" Msg="dx_m12_0380_trent">一群王八蛋。</Static>
+<Static TextArea="Ingame" Voice="echo_m12_player" Msg="dx_m12_0710_trent">布什堡成了鸡腿堡……就剩两条腿了。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0010_darcy.wav" TextArea="Cinematic">特伦特，快点儿！任务简报都开始了！</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0020_king.wav" TextArea="Cinematic">总部传来了坏消息。游牧者已经开始入侵各殖民地。威胁比我们预想的严重得多。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0030_king.wav" TextArea="Cinematic">特伦特先生和曼德雷克教授正在改进那台能量装置。趁还来得及，我们要把它送进黑洞。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0050_king.wav" TextArea="Cinematic">先通报情况。游牧者已抵达欧米伽-13，占据了星系内大部分小行星带。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0060_king.wav" TextArea="Cinematic">作战计划如下。奥西里斯号战列舰及其护航部队组成主力战斗群，进攻游牧者舰队，把他们的兵力从黑洞附近引开。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0070_king.wav" TextArea="Cinematic">与此同时，两位特伦特先生组成机动突击小组，穿过旧矿区，直奔黑洞。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0080_king.wav" TextArea="Cinematic">传感器显示，该区域的游牧者活动极少。预计这条路线相对安全。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0090_king.wav" TextArea="Cinematic">有问题吗？</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0100_trent.wav" TextArea="Cinematic">为什么穿过矿区的路只是“相对”安全？</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0110_king.wav" TextArea="Cinematic">那里发现了大批游牧者种子。目前都处于休眠状态。只要小心行事，别惊动种子，沿途就没发现别的障碍。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0120_king.wav" TextArea="Cinematic">还有问题吗？没有了？那就等信号出击。祝各位好运。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0200_trent.wav" TextArea="Cinematic">怎么样，阿尔，准备好今天拯救世界了吗？</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0210_alaric.wav" TextArea="Cinematic">嘿！看来你总算喜欢上给情报机关卖命了！</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0220_trent.wav" TextArea="Cinematic">至少这一回，我知道自己为什么而战。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0230_alaric.wav" TextArea="Cinematic">老伙计，千万照顾好自己。这回咱们押上的赌注可比哪次都大。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0240_darcy.wav" TextArea="Cinematic">是啊，特伦特。就算是你这样顶尖的游牧者问题专家，今天也得有点好运气才行。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0250_trent.wav" TextArea="Cinematic">行啦。咱们早就个个都是专家了，多姆卡瓦什、游牧者、克里格，还有那一堆乱七八糟的东西，什么没见过？</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0260_alaric.wav" TextArea="Cinematic">说得对。那就拿出咱们当专家的本事，狠狠踢那帮外星妖怪的屁股吧。</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0270_darcy.wav" TextArea="Cinematic">让他们瞧瞧，这一带的人形生物谁说了算？</Static>
+<Static AudioFile="MOD\m13\m13_osiris_0280_trent.wav" TextArea="Cinematic">祝各位好运。咱们动手吧！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0020_mandrake">有结果了。情况相当严重。巨球里囚禁着克里格。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0030_alaric">颗粒哥？关在球里的一颗？</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0050_mandrake">为免平添一堆名词，我就把克里格一族的这艘船简称为“克里格”。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0070_mandrake">多姆卡瓦什，也就是游牧者的创造者，最古老的天敌。很久以前，多姆卡瓦什几乎把克里格一族赶尽杀绝。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0080_mandrake">克里格一族于是造出了一件足以消灭多姆卡瓦什的武器。但它也可能殃及他们自身，所以不到最后关头，他们一直没动用它。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0090_mandrake">总之，还是个古老得不能再古老的故事。结局也一如既往，等到再也没什么可失去的时候，他们到底还是动用了它。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0100_mandrake">多姆卡瓦什付出了极其惨重的代价，才把它制伏。他们在克里格周围建起巨球，日夜不停地抽取它近乎无穷无尽的能量。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0110_mandrake">如今巨球积蓄的能量，已经足以把它自己和克里格一起毁掉……</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0130_mandrake">没错。那我问你们，近乎无穷的能量在极短的时间内释放出来，会怎么样？</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0170_mandrake">试试看吧，特伦特先生，试试看……</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0180_mandrake">特伦特先生，得赶在激光装置发射前摧毁供能系统！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0200_rockford">住手，蠢货，你们在干什么？我要把这祸害彻底铲除，永绝后患！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0220_rockford">你们拦不住我！马上就要成了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0230_alaric">怎么，吃泻药了？</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0240_rockford">一群白痴，你们只会把事情弄得更糟！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0250_alaric">现在吃止泻药也晚啦！你的计划泡汤了！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13" Msg="dx_m13_0270_alaric">可咱们好像得救了？什么都没炸？没事了吧，啊？</Static>
+<Static TextArea="Cinematic" Voice="echo_m13" Msg="dx_m13_0290_king">全体立即退到安全距离以外！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13" Msg="dx_m13_0300_alaric">我的老天……</Static>
+<Static TextArea="Cinematic" Voice="echo_m13" Msg="dx_m13_0326_alaric">来不及了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0340_king">奥西里斯号，立刻派出救援船！快！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0350_mandrake">金将军，克里格还很虚弱。趁它没恢复力量，我们有机会制服它。必须摧毁它船体上的发电机。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0370_king">我们不动手，克里格一旦充满能量，就会像打靶一样把我们一个个干掉。执行命令！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0390_king">舰桥，立即加强预计命中区域的护盾！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0410_king">小队，赶快摧毁那些发电机！奥西里斯号的反应堆受损，我们没法迅速脱离克里格的攻击范围！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0430_king">动作快！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0460_alaric">它现在又怎么了？</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0470_mandrake">我们切断了克里格自身的能量来源，它正试图从巨球补充能量。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0480_mandrake">特伦特先生，必须扰乱巨球的供能系统！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0490_mandrake">您得钻进排污管道，破坏里面的供能网络！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0510_king">奥西里斯号反应堆已恢复正常。下令撤出巨球。哈彻，掩护特伦特，盯紧克里格。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0550_alaric">接下来呢？咱们拿克里格怎么办？</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0560_mandrake">我倒有个主意，不过我们得先……</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0580_mandrake">克里格控制了他们！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0590_alaric">怎么会？</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0600_mandrake">彻底控制了！特伦特先生，快把游牧者能量核心从洛克福德的装置里取出来！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0690_mandrake">据我判断，只有黑洞的引力才能摧毁这东西。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0710_alaric">那咱们怎么才能让这东西跑到欧米伽-13去？</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0740_mandrake">完全正确。据我计算，能量核心可以发出多姆卡瓦什的特征信号。而克里格的程序就是要消灭多姆卡瓦什。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0750_mandrake">只是我还不知道该怎么让它发出这种信号。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0770_mandrake">特伦特先生，您真是太了不起了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_0780_king">这个计划听起来不错。特伦特，真高兴又听到你的声音。来奥西里斯号上降落吧，我们送你们去欧米伽-13。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_1000_king">传感器证实，这个星区有大批游牧者种子。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_1020_king">没有。沿途还算平静。你们能行的。祝好运。</Static>
+<Static TextArea="Ingame" Voice="echo_m13" Msg="dx_m13_1240_king">收到，阿尔法。你们俩没事吧？</Static>
+<Static TextArea="Cinematic" Voice="echo_m13" Msg="dx_m13_1610_mandrake">全体注意！本星系发现克里格！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0005_hatcher">我们进巨球。特伦特，你带路。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0040_darcy">阿拉里克，别闹。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0060_hatcher">又冒出来一个种族？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0140_hatcher">全得玩儿完……</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0150_darcy">女士，文雅点！话倒没错。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0210_hatcher">顺便再铲掉半个天狼星区，你个白痴！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_0260_darcy">激光打中了克里格！我们来晚了！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_0280_darcy">怎么回事？</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_0310_darcy">它是活的！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_0320_hatcher">全体戒备！谁也不知道这怪物能干出什么事来！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_0323_hatcher">密苏里号被瞄准了，立即规避！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0330_hatcher">妈的，密苏里号没了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0380_hatcher">注意！克里格准备再次出击！它瞄准了奥西里斯号！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0400_hatcher">奥西里斯号中弹！护盾发生器失灵，再挨一下它就撑不住了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0420_hatcher">检测到新一轮能量聚集！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0440_hatcher">不！奥西里斯号被摧毁了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0450_hatcher">成了，克里格的发电机全毁了！它开始合拢了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0520_hatcher">明白，金将军。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0540_hatcher">巨球断电了。干得好，特伦特。快从那片地道里出来吧。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0570_darcy">游牧者的船！他们怎么进来的？！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0630_hatcher">该死，游牧者堵住了通道，我们出不去了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0650_hatcher">马上从这条通道撤出去！快！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0660_darcy">那是爱迪生·特伦特？本人？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0670_hatcher">传奇归来，来得再是时候不过了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_0700_hatcher">最近的黑洞在欧米伽-13。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_1800_hatcher">阿尔法，克里格正在迅速逼近黑洞！抓紧时间，它好像打算截住你们！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_1820_hatcher">特伦特？那……另一位特伦特呢？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_1840_hatcher">可是……</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_1860_hatcher">好吧。顺着这片小行星带就能直达黑洞，应该没什么障碍。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_1880_hatcher">特伦特，往旁边躲！他们有拦截导弹！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_1890_hatcher">又有游牧者来了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_1910_hatcher">估计还有一队。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_1940_hatcher">快，克里格就在附近！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_2010_nn">飞船引擎无法在黑洞内部运转。</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_2030_nn">建议将游牧者能量核心接入飞船供电系统。</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_2070_nn">正在连接。</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_2090_nn">正在连接。</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_female" Msg="dx_m13_2100_nn">连接完成。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3020_nn">注意！发现克里格！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3050_nn">它正在吸收黑洞的能量，补充自身消耗。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3080_nn">克里格利用黑洞的能量和游牧者的技术，造出了无法击穿的护盾，还在制造游牧者。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3100_nn">我们可以收集黑洞的能量，强化能量核心和舰炮。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3130_nn">理论上可以。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3150_nn">理论上可以。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3170_nn">已积蓄足够的能量摧毁克里格的护盾。但必须先清除游牧者增生体。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3200_nn">理论上，强化后的舰炮足以破坏克里格的内部系统。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3210_nn">游牧者能量核心已接入昆泰因博士的装置。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3220_nn">等克里格衰弱后，我们就能用这台发射器给予它毁灭性打击。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3240_nn">克里格的护盾已摧毁。现在可以进入它的腹腔，破坏内部系统。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_female" Msg="dx_m13_3260_nn">克里格的系统已瘫痪。请撤出它的腹腔。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0010_trent">教授，洛克福德那儿弄到的数据，研究出什么了吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0120_trent">而洛克福德就想启动这个过程。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0160_trent">试着拦一拦？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0190_trent">明白。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0360_trent">喂，能想出这种主意，你们脑子都坏了吧？我可不去招惹那玩意儿！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0500_trent">这就去！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0530_trent">一看见这些门，我自己也跟着一紧……</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0610_trent">明白，马上办。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0620_trent">发电机到手，咱们快走！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_0640_edison">别灰心！出口在这儿，跟我来！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0680_trent">下一步怎么办，教授？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0720_edison">咱们自己过去就行了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0730_edison">教授，您让跟我同名的这位老弟回收游牧者的能量组件，是不是就为了这个？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_0760_edison">这不成问题。我船上还有昆泰因教授当年的装置。上一次，我们就是靠它打败游牧者的。稍加改动就行。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1010_edison">那战机呢？战列舰呢？有动静吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1030_edison">老本家，朝那颗大小行星飞。这片小行星带疏密不一，穿过那颗大个儿的，正好能绕开辐射区。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1040_edison">可别把种子给惊动了。我还不想惹麻烦。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1050_trent">你打算怎么把信标扔进黑洞？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1060_edison">我在船上装了台特制的弹射器。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1070_edison">所以别担心。我会在安全距离外把信标弹射出去。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1080_edison">当心那些种子……</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1090_edison">种子激活了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1100_edison">怎么搞的！老本家，咱们没时间了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1110_edison">时间不多了，咱们得加快速度！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1120_edison">得在这颗小行星上打个洞，咱们才能穿过去。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1130_edison">好极了，飞进隧道！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1140_edison">又有东西挡路，打穿它！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1145_trent">这又是什么鬼东西？得挤过去了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1150_trent">嘿，搞什么鬼？！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1160_trent">咱们这是在哪儿？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1170_edison">克里格强化了这颗种子。它结了个茧，把咱们困住了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1180_edison">趁它还没孵出一大群游牧者战机，快把种子打掉！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1200_trent">呼，总算出来了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1210_edison">是啊，算咱们走运……</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1220_edison">奥西里斯号，这里是阿尔法。出麻烦了。克里格改造了种子，现在它们极其危险。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1230_edison">千万当心，这些种子会发红光，还会结茧。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1250_edison">没事，一切按计划进行。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1260_edison">老本家，得把这块挡路的东西轰掉。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1270_edison">又有东西挡路。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1280_edison">传感器显示，前面暂时没有障碍。这一段可以开巡航了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1290_edison">前方有障碍。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1300_trent">要不走这边？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1310_edison">对，还真行。咱们走这条通道。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1320_edison">该死，种子！快停下！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1330_edison">还有一条通道。走这边试试。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1340_trent">看来没事。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1350_edison">又有东西挡路。咱们快出去了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1360_edison">这红光看得我心里发毛。小心点儿……</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1370_edison">被发现了！该死！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1380_edison">中招了，咱们又进茧里了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1480_trent">嘿，这是什么战机？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1490_edison">游牧者的重型战机。它们在进化……这下糟了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1500_edison">种子也变强了……老本家，得先削弱它。收拾掉那些游牧者战机，种子就会变弱，咱们就能轰掉它了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1510_trent">这就办。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1520_edison">种子变弱了，可以打了。快点儿，时间不多了。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1530_trent">成了！出来了！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_1540_edison">见鬼……看来我今天运气不佳啊。</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_1550_trent">怎么了？</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_1560_edison">种子的辐射……把我的船毁了……你怎么扛过来的？</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_1570_trent">我也不知道……那现在怎么办？</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_1580_edison">这么着……我把信标交给你。你一个人把它送过去。</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_1590_trent">可我的船上没装弹射器啊！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_1600_edison">我知道，我知道……见鬼……</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_1620_trent">老本家，把信标给我。没别的路了，我亲自把它送进去。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1630_edison">好，这就给你。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1640_trent">拿到了。你一个人在这儿行吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1650_edison">行，没事的。快走吧。祝你好运，老本家。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1660_trent">你也一样……</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1810_trent">我已经到了，正在飞向黑洞。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1830_trent">他没事，想歇会儿。信标在我这儿。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1850_trent">管他呢，带我去黑洞。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1870_trent">游牧者的船出现了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1900_trent">这儿还有多少？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1920_trent">这不，来了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1930_trent">我正在飞入熔岩小行星带。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_1950_trent">怪了，我这艘船居然还没散架。硬闯吧！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_2000_trent">嘿，怎么回事？</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_2020_trent">这么大的事，怎么他妈没人告诉我？</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_2040_trent">那就试试……</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_2050_trent">快点儿！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_2060_trent">还要多久？</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_2080_trent">动作快点儿！</Static>
+<Static TextArea="Cinematic" Voice="echo_m13_player" Msg="dx_m13_2095_trent">你他妈快点儿！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_2110_trent">成了，油门踩到底！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3010_trent">死在这儿倒是个好地方。好歹咱们救了世界。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3030_trent">什么意思？它还活着？标出它的位置。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3040_trent">它在干什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3060_trent">它到底要吞多少能量才算吃饱啊？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3070_trent">这又是什么？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3090_trent">怎么，又进化了？那现在怎么办？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3110_trent">试试看。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3120_trent">黑洞的能量够不够克里格从这儿逃出去？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3140_trent">该死！对了，那咱们有本事出去吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3160_trent">哎，这话可就顺耳多了！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3180_trent">打掉这三个大奶子？带劲！这就来！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3190_trent">神经网络，接下来呢？有办法消灭克里格吗？</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3230_trent">这计划我喜欢。</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3250_trent">说真的，我现在什么都不怕了。进去就进去吧。把这怪物彻底轰成渣！</Static>
+<Static TextArea="Ingame" Voice="echo_m13_player" Msg="dx_m13_3270_trent">我同意。</Static>
+
+</Subtitles>

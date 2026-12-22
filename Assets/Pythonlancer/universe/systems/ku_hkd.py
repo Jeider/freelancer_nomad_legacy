@@ -48,7 +48,6 @@ class HokkStaticText(HokkMember, main_objects.RawText):
 name = ku_hkd
 space_color = 13, 10, 6
 local_faction = ku_grp
-space_farclip = 50000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

@@ -46,7 +46,6 @@ class AvalStaticText(AvalMember, main_objects.RawText):
 name = br_avl
 space_color = 5, 5, 15
 local_faction = br_grp
-space_farclip = 100000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini
@@ -304,60 +303,6 @@ class AvalSolarPlant5(AvalMember, AvalBaseSolarPlant):
         Q.Power(BR_CIV, eq_classes=markets.SECRET3),
         Q.Shield(BR_PIRATE, eq_classes=markets.SECRET2),
     )
-
-
-class AvalSolarSupriseRewards(AvalMember, mineable.DefaultSupriseRewardsGroup):
-    NAME = 'br_avl_solar_suprise'
-    SOLAR = suprise.BretoniaMiscFighter
-    REWARD_ITEM = None
-    ULTRA_REWARD_BASES = [
-        AvalSolarPlant1,
-        AvalSolarPlant2,
-        AvalSolarPlant3,
-        AvalSolarPlant4,
-        AvalSolarPlant5,
-    ]
-
-
-class AvalSolarSupriseField(mineable.DefaultField):
-    BOX_SIZE = 400
-    DENSITY_MULTIPLER = 4
-    DRIFT_X = 0.5
-    DRIFT_Y = 0.5
-    DRIFT_Z = 0.5
-    EMPTY_CHANCE = 0.2
-
-
-class AvalBaseSolarSupriseRewardField(mineable.SupriseRewardField):
-    ALIAS = 'solar'
-    FIELD_CLASS = AvalSolarSupriseField
-    REWARDS_GROUP_CLASS = AvalSolarSupriseRewards
-    ULTRA_REWARD = True
-
-
-class AvalSolarSupriseRewardField1(AvalMember, AvalBaseSolarSupriseRewardField):
-    INDEX = 1
-    ULTRA_BASE = AvalSolarPlant1
-
-
-class AvalSolarSupriseRewardField2(AvalMember, AvalBaseSolarSupriseRewardField):
-    INDEX = 2
-    ULTRA_BASE = AvalSolarPlant2
-
-
-class AvalSolarSupriseRewardField3(AvalMember, AvalBaseSolarSupriseRewardField):
-    INDEX = 3
-    ULTRA_BASE = AvalSolarPlant3
-
-
-class AvalSolarSupriseRewardField4(AvalMember, AvalBaseSolarSupriseRewardField):
-    INDEX = 4
-    ULTRA_BASE = AvalSolarPlant4
-
-
-class AvalSolarSupriseRewardField5(AvalMember, AvalBaseSolarSupriseRewardField):
-    INDEX = 5
-    ULTRA_BASE = AvalSolarPlant5
 
 
 class AvalAsteroidDefinition1(asteroid_definition.CuracaoPlumbumAsteroidDefinition):

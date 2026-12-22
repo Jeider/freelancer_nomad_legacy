@@ -463,7 +463,7 @@ class Msn4Space(Msn4, script.SpaceVoiceProps):
         VoiceLine(
             690,
             Hassler,
-            ru="Вражеский отряд вёл концентрированный огонь по самому безобидному кораблю из нашей команды. Это выглядит весь странно, герр Трент, не находите?",
+            ru="Вражеский отряд вёл концентрированный огонь по самому безобидному кораблю из нашей команды. Это выглядит весьма странно, герр Трент, не находите?",
             en="The enemy unit laid concentrated fire on the most harmless ship in our group. That looks quite strange, Herr Trent, don't you think?",
         ),
         # VoiceLine(

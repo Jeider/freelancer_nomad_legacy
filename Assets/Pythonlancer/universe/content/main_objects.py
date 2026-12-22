@@ -1538,7 +1538,7 @@ BGCS_base_run_by = W02bF44'''
 
     def get_key_name(self):
         if not self.key:
-            raise Exception('this base could not be locked')
+            raise Exception(f'Base {self} could not be locked')
 
         return self.key.get_equip_name()
 

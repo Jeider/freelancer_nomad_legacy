@@ -14,6 +14,20 @@ SPOT = "Zg/NPC/mFloor2/01/A/Stand"
 FIDGET = r"scripts\extras\fidget_stand_male_01.thn"
 CLICK_SCRIPT = r"scripts\generated\m10_offer_accept.thn"
 
+CONTACT_CATALOG = f"""; Generated static RPG catalog. No StoryLauncher dependency.
+[RpgContact]
+nickname = {CONTACT}
+enabled = true
+base = {BASE}
+rtc = RPG\\rh_biz_contact.ini
+
+[RpgContact]
+nickname = rpg_bremen_clerk
+enabled = true
+base = rh_biz_02_base
+rtc = RPG\\rh_biz_02_clerk.ini
+"""
+
 # Native special marker/camera mapping resolves these against the contact's spot.
 # The client loops this entry until a dialogue choice closes it.
 CHOICE_THN = '''duration=60
@@ -34,25 +48,7 @@ events={
 
 def generate(destination: Path):
     files = {
-        "DATA/RPG/contacts.ini": f"""; Generated static RPG catalog. No StoryLauncher dependency.
-[RpgContact]
-nickname = {CONTACT}
-enabled = true
-base = {BASE}
-rtc = RPG\\rh_biz_contact.ini
-
-[RpgContact]
-nickname = rpg_om15_dispatcher
-enabled = true
-base = om15_01_base
-rtc = RPG\\om15_train_contact.ini
-
-[RpgContact]
-nickname = rpg_bremen_clerk
-enabled = true
-base = rh_biz_02_base
-rtc = RPG\\rh_biz_02_clerk.ini
-""",
+        "DATA/RPG/contacts.ini": CONTACT_CATALOG,
         "DATA/RPG/rh_biz_02_clerk.ini": """[CharacterEncounter]
 Location = rh_biz_02_base, Bar
 click_script = scripts\\generated\\m10_offer_accept.thn
@@ -69,33 +65,6 @@ fidget = scripts\\extras\\fidget_stand_male_01.thn
 
 [NPC]
 nickname = rpg_bremen_clerk
-body = rh_male_guard_body
-head = br_brighton_head
-lefthand = benchmark_male_hand_left
-righthand = benchmark_male_hand_right
-accessory = prop_hat_male_rh_elite
-affiliation = rh_grp
-voice = rvp101
-individual_name = 196847
-""",
-        "DATA/RPG/om15_train_contact.ini": """; Freeport Lubeck dispatcher. Cutscene, then a yes/no that starts the script.
-[CharacterEncounter]
-Location = om15_01_base, Bar
-click_script = scripts\\generated\\m10_offer_accept.thn
-choices = true
-script_offer = true
-
-[Reserve]
-spot = Zg/NPC/mFloor1/01/A/Stand
-
-[Char]
-npc = rpg_om15_dispatcher
-actor = rpg_om15_dispatcher
-spot = Zg/NPC/mFloor1/01/A/Stand
-fidget = scripts\\extras\\fidget_stand_male_01.thn
-
-[NPC]
-nickname = rpg_om15_dispatcher
 body = rh_male_guard_body
 head = br_brighton_head
 lefthand = benchmark_male_hand_left

@@ -50,7 +50,6 @@ class ColStaticText(ColMember, main_objects.RawText):
 name = li_col
 space_color = 25, 5, 20
 local_faction = li_grp
-space_farclip = 80000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini
@@ -363,66 +362,31 @@ class ColBaseSolarPlant(main_objects.SolarPlant):
     }
 
 
-class ColBaseMinesZone(zones.AsteroidZone):
-    ASTEROID_DEFINITION_CLASS = asteroid_definition.SpaceMines
-    SPACEDUST = Dust.DEBRIS
-    SPACEDUST_MAXPARTICLES = 100
-    MUSIC = Ambience.MINE_AST
-    INTERFERENCE = 0.1
-    DRAG_MODIFIER = 1.5
-    PROPERTY_FLAGS = 4128
+class ColSolarPlant1(ColMember, main_objects.VirtualDepot):
+    DOUBLE_INFO = True
+    INDEX = 1
+    BASE_INDEX = 61
+    ASTEROID_ZONES = [
+        # ColSolarMinesZone1,
+    ]
+    RU_NAME = MS('Солн.генератор Ламиса', 'Solar Plant Lamesa')
+    MISC_EQUIP_TYPE = LI_PIRATE
+    EQUIP_SET = markets.EquipSet(
+        Q.Power(LI_CIV, eq_classes=markets.SECRET3),
+        Q.Shield(LI_PIRATE, eq_classes=markets.SECRET2),
+    )
+    IS_BASE = False
 
-#
-# class ColSolarMinesZone1(ColMember, ColBaseMinesZone):
-#     ALIAS = 'solar'
-#     INDEX = 1
-#
-
-class ColSolarMinesZone2(ColMember, ColBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 2
-
-
-# class ColSolarMinesZone3(ColMember, ColBaseMinesZone):
-#     ALIAS = 'solar'
-#     INDEX = 3
-#
-#
-# class ColSolarMinesZone4(ColMember, ColBaseMinesZone):
-#     ALIAS = 'solar'
-#     INDEX = 4
-
-
-class ColSolarMinesZone5(ColMember, ColBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 5
-
-#
-# class ColSolarPlant1(ColMember, main_objects.VirtualDepot):
-#     DOUBLE_INFO = True
-#     INDEX = 1
-#     BASE_INDEX = 61
-#     ASTEROID_ZONES = [
-#         # ColSolarMinesZone1,
-#     ]
-#     RU_NAME = MS('Солн.генератор Ламиса', 'Solar Plant Lamesa')
-#     MISC_EQUIP_TYPE = LI_PIRATE
-#     EQUIP_SET = markets.EquipSet(
-#         Q.Power(LI_CIV, eq_classes=markets.SECRET3),
-#         Q.Shield(LI_PIRATE, eq_classes=markets.SECRET2),
-#     )
-#     IS_BASE = False
-#
-#     def get_system_content(self):
-#         # DISABLED
-#         return ''
+    def get_system_content(self):
+        # DISABLED
+        return ''
 
 
 class ColSolarPlant2(ColMember, ColBaseSolarPlant):
     INDEX = 2
     BASE_INDEX = 62
     ASTEROID_ZONES = [
-        ColSolarMinesZone2,
+        # ColSolarMinesZone2,
     ]
     RU_NAME = MS('Солн.генератор Монаханс', 'Solar Plant Monahans')
     MISC_EQUIP_TYPE = LI_PIRATE
@@ -432,51 +396,51 @@ class ColSolarPlant2(ColMember, ColBaseSolarPlant):
     )
 
 
-# class ColSolarPlant3(ColMember, main_objects.VirtualDepot):
-#     DOUBLE_INFO = True
-#     INDEX = 3
-#     BASE_INDEX = 63
-#     ASTEROID_ZONES = [
-#         # ColSolarMinesZone3,
-#     ]
-#     RU_NAME = MS('Солн.генератор Андрус', 'Solar Plant Andrews')
-#     MISC_EQUIP_TYPE = LI_PIRATE
-#     EQUIP_SET = markets.EquipSet(
-#         Q.Power(LI_CIV, eq_classes=markets.SECRET3),
-#         Q.Shield(LI_PIRATE, eq_classes=markets.SECRET2),
-#     )
-#     IS_BASE = False
-#
-#     def get_system_content(self):
-#         # DISABLED
-#         return ''
-#
-#
-# class ColSolarPlant4(ColMember, main_objects.VirtualDepot):
-#     DOUBLE_INFO = True
-#     INDEX = 4
-#     BASE_INDEX = 64
-#     ASTEROID_ZONES = [
-#         # ColSolarMinesZone4,
-#     ]
-#     RU_NAME = MS('Солн.генератор Ранкин', "Solar Plant Rankin")
-#     MISC_EQUIP_TYPE = LI_PIRATE
-#     EQUIP_SET = markets.EquipSet(
-#         Q.Power(LI_CIV, eq_classes=markets.SECRET3),
-#         Q.Shield(LI_PIRATE, eq_classes=markets.SECRET2),
-#     )
-#     IS_BASE = False
-#
-#     def get_system_content(self):
-#         # DISABLED
-#         return ''
+class ColSolarPlant3(ColMember, main_objects.VirtualDepot):
+    DOUBLE_INFO = True
+    INDEX = 3
+    BASE_INDEX = 63
+    ASTEROID_ZONES = [
+        # ColSolarMinesZone3,
+    ]
+    RU_NAME = MS('Солн.генератор Андрус', 'Solar Plant Andrews')
+    MISC_EQUIP_TYPE = LI_PIRATE
+    EQUIP_SET = markets.EquipSet(
+        Q.Power(LI_CIV, eq_classes=markets.SECRET3),
+        Q.Shield(LI_PIRATE, eq_classes=markets.SECRET2),
+    )
+    IS_BASE = False
+
+    def get_system_content(self):
+        # DISABLED
+        return ''
+
+
+class ColSolarPlant4(ColMember, main_objects.VirtualDepot):
+    DOUBLE_INFO = True
+    INDEX = 4
+    BASE_INDEX = 64
+    ASTEROID_ZONES = [
+        # ColSolarMinesZone4,
+    ]
+    RU_NAME = MS('Солн.генератор Ранкин', "Solar Plant Rankin")
+    MISC_EQUIP_TYPE = LI_PIRATE
+    EQUIP_SET = markets.EquipSet(
+        Q.Power(LI_CIV, eq_classes=markets.SECRET3),
+        Q.Shield(LI_PIRATE, eq_classes=markets.SECRET2),
+    )
+    IS_BASE = False
+
+    def get_system_content(self):
+        # DISABLED
+        return ''
 
 
 class ColSolarPlant5(ColMember, ColBaseSolarPlant):
     INDEX = 5
     BASE_INDEX = 65
     ASTEROID_ZONES = [
-        ColSolarMinesZone5,
+        # ColSolarMinesZone5,
     ]
     RU_NAME = MS('Солн.генератор Ш+еффилд', "Solar Plant Sheffield")
     MISC_EQUIP_TYPE = LI_PIRATE
@@ -484,59 +448,6 @@ class ColSolarPlant5(ColMember, ColBaseSolarPlant):
         Q.Power(LI_CIV, eq_classes=markets.SECRET2),
         Q.Shield(LI_PIRATE, eq_classes=markets.SECRET3),
     )
-
-class ColSolarSupriseRewards(ColMember, mineable.DefaultSupriseRewardsGroup):
-    NAME = 'li_col_solar_suprise'
-    SOLAR = suprise.LibertyMiscFighter
-    REWARD_ITEM = None
-    ULTRA_REWARD_BASES = [
-        # ColSolarPlant1,
-        ColSolarPlant2,
-        # ColSolarPlant3,
-        # ColSolarPlant4,
-        ColSolarPlant5,
-    ]
-
-
-class ColSolarSupriseField(mineable.DefaultField):
-    BOX_SIZE = 400
-    DENSITY_MULTIPLER = 4
-    DRIFT_X = 0.5
-    DRIFT_Y = 0.5
-    DRIFT_Z = 0.5
-    EMPTY_CHANCE = 0.2
-
-
-class ColBaseSolarSupriseRewardField(mineable.SupriseRewardField):
-    ALIAS = 'solar'
-    FIELD_CLASS = ColSolarSupriseField
-    REWARDS_GROUP_CLASS = ColSolarSupriseRewards
-    ULTRA_REWARD = True
-#
-#
-# class ColSolarSupriseRewardField1(ColMember, ColBaseSolarSupriseRewardField):
-#     INDEX = 1
-#     ULTRA_BASE = ColSolarPlant1
-
-
-class ColSolarSupriseRewardField2(ColMember, ColBaseSolarSupriseRewardField):
-    INDEX = 2
-    ULTRA_BASE = ColSolarPlant2
-#
-#
-# class ColSolarSupriseRewardField3(ColMember, ColBaseSolarSupriseRewardField):
-#     INDEX = 3
-#     ULTRA_BASE = ColSolarPlant3
-#
-#
-# class ColSolarSupriseRewardField4(ColMember, ColBaseSolarSupriseRewardField):
-#     INDEX = 4
-#     ULTRA_BASE = ColSolarPlant4
-
-
-class ColSolarSupriseRewardField5(ColMember, ColBaseSolarSupriseRewardField):
-    INDEX = 5
-    ULTRA_BASE = ColSolarPlant5
 
 
 class ColSig22Jumpgate(ColMember, main_objects.Jumpgate):

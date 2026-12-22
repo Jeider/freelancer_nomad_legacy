@@ -37,7 +37,6 @@ class Om11StaticText(Om11Member, main_objects.RawText):
 name = om11
 space_color = 10, 8, 0
 local_faction = ku_grp
-space_farclip = 60000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

@@ -42,7 +42,6 @@ class KyushuStaticText(KyushuMember, main_objects.RawText):
 name = ku_ksu
 space_color = 20, 35, 50 ;;;50, 35, 20 ;;;;45, 45, 55
 local_faction = ku_grp
-space_farclip = 70000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

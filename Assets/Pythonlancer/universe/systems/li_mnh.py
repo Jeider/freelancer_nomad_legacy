@@ -46,7 +46,6 @@ class ManhStaticText(ManhMember, main_objects.RawText):
 name = li_mnh
 space_color = 5, 15, 25
 local_faction = li_grp
-space_farclip = 70000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

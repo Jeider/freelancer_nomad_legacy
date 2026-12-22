@@ -697,7 +697,7 @@ attachment_archetype = {model}'''
 
 
 class Icon:
-    ICONS_FOLDER = 'equipment\\models\\icons\\'
+    ICONS_FOLDER = 'equipment\\models\\icons'
 
     ICON_RH_LIGHTGUN = 'rh_lightgun.3db'
     ICON_RH_HEAVYGUN = 'rh_heavygun.3db'

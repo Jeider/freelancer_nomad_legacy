@@ -44,7 +44,6 @@ class StutRawText(StutMember, main_objects.RawText):
 name = rh_stut
 space_color = 10, 10, 0
 local_faction = rh_grp
-space_farclip = 75000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

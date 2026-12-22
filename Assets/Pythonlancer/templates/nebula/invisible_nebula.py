@@ -33,15 +33,7 @@ color = 45, 64, 79
 flag = nebula
 
 [Exterior]
-shape = generic_exterior1
-shape_weights = 1
-plane_slices = 0
-bit_radius = 0
-bit_radius_random_variation = 0.000000
-min_bits = 1
-max_bits = 2
-move_bit_percent = 0
-equator_bias = 0
+refraction_px = 1.5
 color = 100, 125, 100
 
 [NebulaLight]

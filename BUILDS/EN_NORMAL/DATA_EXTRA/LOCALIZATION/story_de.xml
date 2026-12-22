@@ -1,0 +1,2790 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Strings language="de">
+  <String id="33501">Sprechen Sie mit Alaric in der Bar</String>
+  <String id="33502">Starten Sie ins All</String>
+  <String id="33503">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33504">Benutzen Sie das markierte Sprungtor</String>
+  <String id="33505">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33506">Warten Sie das Ende der Kontrolle ab</String>
+  <String id="33507">Vernichten Sie die Korsaren</String>
+  <String id="33508">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33509">Landen Sie auf dem Planeten</String>
+  <String id="33510">Mission 1</String>
+  <String id="33511">AUFTRAG:
+Einem rheinländischen Handelskonvoi Geleitschutz geben.
+
+SCHWIERIGKEITSGRAD:
+Leicht.
+
+BELOHNUNG:
+5.000 Credits.</String>
+  <String id="33512">Vom Autor</String>
+  <String id="33513">Willkommen bei The Nomad Legacy!
+
+Mit „Ja“ starten Sie die Kampagne.
+
+Mit „Nein“ starten Sie die Kampagne und überspringen den Vorspann.</String>
+  <String id="33514">Vom Autor</String>
+  <String id="33515">Willkommen bei der Freelancer-Mod The Nomad Legacy!
+
+Neu bei Freelancer? Sie finden sich schnell zurecht. Das meiste steuern Sie mit der Maus. Mit W geben Sie Schub, mit X Gegenschub. Tab aktiviert den Nachbrenner. Mit A und D gleiten Sie seitwärts, mit Q und E rollen Sie Ihr Schiff. Mit Z schalten Sie den Antrieb ab und gleiten weiter. Shift+W aktiviert den Reiseflug.
+
+Den Autopiloten bedienen Sie über die Schaltflächen am oberen Bildschirmrand oder per Tastatur. Mit F2 fliegen Sie das gewählte Ziel an, mit F3 docken Sie an und mit F4 schließen Sie sich seiner Formation an.
+
+Guten Flug!</String>
+  <String id="33516">Alaric</String>
+  <String id="33517">Adelmar</String>
+  <String id="33518">Starten Sie ins All</String>
+  <String id="33519">Fliegen Sie zu Adelmar</String>
+  <String id="33520">Vernichten Sie die feindlichen Schiffe</String>
+  <String id="33521">Schließen Sie sich Adelmars Formation an</String>
+  <String id="33522">Folgen Sie Adelmar</String>
+  <String id="33523">Landen Sie auf dem Planeten</String>
+  <String id="33524">Mission 1</String>
+  <String id="33525">AUFTRAG:
+Einem rheinländischen Handelskonvoi Geleitschutz geben.
+
+SCHWIERIGKEITSGRAD:
+Leicht.
+
+BELOHNUNG:
+5.000 Credits.</String>
+  <String id="33526">Lutz</String>
+  <String id="33527">Alaric</String>
+  <String id="33528">Adelmar</String>
+  <String id="33529">Suchen Sie Wilhelm in der Bar der Scharnhorst auf</String>
+  <String id="33530">Starten Sie ins All</String>
+  <String id="33531">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33532">Benutzen Sie das markierte Sprungtor</String>
+  <String id="33533">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33534">Verschaffen Sie sich Zugang zum Bergbauschiff Matilda und docken Sie an</String>
+  <String id="33535">Fliegen Sie zum Wegpunkt</String>
+  <String id="33536">Fliegen Sie zum Wegpunkt</String>
+  <String id="33537">Scannen Sie die Objekte</String>
+  <String id="33538">Vernichten Sie die Schrottsammler</String>
+  <String id="33539">Schießen Sie die Blackbox frei</String>
+  <String id="33540">Nehmen Sie die Blackbox an Bord</String>
+  <String id="33541">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33542">Warten Sie die Auswertung der Blackbox ab</String>
+  <String id="33543">Fliegen Sie zum Wegpunkt</String>
+  <String id="33544">Fliegen Sie zum Wegpunkt</String>
+  <String id="33545">Zerstören Sie die Geschützplattformen</String>
+  <String id="33546">Vernichten Sie die Korsaren</String>
+  <String id="33547">Fliegen Sie zum markierten Sprungtor</String>
+  <String id="33548">Benutzen Sie das markierte Sprungtor</String>
+  <String id="33549">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33550">Docken Sie am Schlachtschiff an</String>
+  <String id="33551">Mission 2</String>
+  <String id="33552">AUFTRAG:
+Das Schiffswrack finden, verwertbare Daten bergen und Wilhelm übergeben.
+
+SCHWIERIGKEITSGRAD:
+Leicht.
+
+Belohnung:
+5.000 Credits.</String>
+  <String id="33553">Wilhelm</String>
+  <String id="33554">Guten Tag, Herr Trent. Mein Name ist Wilhelm. Ich spreche im Namen der Streitkräfte Rheinlands. Was Sie in so kurzer Zeit in Rheinland geleistet haben, hat uns beeindruckt. Wir hätten einen Auftrag für Sie, der genau Ihren Fähigkeiten entspricht. Eines möchte ich allerdings vorwegschicken. Die Angelegenheit erfordert ein gewisses Maß an Diskretion. Falls Sie interessiert sind, würde ich Sie gern persönlich an Bord des Schlachtschiffs Scharnhorst im System Bismarck treffen.</String>
+  <String id="33555">Asteroidenbergbau</String>
+  <String id="33556">Um an das Bergbauschiff andocken zu können, müssen Sie aus einem der Asteroiden einen Schlüssel bergen.
+
+Auch außerhalb dieser Mission begegnen Ihnen solche Objekte. Den Zugang müssen Sie sich jedes Mal auf ähnliche Weise verschaffen. Hinweise finden Sie in der Beschreibung des jeweiligen Objekts, in diesem Fall des Bergbauschiffs. Möchten Sie das Tutorial starten?</String>
+  <String id="33557">Jacobo</String>
+  <String id="33558">Wilhelm</String>
+  <String id="33559">Vollstrecker 1</String>
+  <String id="33560">Vollstrecker 2</String>
+  <String id="33561">Vollstrecker 3</String>
+  <String id="33562">Vollstrecker 4</String>
+  <String id="33563">Vollstrecker 5</String>
+  <String id="33564">Königsberg</String>
+  <String id="33565">Generator</String>
+  <String id="33566">Generator</String>
+  <String id="33567">Ladestation</String>
+  <String id="33568">Ladestation</String>
+  <String id="33569">Andockmodul 1</String>
+  <String id="33570">Andockmodul 2</String>
+  <String id="33571">Treffen Sie Wilhelm in der Bar der Station Starke</String>
+  <String id="33572">Starten Sie ins All</String>
+  <String id="33573">Vernichten Sie die Korsaren</String>
+  <String id="33574">Vernichten Sie die feindlichen Schiffe</String>
+  <String id="33575">Fliegen Sie zum Wegpunkt</String>
+  <String id="33576">Fliegen Sie zum markierten Sprungloch</String>
+  <String id="33577">Warten Sie, bis sich das Sprungloch öffnet</String>
+  <String id="33578">Benutzen Sie das markierte Sprungloch</String>
+  <String id="33579">Fliegen Sie zum Wegpunkt</String>
+  <String id="33580">Fliegen Sie zum Wegpunkt</String>
+  <String id="33581">Fliegen Sie zum Generator</String>
+  <String id="33582">Zerstören Sie den Generator</String>
+  <String id="33583">Fliegen Sie zum Wegpunkt</String>
+  <String id="33584">Fliegen Sie zum Wegpunkt</String>
+  <String id="33585">Fliegen Sie zum Generator</String>
+  <String id="33586">Zerstören Sie den Generator</String>
+  <String id="33587">Verfolgen Sie Dietrich</String>
+  <String id="33588">Verfolgen Sie Dietrich</String>
+  <String id="33589">Verfolgen Sie Dietrich</String>
+  <String id="33590">Verfolgen Sie Dietrich</String>
+  <String id="33591">Verfolgen Sie Dietrich</String>
+  <String id="33592">Verfolgen Sie Dietrich</String>
+  <String id="33593">Verfolgen Sie Dietrich</String>
+  <String id="33594">Verfolgen Sie Dietrich</String>
+  <String id="33595">Schalten Sie Dietrich aus</String>
+  <String id="33596">Folgen Sie dem Frachter</String>
+  <String id="33597">Fliegen Sie zum markierten Sprungtor</String>
+  <String id="33598">Benutzen Sie das markierte Sprungtor</String>
+  <String id="33599">Fliegen Sie zum Wegpunkt</String>
+  <String id="33600">Docken Sie an der Basis Vigo an</String>
+  <String id="33601">Mission 3</String>
+  <String id="33602">AUFTRAG:
+An der Zerstörung von General Dietrichs Außenposten mitwirken.
+
+SCHWIERIGKEITSGRAD:
+Schwer.
+
+BELOHNUNG:
+25.000 Credits.</String>
+  <String id="33603">Wilhelm</String>
+  <String id="33604">Hassler</String>
+  <String id="33605">Vollstrecker 1</String>
+  <String id="33606">Vollstrecker 2</String>
+  <String id="33607">Vollstrecker 3</String>
+  <String id="33608">Vollstrecker 4</String>
+  <String id="33609">Marodeur 1</String>
+  <String id="33610">Marodeur 2</String>
+  <String id="33611">Marodeur 3</String>
+  <String id="33612">Marodeur 4</String>
+  <String id="33613">Steinadler 1</String>
+  <String id="33614">Dietrich</String>
+  <String id="33615">Schlachtschiff Wotan</String>
+  <String id="33616">Reaktor des Schlachtschiffs</String>
+  <String id="33617">Rheinländischer Kreuzer</String>
+  <String id="33618">Rheinländischer Kreuzer</String>
+  <String id="33619">Rheinländisches Kanonenboot</String>
+  <String id="33620">Rheinländisches Kanonenboot</String>
+  <String id="33621">Rheinländischer Kreuzer</String>
+  <String id="33622">Treffen Sie Jacobo in der Bar auf dem Planeten Nortorf</String>
+  <String id="33623">Starten Sie ins All</String>
+  <String id="33624">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33625">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33626">Benutzen Sie das markierte Sprungtor</String>
+  <String id="33627">Folgen Sie dem Offizier</String>
+  <String id="33628">Kämpfen Sie!</String>
+  <String id="33629">Zerstören Sie die Seitenverkleidung des Reaktors</String>
+  <String id="33630">Fliegen Sie zum markierten Sprungloch</String>
+  <String id="33631">Benutzen Sie das markierte Sprungloch</String>
+  <String id="33632">Zerstören Sie den Kreuzer</String>
+  <String id="33633">Vernichten Sie die feindlichen Jäger</String>
+  <String id="33634">Fliegen Sie zum Wegpunkt</String>
+  <String id="33635">Fliegen Sie zum Wegpunkt</String>
+  <String id="33636">Fliegen Sie zum Wegpunkt</String>
+  <String id="33637">Vernichten Sie die Korsaren</String>
+  <String id="33638">Fliegen Sie zum markierten Sprungloch</String>
+  <String id="33639">Benutzen Sie das markierte Sprungloch</String>
+  <String id="33640">Warten Sie, bis sich das Sprungloch öffnet</String>
+  <String id="33641">Fliegen Sie zur nächsten Basis</String>
+  <String id="33642">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33643">Landen Sie auf dem Planeten</String>
+  <String id="33644">Mission 4</String>
+  <String id="33645">AUFTRAG:
+Jacobo ins System Forbes eskortieren.
+
+SCHWIERIGKEITSGRAD:
+Unbekannt.
+
+Belohnung:
+Unbekannt, vermutlich hoch.</String>
+  <String id="33646">Schwachstellen</String>
+  <String id="33647">Bei einem Frontalangriff lässt sich der feindliche Kreuzer nur schwer zerstören. Nutzen Sie seine Schwachstellen!
+
+Diese sind im HUD farblich hervorgehoben. Jede zerstörte Schwachstelle fügt dem Kreuzer zusätzlichen Schaden zu.
+
+Wählen Sie in der Zielanzeige ein Bauteil des gegnerischen Schiffs aus. Das Fadenkreuz richtet sich auf die gewählte Stelle, und auch Ihre Raketen steuern sie an.</String>
+  <String id="33648">Jacobo</String>
+  <String id="33649">Hassler</String>
+  <String id="33650">Alaric</String>
+  <String id="33651">Kreitmaier</String>
+  <String id="33652">Rheinländischer Kreuzer</String>
+  <String id="33653">Rheinländischer Kreuzer</String>
+  <String id="33654">Rheinländisches Kanonenboot</String>
+  <String id="33655">Rheinländisches Kanonenboot</String>
+  <String id="33656">Rheinländischer Kreuzer</String>
+  <String id="33657">Schmugglerlager</String>
+  <String id="33658">Forschungsstation Clark</String>
+  <String id="33659">Transporter Omega-9</String>
+  <String id="33660">Treffen Sie Hatcher in der Bar auf dem Planeten Forbes</String>
+  <String id="33661">Starten Sie ins All</String>
+  <String id="33662">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33663">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33664">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33665">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33666">Docken Sie an Detroit an</String>
+  <String id="33667">Fliegen Sie zur Piratenbasis</String>
+  <String id="33668">Docken Sie an der Piratenbasis an</String>
+  <String id="33669">Fliegen Sie zum Schmugglerlager</String>
+  <String id="33670">Vernichten Sie die Schmuggler</String>
+  <String id="33671">Zerstören Sie die Lagerhallen und den Kern des Schmugglerlagers</String>
+  <String id="33672">Nehmen Sie den Schlüssel an Bord</String>
+  <String id="33673">Kehren Sie nach Detroit zurück</String>
+  <String id="33674">Docken Sie an Detroit an</String>
+  <String id="33675">Benutzen Sie das markierte Sprungtor</String>
+  <String id="33676">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33677">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33678">Fliegen Sie zur Forschungsstation</String>
+  <String id="33679">Docken Sie an der Forschungsstation an</String>
+  <String id="33680">Fliegen Sie zum Wegpunkt</String>
+  <String id="33681">Vernichten Sie die Piraten</String>
+  <String id="33682">Schließen Sie sich der Formation des Transporters an</String>
+  <String id="33683">Geben Sie dem Transporter Geleitschutz</String>
+  <String id="33684">Warten Sie auf die Landefreigabe</String>
+  <String id="33685">Retten Sie Mandrake aus den Trümmern der Station</String>
+  <String id="33686">Versuchen Sie, alle Wissenschaftler zu retten!</String>
+  <String id="33687">Kehren Sie zur Handelsroute zurück</String>
+  <String id="33688">Vernichten Sie die rheinländischen Jäger</String>
+  <String id="33689">Benutzen Sie das markierte Sprungtor</String>
+  <String id="33690">Landen Sie auf dem Planeten</String>
+  <String id="33691">Mission 5</String>
+  <String id="33692">AUFTRAG:
+Dr. Mandrake ausfindig machen und auf den Planeten Forbes bringen.
+
+SCHWIERIGKEITSGRAD:
+Mittel.
+
+BELOHNUNG:
+12.500 Credits.</String>
+  <String id="33693">Schwachstellen einer Basis</String>
+  <String id="33694">Um die Basis zu zerstören, müssen Sie ins Innere vordringen und den Kern ausschalten.
+
+Greifen Sie die im HUD blau markierten Lagerhallen an. Dadurch entriegeln Sie die Tore der Basis.
+
+Fliegen Sie anschließend in den Tunnel und greifen Sie den Kern an.
+
+Solche Basen können Ihnen später auch bei Zufallsaufträgen begegnen, die Sie in der Bar annehmen.</String>
+  <String id="33695">Rettung der Wissenschaftler</String>
+  <String id="33696">Die Rettungskapseln konnten nicht rechtzeitig starten!
+
+Zerstören Sie die Trümmer der Station, um die Rettungskapseln freizulegen und die Wissenschaftler an Bord zu holen.
+
+Beeilung! Die Lebenserhaltung fällt gleich aus!</String>
+  <String id="33697">Belohnung</String>
+  <String id="33698">Mandrakes Rettungskapsel</String>
+  <String id="33699">Rettungskapsel mit Wissenschaftler</String>
+  <String id="33700">Wrackteil mit Mandrake</String>
+  <String id="33701">Trümmerteil der Station</String>
+  <String id="33702">Trümmerteil der Station</String>
+  <String id="33703">Trümmerteil der Station</String>
+  <String id="33704">Trümmerteil der Station</String>
+  <String id="33705">Trümmerteil der Station</String>
+  <String id="33706">Trümmerteil der Station</String>
+  <String id="33707">Trümmerteil der Station</String>
+  <String id="33708">Trümmerteil der Station</String>
+  <String id="33709">Trümmerteil der Station</String>
+  <String id="33710">Trümmerteil der Station</String>
+  <String id="33711">Trümmerteil der Station</String>
+  <String id="33712">Hatcher</String>
+  <String id="33713">Transporter Omega-9</String>
+  <String id="33714">Schlachtschiff Missouri</String>
+  <String id="33715">Schlachtschiff Missouri</String>
+  <String id="33716">Schlachtschiff Missouri</String>
+  <String id="33717">Schlachtschiff Missouri</String>
+  <String id="33718">Labor</String>
+  <String id="33719">Sprungloch nach Omikron Major</String>
+  <String id="33720">Freihafen Trinidad</String>
+  <String id="33721">Teleskop</String>
+  <String id="33722">Teleskop</String>
+  <String id="33723">Teleskop</String>
+  <String id="33724">Teleskop</String>
+  <String id="33725">Nomadenkeim</String>
+  <String id="33726">Generator</String>
+  <String id="33727">Emitter</String>
+  <String id="33728">Tür</String>
+  <String id="33729">Labor</String>
+  <String id="33730">Schildgenerator</String>
+  <String id="33731">Schildgenerator</String>
+  <String id="33732">Kontrollposten</String>
+  <String id="33733">Lager</String>
+  <String id="33734">Hacken</String>
+  <String id="33735">Hacken</String>
+  <String id="33736">Hacken</String>
+  <String id="33737">Hacken</String>
+  <String id="33738">Hacken</String>
+  <String id="33739">Hacken</String>
+  <String id="33740">Hacken</String>
+  <String id="33741">Hacken</String>
+  <String id="33742">Rheinländischer Kreuzer</String>
+  <String id="33743">Rheinländischer Kreuzer</String>
+  <String id="33744">Rheinländisches Kanonenboot</String>
+  <String id="33745">Rheinländisches Kanonenboot</String>
+  <String id="33746">Rheinländisches Kanonenboot</String>
+  <String id="33747">Treffen Sie Hatcher in der Bar auf dem Planeten Pittsburgh</String>
+  <String id="33748">Starten Sie ins All</String>
+  <String id="33749">Fliegen Sie zur Missouri</String>
+  <String id="33750">Nehmen Sie das markierte Gerät an Bord</String>
+  <String id="33751">Bauen Sie die Tarnvorrichtung ein und starten Sie</String>
+  <String id="33752">Fliegen Sie zum Wegpunkt</String>
+  <String id="33753">Fliegen Sie zum Wegpunkt</String>
+  <String id="33754">Fliegen Sie zum Wegpunkt</String>
+  <String id="33755">Rammen Sie das Teleskop bei aktiver Tarnung</String>
+  <String id="33756">Fliegen Sie zum Wegpunkt</String>
+  <String id="33757">Fliegen Sie zum Wegpunkt</String>
+  <String id="33758">Fliegen Sie zur rheinländischen Station</String>
+  <String id="33759">Dringen Sie in die Sphäre ein</String>
+  <String id="33760">Erreichen Sie die Schleuse</String>
+  <String id="33761">Fliegen Sie durch die Schleuse</String>
+  <String id="33762">Fliegen Sie zur nächsten Schleuse</String>
+  <String id="33763">Fliegen Sie zum Wegpunkt</String>
+  <String id="33764">Fliegen Sie zum Wegpunkt</String>
+  <String id="33765">Fliegen Sie zum Wegpunkt</String>
+  <String id="33766">Fliegen Sie zum Wegpunkt</String>
+  <String id="33767">Fliegen Sie zum Wegpunkt</String>
+  <String id="33768">Fliegen Sie durch die zweite Schleuse</String>
+  <String id="33769">Fliegen Sie zur Schleuse</String>
+  <String id="33770">Fliegen Sie durch die Schleuse</String>
+  <String id="33771">Fliegen Sie zur nächsten Schleuse</String>
+  <String id="33772">Fliegen Sie zum Wegpunkt</String>
+  <String id="33773">Fliegen Sie zum Wegpunkt</String>
+  <String id="33774">Fliegen Sie zum Wegpunkt</String>
+  <String id="33775">Fliegen Sie zum Wegpunkt</String>
+  <String id="33776">Fliegen Sie zum Wegpunkt</String>
+  <String id="33777">Fliegen Sie zum Wegpunkt</String>
+  <String id="33778">Zerstören Sie das markierte Objekt</String>
+  <String id="33779">Verlassen Sie sofort das Gebiet</String>
+  <String id="33780">Weichen Sie dem Laserstrahl aus</String>
+  <String id="33781">Zerstören Sie den Nomadenkeim</String>
+  <String id="33782">Vernichten Sie die Nomadenjäger</String>
+  <String id="33783">Dringen Sie in den Kern der Sphäre ein</String>
+  <String id="33784">Fliegen Sie zur Schleuse</String>
+  <String id="33785">Fliegen Sie durch die Schleuse</String>
+  <String id="33786">Fliegen Sie zum Kern der Sphäre</String>
+  <String id="33787">Fliegen Sie zur Schleuse</String>
+  <String id="33788">Dringen Sie in den Kern der Sphäre ein</String>
+  <String id="33789">Fliegen Sie zum Wegpunkt</String>
+  <String id="33790">Fliegen Sie zum Wegpunkt</String>
+  <String id="33791">Fliegen Sie zum Wegpunkt</String>
+  <String id="33792">Fliegen Sie zum Wegpunkt</String>
+  <String id="33793">Hacken Sie die Tore der Basis</String>
+  <String id="33794">Fliegen Sie zum Wegpunkt</String>
+  <String id="33795">Fliegen Sie zum Wegpunkt</String>
+  <String id="33796">Fliegen Sie zum Wegpunkt</String>
+  <String id="33797">Hacken Sie die Tore der Basis</String>
+  <String id="33798">Fliegen Sie zum Wegpunkt</String>
+  <String id="33799">Fliegen Sie zum Wegpunkt</String>
+  <String id="33800">Fliegen Sie zu Rotterman</String>
+  <String id="33801">Töten Sie Rotterman</String>
+  <String id="33802">Holen Sie den Assistenten ein und töten Sie ihn</String>
+  <String id="33803">Fliegen Sie zur Schleuse</String>
+  <String id="33804">Fliegen Sie zum Wegpunkt</String>
+  <String id="33805">Fliegen Sie zum Wegpunkt</String>
+  <String id="33806">Fliegen Sie zum Wegpunkt</String>
+  <String id="33807">Fliegen Sie zum Wegpunkt</String>
+  <String id="33808">Fliegen Sie zur Schleuse</String>
+  <String id="33809">Fliegen Sie durch die Schleuse</String>
+  <String id="33810">Fliegen Sie zum Labor</String>
+  <String id="33811">Zerstören Sie die Schildgeneratoren des Labors</String>
+  <String id="33812">Docken Sie am Labor an</String>
+  <String id="33813">Verlassen Sie die Sphäre</String>
+  <String id="33814">Fliegen Sie zum Wegpunkt</String>
+  <String id="33815">Fliegen Sie zur Schleuse</String>
+  <String id="33816">Fliegen Sie durch die Schleuse</String>
+  <String id="33817">Fliegen Sie zum Wegpunkt</String>
+  <String id="33818">Docken Sie an der Missouri an</String>
+  <String id="33819">Fliegen Sie zum Kampfgebiet</String>
+  <String id="33820">Zerstören Sie die Torpedos</String>
+  <String id="33821">Fliegen Sie zum Sprungloch nach Omikron Major</String>
+  <String id="33822">Benutzen Sie das Sprungloch nach Omikron Major</String>
+  <String id="33823">Fliegen Sie zum Freihafen Trinidad</String>
+  <String id="33824">Docken Sie am Freihafen Trinidad an</String>
+  <String id="33825">Mission 6</String>
+  <String id="33826">AUFTRAG:
+Die Forschung der Rheinländer in einer Sperrzone zum Erliegen bringen.
+
+SCHWIERIGKEITSGRAD:
+Riskant.
+
+BELOHNUNG:
+250.000 Credits.</String>
+  <String id="33827">Einbau der Tarnvorrichtung</String>
+  <String id="33828">Hatcher hat Ihnen eine Tarnvorrichtung überlassen. Bauen Sie sie anstelle des Täuschkörperwerfers ein.
+
+Wenn Sie ohne eingebaute Tarnvorrichtung starten, scheitert die Mission.</String>
+  <String id="33829">Tarnvorrichtung</String>
+  <String id="33830">Die Tarnvorrichtung ist aktiv. Schalten Sie die Tarnung erst auf Anweisung ab, sonst scheitert die Mission.</String>
+  <String id="33831">Patrouillen</String>
+  <String id="33832">Sie erreichen ein Patrouillengebiet. Achten Sie genau auf die feindlichen Frachter. Nur diese Schiffe können Sie orten. Nähert sich ein Frachter, ertönt ein Warnsignal.
+
+Lagebericht zum Patrouillengebiet:
+
+Rund um die Basis stehen Teleskope. Trotz des Flugs im Subraum können Sie bei einem Zusammenstoß Schäden verursachen. Rammen Sie ein Teleskop, um die Patrouille abzulenken und unbehelligt in die Sphäre zu gelangen.
+
+Einsatzplan ins Neuralnetz laden?</String>
+  <String id="33833">Nomadengebiet</String>
+  <String id="33834">Um zu kämpfen, müssen Sie die Tarnung ausschalten. Die Standardbelegung ist Ctrl+W.
+
+In den Einstellungen können Sie die ZWEITE Taste für TRAKTORSTRAHL (alle) / TARNUNG ändern. Die Kombination muss Ctrl enthalten.
+
+Lagebericht zum Nomadengebiet:
+
+Unten führt eine Öffnung in die Energiekammer. Zerstören Sie den Generator, um eine Notentladung auszulösen. Sie kann den Nomadenkeim vernichten oder zumindest beschädigen. Achtung! Auch Ihr Schiff kann Schaden nehmen. Verlassen Sie die Energiekammer und weichen Sie dem Energiestrahl aus.
+
+Einsatzplan ins Neuralnetz laden?</String>
+  <String id="33835">Kern der Sphäre</String>
+  <String id="33836">Sie nähern sich dem Kern. Wie viele rheinländische Wissenschaftler sich dort aufhalten, ist unbekannt. Niemand darf den Kern verlassen, sonst scheitert die Mission.
+
+Sollte die Mission zu schwer sein, können Sie im Launcher „Leicht“ wählen. Dann verlassen die Zielpersonen die Sphäre nach Ihrer Entdeckung langsamer.
+
+Lagebericht zum Kern der Sphäre:
+
+Am Kern gibt es mehrere kleine Labore, in denen sich Rotterman verstecken könnte. Hacken und verriegeln Sie vorab deren Türen. Die Schiffssensoren der Wissenschaftler sind recht schwach. Halten Sie Abstand, um unbemerkt an ihnen vorbeizufliegen. Hacken Sie den nahe gelegenen Außenposten zuletzt, da seine Überwachungssensoren Sie sonst sofort verraten. Greifen Sie danach unverzüglich Rotterman an.
+
+Einsatzplan ins Neuralnetz laden?</String>
+  <String id="33837">Hacken</String>
+  <String id="33838">Zerstören Sie alle Blöcke der gesuchten Farbe, um das Bedienfeld zu hacken.
+
+Schießen Sie zur Probe auf verschiedene Blöcke. Der Ton verrät, wie nahe die Farbe am gesuchten Wert liegt. Die Abstufungen lauten „Maximal“, „Sehr hoch“, „Hoch“, „Mittel“, „Niedrig“, „Sehr niedrig“ und „Minimal“.
+
+Finden Sie die Farbe, für die „Maximal“ gemeldet wird, und zerstören Sie alle Blöcke dieser Farbe.</String>
+  <String id="33839">Torpedos</String>
+  <String id="33840">Die feindlichen Schiffe greifen die Missouri mit schweren Torpedos an.
+
+Schießen Sie die Torpedos mit Ihren Bordwaffen ab. Sie können auch beliebige Raketen einsetzen, darunter Reiseflugunterbrecher. Bei einem Zusammenstoß können die Torpedos explodieren.
+
+Versuchen Sie keinesfalls, Torpedos mit Ihrem Schild abzufangen. Ihr Schiff würde sofort zerstört!</String>
+  <String id="33841">Hatcher</String>
+  <String id="33842">Alaric</String>
+  <String id="33843">Alaric</String>
+  <String id="33844">Rotterman</String>
+  <String id="33845">Finn</String>
+  <String id="33846">Delta 1</String>
+  <String id="33847">Rheinländischer Kreuzer</String>
+  <String id="33848">Rheinländischer Kreuzer</String>
+  <String id="33849">Rheinländisches Kanonenboot</String>
+  <String id="33850">Rheinländisches Kanonenboot</String>
+  <String id="33851">Rheinländisches Kanonenboot</String>
+  <String id="33852">_</String>
+  <String id="33853">_</String>
+  <String id="33854">_</String>
+  <String id="33855">_</String>
+  <String id="33856">_</String>
+  <String id="33857">_</String>
+  <String id="33858">Kommunikationseinheit</String>
+  <String id="33859">Reparaturschiff</String>
+  <String id="33860">Reparaturschiff</String>
+  <String id="33861">Transporter</String>
+  <String id="33862">Transporter</String>
+  <String id="33863">_</String>
+  <String id="33864">Schlachtschiff Prince of Wales</String>
+  <String id="33865">Gepanzerter Transporter</String>
+  <String id="33866">Starten Sie ins All</String>
+  <String id="33867">Fliegen Sie zum Wegpunkt</String>
+  <String id="33868">Fliegen Sie zum Wegpunkt</String>
+  <String id="33869">Vernichten Sie die Schiffe der Starline-Bande</String>
+  <String id="33870">Töten Sie Bill Ironside</String>
+  <String id="33871">Fliegen Sie zum Wegpunkt</String>
+  <String id="33872">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33873">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33874">Vernichten Sie die Jäger des Ordens</String>
+  <String id="33875">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33876">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33877">Benutzen Sie das markierte Sprungtor</String>
+  <String id="33878">Fliegen Sie zum Wegpunkt</String>
+  <String id="33879">Nehmen Sie die Bomben an Bord</String>
+  <String id="33880">Fliegen Sie zur Kommunikationseinheit</String>
+  <String id="33881">Werfen Sie die Bomben am Kern der Kommunikationseinheit ab. Gehen Sie auf Abstand und zünden Sie die Bomben, um den Kern zu zerstören.</String>
+  <String id="33882">Verlassen Sie Tortuga</String>
+  <String id="33883">Fliegen Sie zum Hinterhalt</String>
+  <String id="33884">Fliegen Sie zum Abfangpunkt</String>
+  <String id="33885">Greifen Sie den gepanzerten Transporter an</String>
+  <String id="33886">Nähern Sie sich dem Transporter, um seinen Generator zu überlasten</String>
+  <String id="33887">Zerstören Sie den gepanzerten Transporter</String>
+  <String id="33888">Nehmen Sie die Artefakte an Bord</String>
+  <String id="33889">Fliegen Sie zum markierten Sprungloch</String>
+  <String id="33890">Benutzen Sie das markierte Sprungloch</String>
+  <String id="33891">Fliegen Sie zum Wegpunkt</String>
+  <String id="33892">Docken Sie am Schlachtschiff an</String>
+  <String id="33893">Rüsten Sie Ihr Schiff auf und starten Sie ins All</String>
+  <String id="33894">Benutzen Sie die markierte Handelsroute</String>
+  <String id="33895">Landen Sie auf dem Planeten</String>
+  <String id="33896">Vernichten Sie die Banditen</String>
+  <String id="33897">Mission 7</String>
+  <String id="33898">AUFTRAG:
+Den Kontakt zur ASF wiederherstellen und die Artefakte zurückholen.
+
+SCHWIERIGKEITSGRAD:
+Riskant.
+
+BELOHNUNG:
+Die versprochenen 250.000 Credits.</String>
+  <String id="33899">Superschwere Bomben</String>
+  <String id="33900">Nehmen Sie die Bomben in Ihren Frachtraum auf.
+
+Sie finden die Bomben dort unter „Munition“.
+
+Fliegen Sie zur Kommunikationseinheit und werfen Sie die Bomben in ihrer Nähe aus dem Frachtraum ab. Vorsicht! Die Bomben können beim Kontakt mit anderen Objekten explodieren.
+
+Gehen Sie auf sicheren Abstand und schießen Sie auf die Bomben, um sie zu zünden. Der Explosionsradius ist gewaltig. Nutzen Sie daher die volle Reichweite Ihrer Bordwaffen oder setzen Sie eine Rakete ein.
+
+Seien Sie beim Abwurf besonders vorsichtig. Schon die geringste Berührung mit einem anderen Objekt kann die Bomben zur Explosion bringen.</String>
+  <String id="33901">Vom Autor</String>
+  <String id="33902">Der Schild des gepanzerten Transporters ist zu stark für Ihre Bordwaffen.
+
+Setzt der Transporter seine elektromagnetische Kanone (EMP) zu oft ein, überhitzt der Generator und der Schild fällt aus.
+
+Bleiben Sie so nahe wie möglich am Transporter, damit er die EMP gegen Sie einsetzt.
+
+Halten Sie sich ständig in EMP-Reichweite auf. Sobald Sie sich entfernen, kühlt der Generator des Transporters wieder ab.</String>
+  <String id="33903">Rockford</String>
+  <String id="33904">Bill Ironside</String>
+  <String id="33905">Darcy</String>
+  <String id="33906">Bandit 1</String>
+  <String id="33907">Gepanzerter Transporter</String>
+  <String id="33908">Schlachtschiff Prince of Wales</String>
+  <String id="33909">Schlachtschiff Prince of Wales</String>
+  <String id="33910">Schlachtschiff Prince of Wales</String>
+  <String id="33911">Schleusenschott</String>
+  <String id="33912">Zünder</String>
+  <String id="33913">Zünder</String>
+  <String id="33914">Zünder</String>
+  <String id="33915">Zünder</String>
+  <String id="33916">Zünder</String>
+  <String id="33917">Zünder</String>
+  <String id="33918">Zünder</String>
+  <String id="33919">Zünder</String>
+  <String id="33920">Zünder</String>
+  <String id="33921">Zünder</String>
+  <String id="33922">Zünder</String>
+  <String id="33923">Zünder</String>
+  <String id="33924">Energiestrom</String>
+  <String id="33925">Energiestrom</String>
+  <String id="33926">Energiestrom</String>
+  <String id="33927">Energiestrom</String>
+  <String id="33928">Energiestrom</String>
+  <String id="33929">Energiestrom</String>
+  <String id="33930">Energiestrom</String>
+  <String id="33931">Energiestrom</String>
+  <String id="33932">Fort Bush</String>
+  <String id="33933">Fort Jefferson</String>
+  <String id="33934">Fort Alamo</String>
+  <String id="33935">Fort Starmer</String>
+  <String id="33936">Fort Ross</String>
+  <String id="33937">Fort Knox</String>
+  <String id="33938">Schlachtschiff Osiris</String>
+  <String id="33939">Schlachtschiff Mississippi</String>
+  <String id="33940">Schlachtschiff Osiris</String>
+  <String id="33941">Liberty-Kreuzer</String>
+  <String id="33942">Liberty-Kreuzer</String>
+  <String id="33943">Liberty-Kreuzer</String>
+  <String id="33944">Liberty-Kreuzer</String>
+  <String id="33945">Liberty-Kreuzer</String>
+  <String id="33946">Treffen Sie Darcy in der Bar auf dem Planeten Avalon</String>
+  <String id="33947">Starten Sie ins All</String>
+  <String id="33948">Docken Sie am Schlachtschiff Prince of Wales an</String>
+  <String id="33949">Bereiten Sie sich auf den Einsatz vor und starten Sie</String>
+  <String id="33950">Erkunden Sie das Gebiet</String>
+  <String id="33951">Fliegen Sie zum Wegpunkt</String>
+  <String id="33952">Fliegen Sie zum Wegpunkt</String>
+  <String id="33953">Fliegen Sie zum Wegpunkt</String>
+  <String id="33954">Fliegen Sie zum Wegpunkt</String>
+  <String id="33955">Fliegen Sie zum Wegpunkt</String>
+  <String id="33956">Fliegen Sie zum Wegpunkt</String>
+  <String id="33957">Vernichten Sie die feindlichen Jäger</String>
+  <String id="33958">Fliegen Sie zum Wegpunkt</String>
+  <String id="33959">Fliegen Sie zum Wegpunkt</String>
+  <String id="33960">Fliegen Sie zum Wegpunkt</String>
+  <String id="33961">Fliegen Sie zum Wegpunkt</String>
+  <String id="33962">Fliegen Sie zum Wegpunkt</String>
+  <String id="33963">Fliegen Sie zum Wegpunkt</String>
+  <String id="33964">Fliegen Sie zum Wegpunkt</String>
+  <String id="33965">Fliegen Sie zum Wegpunkt</String>
+  <String id="33966">Fliegen Sie zum Wegpunkt</String>
+  <String id="33967">Fliegen Sie zum Wegpunkt</String>
+  <String id="33968">Fliegen Sie zum Wegpunkt</String>
+  <String id="33969">Zerstören Sie das Schleusenschott</String>
+  <String id="33970">Fliegen Sie zum Wegpunkt</String>
+  <String id="33971">Fliegen Sie zum Wegpunkt</String>
+  <String id="33972">Fliegen Sie zum Wegpunkt</String>
+  <String id="33973">Fliegen Sie zum Wegpunkt</String>
+  <String id="33974">Fliegen Sie zum Wegpunkt</String>
+  <String id="33975">Fliegen Sie zum Wegpunkt</String>
+  <String id="33976">Fliegen Sie zum Wegpunkt</String>
+  <String id="33977">Fliegen Sie zum Wegpunkt</String>
+  <String id="33978">Fliegen Sie zum Wegpunkt</String>
+  <String id="33979">Fliegen Sie zum Wegpunkt</String>
+  <String id="33980">Fliegen Sie zum Wegpunkt</String>
+  <String id="33981">Fliegen Sie zum Wegpunkt</String>
+  <String id="33982">Fliegen Sie zum Wegpunkt</String>
+  <String id="33983">Fliegen Sie zum Wegpunkt</String>
+  <String id="33984">Durchfliegen Sie den Tunnel</String>
+  <String id="33985">Fliegen Sie zum Wegpunkt</String>
+  <String id="33986">Fliegen Sie zum Wegpunkt</String>
+  <String id="33987">Fliegen Sie zum Wegpunkt</String>
+  <String id="33988">Fliegen Sie zum Wegpunkt</String>
+  <String id="33989">Fliegen Sie zum Wegpunkt</String>
+  <String id="33990">Fliegen Sie zum Wegpunkt</String>
+  <String id="33991">Fliegen Sie zum Wegpunkt</String>
+  <String id="33992">Fliegen Sie zum Wegpunkt</String>
+  <String id="33993">Fliegen Sie zum Wegpunkt</String>
+  <String id="33994">Fliegen Sie zum Wegpunkt</String>
+  <String id="33995">Fliegen Sie zum Wegpunkt</String>
+  <String id="33996">Fliegen Sie zum Wegpunkt</String>
+  <String id="33997">Greifen Sie in die Schlacht ein</String>
+  <String id="33998">Zerstören Sie die Energiesäulen</String>
+  <String id="33999">Fliegen Sie zum Wegpunkt</String>
+  <String id="34000">Folgen Sie Hatcher</String>
+  <String id="34001">Fliegen Sie zum Wegpunkt</String>
+  <String id="34002">Landen Sie auf dem Planeten Sprague</String>
+  <String id="34003">Mission 8</String>
+  <String id="34004">AUFTRAG:
+Die Lage auf dem IRA-Außenposten im Machtbereich der ASF erkunden.
+
+SCHWIERIGKEITSGRAD:
+Mittel.
+
+BELOHNUNG:
+50.000 Credits.</String>
+  <String id="34005">Schlachtschiff am Ziel</String>
+  <String id="34006">Das Schlachtschiff hat das Einsatzgebiet erreicht. Bereiten Sie Ihr Schiff vor und starten Sie, sobald Sie bereit sind.</String>
+  <String id="34007">Energiesäulen</String>
+  <String id="34008">Greifen Sie die Energiesäulen am Äquator des Nomadennests an.</String>
+  <String id="34009">Mission abgeschlossen</String>
+  <String id="34010">Das Artefakt wurde der Forschungsstation übergeben. Die Mission ist abgeschlossen. Warten Sie auf eine Nachricht von Hatcher.</String>
+  <String id="34011">Darcy</String>
+  <String id="34012">Hatcher</String>
+  <String id="34013">Liberty-Kreuzer</String>
+  <String id="34014">Liberty-Kreuzer</String>
+  <String id="34015">Liberty-Kreuzer</String>
+  <String id="34016">Liberty-Kreuzer</String>
+  <String id="34017">Liberty-Kreuzer</String>
+  <String id="34018">Chrysantheme</String>
+  <String id="34019">Sensor</String>
+  <String id="34020">Schlachtschiff Musashi</String>
+  <String id="34021">Zerstörer Saracen</String>
+  <String id="34022">Zerstörer Mohawk</String>
+  <String id="34023">Zerstörer Kipling</String>
+  <String id="34024">Zerstörer Maori</String>
+  <String id="34025">Zerstörer Nubian</String>
+  <String id="34026">Zerstörer Kimberley</String>
+  <String id="34027">Zerstörer Viking</String>
+  <String id="34028">Zerstörer Jupiter</String>
+  <String id="34029">Zerstörer Neptune</String>
+  <String id="34030">Zerstörer Uranus</String>
+  <String id="34031">Zerstörer Mars</String>
+  <String id="34032">Zerstörer Venus</String>
+  <String id="34033">Zerstörer Pluto</String>
+  <String id="34034">Zerstörer Mercury</String>
+  <String id="34035">Zerstörer Saturn</String>
+  <String id="34036">Zerstörer Montrose</String>
+  <String id="34037">Zerstörer Mackay</String>
+  <String id="34038">Zerstörer Havock</String>
+  <String id="34039">Bretonisches Kanonenboot</String>
+  <String id="34040">Bretonisches Kanonenboot</String>
+  <String id="34041">Bretonisches Kanonenboot</String>
+  <String id="34042">Bretonisches Kanonenboot</String>
+  <String id="34043">Bretonisches Kanonenboot</String>
+  <String id="34044">Bretonisches Kanonenboot</String>
+  <String id="34045">Bretonisches Kanonenboot</String>
+  <String id="34046">Bretonisches Kanonenboot</String>
+  <String id="34047">Bretonisches Kanonenboot</String>
+  <String id="34048">Treffen Sie den Informanten auf der Station Yokohama in Omega-3</String>
+  <String id="34049">Starten Sie ins All</String>
+  <String id="34050">Benutzen Sie die markierte Handelsroute</String>
+  <String id="34051">Benutzen Sie die markierte Handelsroute</String>
+  <String id="34052">Fliegen Sie zum markierten Sprungloch</String>
+  <String id="34053">Benutzen Sie das markierte Sprungloch</String>
+  <String id="34054">Fliegen Sie zum Wegpunkt</String>
+  <String id="34055">Schließen Sie sich der Formation des Frachtzugs an</String>
+  <String id="34056">Folgen Sie dem Frachtzug</String>
+  <String id="34057">Fliegen Sie zum Sensor</String>
+  <String id="34058">Bleiben Sie so nahe wie möglich am Sensor</String>
+  <String id="34059">Fangen Sie die feindliche Patrouille ab</String>
+  <String id="34060">Vernichten Sie die feindliche Patrouille</String>
+  <String id="34061">Fangen Sie die Kanonenboote der ASF ab</String>
+  <String id="34062">Vernichten Sie die Schiffe der ASF</String>
+  <String id="34063">Fangen Sie die Zerstörer der ASF ab</String>
+  <String id="34064">Beschädigen Sie die feindlichen Zerstörer</String>
+  <String id="34065">Fangen Sie die Torpedos ab</String>
+  <String id="34066">Bergen Sie die Kapsel der Chrysantheme</String>
+  <String id="34067">Fliegen Sie zum Wegpunkt</String>
+  <String id="34068">Docken Sie am Schlachtschiff Musashi an</String>
+  <String id="34069">Mission 9</String>
+  <String id="34070">AUFTRAG:
+Dem Orden helfen, wichtige Daten über die ASF zu beschaffen.
+
+SCHWIERIGKEITSGRAD:
+Schwer.
+
+BELOHNUNG:
+Der Orden erfüllt seinen Teil der Abmachung.</String>
+  <String id="34071">Zerstörer</String>
+  <String id="34072">Die Zerstörer bereiten eine Torpedosalve vor. Beschädigen Sie die Schiffe, bevor sie feuern.
+
+Sie können die Antriebe der ersten Zerstörerstaffel ausschalten. Wer seine Feuerposition nicht erreicht, kann nicht in den Kampf eingreifen.
+
+Sobald die Zerstörer in Stellung sind, können Sie ihre Antriebe nicht mehr angreifen. Die Aufhängung der Torpedowerfer bleibt jedoch verwundbar. Damit können Sie einen Zerstörer außer Gefecht setzen, ohne das ganze Schiff zu vernichten.
+
+Beschädigen Sie die Pylonen möglichst vieler Zerstörer. Es werden zahlreiche Schiffe erwartet. Je weniger Zerstörer feuern können, desto weniger Torpedos müssen Sie abfangen.
+
+Falls die Mission zu schwer ist, können Sie im Launcher „Leicht“ wählen. Dann müssen Sie weniger Torpedos abfangen, um die Chrysantheme zu retten.</String>
+  <String id="34073">Kym</String>
+  <String id="34074">Matome</String>
+  <String id="34075">Darcy</String>
+  <String id="34076">Chrysantheme</String>
+  <String id="34077">Ladeschiff der Chrysantheme</String>
+  <String id="34078">Montageschiff der Chrysantheme</String>
+  <String id="34079">Sakura 1</String>
+  <String id="34080">Sakura 2</String>
+  <String id="34081">Sakura 3</String>
+  <String id="34082">Sakura 4</String>
+  <String id="34083">Sakura 5</String>
+  <String id="34084">Suzuki 1</String>
+  <String id="34085">Suzuki 2</String>
+  <String id="34086">Suzuki 3</String>
+  <String id="34087">Suzuki 4</String>
+  <String id="34088">Suzuki 5</String>
+  <String id="34089">Suzuki 1</String>
+  <String id="34090">Suzuki 2</String>
+  <String id="34091">Suzuki 3</String>
+  <String id="34092">Suzuki 4</String>
+  <String id="34093">Suzuki 5</String>
+  <String id="34094">Yanagi 1</String>
+  <String id="34095">Yanagi 2</String>
+  <String id="34096">Yanagi 3</String>
+  <String id="34097">Yanagi 4</String>
+  <String id="34098">Yanagi 5</String>
+  <String id="34099">Yanagi 1</String>
+  <String id="34100">Yanagi 2</String>
+  <String id="34101">Yanagi 3</String>
+  <String id="34102">Yanagi 4</String>
+  <String id="34103">Yanagi 5</String>
+  <String id="34104">Zerstörer Saracen</String>
+  <String id="34105">Zerstörer Mohawk</String>
+  <String id="34106">Zerstörer Kipling</String>
+  <String id="34107">Zerstörer Maori</String>
+  <String id="34108">Zerstörer Nubian</String>
+  <String id="34109">Zerstörer Kimberley</String>
+  <String id="34110">Zerstörer Viking</String>
+  <String id="34111">Zerstörer Jupiter</String>
+  <String id="34112">Zerstörer Neptune</String>
+  <String id="34113">Zerstörer Uranus</String>
+  <String id="34114">Zerstörer Mars</String>
+  <String id="34115">Zerstörer Venus</String>
+  <String id="34116">Zerstörer Pluto</String>
+  <String id="34117">Zerstörer Mercury</String>
+  <String id="34118">Zerstörer Saturn</String>
+  <String id="34119">Zerstörer Montrose</String>
+  <String id="34120">Zerstörer Mackay</String>
+  <String id="34121">Zerstörer Havock</String>
+  <String id="34122">Bretonisches Kanonenboot</String>
+  <String id="34123">Bretonisches Kanonenboot</String>
+  <String id="34124">Bretonisches Kanonenboot</String>
+  <String id="34125">Bretonisches Kanonenboot</String>
+  <String id="34126">Bretonisches Kanonenboot</String>
+  <String id="34127">Bretonisches Kanonenboot</String>
+  <String id="34128">Bretonisches Kanonenboot</String>
+  <String id="34129">Bretonisches Kanonenboot</String>
+  <String id="34130">Bretonisches Kanonenboot</String>
+  <String id="34131">Tür</String>
+  <String id="34132">Hacken</String>
+  <String id="34133">Hacken</String>
+  <String id="34134">Hacken</String>
+  <String id="34135">Hacken</String>
+  <String id="34136">Schlachtschiff Musashi</String>
+  <String id="34137">Schlachtschiff Musashi</String>
+  <String id="34138">Geschützplattform</String>
+  <String id="34139">Geschützplattform</String>
+  <String id="34140">Geschützplattform</String>
+  <String id="34141">Geschützplattform</String>
+  <String id="34142">Geschützplattform</String>
+  <String id="34143">Geschützplattform</String>
+  <String id="34144">Gepanzerter Transporter</String>
+  <String id="34145">Gepanzerter Transporter</String>
+  <String id="34146">Starten Sie ins All</String>
+  <String id="34147">Fliegen Sie zum Wegpunkt</String>
+  <String id="34148">Umgehen Sie die Patrouillen und erreichen Sie die große Wolke</String>
+  <String id="34149">Fliegen Sie zum Wegpunkt</String>
+  <String id="34150">Zerstören Sie die Tür</String>
+  <String id="34151">Hacken Sie das Bedienfeld</String>
+  <String id="34152">Fliegen Sie zum Treffpunkt mit Darcy und der Loki-Staffel</String>
+  <String id="34153">Fliegen Sie zur Basis der Xenos</String>
+  <String id="34154">Zerstören Sie die Geschützplattformen</String>
+  <String id="34155">Sichern Sie das Andocken des Transporters</String>
+  <String id="34156">Warten Sie auf den Transporter</String>
+  <String id="34157">Schützen Sie den Transporter, bis er das Kampfgebiet verlassen hat</String>
+  <String id="34158">Fliegen Sie zum Wegpunkt</String>
+  <String id="34159">Fliegen Sie zum Wegpunkt</String>
+  <String id="34160">Docken Sie am Schlachtschiff Musashi an</String>
+  <String id="34161">Mission 10</String>
+  <String id="34162">AUFTRAG:
+Die Gefangenen aus dem Gefängnis der Xenos-Basis befreien.
+
+SCHWIERIGKEITSGRAD:
+Schwer.
+
+BELOHNUNG:
+Alarics Freiheit und die Erfüllung der Vereinbarung.</String>
+  <String id="34163">Darcy</String>
+  <String id="34164">Loki 1</String>
+  <String id="34165">Loki 2</String>
+  <String id="34166">Loki 3</String>
+  <String id="34167">Loki 4</String>
+  <String id="34168">Odin 1</String>
+  <String id="34169">Odin 2</String>
+  <String id="34170">Odin 3</String>
+  <String id="34171">Odin 4</String>
+  <String id="34172">Odin 5</String>
+  <String id="34173">Odin 6</String>
+  <String id="34174">Gepanzerter Transporter</String>
+  <String id="34175">Gepanzerter Transporter</String>
+  <String id="34176">Schlachtschiff Musashi</String>
+  <String id="34177">Schlachtschiff Gneisenau</String>
+  <String id="34178">Schlachtschiff Musashi</String>
+  <String id="34179">Sprungtor nach Wien</String>
+  <String id="34180">Sprungtor nach Sirius</String>
+  <String id="34181">Schlachtschiff Musashi</String>
+  <String id="34182">Forschungscontainer</String>
+  <String id="34183">Forschungscontainer</String>
+  <String id="34184">Forschungscontainer</String>
+  <String id="34185">Forschungscontainer</String>
+  <String id="34186">Forschungscontainer</String>
+  <String id="34187">Forschungscontainer</String>
+  <String id="34188">Forschungscontainer</String>
+  <String id="34189">Forschungscontainer</String>
+  <String id="34190">Forschungscontainer</String>
+  <String id="34191">Forschungscontainer</String>
+  <String id="34192">Forschungscontainer</String>
+  <String id="34193">Forschungscontainer</String>
+  <String id="34194">Forschungscontainer</String>
+  <String id="34195">Forschungscontainer</String>
+  <String id="34196">Forschungscontainer</String>
+  <String id="34197">Forschungscontainer</String>
+  <String id="34198">Energiekern der Nomaden</String>
+  <String id="34199">Rheinländischer Kreuzer</String>
+  <String id="34200">Rheinländischer Kreuzer</String>
+  <String id="34201">Rheinländischer Kreuzer</String>
+  <String id="34202">Rheinländischer Kreuzer</String>
+  <String id="34203">Kusari-Zerstörer</String>
+  <String id="34204">Kusari-Zerstörer</String>
+  <String id="34205">Kusari-Zerstörer</String>
+  <String id="34206">Kusari-Zerstörer</String>
+  <String id="34207">Rheinländischer Kreuzer</String>
+  <String id="34208">Rheinländischer Kreuzer</String>
+  <String id="34209">Rheinländischer Kreuzer</String>
+  <String id="34210">Kusari-Zerstörer</String>
+  <String id="34211">Kusari-Zerstörer</String>
+  <String id="34212">Rockford</String>
+  <String id="34213">Wilhelm</String>
+  <String id="34214">Schlachtschiff Gneisenau</String>
+  <String id="34215">Starten Sie ins All</String>
+  <String id="34216">Benutzen Sie die markierte Handelsroute</String>
+  <String id="34217">Docken Sie an Harajuku an</String>
+  <String id="34218">Verfolgen Sie Rockford</String>
+  <String id="34219">Verfolgen Sie Rockford</String>
+  <String id="34220">Verfolgen Sie Rockford</String>
+  <String id="34221">Verfolgen Sie Rockford</String>
+  <String id="34222">Fliegen Sie zum markierten Sprungtor</String>
+  <String id="34223">Benutzen Sie das markierte Sprungtor</String>
+  <String id="34224">Fliegen Sie zum Wegpunkt</String>
+  <String id="34225">Fliegen Sie zum Wegpunkt</String>
+  <String id="34226">Fliegen Sie zum Wegpunkt</String>
+  <String id="34227">Vernichten Sie die rheinländischen Schiffe</String>
+  <String id="34228">Fliegen Sie zum Wegpunkt</String>
+  <String id="34229">Fliegen Sie zum Wegpunkt</String>
+  <String id="34230">Benutzen Sie das markierte Sprungtor</String>
+  <String id="34231">Fliegen Sie zum Wegpunkt</String>
+  <String id="34232">Zerstören Sie die Forschungscontainer</String>
+  <String id="34233">Vernichten Sie das rheinländische Flaggschiff</String>
+  <String id="34234">Docken Sie am Schlachtschiff Musashi an</String>
+  <String id="34235">Nehmen Sie das Artefakt an Bord</String>
+  <String id="34236">Fliegen Sie zum Wegpunkt</String>
+  <String id="34237">Fliegen Sie zum Wegpunkt</String>
+  <String id="34238">Benutzen Sie das markierte Sprungtor</String>
+  <String id="34239">Benutzen Sie die markierte Handelsroute</String>
+  <String id="34240">Landen Sie auf dem Planeten Sprague</String>
+  <String id="34241">Mission 11</String>
+  <String id="34242">AUFTRAG:
+Dem Orden helfen, Rockford auszuschalten.
+
+SCHWIERIGKEITSGRAD:
+Riskant.
+
+BELOHNUNG:
+Vollständige Wiederherstellung Ihres Rufs.</String>
+  <String id="34243">Kym</String>
+  <String id="34244">Lambda 1</String>
+  <String id="34245">Lambda 2</String>
+  <String id="34246">Lambda 3</String>
+  <String id="34247">Edison Trent</String>
+  <String id="34248">Rheinländischer Kreuzer</String>
+  <String id="34249">Rheinländischer Kreuzer</String>
+  <String id="34250">Rheinländischer Kreuzer</String>
+  <String id="34251">Rheinländischer Kreuzer</String>
+  <String id="34252">Kusari-Zerstörer</String>
+  <String id="34253">Kusari-Zerstörer</String>
+  <String id="34254">Kusari-Zerstörer</String>
+  <String id="34255">Kusari-Zerstörer</String>
+  <String id="34256">Rheinländischer Kreuzer</String>
+  <String id="34257">Rheinländischer Kreuzer</String>
+  <String id="34258">Rheinländischer Kreuzer</String>
+  <String id="34259">Kusari-Zerstörer</String>
+  <String id="34260">Kusari-Zerstörer</String>
+  <String id="34261">Rockford</String>
+  <String id="34262">Wilhelm</String>
+  <String id="34263">Schlachtschiff Gneisenau</String>
+  <String id="34264">Nomadenschlüssel</String>
+  <String id="34265">Pionierschiff Kohaya</String>
+  <String id="34266">Pionierschiff Shuinsen</String>
+  <String id="34267">Pionierschiff Ural</String>
+  <String id="34268">Fort Bush</String>
+  <String id="34269">Fort Jefferson</String>
+  <String id="34270">Fort Alamo</String>
+  <String id="34271">Fort Starmer</String>
+  <String id="34272">Fort Ross</String>
+  <String id="34273">Fort Knox</String>
+  <String id="34274">Zähler</String>
+  <String id="34275">Zähler</String>
+  <String id="34276">EMP der Osiris</String>
+  <String id="34277">Schlachtschiff Logos</String>
+  <String id="34278">Schlachtschiff Osiris</String>
+  <String id="34279">Schildgenerator der Logos</String>
+  <String id="34280">Schildgenerator der Logos</String>
+  <String id="34281">Brücke der Logos</String>
+  <String id="34282">Brücke der Logos</String>
+  <String id="34283">Reaktor der Logos</String>
+  <String id="34284">Schlachtschiff Mutsu</String>
+  <String id="34285">Schlachtschiff Connecticut</String>
+  <String id="34286">Zerstörer Amagi</String>
+  <String id="34287">Zerstörer Kongo</String>
+  <String id="34288">Kreuzer Omaha</String>
+  <String id="34289">Kreuzer Delaware</String>
+  <String id="34290">Kreuzer Utah</String>
+  <String id="34291">Schlachtschiff Nagato</String>
+  <String id="34292">Schlachtschiff Kawachi</String>
+  <String id="34293">Schlachtschiff Vermont</String>
+  <String id="34294">Schlachtschiff Yamato</String>
+  <String id="34295">Schlachtschiff Tosa</String>
+  <String id="34296">Schlachtschiff Ise</String>
+  <String id="34297">Zerstörer Katori</String>
+  <String id="34298">Zerstörer Shikishima</String>
+  <String id="34299">Zerstörer Fuji</String>
+  <String id="34300">Zerstörer Chin Yen</String>
+  <String id="34301">Kreuzer Tennessee</String>
+  <String id="34302">Kreuzer Montana</String>
+  <String id="34303">Schlachtschiff Osiris</String>
+  <String id="34304">Schlachtschiff Nebukadnezar</String>
+  <String id="34305">Schlachtschiff Brahma</String>
+  <String id="34306">Schlachtschiff Caduceus</String>
+  <String id="34307">Schlachtschiff Vigilant</String>
+  <String id="34308">Schlachtschiff Ganesha</String>
+  <String id="34309">Schlachtschiff Ikarus</String>
+  <String id="34310">Schlachtschiff Artaxerxes</String>
+  <String id="34311">Schlachtschiff Hammer</String>
+  <String id="34312">Schlachtschiff Oregon</String>
+  <String id="34313">Schlachtschiff Kentucky</String>
+  <String id="34314">Schlachtschiff Cincinnati</String>
+  <String id="34315">Schlachtschiff Rio Grande</String>
+  <String id="34316">Gepanzerter Transporter</String>
+  <String id="34317">Gepanzerter Transporter</String>
+  <String id="34318">Starten Sie ins All</String>
+  <String id="34319">Fliegen Sie zum markierten Sprungtor</String>
+  <String id="34320">Benutzen Sie das markierte Sprungtor</String>
+  <String id="34321">Fliegen Sie zum Wegpunkt</String>
+  <String id="34322">Fliegen Sie zum Wegpunkt</String>
+  <String id="34323">Zerstören Sie die Pionierschiffe</String>
+  <String id="34324">Fliegen Sie zum Wegpunkt</String>
+  <String id="34325">Fliegen Sie zum Wegpunkt</String>
+  <String id="34326">Fliegen Sie zum Wegpunkt</String>
+  <String id="34327">Fliegen Sie zum Wegpunkt</String>
+  <String id="34328">Fliegen Sie zum Wegpunkt</String>
+  <String id="34329">Fliegen Sie zum Wegpunkt</String>
+  <String id="34330">Zerstören Sie die Antriebe der Kusari-Schlachtschiffe</String>
+  <String id="34331">Fliegen Sie in die Kugel der Station Enterprise</String>
+  <String id="34332">Fliegen Sie zum Wegpunkt</String>
+  <String id="34333">Fliegen Sie zum Wegpunkt</String>
+  <String id="34334">Fliegen Sie zum Wegpunkt</String>
+  <String id="34335">Erreichen Sie die Logos</String>
+  <String id="34336">Warten Sie auf die Ankunft der Osiris</String>
+  <String id="34337">Zerstören Sie den Schildgenerator der Logos</String>
+  <String id="34338">Zerstören Sie die Kommandobrücke der Logos</String>
+  <String id="34339">Zerstören Sie den Reaktor der Logos</String>
+  <String id="34340">Schützen Sie das Landungsschiff</String>
+  <String id="34341">Warten Sie, bis Yamamoto gefangen genommen wurde</String>
+  <String id="34342">Warten Sie, bis Yamamoto an Bord der Osiris ist</String>
+  <String id="34343">Docken Sie am Schlachtschiff Osiris an</String>
+  <String id="34344">Mission 12</String>
+  <String id="34345">AUFTRAG:
+Die Station Enterprise und das ASF-Hauptquartier vor der Zerstörung bewahren.
+
+SCHWIERIGKEITSGRAD:
+Die Menschheit retten.
+
+Belohnung:
+Überleben.</String>
+  <String id="34346">Hatcher</String>
+  <String id="34347">Darcy</String>
+  <String id="34348">Alaric</String>
+  <String id="34349">Schlachtschiff Mutsu</String>
+  <String id="34350">Schlachtschiff Connecticut</String>
+  <String id="34351">Zerstörer Amagi</String>
+  <String id="34352">Zerstörer Kongo</String>
+  <String id="34353">Kreuzer Omaha</String>
+  <String id="34354">Kreuzer Delaware</String>
+  <String id="34355">Kreuzer Utah</String>
+  <String id="34356">Schlachtschiff Nagato</String>
+  <String id="34357">Schlachtschiff Kawachi</String>
+  <String id="34358">Schlachtschiff Vermont</String>
+  <String id="34359">Schlachtschiff Yamato</String>
+  <String id="34360">Schlachtschiff Tosa</String>
+  <String id="34361">Schlachtschiff Ise</String>
+  <String id="34362">Zerstörer Katori</String>
+  <String id="34363">Zerstörer Shikishima</String>
+  <String id="34364">Zerstörer Fuji</String>
+  <String id="34365">Zerstörer Chin Yen</String>
+  <String id="34366">Kreuzer Tennessee</String>
+  <String id="34367">Kreuzer Montana</String>
+  <String id="34368">Schlachtschiff Osiris</String>
+  <String id="34369">Schlachtschiff Nebukadnezar</String>
+  <String id="34370">Schlachtschiff Brahma</String>
+  <String id="34371">Schlachtschiff Caduceus</String>
+  <String id="34372">Schlachtschiff Vigilant</String>
+  <String id="34373">Schlachtschiff Ganesha</String>
+  <String id="34374">Schlachtschiff Ikarus</String>
+  <String id="34375">Schlachtschiff Artaxerxes</String>
+  <String id="34376">Schlachtschiff Hammer</String>
+  <String id="34377">Schlachtschiff Oregon</String>
+  <String id="34378">Schlachtschiff Kentucky</String>
+  <String id="34379">Schlachtschiff Cincinnati</String>
+  <String id="34380">Schlachtschiff Rio Grande</String>
+  <String id="34381">Gepanzerter Transporter</String>
+  <String id="34382">Gepanzerter Transporter</String>
+  <String id="34383">Test</String>
+  <String id="34384">Test</String>
+  <String id="34385">Test</String>
+  <String id="34386">Test</String>
+  <String id="34387">Test</String>
+  <String id="34388">Test</String>
+  <String id="34389">Test</String>
+  <String id="34390">Test</String>
+  <String id="34391">Test</String>
+  <String id="34392">Generator</String>
+  <String id="34393">Generator</String>
+  <String id="34394">Generator</String>
+  <String id="34395">Generator</String>
+  <String id="34396">Generator</String>
+  <String id="34397">Generator</String>
+  <String id="34398">Generator</String>
+  <String id="34399">Generator</String>
+  <String id="34400">Generator</String>
+  <String id="34401">Generator</String>
+  <String id="34402">Generator</String>
+  <String id="34403">Generator</String>
+  <String id="34404">Generator</String>
+  <String id="34405">Generator</String>
+  <String id="34406">Generator</String>
+  <String id="34407">Generator</String>
+  <String id="34408">Generator</String>
+  <String id="34409">Generator</String>
+  <String id="34410">Generator</String>
+  <String id="34411">Generator</String>
+  <String id="34412">Generator</String>
+  <String id="34413">Generator</String>
+  <String id="34414">Ausgang</String>
+  <String id="34415">Kryg</String>
+  <String id="34416">Kryg</String>
+  <String id="34417">Kryg</String>
+  <String id="34418">Kryg</String>
+  <String id="34419">Kryg</String>
+  <String id="34420">Einschlag!</String>
+  <String id="34421">Generator</String>
+  <String id="34422">Generator</String>
+  <String id="34423">Generator</String>
+  <String id="34424">Geschützplattform</String>
+  <String id="34425">Geschützplattform</String>
+  <String id="34426">Geschützplattform</String>
+  <String id="34427">Geschützplattform</String>
+  <String id="34428">Geschützplattform</String>
+  <String id="34429">Geschützplattform</String>
+  <String id="34430">Geschützplattform</String>
+  <String id="34431">Geschützplattform</String>
+  <String id="34432">Geschützplattform</String>
+  <String id="34433">Geschützplattform</String>
+  <String id="34434">Geschützplattform</String>
+  <String id="34435">Geschützplattform</String>
+  <String id="34436">Geschützplattform</String>
+  <String id="34437">Geschützplattform</String>
+  <String id="34438">Geschützplattform</String>
+  <String id="34439">Geschützplattform</String>
+  <String id="34440">Geschützplattform</String>
+  <String id="34441">Geschützplattform</String>
+  <String id="34442">Geschützplattform</String>
+  <String id="34443">Geschützplattform</String>
+  <String id="34444">Geschützplattform</String>
+  <String id="34445">Geschützplattform</String>
+  <String id="34446">Geschützplattform</String>
+  <String id="34447">Geschützplattform</String>
+  <String id="34448">Geschützplattform</String>
+  <String id="34449">Geschützplattform</String>
+  <String id="34450">Geschützplattform</String>
+  <String id="34451">Geschützplattform</String>
+  <String id="34452">Geschützplattform</String>
+  <String id="34453">Geschützplattform</String>
+  <String id="34454">Geschützplattform</String>
+  <String id="34455">Schlachtschiff Osiris</String>
+  <String id="34456">Schlachtschiff Osiris</String>
+  <String id="34457">Energiestrom der Sphäre</String>
+  <String id="34458">Energiestrom der Sphäre</String>
+  <String id="34459">Schlachtschiff der Nomaden</String>
+  <String id="34460">Schlachtschiff der Nomaden</String>
+  <String id="34461">Schlachtschiff der Nomaden</String>
+  <String id="34462">Schlachtschiff der Nomaden</String>
+  <String id="34463">Schlachtschiff der Nomaden</String>
+  <String id="34464">Container mit Energiekern</String>
+  <String id="34465">Wand der Sphäre</String>
+  <String id="34466">Wand der Sphäre</String>
+  <String id="34467">Wand der Sphäre</String>
+  <String id="34468">Wand der Sphäre</String>
+  <String id="34469">Schlachtschiff Osiris</String>
+  <String id="34470">Nomadenkeim</String>
+  <String id="34471">Nomadenkeim</String>
+  <String id="34472">Nomadenkeim</String>
+  <String id="34473">Nomadenkeim</String>
+  <String id="34474">Nomadenkeim</String>
+  <String id="34475">Nomadenkeim</String>
+  <String id="34476">Nomadenkeim</String>
+  <String id="34477">Nomadenkeim</String>
+  <String id="34478">Nomadenkeim</String>
+  <String id="34479">Nomadenkeim</String>
+  <String id="34480">Nomadenkeim</String>
+  <String id="34481">Nomadenkeim</String>
+  <String id="34482">Nomadenkeim</String>
+  <String id="34483">Nomadenkeim</String>
+  <String id="34484">Nomadenkeim</String>
+  <String id="34485">Nomadenkeim</String>
+  <String id="34486">Nomadenkeim</String>
+  <String id="34487">Nomadenkeim</String>
+  <String id="34488">Nomadenkeim</String>
+  <String id="34489">Nomadenkeim</String>
+  <String id="34490">Nomadenkeim</String>
+  <String id="34491">Nomadenkeim</String>
+  <String id="34492">Nomadenkeim</String>
+  <String id="34493">Nomadenkeim</String>
+  <String id="34494">Nomadenkeim</String>
+  <String id="34495">Nomadenkeim</String>
+  <String id="34496">Nomadenkeim</String>
+  <String id="34497">Nomadenkeim</String>
+  <String id="34498">Nomadenkeim</String>
+  <String id="34499">Nomadenkeim</String>
+  <String id="34500">Nomadenkeim</String>
+  <String id="34501">Nomadenkeim</String>
+  <String id="34502">Nomadenkeim</String>
+  <String id="34503">Nomadenkeim</String>
+  <String id="34504">Nomadenkeim</String>
+  <String id="34505">Nomadenkeim</String>
+  <String id="34506">Nomadenkeim</String>
+  <String id="34507">Nomadenkeim</String>
+  <String id="34508">Nomadenkeim</String>
+  <String id="34509">Nomadenkeim</String>
+  <String id="34510">Nomadenkeim</String>
+  <String id="34511">Nomadenkeim</String>
+  <String id="34512">Nomadenkeim</String>
+  <String id="34513">Nomadenkeim</String>
+  <String id="34514">Nomadenkeim</String>
+  <String id="34515">Nomadenkeim</String>
+  <String id="34516">Nomadenkeim</String>
+  <String id="34517">Nomadenkeim</String>
+  <String id="34518">Nomadenkeim</String>
+  <String id="34519">Nomadenkeim</String>
+  <String id="34520">Nomadenkeim</String>
+  <String id="34521">Nomadenkeim</String>
+  <String id="34522">Nomadenkeim</String>
+  <String id="34523">Nomadenkeim</String>
+  <String id="34524">Nomadenkeim</String>
+  <String id="34525">Nomadenkeim</String>
+  <String id="34526">Nomadenkeim</String>
+  <String id="34527">Nomadenkeim</String>
+  <String id="34528">Nomadenkeim</String>
+  <String id="34529">Nomadenkeim</String>
+  <String id="34530">Nomadenkeim</String>
+  <String id="34531">Nomadenkeim</String>
+  <String id="34532">Nomadenkeim</String>
+  <String id="34533">Nomadenkeim</String>
+  <String id="34534">Nomadenkeim</String>
+  <String id="34535">Nomadenkeim</String>
+  <String id="34536">Nomadenkeim</String>
+  <String id="34537">Nomadenkeim</String>
+  <String id="34538">Nomadenkeim</String>
+  <String id="34539">Nomadenkeim</String>
+  <String id="34540">Tunnelschott</String>
+  <String id="34541">Tunnelschott</String>
+  <String id="34542">Tunnelschott</String>
+  <String id="34543">Tunnelschott</String>
+  <String id="34544">Tunnelschott</String>
+  <String id="34545">Tunnelschott</String>
+  <String id="34546">Tunnelschott</String>
+  <String id="34547">Tunnelschott</String>
+  <String id="34548">Asteroid</String>
+  <String id="34549">Asteroid</String>
+  <String id="34550">Kryg</String>
+  <String id="34551">Schlachtschiff der Nomaden</String>
+  <String id="34552">Schlachtschiff der Nomaden</String>
+  <String id="34553">Schlachtschiff der Nomaden</String>
+  <String id="34554">Schlachtschiff der Nomaden</String>
+  <String id="34555">Schlachtschiff der Nomaden</String>
+  <String id="34556">Schlachtschiff der Nomaden</String>
+  <String id="34557">Schlachtschiff der Nomaden</String>
+  <String id="34558">Schlachtschiff der Nomaden</String>
+  <String id="34559">Schlachtschiff der Nomaden</String>
+  <String id="34560">Schwarzes Loch</String>
+  <String id="34561">Beutekiste</String>
+  <String id="34562">Nomadenwucherung</String>
+  <String id="34563">Nomadenwucherung</String>
+  <String id="34564">Nomadenwucherung</String>
+  <String id="34565">Generator</String>
+  <String id="34566">Generator</String>
+  <String id="34567">Generator</String>
+  <String id="34568">Generator</String>
+  <String id="34569">Generator</String>
+  <String id="34570">Generator</String>
+  <String id="34571">Generator</String>
+  <String id="34572">Geschützplattform</String>
+  <String id="34573">Geschützplattform</String>
+  <String id="34574">Geschützplattform</String>
+  <String id="34575">Geschützplattform</String>
+  <String id="34576">Geschützplattform</String>
+  <String id="34577">Geschützplattform</String>
+  <String id="34578">Geschützplattform</String>
+  <String id="34579">Geschützplattform</String>
+  <String id="34580">Geschützplattform</String>
+  <String id="34581">Geschützplattform</String>
+  <String id="34582">Geschützplattform</String>
+  <String id="34583">Geschützplattform</String>
+  <String id="34584">Schlachtschiff Missouri</String>
+  <String id="34585">Schuss</String>
+  <String id="34586">Schlachtschiff Osiris</String>
+  <String id="34587">Starten Sie ins All</String>
+  <String id="34588">Fliegen Sie zum Wegpunkt</String>
+  <String id="34589">Fliegen Sie zum Wegpunkt</String>
+  <String id="34590">Zerstören Sie die Generatoren der Laseranlage</String>
+  <String id="34591">Fliegen Sie zum Wegpunkt</String>
+  <String id="34592">Fliegen Sie zum Wegpunkt</String>
+  <String id="34593">Fliegen Sie zum Wegpunkt</String>
+  <String id="34594">Fliegen Sie zum Wegpunkt</String>
+  <String id="34595">Fliegen Sie zum Wegpunkt</String>
+  <String id="34596">Fliegen Sie zum Wegpunkt</String>
+  <String id="34597">Fliegen Sie zum Wegpunkt</String>
+  <String id="34598">Fliegen Sie zum Wegpunkt</String>
+  <String id="34599">Fliegen Sie zum Wegpunkt</String>
+  <String id="34600">Fliegen Sie zum Wegpunkt</String>
+  <String id="34601">Zerstören Sie den Energiestrom</String>
+  <String id="34602">Zerstören Sie den Energiestrom</String>
+  <String id="34603">Fliegen Sie zum Wegpunkt</String>
+  <String id="34604">Fliegen Sie zum Wegpunkt</String>
+  <String id="34605">Zerstören Sie den Container des Energiekerns</String>
+  <String id="34606">Nehmen Sie den Energiekern an Bord</String>
+  <String id="34607">Fliegen Sie zum Wegpunkt</String>
+  <String id="34608">Fliegen Sie zum Wegpunkt</String>
+  <String id="34609">Docken Sie an der Osiris an</String>
+  <String id="34610">Fliegen Sie zum Wegpunkt</String>
+  <String id="34611">Fliegen Sie zum Wegpunkt</String>
+  <String id="34612">Fliegen Sie zum Wegpunkt</String>
+  <String id="34613">Fliegen Sie zum Wegpunkt</String>
+  <String id="34614">Fliegen Sie zum Wegpunkt</String>
+  <String id="34615">Fliegen Sie zum Wegpunkt</String>
+  <String id="34616">Fliegen Sie zum Wegpunkt</String>
+  <String id="34617">Fliegen Sie zum Wegpunkt</String>
+  <String id="34618">Fliegen Sie zum Wegpunkt</String>
+  <String id="34619">Fliegen Sie zum Wegpunkt</String>
+  <String id="34620">Fliegen Sie zum Wegpunkt</String>
+  <String id="34621">Fliegen Sie zum Wegpunkt</String>
+  <String id="34622">Fliegen Sie zum Wegpunkt</String>
+  <String id="34623">Fliegen Sie zum Wegpunkt</String>
+  <String id="34624">Fliegen Sie zum Wegpunkt</String>
+  <String id="34625">Fliegen Sie zum Wegpunkt</String>
+  <String id="34626">Fliegen Sie zum Wegpunkt</String>
+  <String id="34627">Fliegen Sie zum Wegpunkt</String>
+  <String id="34628">Fliegen Sie zum Wegpunkt</String>
+  <String id="34629">Fliegen Sie zum Wegpunkt</String>
+  <String id="34630">Fliegen Sie zum Wegpunkt</String>
+  <String id="34631">Fliegen Sie zum Wegpunkt</String>
+  <String id="34632">Fliegen Sie zum Wegpunkt</String>
+  <String id="34633">Fliegen Sie zum Wegpunkt</String>
+  <String id="34634">Fliegen Sie zum Wegpunkt</String>
+  <String id="34635">Fliegen Sie zum Wegpunkt</String>
+  <String id="34636">Fliegen Sie zum Wegpunkt</String>
+  <String id="34637">Zerstören Sie das Schott</String>
+  <String id="34638">Zerstören Sie das Schott</String>
+  <String id="34639">Zerstören Sie den Keim</String>
+  <String id="34640">Zerstören Sie das Schott</String>
+  <String id="34641">Zerstören Sie das Schott</String>
+  <String id="34642">Zerstören Sie das Schott</String>
+  <String id="34643">Zerstören Sie das Schott</String>
+  <String id="34644">Zerstören Sie das Schott</String>
+  <String id="34645">Zerstören Sie das Schott</String>
+  <String id="34646">Vernichten Sie die Nomadenjäger</String>
+  <String id="34647">Zerstören Sie den Keim</String>
+  <String id="34648">Nehmen Sie den Energiekern an Bord</String>
+  <String id="34649">Fliegen Sie ins Schwarze Loch</String>
+  <String id="34650">Sammeln Sie hier Nanobots und Schildbatterien ein</String>
+  <String id="34651">Fliegen Sie zum Kryg</String>
+  <String id="34652">Verteidigen Sie sich!</String>
+  <String id="34653">Gewinnen Sie Energie aus dem Schwarzen Loch</String>
+  <String id="34654">Zerstören Sie die Nomadenwucherungen auf dem Kryg</String>
+  <String id="34655">Verlassen Sie das Innere des Kryg</String>
+  <String id="34656">Mission 13</String>
+  <String id="34657">AUFTRAG:
+Rockfords Pläne in der Sphäre vereiteln.
+
+SCHWIERIGKEITSGRAD:
+Die Menschheit retten.
+
+BELOHNUNG:
+Überleben.</String>
+  <String id="34658">Mission abgeschlossen</String>
+  <String id="34659">Sie haben die Hauptkampagne von The Nomad Legacy abgeschlossen! Ihr Auftrag ist damit aber noch lange nicht zu Ende. Wie geht es weiter? Das steht noch in den Sternen!
+
+Ein geheimnisvoller Retter hat unseren Helden aufgelesen. Bald wird er erfahren, was sich draußen abgespielt hat, während er im Schwarzen Loch war. Und das war eine ganze Menge. Ihnen ist es ergangen wie den Reisenden auf Millers Planet. Seit Ihrem Flug ins Schwarze Loch sind in der Außenwelt zehn Jahre vergangen!
+
+Möchten Sie wissen, wie es unserem Helden ergeht und welche Abenteuer ihn noch erwarten? Dann unterstützen Sie das Projekt! Wie das geht, erfahren Sie auf unserer Website und im Launcher. Den Löwenanteil der Arbeit hat ein einziger Mensch geleistet. In diesem Projekt steckt unglaublich viel Mühe, und der Autor hofft, dass Ihre Unterstützung ihm den nötigen Ansporn zum Weitermachen gibt.
+
+Sie können Ihre Reise vorerst in den Kernwelten von Sirius fortsetzen. Die äußeren Welten und die Nomadenwelten sind zurzeit leider gesperrt. An ihnen wird noch gearbeitet, und es gäbe dort bisher wenig zu erleben. Bis zu den nächsten Updates können Sie die Kernwelten erkunden und Ihr Schiff weiter aufrüsten. Guten Flug!</String>
+  <String id="34660">Energie des Schwarzen Lochs sammeln</String>
+  <String id="34661">Greifen Sie die Energieballungen an und sammeln Sie das freigesetzte Konzentrat ein. Damit laden Sie den Energiekern der Nomaden mit der Energie des Schwarzen Lochs auf.</String>
+  <String id="34662">Energie des Schwarzen Lochs</String>
+  <String id="34663">Energieballung</String>
+  <String id="34664">Energieballung</String>
+  <String id="34665">Energieballung</String>
+  <String id="34666">Energieballung</String>
+  <String id="34667">Energieballung</String>
+  <String id="34668">Energieballung</String>
+  <String id="34669">Energieballung</String>
+  <String id="34670">Energieballung</String>
+  <String id="34671">Energieballung</String>
+  <String id="34672">Energieballung</String>
+  <String id="34673">Energieballung</String>
+  <String id="34674">Energieballung</String>
+  <String id="34675">Energieballung</String>
+  <String id="34676">Energieballung</String>
+  <String id="34677">Energieballung</String>
+  <String id="34678">Energieballung</String>
+  <String id="34679">Energieballung</String>
+  <String id="34680">Energieballung</String>
+  <String id="34681">Energieballung</String>
+  <String id="34682">Energieballung</String>
+  <String id="34683">Energieballung</String>
+  <String id="34684">Energieballung</String>
+  <String id="34685">Energieballung</String>
+  <String id="34686">Energieballung</String>
+  <String id="34687">Energieballung</String>
+  <String id="34688">Energieballung</String>
+  <String id="34689">Energieballung</String>
+  <String id="34690">Energieballung</String>
+  <String id="34691">Energieballung</String>
+  <String id="34692">Energieballung</String>
+  <String id="34693">Energieballung</String>
+  <String id="34694">Energieballung</String>
+  <String id="34695">Energieballung</String>
+  <String id="34696">Energieballung</String>
+  <String id="34697">Hatcher</String>
+  <String id="34698">Darcy</String>
+  <String id="34699">Alaric</String>
+  <String id="34700">Alpha 1</String>
+  <String id="34701">Alpha 2</String>
+  <String id="34702">Alpha 3</String>
+  <String id="34703">Alpha 4</String>
+  <String id="34704">Alpha 5</String>
+  <String id="34705">Edison Trent</String>
+  <String id="34706">Kryg</String>
+  <String id="34707">Kryg</String>
+  <String id="34708">Schlachtschiff Missouri</String>
+  <String id="34709">Schuss</String>
+  <String id="34710">Schlachtschiff Osiris</String>
+  <String id="33331">Mission 1. Berlin, Außenposten Brandenburg</String>
+  <String id="32000">Mission 1. Sigma-13, Gasförderanlage Magdeburg</String>
+  <String id="33332">Mission 1. Sigma-8, Asteroidenfeld</String>
+  <String id="32100">Mission 1. Planet Berlin</String>
+  <String id="33333">Mission 2. Omega-15, Schrottsammler</String>
+  <String id="33334">Mission 2. Omega-15, Treffen mit den Vollstreckern</String>
+  <String id="33335">Mission 2. Omega-15, Sturm auf die Korsarenbasis</String>
+  <String id="32200">Mission 2. Bismarck, Schlachtschiff Scharnhorst</String>
+  <String id="33336">Mission 3. Anflug auf Königsberg</String>
+  <String id="33337">Mission 3. Schild von Königsberg zerstört</String>
+  <String id="32300">Mission 3. Sigma-8, Station Starke</String>
+  <String id="33338">Mission 4. Berlin, Station Köln</String>
+  <String id="33339">Mission 4. Sigma-8, Sprungloch nach Forbes</String>
+  <String id="32400">Mission 4. München, Planet Nortorf</String>
+  <String id="33340">Mission 5. Forbes, Schmugglerlager</String>
+  <String id="33341">Mission 5. Sigma-17, Transporter Omega-9</String>
+  <String id="33342">Mission 5. Sigma-17, Explosion der Forschungsstation</String>
+  <String id="33343">Mission 5. Sigma-17, Schlachtschiff Griffin</String>
+  <String id="32500">Mission 5. Planet Forbes</String>
+  <String id="33344">Mission 6. Anflug auf die Sphäre</String>
+  <String id="33345">Mission 6. Sphäre, hinter der ersten Schleuse</String>
+  <String id="33346">Mission 6. Sphäre, Nomadengebiet</String>
+  <String id="33347">Mission 6. Kern der Sphäre</String>
+  <String id="33348">Mission 6. Labor</String>
+  <String id="32600">Mission 6. New York, Planet Pittsburgh</String>
+  <String id="33349">Mission 7. Malta, Bill Ironside aufgespürt</String>
+  <String id="33350">Mission 7. Omikron Minor, vor dem Sabotageakt</String>
+  <String id="33351">Mission 7. Omikron Minor, Abfangen des Transporters</String>
+  <String id="32700">Mission 7. Malta, Freihafen Trinidad</String>
+  <String id="33352">Mission 8. Liberty-Patrouille</String>
+  <String id="32800">Mission 8. Planet Avalon</String>
+  <String id="33353">Mission 9. Sirius, Jägerpatrouille</String>
+  <String id="33354">Mission 9. Sirius, Kanonenbootpatrouille</String>
+  <String id="33355">Mission 9. Sirius, Zerstörer</String>
+  <String id="32900">Mission 9. Omega-3, Station Yokohama</String>
+  <String id="33356">Mission 10. Xenos, im Hauptnebel</String>
+  <String id="33357">Mission 10. Xenos, nahe der Basis</String>
+  <String id="33000">Mission 10. Xenos-System, Schlachtschiff Musashi</String>
+  <String id="33358">Mission 11. Ordenshauptquartier, Schlacht bei Station Babylon</String>
+  <String id="33359">Mission 11. Station Wien, Rockford stiehlt die Artefakte</String>
+  <String id="33100">Mission 11. Omega-7, Schlachtschiff Musashi</String>
+  <String id="33360">Mission 12. ASF-Hauptquartier, Schlacht im Sektor Fort Bush</String>
+  <String id="33361">Mission 12. Prometheus, Ausschaltung des Schlachtschiffs Logos</String>
+  <String id="33200">Mission 12. Sirius, Planet Sprague</String>
+  <String id="33362">Mission 13. Sphäre, der Kryg erwacht zum Leben</String>
+  <String id="33363">Mission 13. Omega-13, Kokon</String>
+  <String id="33364">Mission 13. Omega-13, zweiter Kokon</String>
+  <String id="33365">Mission 13. Omega-13, nach dem zweiten Kokon</String>
+  <String id="33366">Mission 13. Schwarzes Loch</String>
+  <String id="33300">Mission 13. Schlachtschiff Osiris, nahe der Sphäre</String>
+  <String id="45001">*PERSÖNLICHER EINTRAG:
+Zeit für ein Logbuch! Ist gerade schwer in Mode unter Freelancern. Draußen im All kann’s einem jederzeit das Schiff unterm Hintern wegsprengen. Wenn dann einer die Blackbox findet, liegt mein Logbuch gleich daneben. Hat er was zu lesen und von mir bleibt wenigstens was übrig. Also, versuchen wir’s mal mit dem Schreiben. Wenn ich schon mein ganzes Leben umkremple, kann ich gleich damit anfangen. Ich warte sowieso gerade darauf, an Bord des Transporters zu dürfen.</String>
+  <String id="45002">*PERSÖNLICHER EINTRAG:
+Vielleicht gehört in so ein Logbuch erst mal die Vorgeschichte. Ehrlich gesagt komm ich mir manchmal vor wie in einer Parallelwelt. Du schuftest wie ein Esel, siehst all die Namen und Gesichter und fragst dich, ob in einer anderen Welt nicht alles ein bisschen anders gelaufen ist … Ich zum Beispiel heiße Edison Trent. Meine werte Frau Mama, die ich übrigens nie zu Gesicht bekommen hab, hat mich nach einem Helden aus irgendeinem vergessenen Krieg benannt. Für uns war das lange ein Märchen. Es war einmal, vor 50 Jahren, ein gewisser Edison Trent. Der hatte eine Freundin namens Juni, und King hielt den beiden den Rücken frei. Da denkt sich bei uns zu Hause jemand, der Kleine da sieht ja aus wie der Held auf den Bildern. Zack, schon hieß ich wie er. Vor- und Nachname. Dummerweise seh ich dem Kerl wirklich ähnlich. Deshalb die ewigen Verwechslungen. Erst gucken sie zweimal hin, dann fragen sie doch noch. „Sind Sie etwa DER Trent?“ Tja. Leider nein. Wär ich’s gern? Und ob!</String>
+  <String id="45003">*PERSÖNLICHER EINTRAG:
+Mein erster Anlauf als Freelancer ist das hier nicht. Wo ich so rumgekommen bin, hat sich früher oder später fast jeder den Freelancern angeschlossen. Mein Kumpel Alaric und ich sind gleich auf die Flugschule gegangen. Er hat schneller Karriere gemacht. Fliegen konnten wir eigentlich beide ganz gut. Bloß hatte ich Pech. Einmal die Ladung verloren, schon war ich hoch verschuldet. Also bin ich auf Kalifornien hängen geblieben und hab zugesehen, wie ich das Geld zusammenkratze. Zuletzt hab ich für den Barkeeper hier geschuftet. Kleine Aufträge, mies bezahlt, aber es kam regelmäßig was rein. Jetzt bin ich endlich schuldenfrei und kann’s noch mal versuchen. Wie aufs Stichwort meldet sich Alaric wieder. Er hätte da einen interessanten Job. Das glaub ich ihm aufs Wort. Der arbeitet doch für sein Leben gern für alle möglichen Geheimdienste. Diesmal dürfte sich die Sache lohnen. Immerhin hat er mir ein Schiff versprochen. Nichts Besonderes. Aber Hauptsache, ich hab wieder was zum Fliegen.</String>
+  <String id="45004">*PERSÖNLICHER EINTRAG:
+So ein Charterflug ist schon ein Genuss. Neben mir saßen ein paar ziemlich undurchsichtige Gestalten, die zum Himmel gestunken haben. Was die so an Geschäften besprochen haben, roch auch nicht viel besser. Hoffentlich waren’s bloß Schmuggler und keine Kumpane von der Dixie-Bande. Ist jedenfalls alles gut gegangen. Keine Piraten, die uns abgefangen hätten. Nicht mal die Polizei hat uns kontrolliert.</String>
+  <String id="45005">*PERSÖNLICHER EINTRAG:
+Magdeburg. Was für ein Kaff. Wie hält man’s hier bloß aus? Zum Glück bin ich gleich wieder weg. Alaric wollte in der Bar auf mich warten. Mal sehen, was er für einen Job für mich hat.</String>
+  <String id="45006">*PERSÖNLICHER EINTRAG:
+Alaric ist heute verdächtig großzügig. Hat mir doch tatsächlich seine alte Rostlaube geschenkt, von der er mir schon vor Ewigkeiten erzählt hat. Auf dem Kahn ist früher sein Onkel durch die Gegend geschippert. Der nannte das Ding „Gran Torino“. Weiß der Geier, warum. Damals war’s schon eine Schrottkiste. Und heute erst … Aber Antrieb und Generator scheinen zu laufen. Fliegen wird sie also. Mal sehen, ob ich gleich was austausche. Vielleicht erst mal einen stärkeren Nachbrenner einbauen, um dem lahmen Antrieb ein bisschen auf die Sprünge zu helfen. Wenn ich’s mit dem Museumsstück bis Berlin schaffe, kann ich mich verdammt glücklich schätzen.</String>
+  <String id="45007">*PERSÖNLICHER EINTRAG:
+Sigma-13. Alles im grünen Bereich. Keine Piraten, die Handelsrouten funktionieren, die Sprungtore lassen sich aktivieren. Aber beim Einflug ins System Berlin war plötzlich Schluss mit lustig. Hier läuft irgendein Antiterroreinsatz. Jeder wird von oben bis unten durchleuchtet. Ich hab zwar eine weiße Weste, aber wohl ist mir dabei trotzdem nicht. Nachher hängen die mir irgendwas an. Dann beweis denen mal, dass du kein Dromedar von der Himalaja-Station bist.</String>
+  <String id="45008">*PERSÖNLICHER EINTRAG:
+Da wären sie ja, die Terroristen! Ziemlich ruppige Truppe. Haben aus irgendeinem Grund einen ganzen Kreuzer in die Luft gejagt. Und das Kommando hat ausgerechnet einer von hier. Wozu der wohl den ganzen Zirkus veranstaltet? Auf dem Kreuzer saßen doch garantiert seine eigenen Landsleute in Uniform. Wenn er sich damit eine Beförderung verdienen will, kann er lange auf ein Dankeschön warten. Der hat wohl noch einiges mehr vor.</String>
+  <String id="45009">*PERSÖNLICHER EINTRAG:
+Wir haben die beiden Vögel gefunden, die wir bis Bismarck eskortieren sollen. Scheinen ganz in Ordnung zu sein. Zwei ganz gewöhnliche Händler. Der Ältere stottert wohl ein bisschen. Merkt man aber kaum. Viel hab ich von Berlin selbst nicht gesehen. Ein riesiger Industrieplanet. Die Preise sollte ich mir merken. Vielleicht lohnt es sich ja, hier mal ein paar Industriegüter einzukaufen und sie anderswo mit Gewinn zu verscherbeln.</String>
+  <String id="45010">*PERSÖNLICHER EINTRAG:
+Wir haben uns mit unseren beiden Schützlingen über diesen Terroristen Dietrich unterhalten. Schlauer bin ich jetzt auch nicht. Für einen Oppositionspolitiker geht der Mann ganz schön rabiat zur Sache. Aber wenn man mich schon bittet, mich aus der hiesigen Politik rauszuhalten, bitte schön. Viel mehr Sorgen macht mir, dass die Korsaren inzwischen seelenruhig so tief ins rheinländische Kerngebiet vordringen. Das verheißt nichts Gutes.</String>
+  <String id="45011">*PERSÖNLICHER EINTRAG:
+Unsere beiden Schützlinge haben sie doch nicht mehr alle. Wir schlagen vor, die Handelsroute zu nehmen. Da ist es sicher, oder wir können wenigstens schnell Hilfe rufen. Und die fliegen mitten in die Asteroiden! Entweder verschweigen die uns so einiges über ihre Fracht, oder sie wissen ganz genau, dass ihnen auf dem Weg nach Starke jemand auflauert. Der Witz ist, bei den Asteroiden hat auch schon jemand auf sie gewartet. Das gab eine ordentliche Keilerei, und der Außenposten war verdammt weit weg. Wir haben uns die Kerle dann doch vom Hals geschafft. Dabei dachte ich die ganze Zeit, wenn ich jetzt auch nur einmal huste, brennt mir der Generator endgültig durch. Hat aber gehalten. Weiter geht’s.</String>
+  <String id="45012">*PERSÖNLICHER EINTRAG:
+Hab gerade eine Nachricht von Alaric gekriegt. Er meint, das wär eine blöde Idee von mir gewesen, ausgerechnet Lutz zur Polizei zu schicken, um Verstärkung zu holen. Seh ich anders. Sein Schiff macht zwar viel mehr her als meins, aber der Kerl kann ums Verrecken nicht fliegen. Ich hatte eher Angst, dass er noch jemanden rammt oder dass sie ihn schneller abfackeln als mich. Bei Adelmar mach ich mir da weniger Sorgen. Der hat wenigstens Panzerung. Das Schlimmste haben wir wohl hinter uns. Hoff ich. Von jetzt an wimmelt’s hier bestimmt von Polizei. Da wird uns doch keiner mehr am helllichten Tag überfallen. Es sei denn, die Kumpels von diesem Terroristen tauchen wieder auf.</String>
+  <String id="45013">*PERSÖNLICHER EINTRAG:
+Konvoi abgeliefert. In der Bar auf Bismarck haben wir noch ein bisschen zusammengesessen. Bezahlt haben sie uns ganz ordentlich. Was die wohl geladen hatten? Nur mein Schiff hat dem Herrn Lutz nicht gefallen. Soll er doch erst mal lernen, mit seinem eigenen zu fliegen! Ausgerechnet der hat was zu meckern. Alaric hat allerdings recht. Mit meinem alten Kahn ist auch nicht viel los. Bloß nicht vergessen, dass ich jetzt schon Teile aufrüsten kann. Der Generator ist zu schwach? Bau ich eben einen stärkeren ein. Geht beim Schild genauso. Muss ich ausprobieren. Eins muss ich mir aber hinter die Ohren schreiben. Das Wichtigste am Schiff ist der Generator. Häng ich an ein schwaches Modell einen Spitzenantrieb oder einen erstklassigen Schild, komm ich mit der ganzen Pracht nicht weit. Also schön aufpassen, was ich mir da einbaue. Wobei, von den Piraten hab ich doch ein paar Geräte erbeutet. Vielleicht passt davon ja was in meine Kiste. Muss das Zeug nur vorher reparieren lassen.</String>
+  <String id="45014">*PERSÖNLICHER EINTRAG:
+Ich flieg so friedlich vor mich hin, da krieg ich eine seltsame Textnachricht von einem noch seltsameren Kerl namens Wilhelm. Will mir an Bord eines rheinländischen Schlachtschiffs einen Job anbieten. Wohl einer vom Militär. Und das Militär zahlt gut.</String>
+  <String id="45015">*PERSÖNLICHER EINTRAG:
+Dieser Wilhelm ist ein richtiger Zauberkünstler. Spinnt seine Intrigen und lässt auch noch die Nachricht von meinem Handcomputer verschwinden. Der Auftrag klingt allerdings einfach. Ich soll irgendwo irgendwas finden und es Wilhelm bringen. Was und wo, weiß ein Informant. Mein Beitrag besteht offenbar darin, dass mir keine rheinländischen Schulterklappen aus der Jacke gucken. Krieg ich hin.</String>
+  <String id="45016">*PERSÖNLICHER EINTRAG:
+Eine Bergarbeiterkolonie. Dann bin ich heute eben Bergmann. Auf solchen Basen muss man sich den Zugang immer erst verdienen. Solange du kein Stück Platin aus einem Asteroiden geholt hast, kriegst du keine Landeerlaubnis. Ist halb so wild. Ein Stück vom Asteroiden abschlagen. Zeigt das HUD an, dass es der richtige ist, so lange weitermachen, bis das Platin rauskommt. Dann kann man direkt am Bergbauschiff andocken. Ich kapier immer noch nicht, wozu das gut sein soll. Wahrscheinlich eine Art Mutprobe. Die wollen da eben nicht jeden reinlassen. Und das ist überall so. Bei den Gasförderern, bei den Schrottverwertern, immer dasselbe Spiel. Hacken macht mehr Spaß. Da knackt man ein Bedienfeld, indem man die Blöcke der richtigen Farbe aktiviert. Am einfachsten find ich immer noch die Schlüsselsuche im Minenfeld. Kaum einer weiß, dass das HUD den Schlüssel am Wrack anzeigt. Einfach aus der Ferne scannen, mit T die Objekte durchschalten, den Jäger mit dem blauen Bauteil suchen und hinfliegen. Schlüssel einsammeln, fertig. Schon darf man auf der Basis landen. Es soll ja ganz Verwegene geben, die jedes einzelne Wrack persönlich abklappern. In den Nachrichten kam mal was von einer Bande Raubgräber, die sich bei der Arbeit auf Minen in die Luft gesprengt hat. Eine Schweigeminute für die unerschrockenen Abenteurer.</String>
+  <String id="45017">*PERSÖNLICHER EINTRAG:
+Ein Bilderbuchnerd. Kommt nie vor die Tür und hat immer seinen Laptop dabei. Das ist also unser Jacobo. Scheint tatsächlich der Informant zu sein. Der Name Wilhelm hat jedenfalls Wunder gewirkt. Hat gleich seine sieben Sachen gepackt und will mir jetzt zeigen, welche Jägerwracks wir suchen. Wir starten.</String>
+  <String id="45018">*PERSÖNLICHER EINTRAG:
+Als Jacobo meinte, Wilhelm säße am liebsten weit weg und ließe andere die Drecksarbeit machen, hab ich mir nicht viel dabei gedacht. Aber das war vielleicht eine Drecksarbeit! Bis über beide Ohren in der Wagenschmiere, denn da haben uns die Schrottsammler erwartet. Viele. Verdammt viele. Hab sie trotzdem alle auseinandergenommen. Wir haben das richtige Schiff gefunden, und ich bring Wilhelm jetzt die Blackbox. Jacobo hat übrigens gefragt, ob er meine Nummer behalten darf, falls er mal einen Job für mich hat. Klingt vielversprechend. So knüpft man Kontakte!</String>
+  <String id="45019">*PERSÖNLICHER EINTRAG:
+Als ich ankam, hatte Wilhelm schon groß aufgefahren. Ein ganzer Verband rheinländischer Kriegsschiffe, einsatzbereit. Und tatsächlich haben sie auf meiner Blackbox was gefunden. Wilhelm hat mich gefragt, ob ich mitmachen will. Erst hab ich gezögert … Aber dann … die Kontakte! Helf ich heute aus, krieg ich’s morgen doppelt zurück. Also flieg ich mit. Mal sehen, was die Rheinländer in Aktion so draufhaben.</String>
+  <String id="45020">*PERSÖNLICHER EINTRAG:
+Wir haben ein paar Lager hochgenommen. Ein ganzer Haufen Korsaren ist in alle Richtungen davongestoben. Die kleinen Fische haben wir abgefangen, der Frachter ist uns durch die Lappen gegangen. Schöner Mist, könnte man meinen. Aber Wilhelm ist nicht auf den Kopf gefallen. Hat dem Frachter einen Aufklärer hinterhergeschickt. Der ist drangeblieben und hat tatsächlich eine Basis aufgespürt. „Eine Basis! Ich seh eine Basis!“, hat der Rheinländer ins Funkgerät gebrüllt. Wir sind alle los, um ihm den Rücken zu stärken.</String>
+  <String id="45021">*PERSÖNLICHER EINTRAG:
+Die Korsaren haben hier wirklich eine beachtliche Basis. Rundherum Geschützplattformen, und ich durfte die Dinger ausschalten. Jede Menge Gegner, dazu die schwer gepanzerten Plattformen mit ihren mächtigen Geschütztürmen. Irgendwie haben wir’s geschafft. Dann haben Wilhelms Leute ihre Torpedos losgeschickt und die Basis zum Teufel gejagt. Die Korsaren lassen die Leute in diesem System jetzt erst mal in Ruhe. Damit wäre mein Auftrag eigentlich erledigt. Aber Wilhelm hat mich gebeten, noch mal auf die Scharnhorst zu kommen. Warum sollte ich so eine Einladung ausschlagen?</String>
+  <String id="45022">*PERSÖNLICHER EINTRAG:
+Auf der Scharnhorst hat uns ein waschechter rheinländischer Admiral empfangen. Reichmann. Ein ganz hohes Tier. Glatze, Neuralnetz direkt am Kopf. Wahrscheinlich verteilt er darüber pausenlos Befehle an seine Admiralität. War die Liebenswürdigkeit in Person und hat Wilhelm zum Schluss sogar angewiesen, mein Honorar zu verdoppeln. Ein Schatz, dieser Admiral! Kontakte zahlen sich eben aus. Wenn das so weitergeht, bin ich bald vom einfachen Freelancer in Rheinland zum Generalfeldmarschall aufgestiegen. Warum eigentlich nicht? Wer steht hier für den Feldmarschall an? Keiner? Erster!</String>
+  <String id="45023">*PERSÖNLICHER EINTRAG:
+Wilhelm hat sich wieder gemeldet. Hat einen Auftrag für mich, diesmal an einem ungewöhnlichen Ort. Station Starke im System Sigma-8. Da haben sie wohl was Interessantes vor.</String>
+  <String id="45024">*PERSÖNLICHER EINTRAG:
+Wilhelm hat mich mit dem örtlichen Oberkommisskopf bekannt gemacht. Hassler heißt er. Sie haben Dietrich aufgespürt und wollen ihm jetzt die Bude stürmen. Eine verlassene Station in einem System namens Königsberg. Nie gehört. Die Ruinen der Station Regensburg kenn ich dagegen vom Hörensagen. Da hatten die Rheinländer mal einen Heidenspaß mit Kusari. Königsberg hat nur leider keiner in die Luft gejagt, und jetzt hat sich Dietrich da eingenistet. Wir sollen ihn ausräuchern.</String>
+  <String id="45025">*PERSÖNLICHER EINTRAG:
+Hier ist ja eine ganze rheinländische Flotte aufmarschiert! Sogar ein Schlachtschiff ist dabei. Alle Achtung, die ziehen das im großen Stil auf. Hassler und ich bilden einen mobilen Sabotagetrupp. Wir sollen die Station lahmlegen, bevor die Hauptstreitmacht eintrifft. Wenn ich’s mir recht überlege, ist das ein verdammt gefährlicher Job. Hoffentlich haben sie sich den Freelancer nicht als Kanonenfutter bestellt. Obwohl … wann war das eigentlich je anders?</String>
+  <String id="45026">*PERSÖNLICHER EINTRAG:
+Hassler hat da so ein interessantes Gerät. Damit hat er das Sprungloch nach Königsberg geöffnet. Wüsste gern, wo er das herhat. Wär doch witzig, wenn das ausgerechnet die Fracht wäre, die wir damals mit Adelmar eskortiert haben. Wäre allerdings ein ziemlicher Zufall. So ein Ding könnte ich später selbst ganz gut gebrauchen.</String>
+  <String id="45027">*PERSÖNLICHER EINTRAG:
+Da ist es also, Königsberg. Schon beim Einflug mussten wir uns mit der Systemverteidigung anlegen. Jetzt wissen sie, dass wir da sind, und laden den Schild auf. Der ist vielleicht riesig! Wozu brauchen die so ein Ding? Da passt eine ganze Kriegsflotte drunter und ein paar Handelsflotten mit Nachschub noch dazu. Vermutlich ist das genau der Sinn der Sache. Die Größe ist allerdings auch seine Schwäche. Am Anfang ist der Schild noch so dünn, dass wir seine Generatoren angreifen können. Ich flieg zum ersten. Die zweite Marodeurstaffel hat sich auf den Weg zum anderen gemacht. Gleich wird’s ungemütlich für Dietrich.</String>
+  <String id="45028">*PERSÖNLICHER EINTRAG:
+Den ersten Generator haben wir erwischt. Aber Dietrich ist wohl doch nicht so leicht zu … Ach, der Kerl war schon immer ein durchgeknallter Ränkeschmied. Hat uns reingelegt und die zweite Staffel abgeschossen. Dem Funkverkehr nach zu urteilen waren er und Hassler mal dicke Freunde. Zum Glück denkt Hassler gar nicht daran, die Seiten zu wechseln. Also erledigen wir jetzt die Arbeit der Marodeure. Da wartet bestimmt ein ganzer Schwarm Korsaren und Dietrichs Leute auf uns. Die kriegen wir auch noch klein.</String>
+  <String id="45029">*PERSÖNLICHER EINTRAG:
+Der Generator ist hin! Und da sind auch schon Wilhelm und Reichmann. Während der Schild nachließ, haben wir noch die Korsaren aufgemischt. Dann ging die große Flucht los. Die ganze Garnison von Königsberg ist in alle Richtungen davongestoben. Dietrich auch. Ich soll dem Terrorfritzen hinterher. Auf einmal geht der voll in die Eisen, dreht um und greift uns an. Der Frachter aus seiner Staffel fliegt einfach weiter. Sehr merkwürdig. Aber erst mal muss ich Dietrich loswerden. Der hat irgendeinen Supermegawunderschild, der immer eine Weile hält. Den muss ich irgendwie knacken. Solange Dietrich verwundbar ist, kann ich auch die Anbauten seines Schiffs beschädigen. Schieß ich ihm den Heckspoiler weg, ist er den Geschützturm und den Minenwerfer auf einen Schlag los. Dann hab ich mit ihm leichteres Spiel. Mal versuchen.</String>
+  <String id="45030">*PERSÖNLICHER EINTRAG:
+Das war’s mit Dietrich! Hat ihm doch nichts genützt, sein hochgelobtes Schutzsystem. Reichmann war allerdings alles andere als begeistert, dass uns der Frachter entwischt ist. Hassler hat eins aufs Dach gekriegt und jetzt jagen wir alle dem Frachter hinterher. Ich glaub kaum, dass das was wird. Wir haben uns ewig mit Dietrich aufgehalten, und keiner hatte sich überlegt, wie man den Frachter abfangen könnte. Hätte man aber mal sollen!</String>
+  <String id="45031">*PERSÖNLICHER EINTRAG:
+Hab ich’s doch gewusst. Der Frachter ist über alle Berge. Wir fliegen jetzt zu einer Basis hier im System. Ja, geradewegs zu den Piraten. Hassler muss wirklich die allerbesten Beziehungen haben, wenn selbst die Piraten vor ihm kuschen.</String>
+  <String id="45032">*PERSÖNLICHER EINTRAG:
+So viel zum Thema Kontakte. Auftrag erledigt, Dietrich tot. Eigentlich könnte ich mich jetzt als Held feiern lassen. Stattdessen wollen sie mir wegen dieses Frachters nicht mal das volle Honorar zahlen. Ein paar Kröten haben sie mir hingeworfen. Hassler will sich drum kümmern. Soll er auch. Sieht nämlich ganz so aus, als hätten sie mich schon wieder übers Ohr gehauen. Ehrlich gesagt trau ich diesen reizenden, liebenswürdigen Admirälen kein Stück mehr. Ich sollte mal Alaric anfunken und mir einen interessanteren Job besorgen. Ob das mit der großen Karriere in Rheinland noch was wird?</String>
+  <String id="45033">*PERSÖNLICHER EINTRAG:
+Nachricht von Jacobo. Er braucht dringend Hilfe. Sitzt auf irgendeinem Planeten im System München. Ich mach mich auf den Weg. Der klang richtig aufgeregt. Ungewöhnlich für ihn.</String>
+  <String id="45034">*PERSÖNLICHER EINTRAG:
+Jetzt weiß ich, was Jacobo so nervös macht. Die Behörden lassen ihn überwachen. Als ich in die Bar kam, wimmelte es da von rheinländischem Militär. Hab Jacobo trotzdem gefunden. Er hat mich regelrecht angefleht, ihm aus Rheinland rauszuhelfen und ein paar wichtige Dokumente abzuliefern. Hab mich breitschlagen lassen. Er hat mir eine Belohnung versprochen, und den Jungen hängen lassen wollte ich auch nicht. Hoffentlich schlüpfen wir irgendwie an den Patrouillen vorbei.</String>
+  <String id="45035">*PERSÖNLICHER EINTRAG:
+Jacobo muss lebensmüde sein. Er hat sich eine Dromedar gekauft! Gut, ich versteh ja, wie er darauf kommt. Sein altes Schiff kannte inzwischen jeder, und das hier ist ein ganz unauffälliger Transporter. Aber hätte er sich nicht wenigstens einen Jäger kaufen können?</String>
+  <String id="45036">*PERSÖNLICHER EINTRAG:
+Jetzt hat unser letztes Stündlein geschlagen. Statt nach Kusari zu fliegen, hat uns Jacobo in seiner grenzenlosen Weisheit schnurstracks nach Rheinland geführt. Klar, am Sprungtor nach Honshu hätten sie uns abfangen können. Ich hätte ihn überreden sollen, ein Sprungloch zu suchen. So haben sie uns schon kurz nach dem Einflug in Bismarck geschnappt. Jetzt bringt uns ein gewisser Kreitmaier direkt zur Station Köln. Hoffentlich nicht aufs Schafott. Mich wundert allerdings gar nichts mehr.</String>
+  <String id="45037">*PERSÖNLICHER EINTRAG:
+Doch, aufs Schafott! Zum Glück kamen Hassler und Alaric angeflogen und haben unsere Bewacher ausgeschaltet. Schade nur um die gute alte Wotan. Das Schlachtschiff mussten wir auch noch zerlegen. Hab ewig gebraucht, bis ich wusste, wohin ich schießen musste. Ohne die Markierung im HUD wär ich wohl heute noch dabei.</String>
+  <String id="45038">*PERSÖNLICHER EINTRAG:
+Wir sind fast aus Bismarck raus. Unterwegs hat Hassler von einer Verschwörung erzählt. Alle, die bei der Geheimoperation in Königsberg dabei waren, sollen verhaftet oder abgefangen werden. Hassler hat davon Wind bekommen und Alaric ausfindig gemacht. Als die beiden erfuhren, dass sie mich bei Köln finden würden, sind sie hingeflogen. Keine Minute zu früh. Sonst hätten sie bloß noch meine Blackbox und dieses Logbuch suchen können!</String>
+  <String id="45039">*PERSÖNLICHER EINTRAG:
+Hinterhalt! In Sigma-8 hat schon ein ganzer Verband auf uns gewartet, allen voran ein ausgewachsener rheinländischer Kreuzer! Den müssen wir jetzt loswerden. Haben wir damals sogar auf der Flugschule gelernt. Gezielt die Schwachstellen angreifen. Bug, Geschütztürme, Antrieb. Dann ist so ein Kreuzer schnell außer Gefecht. Die Stellen sind im HUD markiert. Oft ist es einfacher, sie direkt als Ziel auszuwählen. Dann fliegen sogar die Raketen dahin, wo sie hin sollen!</String>
+  <String id="45040">*PERSÖNLICHER EINTRAG:
+Der Kreuzer ist erledigt. Wir hatten uns schon fast freigekämpft, da haben die Rheinländer Jacobo erwischt. Ich wusste doch, dass die Dromedar ein löchriger Kahn ist! Traurig, das sagen zu müssen, aber es war gut, dass Jacobo eine Kopie der Dokumente auf meinem Bordcomputer hinterlegt hat. Hassler hat bei der Nachricht verdächtig schnell geschaltet. Glaubt er etwa, das sind die Papiere von Dietrichs Frachter? Möglich wär’s. Jedenfalls gibt’s jetzt kein Zurück mehr. Bleib ich hier, schnappt mich das Militär. Also ab nach Liberty. Je schneller, desto besser.</String>
+  <String id="45041">*PERSÖNLICHER EINTRAG:
+Wir sind in Forbes. Unterwegs kamen uns noch die Korsaren in die Quere. Dann hat Hassler mit seinem lustigen Spielzeug ein Sprungloch geöffnet und uns nach Liberty geschickt. Seltsam, dass er selbst nicht mitkommen wollte. Hoffentlich geht’s gut für ihn aus. Ist jetzt allerdings seine Sache. In Forbes hat sich die Empfängerin von Jacobos Daten gemeldet. Eine gewisse Hatcher. Lädt uns zu einem Rendezvous in der Bar auf dem Planeten Forbes ein. Wer könnte da Nein sagen?</String>
+  <String id="45042">*PERSÖNLICHER EINTRAG:
+So leid es mir um Jacobo tut, der Flug hat sich gelohnt. Rheinland ist weit weg, ich bin halbwegs in Sicherheit und für die Überfahrt haben Alaric und ich ordentlich kassiert. Ich war richtig zufrieden. Bis ich Alaric gefragt hab, warum er so selig grinst. Diese Hatcher arbeitet für den hiesigen Geheimdienst! Wieder so eine Strippenzieherin wie Wilhelm. Typisch mein Glück. Gerade der Hölle entkommen, endlich könnte man in Ruhe leben, da klebt einem schon das nächste Intrigengenie an den Fersen. Alaric schwört allerdings, Hatchers Geheimdienst sei ganz besonders geheim. Ob das was mit dem Orden aus den Abenteuern des Edison Trent zu tun hat? Überall hieß es doch, die goldenen Zeiten des Ordens seien vorbei. Übrig wäre nur der Name in den alten Geschichten. Oder steckt mehr dahinter? Wird sich zeigen.</String>
+  <String id="45043">*PERSÖNLICHER EINTRAG:
+Hatcher hat sich wieder gemeldet. Die Dokumente seien Gold wert. Bloß sind ihre Leute offenbar zu blöd, um alles zu kapieren. Ich soll jetzt einen besonders schlauen Wissenschaftler auftreiben, der aus dem Zeug schlau wird. Immerhin weiß ich inzwischen, für wen sie arbeitet. Für den Sicherheitsdienst der Allianz, die ASF. Nicht mal für den Sicherheitsdienst von Liberty. Vielleicht hat der Orden ja doch die Finger im Spiel? Mal sehen. Hatcher behauptet, mit ihrem ASF-Ausweis stünden mir im Ernstfall alle Türen offen. Und solange ich keine Terroristen abknallen muss, klingt der Auftrag einfach und verlockend. Ich probier’s.</String>
+  <String id="45044">*PERSÖNLICHER EINTRAG:
+Erster Haken. Station Detroit, wo ich andocken soll, ist dicht. Keine Chance. Hab Alaric um Rat gefragt. Ich soll doch mal bei den Piraten nach einem Schlüssel fragen. Also auf zum Lager Montgomery. Eine ausgesprochen üble Spelunke. Wenn einer was weiß, dann da.</String>
+  <String id="45045">*PERSÖNLICHER EINTRAG:
+Auf Montgomery hab ich einen Junkie aufgetrieben, der sich mit diesen ganzen Schlüsseln auskennt. Hab ihm erzählt, ich hätte auf Detroit einen Beutel Stoff liegen lassen und müsste jetzt irgendwie durch die Kontrollen, um wieder ranzukommen. Der gute Mann hat mir freundlicherweise die Koordinaten vom Lager seiner Kumpane überlassen. Schon viel einfacher. Fragt sich nur, wie bissig die Kumpane sind.</String>
+  <String id="45046">*PERSÖNLICHER EINTRAG:
+Sehr bissig! Offenbar hat ihr Freund der Junkie ihnen nicht zum ersten Mal so ein Ei gelegt. Über meinen Besuch waren sie jedenfalls wenig erfreut. Da tauchte Hatcher höchstpersönlich auf und bot an, mir die Piraten vom Hals zu schaffen. Ich muss aber noch an den Schlüssel. Hier ist ein Schmugglerlager. Damit es seinen Inhalt rausrückt, muss ich erst die Tore aufkriegen. Also unten die drei Lagerhallen abschießen, zum Kern reinfliegen und den in die Luft jagen. Hilft ja nichts. An die Arbeit.</String>
+  <String id="45047">*PERSÖNLICHER EINTRAG:
+Kern gesprengt! Schlüssel in der Tasche. Hatcher und ich sind unterwegs nach Detroit. Ich würd sagen, die Eignungsprüfung hab ich bestanden. Meinen kleinen Wink hat sie zwar nicht verstanden, aber die Dame ist bestimmt überarbeitet. Jetzt nur noch den Wissenschaftler finden und ihn zu den Dokumenten bringen. Dann kann er die nach Herzenslust unters Mikroskop legen.</String>
+  <String id="45048">*PERSÖNLICHER EINTRAG:
+Das ASF-Abzeichen funktioniert ja wirklich! Der Barkeeper hier hat sich erst gewunden wie ein Aal. Ein Blick aufs Abzeichen, schon hat er mir alles über Professor Mandrake erzählt. Der Professor lebt auf der Station Clark in Sigma-17. Gleich im Nachbarsystem. Also Hatcher unter den Arm geklemmt und los!</String>
+  <String id="45049">*PERSÖNLICHER EINTRAG:
+Schon wieder dieses Déjà-vu. Gleich läuft mir noch ein ganzes Rudel schwarzer Katzen über den Weg. Station Clark ist dicht! Da brauchen wir also auch eine Zugangsberechtigung. Gerade kam ein Funkspruch von einem Transporter. Ist ganz in der Nähe in einen Hinterhalt geraten. Wir fliegen ihm zu Hilfe. Ob er uns auf Clark reinbringen kann, weiß ich nicht. Aber den Mann müssen wir so oder so da rausholen!</String>
+  <String id="45050">*PERSÖNLICHER EINTRAG:
+Bingo! Der Transporter hilft uns gern beim Andocken. Jetzt müssen wir ihn bloß bis Clark bringen. Kontakte, Hilfsbereitschaft und gute Manieren wirken eben Wunder. Man muss nicht immer gleich den Säbel schwingen.</String>
+  <String id="45051">*PERSÖNLICHER EINTRAG:
+Ich hab keine Ahnung, was hier los ist. Der Transporter hat offenbar das Falsche geliefert, und die Station ist zum Teufel gegangen! Überall fliegen Trümmer herum, und in den Trümmern stecken die Rettungskapseln fest. Hoffentlich hat Mandrake es noch in eine geschafft! Im Grunde ganz einfach. Wrackteile beschießen, Kapseln freilegen und ab in den Frachtraum damit. Ich finde, wir sollten versuchen, alle Wissenschaftler zu retten. Mandrake ist schließlich nicht der Einzige da draußen.</String>
+  <String id="45052">*PERSÖNLICHER EINTRAG:
+Jetzt weiß ich, warum Hatcher sich wegen der Interessenkonflikte in Liberty Sorgen gemacht hat. Die wollten uns abfangen und mich verhaften! Klar, dass es der Sicherheitsdienst der Allianz ist. In Liberty schert sich kein Mensch um den Laden! Wenn sie sich hier wie Fußabtreter behandeln lassen, haben sie wohl kaum was mit dem Orden zu tun. Und allen Nomadengöttern sei Dank, ausgerechnet die Rheinländer haben mich gerettet. Gerade als sie mir die Handschellen anlegen wollten, enttarnten sich ringsum rheinländische Schiffe, wild entschlossen, mich umzulegen. Aber auch für die Piloten aus Liberty war ich ein zu dicker Fisch, um mich einfach herzugeben. Während wir uns mit den Rheinländern rumschlugen, kriegte der hiesige Commander Tilton einen Anruf von ganz oben. Die ASF hat also doch was zu melden. Hatcher wollte, dass ich schleunigst vom Schlachtfeld verschwinde, bevor Tilton es sich anders überlegt. Da waren wir uns völlig einig.</String>
+  <String id="45053">*PERSÖNLICHER EINTRAG:
+Und die ASF hat doch was mit dem Orden zu tun! Ein Überbleibsel davon, könnte man sagen. Nach dem heutigen Tag würd ich eher sagen, ein kläglicher Rest. Selbst die Geheimdienste in Rheinland haben anscheinend mehr zu melden als die ASF in Liberty. Trotzdem drehen die da irgendein Ding mit Nomaden, Artefakten und anderem außerirdischem Kram. Verstanden hab ich bisher rein gar nichts, aber bezahlt wurde ich. Wieder mal der Beweis, dass an den Geschichten über meinen Namensvetter was dran ist. Eigentlich eine schöne Sache. Ich hätte nur nie gedacht, wie schnell man bei solchen Abenteuern draufgehen kann.</String>
+  <String id="45054">*PERSÖNLICHER EINTRAG:
+Hatcher hat sich wieder gemeldet. Scheint, als hätten sie das mit ihren Wissenschaftlern geklärt. Sie hat mich auf den Planeten Pittsburgh im System Manhattan bestellt.</String>
+  <String id="45055">*PERSÖNLICHER EINTRAG:
+In der Bar auf Pittsburgh saß neben Hatcher auch Alaric. Hatcher will mit uns eine gewisse Sphäre dichtmachen, bevor die Rheinländer dort mit den Außerirdischen irgendwas richtig Gefährliches anstellen. Ich bin geneigt, ihr recht zu geben. Schließlich hat uns damals auch eine rheinländische Expedition den Ärger mit den Nomaden eingebrockt. Klingt bisher ganz vernünftig.</String>
+  <String id="45056">*PERSÖNLICHER EINTRAG:
+Hatcher lügt wirklich wie gedruckt. Erst sollten wir nur ein bisschen Türsteher spielen, jetzt hat sie die Platte gewechselt und wir spielen schon wieder Shinobi und Meuchelmörder. Und diesmal reicht es nicht, einfach jemanden abzumurksen. Ich soll mir auch noch eine saugefährliche Tarnvorrichtung ans Schiff schrauben, mich an Horden von Rheinländern vorbeischleichen und dann weiß der Teufel wo reinkriechen, um weiß der Teufel wen umzulegen. Alaric hält das für ein Bombengeschäft. Ich finde, wir stecken schon viel zu tief drin. Wollte eigentlich meine Sachen packen, aber Alaric zuliebe wart ich noch damit. Außerdem hat uns Hatcher schon so viele Geheimnisse verraten, dass es ohnehin nur noch vorwärtsgeht. Sie hat uns eine geradezu unanständige Summe angeboten. Ob ich davon je was zu sehen kriege, ist eine andere Frage.</String>
+  <String id="45057">*PERSÖNLICHER EINTRAG:
+Wir sind in einem verdammt unheimlichen System gelandet. Laut den Daten, die Hatcher Alaric geschickt hat, sollen wir in eine seltsame Sphäre aus außerirdischen Würfeln. Sieht aus wie das Grab eines Pharaos auf der alten Erde. Da ist die Pyramide, da der Gang zur Grabkammer. Bloß steht diesmal ein Haufen Rheinländer vor dem Eingang Wache. Hatcher hat uns für die kniffligen Stellen Einsatzpläne mitgegeben. Ich kann natürlich auch auf eigene Faust durch. Hier zum Beispiel fliegen Patrouillen. Einfach denen aus dem Weg gehen, dann kommt man problemlos durch. Insgesamt sind’s fünf. Eine in der Sphäre, zwei an der Hamburger Werft und zwei im Zugangstunnel.</String>
+  <String id="45058">*PERSÖNLICHER EINTRAG:
+Wir sind durch den Tunnel. Ein schauriger Ort. Bei diesen gewaltigen Standbildern läuft’s einem stellenweise eiskalt den Rücken runter. Wir haben das rheinländische Labor gefunden, aber erst muss Professor Rotterman dran glauben. Bis zu dem ist es noch ein ganzes Stück. Das ist mein Part. Alaric überlegt sich derweil, wie wir durch die Schilde ins Labor kommen.</String>
+  <String id="45059">*PERSÖNLICHER EINTRAG:
+Jetzt darf ich endlich den Helden spielen. Nomaden! Jede Menge Nomaden. Schwirren um so einen Keim herum. Und wegen dieses blöden Keims lässt mich die Abwehr hier nicht weiter. Das hat mir gerade noch gefehlt. Ich kann natürlich mit dem Kopf durch die Wand und die Nomadenschiffe alle abschießen. Oder ich halt mich an den Einsatzplan. Da unten ist ein Generator. Wenn ich den zerstöre, kriegen die Nomaden ordentlich was ab. Muss bloß aufpassen, dass mich die Entladung nicht selbst erwischt. Und dran denken, dass der Keim Nomadenschiffe produziert. Je schneller ich ihn loswerde, desto weniger Nomaden hab ich am Hals.</String>
+  <String id="45060">*PERSÖNLICHER EINTRAG:
+Der Keim ist erledigt. Weiter geht’s. Der Durchgang ist frei und müsste mich direkt ans Ziel bringen. Was wohl im Kern der Sphäre steckt … Laut Hatcher gibt’s dort zwei Außenposten. Im einen hat Rotterman eine kleine Basis, im anderen sitzen seine Assistenten. Sobald ich Rotterman aufscheuche, schicken die garantiert einen Assistenten los, um Hilfe zu holen. Für einen Notruf sind die Wände zu dick. Ich muss also Rotterman abfangen und gleichzeitig verhindern, dass der Assistent zu seinen Leuten durchkommt. Sonst bleibt Alaric und mir keine Zeit, das Labor auszuräumen. Also los. Zur Not hab ich ja noch den Einsatzplan.</String>
+  <String id="45061">*PERSÖNLICHER EINTRAG:
+Auftrag als Meuchelmörder erledigt. Zeit, zu Alaric zurückzufliegen. Im Kern ist jetzt irgendwie Ruhe eingekehrt. Keine Menschenseele … Nur so ein seltsames kugelrundes Ding zwischen all den Laserstrahlen.</String>
+  <String id="45062">*PERSÖNLICHER EINTRAG:
+Wir sind aus dem Labor raus. Alaric hat fix die Sprengladungen angebracht und ich hab die Artefakte eingepackt. Einen seltsamen Schlüssel und das berühmte Buch des Proteus. Wozu der Schlüssel gut ist, weiß ich ja. Der hat uns die Sphäre aufgeschlossen. Aber was wollten die mit dem Buch? Ist jedenfalls ein wertvolles Artefakt, und das Labor haben wir ja gesprengt. Da wollte ich nichts riskieren. Hab lieber alles mitgenommen. Hatcher wird sich freuen.</String>
+  <String id="45063">*PERSÖNLICHER EINTRAG:
+Ich dachte schon, die Mission wäre vorbei. Von wegen! Die Sirenen heulen. Feindliche Torpedokanonenboote im Anflug. Ich muss mir Reiseflugunterbrecher oder sonst irgendwelche Raketen besorgen. Damit lassen sich die Torpedos leicht zur Explosion bringen.</String>
+  <String id="45064">*PERSÖNLICHER EINTRAG:
+Hier stimmt was nicht. Die Torpedos haben wir wohl abgewehrt, aber die Missouri kommt immer noch nicht aus der Sphäre raus. Damit die Artefakte nicht verloren gehen, soll ich jetzt mit der Delta-Staffel auf eigene Faust weiterfliegen.</String>
+  <String id="45065">*PERSÖNLICHER EINTRAG:
+Erwischt … Endstation.</String>
+  <String id="45066">*PERSÖNLICHER EINTRAG:
+Nach langer Funkstille endlich wieder ein Eintrag. Hier hat sich einiges überschlagen. Jetzt hab ich also den sagenhaften Orden kennengelernt. Als Häftling. Dass wir da rausgekommen sind, grenzt an ein Wunder. Aber der Reihe nach. Beim Verlassen des Systems der Sphäre hat uns ein Schlachtschiff namens Nebukadnezar abgefangen. Wir mussten an Bord landen und wanderten in eine Zelle. Dann kam ein gewisser Kapitän Ceed und stellte sich als Doppelagent vor. Hat uns Klamotten gegeben und uns mit meinem Schiff abhauen lassen. Die Artefakte wollte er uns nicht mitgeben. Das hätte ihn den Job gekostet. Immer noch besser als erwartet. Ich dachte schon, da komm ich nie wieder lebend raus. Die Jungs von Delta haben mir dann allerdings die Laune verdorben. Die Belohnung kann ich vergessen und ich bin dermaßen in Ungnade gefallen, dass sie mir in Liberty die Haut abziehen, wenn ich mich da wieder blicken lasse. Ich muss was unternehmen. Die Artefakte zurückholen und Hatcher abliefern. Aber wie? Ich weiß ja nicht mal, wo die Dinger sind. Also nehm ich erst mal Jobs hier an und spar ein bisschen Geld. Schon wieder ein Mordauftrag. Diesmal soll ein gewisser Bill Ironside dran glauben. Wenn ich mich recht erinnere, arbeitet der für eine halbseidene Söldnerfirma aus Liberty. Die zählen dort allerdings selbst zu den Staatsfeinden. Also keine Sorge. Kerl umlegen, Geld kassieren.</String>
+  <String id="45067">*PERSÖNLICHER EINTRAG:
+Hätte ich doch auf die Leute gehört. Barkeepern auf Freihäfen darf man nicht trauen, schon gar nicht in den äußeren Welten. Was ich für diesen Bill Ironside gekriegt hab, ist kaum der Rede wert. Wollte dem Barkeeper gerade die Meinung einprügeln, da meldet sich ein gewisser Rockford. Angeblich von der ASF. Will mir helfen, die Artefakte zurückzuholen. Kann ich dem trauen? Keine Ahnung. Ich hab bloß keine Wahl. So oder gar nicht.</String>
+  <String id="45068">*PERSÖNLICHER EINTRAG:
+Dieser Rockford ist hier wohl ein richtiger Star. Kaum stolper ich in die Bar auf Malta, stehen auch schon die Auftragskiller auf der Matte. Diesmal wollten sie allerdings Rockford ans Leder. Beinahe hätten sie mich gefoltert. Dann kam Rockford, hat die ganze Bande über den Haufen geschossen und meinte nur „Abflug“. Was blieb mir anderes übrig?</String>
+  <String id="45069">*PERSÖNLICHER EINTRAG:
+Hier kommt man echt keine Sekunde mehr zum Verschnaufen. Im Orbit von Malta haben wir eine Staffel des Ordens auseinandergenommen. Dann ging’s weiter nach Omikron Minor. Da hat der Orden laut Rockford die Artefakte versteckt. In Omikron Minor hat er mir ein paar Bomben für einen Sabotageakt auf Tortuga gegeben. Auf der Basis lagern die Dinger nämlich. Seltsame Bomben. Ein irrsinniger Explosionsradius. Ich muss sie ablegen und aus möglichst großer Entfernung zünden. Am besten flieg ich vorher ganz aus der Basis raus, sonst haut’s mich gleich mit weg.</String>
+  <String id="45070">*PERSÖNLICHER EINTRAG:
+Rockford hatte recht. Tortuga hat einen Konvoi losgeschickt, um die Artefakte zur Nachbarbasis zu bringen. Bin gerade noch rechtzeitig gekommen. Aber was für ein hochgezüchteter Transporter! Eine elektromagnetische Kanone und ein Mordsschild. Ich muss dicht an ihm dranbleiben, damit sein Generator überlastet wird. Gefährlich, aber mir bleibt nichts anderes übrig. Flieg ich weg, erholt sich der Generator wieder.</String>
+  <String id="45071">*PERSÖNLICHER EINTRAG:
+Geschafft. Ich hab das Buch des Proteus, Rockford hat den Nomadenschlüssel. Er sagt, er hat gleich hier in der Nähe eine Basis im System Omega-13. Da können wir erst mal durchatmen und uns überlegen, wie wir die Artefakte zur ASF kriegen.</String>
+  <String id="45072">*PERSÖNLICHER EINTRAG:
+Ich lebe wohl noch? Wieder sitz ich vor meinem Logbuch und wundere mich, dass die Geschichte überhaupt weitergeht. Rockford war gar kein Agent der ASF. Irgendwann hat der Kerl einfach beschlossen, mich umzulegen. Da hat sich in allerletzter Sekunde eines der erbeuteten Artefakte von selbst eingeschaltet und mich ans andere Ende des Sirius-Sektors versetzt. Wie das geht? Keine Ahnung. Ich glaub, jetzt bin ich in Bretonia. Da drüben liegt ein Schlachtschiff. Vielleicht ist jemand an Bord, der mir helfen kann.</String>
+  <String id="45073">*PERSÖNLICHER EINTRAG:
+Auf dem Schlachtschiff Prince of Wales hab ich Darcy kennengelernt. Sie will mir helfen, die ASF zu finden, vorausgesetzt, das Buch des Proteus ist echt. Sie kennt auf Avalon einen Trödler, der das prüfen kann. Könnte eigentlich los. Allerdings gibt’s hier auf dem Schlachtschiff ein anderes Schiff zu kaufen. Billig, aber besser als meine jetzige Kiste. Und ohne die Nachwirkungen von diesem merkwürdigen Teleport.</String>
+  <String id="45074">*PERSÖNLICHER EINTRAG:
+Der Trödler versteht wirklich sein Handwerk. Was für eine Sammlung! Am besten fand ich den Maulwurf im Glas und den Kerl mit dem Schild „Elon“. Jedenfalls hat Jabba die Echtheit des Buches bestätigt. Nur hat Darcy seine Reaktion gar nicht gefallen. Wieso denn bloß? Jetzt weiß sie doch, dass ich die Wahrheit gesagt hab.</String>
+  <String id="45075">*PERSÖNLICHER EINTRAG:
+Jetzt weiß ich, was Darcy gestört hat. Draußen im All warteten schon Jabbas Leute auf uns. Wobei, diesmal hatte ich eher den gegenteiligen Eindruck. Es war Darcy ein ausgesprochenes Vergnügen, Jabba Handschellen anzulegen und ihn abführen zu lassen. Wahrscheinlich war er den Behörden hier schon lange ein Dorn im Auge, und ich hab den Vorwand geliefert. Hoffentlich verkaufen sie seine Sammlung nicht in Einzelteilen. Vielleicht machen sie ja ein Museum draus. Oder so was.</String>
+  <String id="45076">*PERSÖNLICHER EINTRAG:
+Anruf von Darcy. Wir treffen uns auf dem Planeten Avalon. Hoffentlich hat sie einen Weg gefunden, mich mit der ASF in Verbindung zu bringen.</String>
+  <String id="45077">*PERSÖNLICHER EINTRAG:
+Hab Darcy in der Bar auf Avalon gefunden. Sie hat mich mit zwei interessanten Persönlichkeiten bekannt gemacht. Prinzessin Caitlin und Admiral Brighton. Seltsame Prinzessin. Man könnte meinen, ihr wär völlig egal, was wir da treiben. Brighton hat mir dagegen erzählt, was die hiesigen Terroristen in einem gesperrten System so anstellen. Und dieses System hat mit dem Orden und mit Außerirdischen zu tun. Deshalb haben sie mich kommen lassen. Ich gelte jetzt offenbar als Experte für den Orden. Wie kommen die denn darauf? Aber wer sagt da schon ab? Die Bezahlung ist erstklassig und läuft nach dem olympischen Prinzip. Dabeisein ist alles. Egal, was wir finden, ich kassiere einen Haufen Geld.</String>
+  <String id="45078">*PERSÖNLICHER EINTRAG:
+Tau-44 hat auf seine ganz eigene Art was Unheimliches. Mit gutem Grund. Von der Terroristenbasis haben wir bloß noch Trümmer gefunden und ein verlassenes Labor. Die haben da einen … Teller untersucht? Einen riesigen fliegenden Unterteller, der wohl ein Nomadennest war. Am Eingang sind Darcy und ich auf eine Patrouille aus Liberty gestoßen. Die haben ohne Vorwarnung das Feuer eröffnet. Dann kam der Befehl, ins Nest einzudringen. Ich war ja schon in der Sphäre und bin einiges gewohnt. Aber das hier ist eine ganz andere Größenordnung. Wenn wir hier auf Nomaden stoßen, dann womöglich auf verdammt viele.</String>
+  <String id="45079">*PERSÖNLICHER EINTRAG:
+Der ganze Einsatz war ein einziger Irrsinn. Erst jetzt beim Abflug von der Osiris komm ich wieder zum Schreiben. Wir sind ins Nest geflogen und haben Tilton gefunden. Der hat uns festgesetzt und sich für Gott gehalten. Ließ vom Kreuzer aus auf den Kern des Nomadennests feuern und löste eine Kettenreaktion aus. Das war’s mit dem Nest, mit Tilton und mit seiner ganzen Bande. Darcy und ich haben die Beine in die Hand genommen und sind gerade so entkommen. Draußen kam’s noch dicker. Da wartete eine ganze Flotte aus Liberty. Brighton kam uns zu Hilfe. Wir wollten die Zerstörung des Nests aufhalten, aber die Kettenreaktion wurde stärker und beschädigte Brightons Schiff. Alle sollten das System verlassen. Brighton blieb an Bord und starb den Heldentod. Darcy war am Boden zerstört. Und es ging noch weiter. Vom großen Knall angelockt tauchte Miss Hatcher auf. Einerseits hatte ich mein Ziel erreicht, die ASF gefunden. Andererseits steckte ich schon wieder in „Handschellen“ und wurde zum Gespräch mit eben dieser ASF eskortiert. Hatcher hat sich sichtlich gefreut, mich wiederzusehen. Noch lieber hätte sie mich erwürgt. Sie brachte uns zum Chef der ASF, zum legendären General King höchstpersönlich. Ja, den gibt’s wirklich, und er leitet heute die ASF. Wie alt mag der sein? Bestimmt an die hundert. Ich hab ihm erzählt, wie ich Rockford begegnet bin und die Artefakte verloren hab. Gerade dachte ich, jetzt lassen sie mich ziehen, da ging auch hier die Intrigenspinnerei los. Mittlerweile ist mir herzlich egal, wer da wem aus welchen politischen Gründen was dreht. Aber dann hieß es, Alaric sei dem Orden in die Hände gefallen und wie üblich könne nur ich ihn rausholen. Die haben mir keine Wahl gelassen. Nächster Halt also der Orden. Da müssen wir uns irgendwie einschleusen. Wie? Keine Ahnung. Hatcher sagt demnächst Bescheid.</String>
+  <String id="45080">*PERSÖNLICHER EINTRAG:
+Hatcher hat angerufen. Sie haben einen Weg gefunden, mit dem Orden Kontakt aufzunehmen. Treffpunkt ist die Station Yokohama im System Omega-3. Darcy wartet dort schon auf mich. Bin unterwegs.</String>
+  <String id="45081">*PERSÖNLICHER EINTRAG:
+Von außen ist Yokohama eine ganz gewöhnliche, wenn auch ziemlich große Handelsstation. In Wirklichkeit hat der Orden da ein komplettes Hauptquartier. Mitten im Sirius-Sektor! Wie oft war ich schon auf der Station, ohne was zu merken? Diesmal war’s umgekehrt. Mich hat wirklich jeder bemerkt. Die haben mich mit ihren Blicken förmlich durchbohrt. Da kam Hassler auf Darcy und mich zu. Ist jetzt wohl Agent des Ordens. Eigentlich logisch. Für Rheinland kann er ja schlecht noch arbeiten. Er wollte mich mit dem Anführer des Ordens bekannt machen, einem gewissen Yamamoto. Hassler hat mir freies Geleit zugesichert, und ich hab keinen Grund, ihm zu misstrauen. Also ab in die richtige Bar von Yokohama. Und … ooooh ja! Was für ein Laden! Da wird getanzt, da geht die Post ab. Nur mir war leider so gar nicht nach Feiern. Man setzte mich zu Yamamoto an den Tisch und schon ging’s wieder los mit den Intrigen. Er würde mir mit Rockford helfen, wenn ich dafür irgendwas gegen die ASF unternehme. Klang eigentlich ziemlich harmlos, aber Darcy hat das mächtig beunruhigt. Hab ich denn eine Wahl?</String>
+  <String id="45082">*PERSÖNLICHER EINTRAG:
+Auf den ersten Blick sind die vom Orden gar nicht so übel. Alle mit Feuereifer bei der Sache, jeder mit seinen eigenen Zielen und Überzeugungen. Bei der ASF hatte ich das Gefühl, die wissen selbst nicht, was sie tun. Hauptsache, der Laden fällt nicht auseinander. Schön liegen lassen, bloß nichts anfassen. Genau das sagen die vom Orden auch. Denen geht diese „Finger weg!“-Politik der ASF wohl genauso gegen den Strich. Aber irgendwas sagt mir, dass den Orden noch ganz andere Dinge antreiben.</String>
+  <String id="45083">*PERSÖNLICHER EINTRAG:
+Die haben doch echt einen an der Waffel! Wir hätten uns einfach aus dem Staub machen können, da nimmt einer von ihren Ingenieuren Anlauf und jagt das Schlachtschiff zum Teufel! Was zeigen die denen bloß für patriotische Filme? Die reinsten Kamikazepiloten. Jetzt weiß ich, warum Hassler ausgerechnet für die arbeitet. Er hat da allerdings irgendwas mit einem Neuen am Laufen, einem gewissen Kym. Ein ganz schön harter Brocken. Dem reichst du den kleinen Finger und er reißt dir den Arm aus. Seiner Reaktion nach hat Hassler den Einsatz geplant und auch den Orden dazu überredet, das Risiko einzugehen. Warum? Was haben die bloß mit den Daten über die Enterprise vor? Ein Rätsel.</String>
+  <String id="45084">*PERSÖNLICHER EINTRAG:
+Heute „Morgen“ bin ich hinter den dicken Panzerwänden eines Ordensschlachtschiffs aus Kusari aufgewacht. Hab mich mit Darcy getroffen, und zusammen sind wir zu Hassler in die Bar. Endlich kam er auf das zu sprechen, worauf’s mir ankommt. Wie wir Alaric retten. Mein alter Kumpel sitzt in irgendeinem seltsamen Gefängnis der Xenos. Wie er da reingekommen ist und warum? Keine Ahnung. Ich soll da eigentlich einen ganz anderen rausholen. Alaric gibt’s sozusagen als Zugabe. Als Wechselgeld. Würd mich ja interessieren, was aus ihm geworden wäre, wenn ich den Auftrag nicht gekriegt hätte. Eins ist jedenfalls klar. Dieser andere Häftling ist dem Orden so viel wert, dass er für die Aktion richtig was springen lässt. Interessant.</String>
+  <String id="45085">*PERSÖNLICHER EINTRAG:
+Sie machen mein Schiff startklar. Haben es mit einer speziellen Tarnbeschichtung überzogen, die sich der Umgebung anpasst. Hält nur ein paar Stunden, ich muss mich also ranhalten. In diesem Nebel gibt’s dichtes und dünnes Gas. Im dichten bin ich völlig unsichtbar. Wichtig ist, aufs HUD zu achten und darauf, wie sich das Schiff verhält. Solange mir das HUD nicht meldet, dass ich die Wolke verlassen habe, sieht mich keiner. Ich merk’s auch am Antrieb. Im dichten Gas komm ich nur langsam voran. Schön vorsichtig und keine Hektik. Wenn alles glattgeht, bin ich im Nu durch.</String>
+  <String id="45086">*PERSÖNLICHER EINTRAG:
+Bin durch die Zone mit dem dünnen Gas durch. Jetzt sind wir in der Hauptwolke des Nebels. Die Xenos haben hier überall Minen verstreut. Da muss ich durch, möglichst am Stück. Nur keine Eile. Ich kann jederzeit zur Seite abdrehen und warten, bis der Schild wieder aufgeladen ist. Dann dürfte alles glattgehen.</String>
+  <String id="45087">*PERSÖNLICHER EINTRAG:
+Schon wieder ein Bedienfeld zum Knacken. Das übliche Spiel. Einfach die richtige Farbe finden. Bei der meldet die Stimme „Maximal“. Schön aufpassen und möglichst genau die Blöcke dieser Farbe treffen. Sonst weck ich womöglich noch die Abwehr hier auf.</String>
+  <String id="45088">*PERSÖNLICHER EINTRAG:
+Beim Sturm auf die Xenos-Basis ging’s ordentlich zur Sache. Wir sind mit Schwung ins Zentrum rein, haben die Geschütztürme abgeräumt und die Basis unter Feuer gehalten. Da kam auch schon der gepanzerte Transporter mit dem Landungstrupp. Die Jungs sind vielleicht schnell! Kaum hatten sie mit den Einheimischen kurzen Prozess gemacht, kamen sie schon mit den Gefangenen wieder rausgerannt. Jetzt bloß noch den Transporter zur Musashi eskortieren. Bin gespannt, wen sie da so Wichtiges rausgeholt haben.</String>
+  <String id="45089">*PERSÖNLICHER EINTRAG:
+Was für eine Vorstellung. Da hab ich also Alaric befreit. Und mich selbst gleich mit. Den echten Edison Trent! Der ist allerdings längst nicht mehr so ein Schönling wie King. Bei den Xenos im Knast gibt’s wohl keine so guten Schönheitschirurgen wie auf der Enterprise. Er sieht aus wie ein … na, sagen wir, ein Renegat. Keine Ahnung, wie ich jetzt darauf komme. War jedenfalls spannend, ihn kennenzulernen. So selbstsicher und unabhängig. Dem hängen die ganzen Regierungen und Geheimdienste wohl schon lange so zum Hals raus wie mir inzwischen. Schade, dass wir nicht zum Reden kamen. Hassler platzte mit der nächsten Neuigkeit rein. Der Orden hat Rockford gefunden. Er hängt auf irgendeiner Station im System Omega-7 rum. Was macht er da bloß? Urlaub? Ich soll ihn ablenken, während der Orden ihm eine Falle stellt. Das ist so riskant, dass ich ernsthaft überlegt hab, abzusagen. Was, wenn Rockford einfach den Revolver zieht und peng, peng? Wie damals im Saloon auf Malta. Aber Alaric hat mich überzeugt, es zu riskieren. Der ist von der Gefangenschaft noch ganz schwach, aber in einem Punkt hat er recht. Wenn ich dem Orden nicht mit Rockford helfe, hilft dem Orden demnächst einer mit mir. Vielleicht dieser Kym. Oder Hatcher? Kommt von hinten, sagt „Schöne Grüße von Herrn Yamamoto“ und knallt mich mit der Lupara ab. Ich werd’s bestimmt nicht drauf ankommen lassen.</String>
+  <String id="45090">*PERSÖNLICHER EINTRAG:
+Ich hab’s vermasselt. Rockford war zu früh aus der Bar raus. Konnte ihn nicht aufhalten. Dafür lebe ich noch. Kein Peng, peng. Bin wohl nicht interessant genug für ihn. Aber was hat er überhaupt in dieser Bar gemacht, und wieso hatte er es plötzlich so eilig? Ich glaub, er hat auf was gewartet und es ist eingetroffen. Wären wir früher da gewesen, hätten wir uns vorbereiten können. Da muss noch was passiert sein. Mein Schiff startet gerade. Kym und ich versuchen, Rockford draußen im All einzuholen. Wenn wir ihn schon nicht erwischen, finden wir vielleicht wenigstens raus, was er vorhat, und rufen die Kavallerie.</String>
+  <String id="45091">*PERSÖNLICHER EINTRAG:
+Was ist denn hier los? Erstens wusste ich gar nicht, dass der Orden hier im System ein ganzes Hauptquartier hat. Und zweitens wird das gerade angegriffen! Eine ganze rheinländische Flotte ist hier eingefallen und hat ein Riesenspektakel veranstaltet. Die haben es geschafft, irgendeinen Generator zu klauen. Yamamoto fand das überhaupt nicht lustig. Für einen so ruhigen Japaner ging er ganz schön an die Decke. Bei Kym wär das eine völlig normale Reaktion gewesen. Das System mit dem Ordenshauptquartier ist übrigens hochinteressant. Da ist diese gigantische Basis Babylon, dazu mehrere Terraforming-Stationen. Die bearbeiten den Planeten hier, offenbar wollen sie ihn später besiedeln. Die Jungs haben sich’s gemütlich gemacht. Fehlt nur noch, dass sie ein paar Milliarden Leutchen herholen.</String>
+  <String id="45092">*PERSÖNLICHER EINTRAG:
+Jetzt weiß ich, worauf Rockford gewartet hat. Entweder hat er uns die Rheinländer selbst auf den Hals gehetzt oder er wusste Bescheid. Kaum hatten wir den Generator bei ihnen aufgespürt, war Rockford da, brachte den Kurier um und schnappte sich das Ding! Der Orden ist ein wichtiges Artefakt los, Rockford hat, was er wollte, und ist putzmunter abgehauen. Mir reicht’s langsam. Das ist nicht mein Job. Schon wieder geht mir was durch die Lappen. Ich seh’s schon kommen. Morgen steht eine Horde Offiziere vor mir, legt mir Handschellen an und sagt „Wenn Sie uns dann bitte begleiten würden.“ Und dann erschießen sie mich wegen der nächsten Pleite! Yamamoto war diesmal außer sich vor Wut. Gerade als Rockford den Generator klaute, tauchte Reichmann mit seinem grünen Raumschiff auf und brummelte irgendwas. Da befahl uns Yamamoto aus heiterem Himmel, das Schlachtschiff Gneisenau in Stücke zu schießen. Die Rheinländer wollten schon kapitulieren! Und Yamamoto ließ das Schiff trotzdem vernichten. Zur Abschreckung! Das ist doch der blanke Wahnsinn. Mit diesem politischen Hauen und Stechen will ich nichts mehr zu tun haben. Schluss, aus.</String>
+  <String id="45093">*PERSÖNLICHER EINTRAG:
+Schon wieder Planänderung. Gerade wollte ich mir mit was Hochprozentigem die Kante geben, da taucht mein Namensvetter auf und redet mir ein, es sei noch zu früh, um kalte Füße zu kriegen. Alles sei viel ernster, als wir dachten. Rockford hat den Generator aus gutem Grund geklaut. Er hat irgendeinen Plan zur „Rettung der Welt“ und wir müssen ihn aufhalten. Ich hab dafür alle Trümpfe in der Hand. Klingt gar nicht so schwer. Ich muss nur die richtigen Leute dazu bringen, die richtigen Entscheidungen zu treffen. Brauch nicht mal jemanden umzulegen. Das würd ich zur Abwechslung wirklich gern mal ausprobieren!</String>
+  <String id="45094">*PERSÖNLICHER EINTRAG:
+Hab alle meine Freunde nach Sprague bestellt. Unterwegs fiel Kym ein, dass es mich auch noch gibt. Vor meinem Gespräch mit Mr. Trent hatte er mich gebeten, mich abzuregen und auf sein Signal zu warten. Dann bin ich abgeflogen. Jetzt kam das Signal. Es geht um irgendeine Operation, die Yamamoto gerade plant. Zum Teufel damit. Ihre Spezialeinsätze können sie jetzt hübsch allein fliegen. Ich hab Wichtigeres vor.</String>
+  <String id="45095">*PERSÖNLICHER EINTRAG:
+Und die nächste überraschende Wendung! Jetzt weiß ich, was das für ein Spezialeinsatz war. Dieses Wiesel Hassler hat das ASF-Hauptquartier ausspioniert. Und jetzt ist der ganze Orden unterwegs, um die Enterprise in Grund und Boden zu schießen! Ich bin nicht mal dazu gekommen, Hatcher zu überreden, mir mit Rockford zu helfen. Alle sind sofort los, um den Angriff auf die Enterprise abzuwehren. Jetzt rasen wir im Pulk hin. Darcy hat versucht, Bretonia zu erreichen. Aber diese Schweine denken gar nicht daran, uns zu helfen. Wenn der Orden durchbricht und King besiegt, wird Bretonia wohl seinen Frieden mit ihm machen und mit ihm aushandeln, wer wo das Sagen hat. Hübsche Aussichten. Wir stehen dem Orden also allein gegenüber. Und ich bin mir ziemlich sicher, dass diesen Ordensschafen Rockford schnurzegal ist. Obwohl, so ein verrückter Gedanke lässt mich nicht los. Vielleicht hätte mir gerade der Orden gegen Rockford geholfen? Aber es hat sicher seinen Grund, dass ausgerechnet der Orden meinen Namensvetter Edison Trent aus dem Gefängnis geholt hat. Einer von denen hat das hier kommen sehen. Also hat wohl schon jemand versucht, Yamamoto umzustimmen. Jetzt muss ich King überzeugen. Und dazu muss ich erst mal dafür sorgen, dass King am Leben bleibt.</String>
+  <String id="45096">*PERSÖNLICHER EINTRAG:
+Ein ziemlich brutaler Einsatz, aber wir haben’s geschafft. Yamamoto ist unser Gefangener und King haben wir überzeugt, dass wir Rockfords Pläne durchkreuzen müssen. Wir sind schon auf dem Weg zur Sphäre. Die ist offenbar mehr als ein Haufen Bauklötze. Etwas Riesiges und Gefährliches, das so laut Bumm machen kann, dass wir alle was davon haben. Eine kleine Supernova für den Hausgebrauch.</String>
+  <String id="45097">*PERSÖNLICHER EINTRAG:
+Schlachtschiff Osiris. Wir sind aus der Sphäre raus. Das ging alles rasend schnell. Wir haben Rockfords Emitter noch beschädigt, aber es war schon zu spät. Er hat die Kugel in der Mitte der Sphäre getroffen. Laut Mandrake ein ganz fürchterliches außerirdisches Wesen. Er nennt es Kryg. Klingt fast wie Krieg. Und genauso führt es sich auf. Wir haben verhindert, dass der Kryg sich auflädt. Da hat er sich mit den Nomaden angefreundet und uns die auf den Hals gehetzt. Zum Glück kam uns mein Namensvetter zu Hilfe. Er hat einen Hinterausgang geöffnet, und wir sind zur Osiris geflogen. Jetzt sollen wir den Nomadengenerator, den ich da rausgeholt hab, in ein Schwarzes Loch schießen, um den Kryg ein für alle Mal dorthin zu verfrachten. Keine Ahnung, wie das gehen soll. Wenn ich’s richtig verstanden hab, ist der Generator für den Kryg ein echter Leckerbissen. Dreht man an den richtigen Knöpfen, verströmt er spezielle Pheromone der Dom’Kavash. Mandrake meint, der Kryg wird bei dem Köder ganz verrückt und folgt dem Generator brav ins Schwarze Loch. Sozusagen direkt zur Hölle.</String>
+  <String id="45098">*PERSÖNLICHER EINTRAG:
+Wie üblich lief alles schief. Dabei klang’s so einfach. Durch den Asteroidengürtel zum Schwarzen Loch fliegen. Bloß haben die Nomaden inzwischen alles mit ihren Keimen vermint und der Kryg hat die Dinger auch noch verstärkt. Mein Schiff hat die Belastung ausgehalten. Das von meinem Namensvetter hat den Geist aufgegeben. Ihm selbst geht’s gut. Hab schon einen Notruf abgesetzt, damit sie ihn abholen. Weiterfliegen kann er aber nicht. Also muss ich den Generator ins Schwarze Loch bringen. Und weil mein Schiff kein Katapult für Generatoren hat, muss ich mit dem ganzen Schiff rein. Rein theoretisch hab ich keine Chance, lebend in ein Schwarzes Loch reinzukommen. Geschweige denn lebend wieder raus. Also werf ich dieses Logbuch nicht aus dem Schiff. Ich behalt’s bei mir. Falls ich da drin doch irgendwie überlebe, ist das hier ein interessanter Fund für den nächsten Idioten, der so blöd ist wie ich. Mach’s gut, Welt!</String>
+  <String id="150001">Alaric</String>
+  <String id="150002">Alaric</String>
+  <String id="150003">Alaric</String>
+  <String id="150004">Alaric</String>
+  <String id="150005">Systemansage</String>
+  <String id="150006">Trent</String>
+  <String id="150007">Alaric</String>
+  <String id="150008">Alaric</String>
+  <String id="150009">Trent</String>
+  <String id="150010">Brandenburg</String>
+  <String id="150011">Alaric</String>
+  <String id="150012">Brandenburg</String>
+  <String id="150013">Alaric</String>
+  <String id="150014">Dietrich</String>
+  <String id="150015">Dietrich</String>
+  <String id="150016">Kreuzer</String>
+  <String id="150017">Dietrich</String>
+  <String id="150018">Trent</String>
+  <String id="150019">Alaric</String>
+  <String id="150020">Brandenburg</String>
+  <String id="150021">Brandenburg</String>
+  <String id="150022">Alaric</String>
+  <String id="150023">Alaric</String>
+  <String id="150024">Alaric</String>
+  <String id="150025">Adelmar</String>
+  <String id="150026">Adelmar</String>
+  <String id="150027">Lutz</String>
+  <String id="150028">Lutz</String>
+  <String id="150029">Alaric</String>
+  <String id="150030">Trent</String>
+  <String id="150031">Lutz</String>
+  <String id="150032">Alaric</String>
+  <String id="150033">Lutz</String>
+  <String id="150034">Adelmar</String>
+  <String id="150035">Adelmar</String>
+  <String id="150036">Lutz</String>
+  <String id="150037">Lutz</String>
+  <String id="150038">Alaric</String>
+  <String id="150039">Lutz</String>
+  <String id="150040">Alaric</String>
+  <String id="150041">Alaric</String>
+  <String id="150042">Alaric</String>
+  <String id="150043">Lutz</String>
+  <String id="150044">Alaric</String>
+  <String id="150045">Lutz</String>
+  <String id="150046">Trent</String>
+  <String id="150047">Lutz</String>
+  <String id="150048">Trent</String>
+  <String id="150049">Lutz</String>
+  <String id="150050">Alaric</String>
+  <String id="150051">Alaric</String>
+  <String id="150052">Lutz</String>
+  <String id="150053">Adelmar</String>
+  <String id="150054">Trent</String>
+  <String id="150055">Alaric</String>
+  <String id="150056">Trent</String>
+  <String id="150057">Adelmar</String>
+  <String id="150058">Trent</String>
+  <String id="150059">Alaric</String>
+  <String id="150060">Adelmar</String>
+  <String id="150061">Alaric</String>
+  <String id="150062">Adelmar</String>
+  <String id="150063">Adelmar</String>
+  <String id="150064">Lutz</String>
+  <String id="150065">Lutz</String>
+  <String id="150066">Trent</String>
+  <String id="150067">Alaric</String>
+  <String id="150068">Alaric</String>
+  <String id="150069">Wilhelm</String>
+  <String id="150070">Trent</String>
+  <String id="150071">Wilhelm</String>
+  <String id="150072">Wilhelm</String>
+  <String id="150073">Wilhelm</String>
+  <String id="150074">Trent</String>
+  <String id="150075">Wilhelm</String>
+  <String id="150076">Wilhelm</String>
+  <String id="150077">Jacobo</String>
+  <String id="150078">Trent</String>
+  <String id="150079">Jacobo</String>
+  <String id="150080">Jacobo</String>
+  <String id="150081">Jacobo</String>
+  <String id="150082">Jacobo</String>
+  <String id="150083">Trent</String>
+  <String id="150084">Trent</String>
+  <String id="150085">Jacobo</String>
+  <String id="150086">Jacobo</String>
+  <String id="150087">Trent</String>
+  <String id="150088">Schrottsammler</String>
+  <String id="150089">Schrottsammler</String>
+  <String id="150090">Schrottsammler</String>
+  <String id="150091">Schrottsammler</String>
+  <String id="150092">Jacobo</String>
+  <String id="150093">Trent</String>
+  <String id="150094">Trent</String>
+  <String id="150095">Jacobo</String>
+  <String id="150096">Trent</String>
+  <String id="150097">Jacobo</String>
+  <String id="150098">Trent</String>
+  <String id="150099">Jacobo</String>
+  <String id="150100">Trent</String>
+  <String id="150101">Wilhelm</String>
+  <String id="150102">Wilhelm</String>
+  <String id="150103">Trent</String>
+  <String id="150104">Wilhelm</String>
+  <String id="150105">Vollstrecker</String>
+  <String id="150106">Wilhelm</String>
+  <String id="150107">Trent</String>
+  <String id="150108">Wilhelm</String>
+  <String id="150109">Trent</String>
+  <String id="150110">Vollstrecker</String>
+  <String id="150111">Wilhelm</String>
+  <String id="150112">Vollstrecker</String>
+  <String id="150113">Wilhelm</String>
+  <String id="150114">Vollstrecker</String>
+  <String id="150115">Vollstrecker</String>
+  <String id="150116">Wilhelm</String>
+  <String id="150117">Wilhelm</String>
+  <String id="150118">Wilhelm</String>
+  <String id="150119">Wilhelm</String>
+  <String id="150120">Vollstrecker</String>
+  <String id="150121">Wilhelm</String>
+  <String id="150122">Vollstrecker</String>
+  <String id="150123">Wilhelm</String>
+  <String id="150124">Wilhelm</String>
+  <String id="150125">Trent</String>
+  <String id="150126">Wilhelm</String>
+  <String id="150127">Trent</String>
+  <String id="150128">Wilhelm</String>
+  <String id="150129">Neuralnetz</String>
+  <String id="150130">Neuralnetz</String>
+  <String id="150131">Neuralnetz</String>
+  <String id="150132">Neuralnetz</String>
+  <String id="150133">Neuralnetz</String>
+  <String id="150134">Wilhelm</String>
+  <String id="150135">Hassler</String>
+  <String id="150136">Wilhelm</String>
+  <String id="150137">Hassler</String>
+  <String id="150138">Wilhelm</String>
+  <String id="150139">Reichmann</String>
+  <String id="150140">Reichmann</String>
+  <String id="150141">Reichmann</String>
+  <String id="150142">Reichmann</String>
+  <String id="150143">Reichmann</String>
+  <String id="150144">Hassler</String>
+  <String id="150145">Marodeur</String>
+  <String id="150146">Hassler</String>
+  <String id="150147">Hassler</String>
+  <String id="150148">Hassler</String>
+  <String id="150149">Hassler</String>
+  <String id="150150">Marodeur</String>
+  <String id="150151">Hassler</String>
+  <String id="150152">Hassler</String>
+  <String id="150153">Marodeur</String>
+  <String id="150154">Hassler</String>
+  <String id="150155">Hassler</String>
+  <String id="150156">Marodeur</String>
+  <String id="150157">Hassler</String>
+  <String id="150158">Reichmann</String>
+  <String id="150159">Dietrich</String>
+  <String id="150160">Hassler</String>
+  <String id="150161">Dietrich</String>
+  <String id="150162">Hassler</String>
+  <String id="150163">Hassler</String>
+  <String id="150164">Reichmann</String>
+  <String id="150165">Wilhelm</String>
+  <String id="150166">Hassler</String>
+  <String id="150167">Hassler</String>
+  <String id="150168">Trent</String>
+  <String id="150169">Hassler</String>
+  <String id="150170">Reichmann</String>
+  <String id="150171">Hassler</String>
+  <String id="150172">Hassler</String>
+  <String id="150173">Trent</String>
+  <String id="150174">Hassler</String>
+  <String id="150175">Vollstrecker</String>
+  <String id="150176">Hassler</String>
+  <String id="150177">Reichmann</String>
+  <String id="150178">Hassler</String>
+  <String id="150179">Reichmann</String>
+  <String id="150180">Hassler</String>
+  <String id="150181">Vollstrecker</String>
+  <String id="150182">Hassler</String>
+  <String id="150183">Trent</String>
+  <String id="150184">Hassler</String>
+  <String id="150185">Neuralnetz</String>
+  <String id="150186">Neuralnetz</String>
+  <String id="150187">Neuralnetz</String>
+  <String id="150188">Neuralnetz</String>
+  <String id="150189">Neuralnetz</String>
+  <String id="150190">Neuralnetz</String>
+  <String id="150191">Neuralnetz</String>
+  <String id="150192">Neuralnetz</String>
+  <String id="150193">Neuralnetz</String>
+  <String id="150194">Neuralnetz</String>
+  <String id="150195">Neuralnetz</String>
+  <String id="150196">Jacobo</String>
+  <String id="150197">Trent</String>
+  <String id="150198">Jacobo</String>
+  <String id="150199">Trent</String>
+  <String id="150200">Jacobo</String>
+  <String id="150201">Trent</String>
+  <String id="150202">Jacobo</String>
+  <String id="150203">Jacobo</String>
+  <String id="150204">Trent</String>
+  <String id="150205">Jacobo</String>
+  <String id="150206">Trent</String>
+  <String id="150207">Kreitmaier</String>
+  <String id="150208">Kreitmaier</String>
+  <String id="150209">Trent</String>
+  <String id="150210">Kreitmaier</String>
+  <String id="150211">Jacobo</String>
+  <String id="150212">Kreitmaier</String>
+  <String id="150213">Trent</String>
+  <String id="150214">Reichmann</String>
+  <String id="150215">Reichmann</String>
+  <String id="150216">Kreitmaier</String>
+  <String id="150217">Reichmann</String>
+  <String id="150218">Hassler</String>
+  <String id="150219">Alaric</String>
+  <String id="150220">Reichmann</String>
+  <String id="150221">Kreitmaier</String>
+  <String id="150222">Trent</String>
+  <String id="150223">Hassler</String>
+  <String id="150224">Hassler</String>
+  <String id="150225">Hassler</String>
+  <String id="150226">Hassler</String>
+  <String id="150227">Hassler</String>
+  <String id="150228">Alaric</String>
+  <String id="150229">Trent</String>
+  <String id="150230">Hassler</String>
+  <String id="150231">Trent</String>
+  <String id="150232">Hassler</String>
+  <String id="150233">Hassler</String>
+  <String id="150234">Hassler</String>
+  <String id="150235">Hassler</String>
+  <String id="150236">Jacobo</String>
+  <String id="150237">Trent</String>
+  <String id="150238">Hassler</String>
+  <String id="150239">Jacobo</String>
+  <String id="150240">Hassler</String>
+  <String id="150241">Hassler</String>
+  <String id="150242">Alaric</String>
+  <String id="150243">Kreuzer</String>
+  <String id="150244">Jacobo</String>
+  <String id="150245">Jacobo</String>
+  <String id="150246">Trent</String>
+  <String id="150247">Hassler</String>
+  <String id="150248">Hassler</String>
+  <String id="150249">Trent</String>
+  <String id="150250">Hassler</String>
+  <String id="150251">Trent</String>
+  <String id="150252">Hassler</String>
+  <String id="150253">Trent</String>
+  <String id="150254">Hassler</String>
+  <String id="150255">Alaric</String>
+  <String id="150256">Hassler</String>
+  <String id="150257">Trent</String>
+  <String id="150258">Hassler</String>
+  <String id="150259">Trent</String>
+  <String id="150260">Hassler</String>
+  <String id="150261">Außenposten</String>
+  <String id="150262">Hassler</String>
+  <String id="150263">Außenposten</String>
+  <String id="150264">Trent</String>
+  <String id="150265">Alaric</String>
+  <String id="150266">Hassler</String>
+  <String id="150267">Alaric</String>
+  <String id="150268">Hassler</String>
+  <String id="150269">Hassler</String>
+  <String id="150270">Alaric</String>
+  <String id="150271">Trent</String>
+  <String id="150272">Hassler</String>
+  <String id="150273">Hassler</String>
+  <String id="150274">Alaric</String>
+  <String id="150275">Trent</String>
+  <String id="150276">Hassler</String>
+  <String id="150277">Alaric</String>
+  <String id="150278">Trent</String>
+  <String id="150279">Trent</String>
+  <String id="150280">Alaric</String>
+  <String id="150281">Hatcher</String>
+  <String id="150282">Trent</String>
+  <String id="150283">Hatcher</String>
+  <String id="150284">Trent</String>
+  <String id="150285">Trent</String>
+  <String id="150286">Hatcher</String>
+  <String id="150287">Trent</String>
+  <String id="150288">Hatcher</String>
+  <String id="150289">Hatcher</String>
+  <String id="150290">Trent</String>
+  <String id="150291">Trent</String>
+  <String id="150292">Detroit</String>
+  <String id="150293">Trent</String>
+  <String id="150294">Detroit</String>
+  <String id="150295">Trent</String>
+  <String id="150296">Trent</String>
+  <String id="150297">Trent</String>
+  <String id="150298">Alaric</String>
+  <String id="150299">Trent</String>
+  <String id="150300">Trent</String>
+  <String id="150301">Schmuggler</String>
+  <String id="150302">Schmuggler</String>
+  <String id="150303">Trent</String>
+  <String id="150304">Schmuggler</String>
+  <String id="150305">Schmuggler</String>
+  <String id="150306">Hatcher</String>
+  <String id="150307">Trent</String>
+  <String id="150308">Hatcher</String>
+  <String id="150309">Trent</String>
+  <String id="150310">Hatcher</String>
+  <String id="150311">Trent</String>
+  <String id="150312">Hatcher</String>
+  <String id="150313">Trent</String>
+  <String id="150314">Hatcher</String>
+  <String id="150315">Trent</String>
+  <String id="150316">Trent</String>
+  <String id="150317">Hatcher</String>
+  <String id="150318">Trent</String>
+  <String id="150319">Hatcher</String>
+  <String id="150320">Trent</String>
+  <String id="150321">Hatcher</String>
+  <String id="150322">Trent</String>
+  <String id="150323">Hatcher</String>
+  <String id="150324">Trent</String>
+  <String id="150325">Trent</String>
+  <String id="150326">Station Clark</String>
+  <String id="150327">Trent</String>
+  <String id="150328">Händler</String>
+  <String id="150329">Station Clark</String>
+  <String id="150330">Trent</String>
+  <String id="150331">Hatcher</String>
+  <String id="150332">Händler</String>
+  <String id="150333">Trent</String>
+  <String id="150334">Händler</String>
+  <String id="150335">Händler</String>
+  <String id="150336">Händler</String>
+  <String id="150337">Station Clark</String>
+  <String id="150338">Händler</String>
+  <String id="150339">Mandrake</String>
+  <String id="150340">Händler</String>
+  <String id="150341">Mandrake</String>
+  <String id="150342">Händler</String>
+  <String id="150343">Station Clark</String>
+  <String id="150344">Station Clark</String>
+  <String id="150345">Station Clark</String>
+  <String id="150346">Hatcher</String>
+  <String id="150347">Hatcher</String>
+  <String id="150348">Trent</String>
+  <String id="150349">Hatcher</String>
+  <String id="150350">Polizist</String>
+  <String id="150351">Trent</String>
+  <String id="150352">Polizist</String>
+  <String id="150353">Hatcher</String>
+  <String id="150354">Tilton</String>
+  <String id="150355">Tilton</String>
+  <String id="150356">Trent</String>
+  <String id="150357">Tilton</String>
+  <String id="150358">Hatcher</String>
+  <String id="150359">Polizist</String>
+  <String id="150360">Auftragskiller</String>
+  <String id="150361">Polizist</String>
+  <String id="150362">Tilton</String>
+  <String id="150363">Tilton</String>
+  <String id="150364">Hatcher</String>
+  <String id="150365">Tilton</String>
+  <String id="150366">Hatcher</String>
+  <String id="150367">Tilton</String>
+  <String id="150368">Hatcher</String>
+  <String id="150369">Tilton</String>
+  <String id="150370">Trent</String>
+  <String id="150371">Hatcher</String>
+  <String id="150372">Trent</String>
+  <String id="150373">Trent</String>
+  <String id="150374">Hatcher</String>
+  <String id="150375">Trent</String>
+  <String id="150376">Hatcher</String>
+  <String id="150377">Trent</String>
+  <String id="150378">Hatcher</String>
+  <String id="150379">Trent</String>
+  <String id="150380">Hatcher</String>
+  <String id="150381">Hatcher</String>
+  <String id="150382">Trent</String>
+  <String id="150383">Hatcher</String>
+  <String id="150384">Trent</String>
+  <String id="150385">Hatcher</String>
+  <String id="150386">Trent</String>
+  <String id="150387">Hatcher</String>
+  <String id="150388">Hatcher</String>
+  <String id="150389">Trent</String>
+  <String id="150390">Hatcher</String>
+  <String id="150391">Trent</String>
+  <String id="150392">Hatcher</String>
+  <String id="150393">Hatcher</String>
+  <String id="150394">Hatcher</String>
+  <String id="150395">Alaric</String>
+  <String id="150396">Außenposten</String>
+  <String id="150397">Alaric</String>
+  <String id="150398">Trent</String>
+  <String id="150399">Alaric</String>
+  <String id="150400">Alaric</String>
+  <String id="150401">Trent</String>
+  <String id="150402">Alaric</String>
+  <String id="150403">Trent</String>
+  <String id="150404">Alaric</String>
+  <String id="150405">Alaric</String>
+  <String id="150406">Alaric</String>
+  <String id="150407">Trent</String>
+  <String id="150408">Alaric</String>
+  <String id="150409">Trent</String>
+  <String id="150410">Assistent</String>
+  <String id="150411">Alaric</String>
+  <String id="150412">Alaric</String>
+  <String id="150413">Hatcher</String>
+  <String id="150414">Kapitän</String>
+  <String id="150415">Kapitän</String>
+  <String id="150416">Hatcher</String>
+  <String id="150417">Hatcher</String>
+  <String id="150418">Trent</String>
+  <String id="150419">Hatcher</String>
+  <String id="150420">Alaric</String>
+  <String id="150421">Trent</String>
+  <String id="150422">Delta-1</String>
+  <String id="150423">Ordenspilot</String>
+  <String id="150424">Ceed</String>
+  <String id="150425">Trent</String>
+  <String id="150426">Delta-1</String>
+  <String id="150427">Trent</String>
+  <String id="150428">Delta-3</String>
+  <String id="150429">Delta-1</String>
+  <String id="150430">Delta-1</String>
+  <String id="150431">Rotterman</String>
+  <String id="150432">Finn</String>
+  <String id="150433">Finn</String>
+  <String id="150434">Finn</String>
+  <String id="150435">Finn</String>
+  <String id="150436">Finn</String>
+  <String id="150437">Außenposten</String>
+  <String id="150438">Hatcher</String>
+  <String id="150439">Hatcher</String>
+  <String id="150440">Kapitän</String>
+  <String id="150441">Trent</String>
+  <String id="150442">Barkeeper</String>
+  <String id="150443">Barkeeper</String>
+  <String id="150444">Barkeeper</String>
+  <String id="150445">Trent</String>
+  <String id="150446">Trent</String>
+  <String id="150447">Rockford</String>
+  <String id="150448">Rockford</String>
+  <String id="150449">Rockford</String>
+  <String id="150450">Trent</String>
+  <String id="150451">Rockford</String>
+  <String id="150452">Trent</String>
+  <String id="150453">Rockford</String>
+  <String id="150454">Trent</String>
+  <String id="150455">Rockford</String>
+  <String id="150456">Trent</String>
+  <String id="150457">Rockford</String>
+  <String id="150458">Trent</String>
+  <String id="150459">Rockford</String>
+  <String id="150460">Rockford</String>
+  <String id="150461">Trent</String>
+  <String id="150462">Rockford</String>
+  <String id="150463">Rockford</String>
+  <String id="150464">Rockford</String>
+  <String id="150465">Trent</String>
+  <String id="150466">Rockford</String>
+  <String id="150467">Trent</String>
+  <String id="150468">Rockford</String>
+  <String id="150469">Rockford</String>
+  <String id="150470">Rockford</String>
+  <String id="150471">Trent</String>
+  <String id="150472">Rockford</String>
+  <String id="150473">Rockford</String>
+  <String id="150474">Tortuga</String>
+  <String id="150475">Tortuga</String>
+  <String id="150476">Trent</String>
+  <String id="150477">Rockford</String>
+  <String id="150478">Rockford</String>
+  <String id="150479">Rockford</String>
+  <String id="150480">Rockford</String>
+  <String id="150481">Trent</String>
+  <String id="150482">Rockford</String>
+  <String id="150483">Rockford</String>
+  <String id="150484">Trent</String>
+  <String id="150485">Rockford</String>
+  <String id="150486">Rockford</String>
+  <String id="150487">Rockford</String>
+  <String id="150488">Rockford</String>
+  <String id="150489">Trent</String>
+  <String id="150490">Rockford</String>
+  <String id="150491">Trent</String>
+  <String id="150492">Rockford</String>
+  <String id="150493">Trent</String>
+  <String id="150494">Rockford</String>
+  <String id="150495">Rockford</String>
+  <String id="150496">Trent</String>
+  <String id="150497">Darcy</String>
+  <String id="150498">Darcy</String>
+  <String id="150499">Darcy</String>
+  <String id="150500">Bandit</String>
+  <String id="150501">Darcy</String>
+  <String id="150502">Darcy</String>
+  <String id="150503">Darcy</String>
+  <String id="150504">Darcy</String>
+  <String id="150505">Darcy</String>
+  <String id="150506">Brighton</String>
+  <String id="150507">Brighton</String>
+  <String id="150508">Brighton</String>
+  <String id="150509">Trent</String>
+  <String id="150510">Brighton</String>
+  <String id="150511">Darcy</String>
+  <String id="150512">Trent</String>
+  <String id="150513">Darcy</String>
+  <String id="150514">Trent</String>
+  <String id="150515">Darcy</String>
+  <String id="150516">Trent</String>
+  <String id="150517">Darcy</String>
+  <String id="150518">Trent</String>
+  <String id="150519">Trent</String>
+  <String id="150520">Darcy</String>
+  <String id="150521">Trent</String>
+  <String id="150522">Darcy</String>
+  <String id="150523">Trent</String>
+  <String id="150524">Darcy</String>
+  <String id="150525">Brighton</String>
+  <String id="150526">Darcy</String>
+  <String id="150527">Trent</String>
+  <String id="150528">Brighton</String>
+  <String id="150529">Darcy</String>
+  <String id="150530">Trent</String>
+  <String id="150531">Darcy</String>
+  <String id="150532">Darcy</String>
+  <String id="150533">Trent</String>
+  <String id="150534">Trent</String>
+  <String id="150535">Brighton</String>
+  <String id="150536">Brighton</String>
+  <String id="150537">Trent</String>
+  <String id="150538">Darcy</String>
+  <String id="150539">Darcy</String>
+  <String id="150540">Trent</String>
+  <String id="150541">Darcy</String>
+  <String id="150542">Trent</String>
+  <String id="150543">Darcy</String>
+  <String id="150544">Trent</String>
+  <String id="150545">Darcy</String>
+  <String id="150546">Trent</String>
+  <String id="150547">Darcy</String>
+  <String id="150548">Trent</String>
+  <String id="150549">Tilton</String>
+  <String id="150550">Trent</String>
+  <String id="150551">Tilton</String>
+  <String id="150552">Darcy</String>
+  <String id="150553">Trent</String>
+  <String id="150554">Tilton</String>
+  <String id="150555">Warfish</String>
+  <String id="150556">Tilton</String>
+  <String id="150557">Tilton</String>
+  <String id="150558">Tilton</String>
+  <String id="150559">Tilton</String>
+  <String id="150560">Tilton</String>
+  <String id="150561">Warfish</String>
+  <String id="150562">Tilton</String>
+  <String id="150563">Darcy</String>
+  <String id="150564">Trent</String>
+  <String id="150565">Tilton</String>
+  <String id="150566">Warfish</String>
+  <String id="150567">Tilton</String>
+  <String id="150568">Darcy</String>
+  <String id="150569">Trent</String>
+  <String id="150570">Darcy</String>
+  <String id="150571">Darcy</String>
+  <String id="150572">Darcy</String>
+  <String id="150573">Darcy</String>
+  <String id="150574">Darcy</String>
+  <String id="150575">Darcy</String>
+  <String id="150576">Brighton</String>
+  <String id="150577">Darcy</String>
+  <String id="150578">Brighton</String>
+  <String id="150579">Trent</String>
+  <String id="150580">Brighton</String>
+  <String id="150581">Trent</String>
+  <String id="150582">Brighton</String>
+  <String id="150583">Brighton</String>
+  <String id="150584">Brighton</String>
+  <String id="150585">Brighton</String>
+  <String id="150586">Trent</String>
+  <String id="150587">Darcy</String>
+  <String id="150588">Brighton</String>
+  <String id="150589">Trent</String>
+  <String id="150590">Darcy</String>
+  <String id="150591">Brighton</String>
+  <String id="150592">Darcy</String>
+  <String id="150593">Brighton</String>
+  <String id="150594">Darcy</String>
+  <String id="150595">Brighton</String>
+  <String id="150596">Brighton</String>
+  <String id="150597">Darcy</String>
+  <String id="150598">Trent</String>
+  <String id="150599">Hatcher</String>
+  <String id="150600">Trent</String>
+  <String id="150601">Hatcher</String>
+  <String id="150602">Trent</String>
+  <String id="150603">Hatcher</String>
+  <String id="150604">Rot Eins</String>
+  <String id="150605">Hatcher</String>
+  <String id="150606">Darcy</String>
+  <String id="150607">Darcy</String>
+  <String id="150608">Hatcher</String>
+  <String id="150609">Hatcher</String>
+  <String id="150610">Rot Eins</String>
+  <String id="150611">Hatcher</String>
+  <String id="150612">Darcy</String>
+  <String id="150613">Hatcher</String>
+  <String id="150614">Trent</String>
+  <String id="150615">Hatcher</String>
+  <String id="150616">Darcy</String>
+  <String id="150617">Hatcher</String>
+  <String id="150618">Darcy</String>
+  <String id="150619">Hatcher</String>
+  <String id="150620">Trent</String>
+  <String id="150621">Darcy</String>
+  <String id="150622">Trent</String>
+  <String id="150623">Hatcher</String>
+  <String id="150624">Trent</String>
+  <String id="150625">Hatcher</String>
+  <String id="150626">Trent</String>
+  <String id="150627">Hatcher</String>
+  <String id="150628">Hatcher</String>
+  <String id="150629">Hatcher</String>
+  <String id="150630">Hatcher</String>
+  <String id="150631">Darcy</String>
+  <String id="150632">Trent</String>
+  <String id="150633">Darcy</String>
+  <String id="150634">Hatcher</String>
+  <String id="150635">Kym</String>
+  <String id="150636">Kym</String>
+  <String id="150637">Matome</String>
+  <String id="150638">Trent</String>
+  <String id="150639">Kym</String>
+  <String id="150640">Trent</String>
+  <String id="150641">Kym</String>
+  <String id="150642">Kym</String>
+  <String id="150643">Trent</String>
+  <String id="150644">Darcy</String>
+  <String id="150645">Darcy</String>
+  <String id="150646">Kym</String>
+  <String id="150647">Matome</String>
+  <String id="150648">Trent</String>
+  <String id="150649">Kym</String>
+  <String id="150650">Kym</String>
+  <String id="150651">Kym</String>
+  <String id="150652">Kym</String>
+  <String id="150653">Kym</String>
+  <String id="150654">Kym</String>
+  <String id="150655">Trent</String>
+  <String id="150656">Darcy</String>
+  <String id="150657">Trent</String>
+  <String id="150658">Kym</String>
+  <String id="150659">Trent</String>
+  <String id="150660">Matome</String>
+  <String id="150661">Matome</String>
+  <String id="150662">Trent</String>
+  <String id="150663">Matome</String>
+  <String id="150664">Sakura</String>
+  <String id="150665">Kym</String>
+  <String id="150666">Darcy</String>
+  <String id="150667">Kym</String>
+  <String id="150668">Sakura</String>
+  <String id="150669">Kym</String>
+  <String id="150670">Kym</String>
+  <String id="150671">Kym</String>
+  <String id="150672">Kym</String>
+  <String id="150673">Matome</String>
+  <String id="150674">Sakura</String>
+  <String id="150675">Kym</String>
+  <String id="150676">Kym</String>
+  <String id="150677">Kym</String>
+  <String id="150678">Chrysantheme</String>
+  <String id="150679">Kym</String>
+  <String id="150680">Trent</String>
+  <String id="150681">Kym</String>
+  <String id="150682">Kym</String>
+  <String id="150683">Kym</String>
+  <String id="150684">Chrysantheme</String>
+  <String id="150685">Kym</String>
+  <String id="150686">Kym</String>
+  <String id="150687">Kym</String>
+  <String id="150688">Kym</String>
+  <String id="150689">Kym</String>
+  <String id="150690">Chrysantheme</String>
+  <String id="150691">Chrysantheme</String>
+  <String id="150692">Chrysantheme</String>
+  <String id="150693">Chrysantheme</String>
+  <String id="150694">Chrysantheme</String>
+  <String id="150695">Chrysantheme</String>
+  <String id="150696">Chrysantheme</String>
+  <String id="150697">Chrysantheme</String>
+  <String id="150698">Kym</String>
+  <String id="150699">Kym</String>
+  <String id="150700">Matome</String>
+  <String id="150701">Matome</String>
+  <String id="150702">Matome</String>
+  <String id="150703">Matome</String>
+  <String id="150704">Kym</String>
+  <String id="150705">Kym</String>
+  <String id="150706">Kym</String>
+  <String id="150707">Sakura</String>
+  <String id="150708">Matome</String>
+  <String id="150709">Kym</String>
+  <String id="150710">Matome</String>
+  <String id="150711">Kym</String>
+  <String id="150712">Matome</String>
+  <String id="150713">Matome</String>
+  <String id="150714">Kym</String>
+  <String id="150715">Darcy</String>
+  <String id="150716">Kym</String>
+  <String id="150717">Hassler</String>
+  <String id="150718">Kym</String>
+  <String id="150719">Hassler</String>
+  <String id="150720">Hassler</String>
+  <String id="150721">Trent</String>
+  <String id="150722">Hassler</String>
+  <String id="150723">Hassler</String>
+  <String id="150724">Darcy</String>
+  <String id="150725">Trent</String>
+  <String id="150726">Trent</String>
+  <String id="150727">Darcy</String>
+  <String id="150728">Darcy</String>
+  <String id="150729">Trent</String>
+  <String id="150730">Darcy</String>
+  <String id="150731">Darcy</String>
+  <String id="150732">Darcy</String>
+  <String id="150733">Darcy</String>
+  <String id="150734">Trent</String>
+  <String id="150735">Trent</String>
+  <String id="150736">Darcy</String>
+  <String id="150737">Trent</String>
+  <String id="150738">Darcy</String>
+  <String id="150739">Darcy</String>
+  <String id="150740">Darcy</String>
+  <String id="150741">Darcy</String>
+  <String id="150742">Darcy</String>
+  <String id="150743">Darcy</String>
+  <String id="150744">Darcy</String>
+  <String id="150745">Darcy</String>
+  <String id="150746">Thor</String>
+  <String id="150747">Hassler</String>
+  <String id="150748">Darcy</String>
+  <String id="150749">Thor</String>
+  <String id="150750">Darcy</String>
+  <String id="150751">Hassler</String>
+  <String id="150752">Darcy</String>
+  <String id="150753">Darcy</String>
+  <String id="150754">Kym</String>
+  <String id="150755">Kym</String>
+  <String id="150756">Trent</String>
+  <String id="150757">Kym</String>
+  <String id="150758">Trent</String>
+  <String id="150759">Kym</String>
+  <String id="150760">Kym</String>
+  <String id="150761">Yamamoto</String>
+  <String id="150762">Kym</String>
+  <String id="150763">Yamamoto</String>
+  <String id="150764">Kym</String>
+  <String id="150765">Trent</String>
+  <String id="150766">Kym</String>
+  <String id="150767">Kym</String>
+  <String id="150768">Kym</String>
+  <String id="150769">Kapitän</String>
+  <String id="150770">Kym</String>
+  <String id="150771">Kapitän</String>
+  <String id="150772">Kym</String>
+  <String id="150773">Trent</String>
+  <String id="150774">Kym</String>
+  <String id="150775">Kym</String>
+  <String id="150776">Kapitän</String>
+  <String id="150777">Yamamoto</String>
+  <String id="150778">Yamamoto</String>
+  <String id="150779">Kym</String>
+  <String id="150780">Trent</String>
+  <String id="150781">Kym</String>
+  <String id="150782">Trent</String>
+  <String id="150783">Kym</String>
+  <String id="150784">Kym</String>
+  <String id="150785">Kym</String>
+  <String id="150786">Trent</String>
+  <String id="150787">Kym</String>
+  <String id="150788">Yamamoto</String>
+  <String id="150789">Kym</String>
+  <String id="150790">Trent</String>
+  <String id="150791">Kym</String>
+  <String id="150792">Yamamoto</String>
+  <String id="150793">Trent</String>
+  <String id="150794">Yamamoto</String>
+  <String id="150795">Reichmann</String>
+  <String id="150796">Yamamoto</String>
+  <String id="150797">Reichmann</String>
+  <String id="150798">Yamamoto</String>
+  <String id="150799">Reichmann</String>
+  <String id="150800">Kym</String>
+  <String id="150801">Yamamoto</String>
+  <String id="150802">Yamamoto</String>
+  <String id="150803">Kym</String>
+  <String id="150804">Trent</String>
+  <String id="150805">Edison Trent</String>
+  <String id="150806">Edison Trent</String>
+  <String id="150807">Trent</String>
+  <String id="150808">Edison Trent</String>
+  <String id="150809">Edison Trent</String>
+  <String id="150810">Trent</String>
+  <String id="150811">Edison Trent</String>
+  <String id="150812">Edison Trent</String>
+  <String id="150813">Edison Trent</String>
+  <String id="150814">Edison Trent</String>
+  <String id="150815">Edison Trent</String>
+  <String id="150816">Edison Trent</String>
+  <String id="150817">Trent</String>
+  <String id="150818">Edison Trent</String>
+  <String id="150819">Trent</String>
+  <String id="150820">Edison Trent</String>
+  <String id="150821">Trent</String>
+  <String id="150822">Edison Trent</String>
+  <String id="150823">Edison Trent</String>
+  <String id="150824">Trent</String>
+  <String id="150825">Edison Trent</String>
+  <String id="150826">Edison Trent</String>
+  <String id="150827">Trent</String>
+  <String id="150828">Edison Trent</String>
+  <String id="150829">Trent</String>
+  <String id="150830">Hatcher</String>
+  <String id="150831">Trent</String>
+  <String id="150832">Hatcher</String>
+  <String id="150833">Trent</String>
+  <String id="150834">Darcy</String>
+  <String id="150835">Trent</String>
+  <String id="150836">Darcy</String>
+  <String id="150837">Trent</String>
+  <String id="150838">Alaric</String>
+  <String id="150839">Trent</String>
+  <String id="150840">Alaric</String>
+  <String id="150841">Trent</String>
+  <String id="150842">Alaric</String>
+  <String id="150843">Trent</String>
+  <String id="150844">Alaric</String>
+  <String id="150845">Trent</String>
+  <String id="150846">Kym</String>
+  <String id="150847">Trent</String>
+  <String id="150848">Kym</String>
+  <String id="150849">Kym</String>
+  <String id="150850">Trent</String>
+  <String id="150851">Kym</String>
+  <String id="150852">Trent</String>
+  <String id="150853">Kym</String>
+  <String id="150854">Hatcher</String>
+  <String id="150855">Hatcher</String>
+  <String id="150856">Krüger</String>
+  <String id="150857">Krüger</String>
+  <String id="150858">Hatcher</String>
+  <String id="150859">Hatcher</String>
+  <String id="150860">Darcy</String>
+  <String id="150861">Trent</String>
+  <String id="150862">Darcy</String>
+  <String id="150863">Trent</String>
+  <String id="150864">Hatcher</String>
+  <String id="150865">Hatcher</String>
+  <String id="150866">Krüger</String>
+  <String id="150867">Hatcher</String>
+  <String id="150868">Omaha</String>
+  <String id="150869">Hatcher</String>
+  <String id="150870">Hatcher</String>
+  <String id="150871">Hatcher</String>
+  <String id="150872">Fort Bush</String>
+  <String id="150873">Hatcher</String>
+  <String id="150874">King</String>
+  <String id="150875">Fort Bush</String>
+  <String id="150876">Trent</String>
+  <String id="150877">Hatcher</String>
+  <String id="150878">Hatcher</String>
+  <String id="150879">Darcy</String>
+  <String id="150880">Hatcher</String>
+  <String id="150881">King</String>
+  <String id="150882">Hatcher</String>
+  <String id="150883">King</String>
+  <String id="150884">Hatcher</String>
+  <String id="150885">King</String>
+  <String id="150886">King</String>
+  <String id="150887">Hatcher</String>
+  <String id="150888">King</String>
+  <String id="150889">King</String>
+  <String id="150890">Hatcher</String>
+  <String id="150891">Alaric</String>
+  <String id="150892">Hatcher</String>
+  <String id="150893">Hatcher</String>
+  <String id="150894">Darcy</String>
+  <String id="150895">Hatcher</String>
+  <String id="150896">Alaric</String>
+  <String id="150897">Hatcher</String>
+  <String id="150898">Hatcher</String>
+  <String id="150899">King</String>
+  <String id="150900">Cincinnati</String>
+  <String id="150901">Rio Grande</String>
+  <String id="150902">Hatcher</String>
+  <String id="150903">King</String>
+  <String id="150904">Hatcher</String>
+  <String id="150905">Hatcher</String>
+  <String id="150906">Hatcher</String>
+  <String id="150907">Alaric</String>
+  <String id="150908">Cincinnati</String>
+  <String id="150909">Hatcher</String>
+  <String id="150910">King</String>
+  <String id="150911">Alaric</String>
+  <String id="150912">Hatcher</String>
+  <String id="150913">Hatcher</String>
+  <String id="150914">King</String>
+  <String id="150915">Hatcher</String>
+  <String id="150916">Hatcher</String>
+  <String id="150917">Trent</String>
+  <String id="150918">Mandrake</String>
+  <String id="150919">Alaric</String>
+  <String id="150920">Darcy</String>
+  <String id="150921">Mandrake</String>
+  <String id="150922">Hatcher</String>
+  <String id="150923">Mandrake</String>
+  <String id="150924">Mandrake</String>
+  <String id="150925">Mandrake</String>
+  <String id="150926">Mandrake</String>
+  <String id="150927">Mandrake</String>
+  <String id="150928">Trent</String>
+  <String id="150929">Mandrake</String>
+  <String id="150930">Hatcher</String>
+  <String id="150931">Darcy</String>
+  <String id="150932">Trent</String>
+  <String id="150933">Mandrake</String>
+  <String id="150934">Mandrake</String>
+  <String id="150935">Trent</String>
+  <String id="150936">Rockford</String>
+  <String id="150937">Hatcher</String>
+  <String id="150938">Rockford</String>
+  <String id="150939">Alaric</String>
+  <String id="150940">Rockford</String>
+  <String id="150941">Alaric</String>
+  <String id="150942">Darcy</String>
+  <String id="150943">Alaric</String>
+  <String id="150944">Darcy</String>
+  <String id="150945">King</String>
+  <String id="150946">Alaric</String>
+  <String id="150947">Darcy</String>
+  <String id="150948">Hatcher</String>
+  <String id="150949">Hatcher</String>
+  <String id="150950">Alaric</String>
+  <String id="150951">Hatcher</String>
+  <String id="150952">King</String>
+  <String id="150953">Mandrake</String>
+  <String id="150954">Trent</String>
+  <String id="150955">King</String>
+  <String id="150956">Hatcher</String>
+  <String id="150957">King</String>
+  <String id="150958">Hatcher</String>
+  <String id="150959">King</String>
+  <String id="150960">Hatcher</String>
+  <String id="150961">King</String>
+  <String id="150962">Hatcher</String>
+  <String id="150963">Hatcher</String>
+  <String id="150964">Alaric</String>
+  <String id="150965">Mandrake</String>
+  <String id="150966">Mandrake</String>
+  <String id="150967">Mandrake</String>
+  <String id="150968">Trent</String>
+  <String id="150969">King</String>
+  <String id="150970">Hatcher</String>
+  <String id="150971">Trent</String>
+  <String id="150972">Hatcher</String>
+  <String id="150973">Alaric</String>
+  <String id="150974">Mandrake</String>
+  <String id="150975">Darcy</String>
+  <String id="150976">Mandrake</String>
+  <String id="150977">Alaric</String>
+  <String id="150978">Mandrake</String>
+  <String id="150979">Trent</String>
+  <String id="150980">Trent</String>
+  <String id="150981">Hatcher</String>
+  <String id="150982">Edison Trent</String>
+  <String id="150983">Hatcher</String>
+  <String id="150984">Darcy</String>
+  <String id="150985">Hatcher</String>
+  <String id="150986">Trent</String>
+  <String id="150987">Mandrake</String>
+  <String id="150988">Hatcher</String>
+  <String id="150989">Alaric</String>
+  <String id="150990">Edison Trent</String>
+  <String id="150991">Edison Trent</String>
+  <String id="150992">Mandrake</String>
+  <String id="150993">Mandrake</String>
+  <String id="150994">Edison Trent</String>
+  <String id="150995">Mandrake</String>
+  <String id="150996">King</String>
+  <String id="150997">King</String>
+  <String id="150998">Edison Trent</String>
+  <String id="150999">King</String>
+  <String id="151000">Edison Trent</String>
+  <String id="151001">Edison Trent</String>
+  <String id="151002">Trent</String>
+  <String id="151003">Edison Trent</String>
+  <String id="151004">Edison Trent</String>
+  <String id="151005">Edison Trent</String>
+  <String id="151006">Edison Trent</String>
+  <String id="151007">Edison Trent</String>
+  <String id="151008">Edison Trent</String>
+  <String id="151009">Edison Trent</String>
+  <String id="151010">Edison Trent</String>
+  <String id="151011">Edison Trent</String>
+  <String id="151012">Trent</String>
+  <String id="151013">Trent</String>
+  <String id="151014">Trent</String>
+  <String id="151015">Edison Trent</String>
+  <String id="151016">Edison Trent</String>
+  <String id="151017">Trent</String>
+  <String id="151018">Edison Trent</String>
+  <String id="151019">Edison Trent</String>
+  <String id="151020">Edison Trent</String>
+  <String id="151021">King</String>
+  <String id="151022">Edison Trent</String>
+  <String id="151023">Edison Trent</String>
+  <String id="151024">Edison Trent</String>
+  <String id="151025">Edison Trent</String>
+  <String id="151026">Edison Trent</String>
+  <String id="151027">Trent</String>
+  <String id="151028">Edison Trent</String>
+  <String id="151029">Edison Trent</String>
+  <String id="151030">Edison Trent</String>
+  <String id="151031">Trent</String>
+  <String id="151032">Edison Trent</String>
+  <String id="151033">Edison Trent</String>
+  <String id="151034">Edison Trent</String>
+  <String id="151035">Edison Trent</String>
+  <String id="151036">Trent</String>
+  <String id="151037">Edison Trent</String>
+  <String id="151038">Edison Trent</String>
+  <String id="151039">Trent</String>
+  <String id="151040">Edison Trent</String>
+  <String id="151041">Trent</String>
+  <String id="151042">Edison Trent</String>
+  <String id="151043">Trent</String>
+  <String id="151044">Edison Trent</String>
+  <String id="151045">Trent</String>
+  <String id="151046">Edison Trent</String>
+  <String id="151047">Trent</String>
+  <String id="151048">Edison Trent</String>
+  <String id="151049">Mandrake</String>
+  <String id="151050">Trent</String>
+  <String id="151051">Edison Trent</String>
+  <String id="151052">Trent</String>
+  <String id="151053">Edison Trent</String>
+  <String id="151054">Trent</String>
+  <String id="151055">Hatcher</String>
+  <String id="151056">Trent</String>
+  <String id="151057">Hatcher</String>
+  <String id="151058">Trent</String>
+  <String id="151059">Hatcher</String>
+  <String id="151060">Trent</String>
+  <String id="151061">Hatcher</String>
+  <String id="151062">Trent</String>
+  <String id="151063">Hatcher</String>
+  <String id="151064">Hatcher</String>
+  <String id="151065">Trent</String>
+  <String id="151066">Hatcher</String>
+  <String id="151067">Trent</String>
+  <String id="151068">Trent</String>
+  <String id="151069">Hatcher</String>
+  <String id="151070">Trent</String>
+  <String id="151071">Trent</String>
+  <String id="151072">Neuralnetz</String>
+  <String id="151073">Trent</String>
+  <String id="151074">Neuralnetz</String>
+  <String id="151075">Trent</String>
+  <String id="151076">Trent</String>
+  <String id="151077">Trent</String>
+  <String id="151078">Neuralnetz</String>
+  <String id="151079">Trent</String>
+  <String id="151080">Neuralnetz</String>
+  <String id="151081">Trent</String>
+  <String id="151082">Neuralnetz</String>
+  <String id="151083">Trent</String>
+  <String id="151084">Trent</String>
+  <String id="151085">Neuralnetz</String>
+  <String id="151086">Trent</String>
+  <String id="151087">Trent</String>
+  <String id="151088">Neuralnetz</String>
+  <String id="151089">Trent</String>
+  <String id="151090">Trent</String>
+  <String id="151091">Neuralnetz</String>
+  <String id="151092">Trent</String>
+  <String id="151093">Neuralnetz</String>
+  <String id="151094">Trent</String>
+  <String id="151095">Trent</String>
+  <String id="151096">Neuralnetz</String>
+  <String id="151097">Trent</String>
+  <String id="151098">Neuralnetz</String>
+  <String id="151099">Trent</String>
+  <String id="151100">Neuralnetz</String>
+  <String id="151101">Trent</String>
+  <String id="151102">Trent</String>
+  <String id="151103">Neuralnetz</String>
+  <String id="151104">Neuralnetz</String>
+  <String id="151105">Neuralnetz</String>
+  <String id="151106">Trent</String>
+  <String id="151107">Neuralnetz</String>
+  <String id="151108">Trent</String>
+  <String id="151109">Neuralnetz</String>
+  <String id="151110">Trent</String>
+  <String id="807">Alle eigenen Wegpunkte löschen</String>
+  <String id="943">Wegpunkt</String>
+  <String id="1045">Missionswegpunkt anzeigen</String>
+  <String id="1090">Wegpunkt</String>
+  <String id="1091">Missionswegpunkt</String>
+  <String id="1092">Eigener Wegpunkt %d</String>
+  <String id="1101">Missionswegpunkt</String>
+  <String id="1102">Eigener Wegpunkt</String>
+  <String id="1125">EIGENER WEGPUNKT</String>
+  <String id="1239">Wegpunkt setzen</String>
+  <String id="1240">Wegpunkt löschen</String>
+  <String id="1280">Wegpunkte anzeigen</String>
+  <String id="1347">Kontaktliste nach Wegpunkten sortieren.</String>
+  <String id="1354">Eigene Wegpunkte</String>
+  <String id="1355">Eigener Wegpunkt %d</String>
+  <String id="1368">Missionswegpunkte</String>
+  <String id="89999">Achtung!</String>
+  <String id="90000">Sie haben die Handelsroute nicht aktiviert</String>
+  <String id="90001">Sie haben Ihr Ziel nicht erreicht</String>
+  <String id="90002">Sie haben das Kampfgebiet verlassen</String>
+  <String id="90003">Sie haben das Sprungtor nicht aktiviert</String>
+  <String id="90004">Sie haben nicht an der Basis angedockt</String>
+  <String id="987">MISSION GESCHEITERT:
+</String>
+  <String id="1039">Keine Missionsinformationen</String>
+  <String id="1042">Missionsergebnis:
+Gescheitert</String>
+  <String id="1231">MISSIONSERGEBNIS:
+Erfolg</String>
+  <String id="1552">BORDBUCH</String>
+  <String id="1574">ZIEL:
+</String>
+  <String id="1575">MISSIONSBESPRECHUNG</String>
+  <String id="1576">MISSION</String>
+  <String id="1577">LOGBUCH</String>
+  <String id="1827">Sie sind tot.
+Mehr Glück beim nächsten Mal.</String>
+</Strings>

@@ -48,7 +48,6 @@ class BerlinStaticText(BerlinMember, main_objects.RawText):
 name = rh_ber
 space_color = 3, 7, 12
 local_faction = rh_grp
-space_farclip = 75000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

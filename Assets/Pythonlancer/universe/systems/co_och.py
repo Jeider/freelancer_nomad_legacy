@@ -42,7 +42,6 @@ class OchoStaticText(OchoMember, main_objects.RawText):
 name = co_och
 space_color = 0, 0, 0
 local_faction = co_grp
-space_farclip = 50000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

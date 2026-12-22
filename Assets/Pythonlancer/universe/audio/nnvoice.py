@@ -64,6 +64,8 @@ class NNVoice(PilotVoice):
         L('must_have_mounted_engine_to_launch', 'Невозможно взлететь без двигателя.', RuleNNVoice),
         L('must_have_mounted_power_plant_to_launch', 'Невозможно взлететь без генератора.', RuleNNVoice),
         L('must_have_mounted_scanner_to_launch', 'Невозможно взлететь без сканера.', RuleNNVoice),
+        L('must_have_mounted_cloak_to_launch', 'Для взлёта установите устройство невидимости.', RuleNNVoice),
+        L('must_have_mounted_tractor_to_launch', 'Для взлёта установите магнитный луч.', RuleNNVoice),
         # L('new_coordinates_received', '', RuleNNVoice),
         L('nnvoice_end_of_trade_lane', 'Торговая линия закончена.', RuleNNVoice),
         L('nnvoice_trade_lane_disrupted', 'Нарушена работа торговой линии.', RuleNNVoice),

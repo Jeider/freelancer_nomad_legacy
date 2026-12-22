@@ -3411,7 +3411,7 @@
       "resale": {},
       "name_ru": "Планета Колумбия",
       "name_en": "Planet Columbia",
-      "ids_name": 68878,
+      "ids_name": 68887,
       "traders": "tr_grp_li"
     },
     "li_col_02_base": {
@@ -3446,7 +3446,7 @@
       "resale": {},
       "name_ru": "Планета Хьюстон",
       "name_en": "Planet Houston",
-      "ids_name": 68880,
+      "ids_name": 68889,
       "traders": "tr_grp_li"
     },
     "li_col_03_base": {
@@ -3480,7 +3480,7 @@
       "resale": {},
       "name_ru": "Верфь Портленд",
       "name_en": "Portland Shipyard",
-      "ids_name": 68863,
+      "ids_name": 68872,
       "traders": "tr_grp_li"
     },
     "li_col_04_base": {
@@ -3508,7 +3508,7 @@
       "resale": {},
       "name_ru": "Тюрьма Бомонт",
       "name_en": "Beaumont Prison",
-      "ids_name": 68866,
+      "ids_name": 68875,
       "traders": "tr_grp_li"
     },
     "li_col_05_base": {
@@ -3533,7 +3533,7 @@
       "resale": {},
       "name_ru": "Аванпост Новый Орлеан",
       "name_en": "Outpost New Orleans",
-      "ids_name": 68869,
+      "ids_name": 68878,
       "traders": "tr_grp_li"
     },
     "li_col_06_base": {
@@ -3589,7 +3589,7 @@
       "resale": {},
       "name_ru": "Станция Даллас",
       "name_en": "Dallas Station",
-      "ids_name": 68872,
+      "ids_name": 68881,
       "traders": "tr_grp_li"
     },
     "li_col_07_base": {
@@ -3633,7 +3633,7 @@
       },
       "name_ru": "Торговая база Сиетл",
       "name_en": "Trading Base Seattle",
-      "ids_name": 68875,
+      "ids_name": 68884,
       "traders": "tr_grp_li"
     },
     "tau31_01_base": {
@@ -3668,7 +3668,7 @@
       "resale": {},
       "name_ru": "Станция Колорадо",
       "name_en": "Colorado Station",
-      "ids_name": 68903,
+      "ids_name": 68912,
       "traders": "tr_grp_li"
     },
     "tau31_02_base": {
@@ -3694,7 +3694,7 @@
       "resale": {},
       "name_ru": "Линкор Луизиана",
       "name_en": "Battleship Louisiana",
-      "ids_name": 68906,
+      "ids_name": 68915,
       "traders": "tr_grp_li"
     },
     "tau31_03_base": {
@@ -3729,7 +3729,7 @@
       },
       "name_ru": "Торговая база Флорида",
       "name_en": "Trading base Florida",
-      "ids_name": 68909,
+      "ids_name": 68918,
       "traders": "tr_grp_li"
     },
     "br_wrw_01_base": {
@@ -3772,7 +3772,7 @@
       "resale": {},
       "name_ru": "Планета Уорик",
       "name_en": "Warwick Planet",
-      "ids_name": 68985,
+      "ids_name": 68994,
       "traders": "tr_grp_br"
     },
     "br_wrw_02_base": {
@@ -3829,7 +3829,7 @@
       "resale": {},
       "name_ru": "Станция Лидс",
       "name_en": "Station Leeds",
-      "ids_name": 68967,
+      "ids_name": 68976,
       "traders": "tr_grp_br"
     },
     "br_wrw_03_base": {
@@ -3877,7 +3877,7 @@
       "resale": {},
       "name_ru": "Станция Глазго",
       "name_en": "Glasgow Station",
-      "ids_name": 68970,
+      "ids_name": 68979,
       "traders": "tr_grp_br"
     },
     "br_wrw_04_base": {
@@ -3902,7 +3902,7 @@
       "resale": {},
       "name_ru": "Аванпост Ливерпуль",
       "name_en": "Outpost Liverpool",
-      "ids_name": 68973,
+      "ids_name": 68982,
       "traders": "tr_grp_br"
     },
     "br_wrw_05_base": {
@@ -3936,7 +3936,7 @@
       "resale": {},
       "name_ru": "Верфь Бристоль",
       "name_en": "Bristol Shipyard",
-      "ids_name": 68976,
+      "ids_name": 68985,
       "traders": "tr_grp_br"
     },
     "tau29_01_base": {
@@ -4001,7 +4001,7 @@
       },
       "name_ru": "Станция Арендал",
       "name_en": "Arendal Station",
-      "ids_name": 69016,
+      "ids_name": 69025,
       "traders": "tr_grp_br"
     },
     "tau29_02_base": {
@@ -4056,7 +4056,7 @@
       },
       "name_ru": "Станция Кент",
       "name_en": "Station Kent",
-      "ids_name": 69019,
+      "ids_name": 69028,
       "traders": "tr_grp_br"
     },
     "tau29_03_base": {
@@ -4081,7 +4081,7 @@
       "resale": {},
       "name_ru": "Аванпост Эссекс",
       "name_en": "Outpost Essex",
-      "ids_name": 69022,
+      "ids_name": 69031,
       "traders": "tr_grp_br"
     },
     "br_cam_01_base": {
@@ -4123,7 +4123,7 @@
       "resale": {},
       "name_ru": "Планета Кембридж",
       "name_en": "Planet Cambridge",
-      "ids_name": 69091,
+      "ids_name": 69100,
       "traders": "tr_grp_br"
     },
     "br_cam_02_base": {
@@ -4155,7 +4155,7 @@
       "resale": {},
       "name_ru": "Станция Шеффилд",
       "name_en": "Sheffield Station",
-      "ids_name": 69067,
+      "ids_name": 69076,
       "traders": "tr_grp_br"
     },
     "br_cam_03_base": {
@@ -4196,7 +4196,7 @@
       },
       "name_ru": "Станция Челтнэм",
       "name_en": "Cheltenham Station",
-      "ids_name": 69070,
+      "ids_name": 69079,
       "traders": "tr_grp_br"
     },
     "br_cam_04_base": {
@@ -4230,7 +4230,7 @@
       "resale": {},
       "name_ru": "Верфь Кардифф",
       "name_en": "Cardiff Shipyard",
-      "ids_name": 69073,
+      "ids_name": 69082,
       "traders": "tr_grp_br"
     },
     "br_cam_05_base": {
@@ -4255,7 +4255,7 @@
       "resale": {},
       "name_ru": "Аванпост Блекпул",
       "name_en": "Blackpool Outpost",
-      "ids_name": 69076,
+      "ids_name": 69085,
       "traders": "tr_grp_br"
     },
     "br_cam_06_base": {
@@ -4305,7 +4305,7 @@
       "resale": {},
       "name_ru": "Станция Дерби",
       "name_en": "Derby Station",
-      "ids_name": 69079,
+      "ids_name": 69088,
       "traders": "tr_grp_br"
     },
     "br_cam_07_base": {
@@ -4348,7 +4348,7 @@
       "resale": {},
       "name_ru": "Станция Гринвич",
       "name_en": "Greenwich Station",
-      "ids_name": 69082,
+      "ids_name": 69091,
       "traders": "tr_grp_br"
     },
     "tau37_01_base": {
@@ -4386,7 +4386,7 @@
       "resale": {},
       "name_ru": "Станция Гибралтар",
       "name_en": "Gibraltar Station",
-      "ids_name": 69136,
+      "ids_name": 69145,
       "traders": "tr_grp_br"
     },
     "tau37_02_base": {
@@ -4428,7 +4428,7 @@
       },
       "name_ru": "Фрипорт Плимут",
       "name_en": "Freeport Plymouth",
-      "ids_name": 69139,
+      "ids_name": 69148,
       "traders": "tr_grp_br"
     },
     "tau37_03_base": {
@@ -4454,7 +4454,7 @@
       "resale": {},
       "name_ru": "Линкор Нептун",
       "name_en": "Battleship Neptune",
-      "ids_name": 69142,
+      "ids_name": 69151,
       "traders": "tr_grp_br"
     },
     "br_avl_01_base": {
@@ -4504,7 +4504,7 @@
       "resale": {},
       "name_ru": "Планета Авалон",
       "name_en": "Planet Avalon",
-      "ids_name": 69210,
+      "ids_name": 69219,
       "traders": "tr_grp_br"
     },
     "br_avl_02_base": {
@@ -4541,7 +4541,7 @@
       "resale": {},
       "name_ru": "Верфь Саутгемптон",
       "name_en": "Southampton Shipyard",
-      "ids_name": 69189,
+      "ids_name": 69198,
       "traders": "tr_grp_br"
     },
     "br_avl_03_base": {
@@ -4566,7 +4566,7 @@
       "resale": {},
       "name_ru": "Аванпост Манчестер",
       "name_en": "Outpost Manchester",
-      "ids_name": 69192,
+      "ids_name": 69201,
       "traders": "tr_grp_br"
     },
     "br_avl_04_base": {
@@ -4601,7 +4601,7 @@
       },
       "name_ru": "Торговая станция Бирмингем",
       "name_en": "Trading station Birmingham",
-      "ids_name": 69195,
+      "ids_name": 69204,
       "traders": "tr_grp_br"
     },
     "br_avl_05_base": {
@@ -4630,7 +4630,7 @@
       "resale": {},
       "name_ru": "Станция Лондон",
       "name_en": "London Station",
-      "ids_name": 69198,
+      "ids_name": 69207,
       "traders": "tr_grp_br"
     },
     "br_avl_06_base": {
@@ -4658,7 +4658,7 @@
       "resale": {},
       "name_ru": "Тюрьма Голспи",
       "name_en": "Golspie Prison",
-      "ids_name": 69201,
+      "ids_name": 69210,
       "traders": "tr_grp_br"
     },
     "sig42_01_base": {
@@ -4694,7 +4694,7 @@
       "resale": {},
       "name_ru": "Планета Спрага",
       "name_en": "Planet Sprague",
-      "ids_name": 69263,
+      "ids_name": 69272,
       "traders": "tr_grp_br"
     },
     "sig42_02_base": {
@@ -4730,7 +4730,7 @@
       "resale": {},
       "name_ru": "Станция Антарес",
       "name_en": "Antares Station",
-      "ids_name": 69246,
+      "ids_name": 69255,
       "traders": "tr_grp_br"
     },
     "sig42_03_base": {
@@ -4771,7 +4771,7 @@
       "resale": {},
       "name_ru": "Станция Канис",
       "name_en": "Kanis Station",
-      "ids_name": 69249,
+      "ids_name": 69258,
       "traders": "tr_grp_ku"
     },
     "sig42_04_base": {
@@ -4798,7 +4798,7 @@
       "resale": {},
       "name_ru": "Круизный лайнер Каникула",
       "name_en": "Cruise liner Canicola",
-      "ids_name": 69252,
+      "ids_name": 69261,
       "traders": "tr_grp_br"
     },
     "tau23_01_base": {
@@ -4838,7 +4838,7 @@
       "resale": {},
       "name_ru": "Станция Эдинбург",
       "name_en": "Station Edinburgh",
-      "ids_name": 69278,
+      "ids_name": 69287,
       "traders": "tr_grp_br"
     },
     "tau23_02_base": {
@@ -4874,7 +4874,7 @@
       "resale": {},
       "name_ru": "Станция Сибуя",
       "name_en": "Shibuya Base",
-      "ids_name": 69281,
+      "ids_name": 69290,
       "traders": "tr_grp_ku"
     },
     "tau23_03_base": {
@@ -4900,7 +4900,7 @@
       "resale": {},
       "name_ru": "Линкор Авангард",
       "name_en": "Battleship Vanguard",
-      "ids_name": 69284,
+      "ids_name": 69293,
       "traders": "tr_grp_br"
     },
     "tau23_04_base": {
@@ -4926,7 +4926,7 @@
       "resale": {},
       "name_ru": "Линкор Кирисима",
       "name_en": "Battleship Kirishima",
-      "ids_name": 69287,
+      "ids_name": 69296,
       "traders": "tr_grp_ku"
     },
     "tau23_05_base": {
@@ -4968,7 +4968,7 @@
       },
       "name_ru": "Фрипорт Кельтик",
       "name_en": "Freeport Celtic",
-      "ids_name": 69290,
+      "ids_name": 69299,
       "traders": "tr_grp_br"
     },
     "ku_ksu_01_base": {
@@ -5009,7 +5009,7 @@
       "resale": {},
       "name_ru": "Планета Кусю",
       "name_en": "Planet Kyushu",
-      "ids_name": 69381,
+      "ids_name": 69390,
       "traders": "tr_grp_ku"
     },
     "ku_ksu_02_base": {
@@ -5043,7 +5043,7 @@
       "resale": {},
       "name_ru": "Планета Кумамото",
       "name_en": "Planet Kumamoto",
-      "ids_name": 69383,
+      "ids_name": 69392,
       "traders": "tr_grp_ku"
     },
     "ku_ksu_03_base": {
@@ -5086,7 +5086,7 @@
       "resale": {},
       "name_ru": "Станция Токио",
       "name_en": "Tokyo Station",
-      "ids_name": 69363,
+      "ids_name": 69372,
       "traders": "tr_grp_ku"
     },
     "ku_ksu_04_base": {
@@ -5120,7 +5120,7 @@
       "resale": {},
       "name_ru": "Верфь Нагоя",
       "name_en": "Nagoya Shipyard",
-      "ids_name": 69366,
+      "ids_name": 69375,
       "traders": "tr_grp_ku"
     },
     "ku_ksu_05_base": {
@@ -5159,7 +5159,7 @@
       },
       "name_ru": "Станция Гифу",
       "name_en": "Gifu Station",
-      "ids_name": 69369,
+      "ids_name": 69378,
       "traders": "tr_grp_ku"
     },
     "ku_ksu_06_base": {
@@ -5199,7 +5199,7 @@
       "resale": {},
       "name_ru": "Исследовательская станция Нансей",
       "name_en": "Nansei Research Station",
-      "ids_name": 69372,
+      "ids_name": 69381,
       "traders": "tr_grp_ku"
     },
     "ku_ksu_07_base": {
@@ -5224,7 +5224,7 @@
       "resale": {},
       "name_ru": "Аванпост Тояма",
       "name_en": "Outpost Toyama",
-      "ids_name": 69375,
+      "ids_name": 69384,
       "traders": "tr_grp_ku"
     },
     "ku_ksu_08_base": {
@@ -5251,7 +5251,7 @@
       "resale": {},
       "name_ru": "Круизный лайнер Бирма",
       "name_en": "Cruise Liner Burma",
-      "ids_name": 69378,
+      "ids_name": 69387,
       "traders": "tr_grp_ku"
     },
     "tau4_01_base": {
@@ -5287,7 +5287,7 @@
       "resale": {},
       "name_ru": "Станция Осака",
       "name_en": "Osaka Station",
-      "ids_name": 69406,
+      "ids_name": 69415,
       "traders": "tr_grp_ku"
     },
     "tau4_02_base": {
@@ -5323,7 +5323,7 @@
       },
       "name_ru": "Фрипорт Окинава",
       "name_en": "Freeport Okinawa",
-      "ids_name": 69409,
+      "ids_name": 69418,
       "traders": "tr_grp_ku"
     },
     "tau4_03_base": {
@@ -5349,7 +5349,7 @@
       "resale": {},
       "name_ru": "Линкор Ямасиро",
       "name_en": "Battleship Yamashiro",
-      "ids_name": 69412,
+      "ids_name": 69421,
       "traders": "tr_grp_ku"
     },
     "ku_hns_01_base": {
@@ -5394,7 +5394,7 @@
       "resale": {},
       "name_ru": "Планета Хонсю",
       "name_en": "Planet Honshu",
-      "ids_name": 69480,
+      "ids_name": 69489,
       "traders": "tr_grp_ku"
     },
     "ku_hns_02_base": {
@@ -5424,7 +5424,7 @@
       "resale": {},
       "name_ru": "Станция Тиеда",
       "name_en": "Tieda Station",
-      "ids_name": 69465,
+      "ids_name": 69474,
       "traders": "tr_grp_ku"
     },
     "ku_hns_03_base": {
@@ -5461,7 +5461,7 @@
       "resale": {},
       "name_ru": "Верфь Окаяма",
       "name_en": "Okajama Shipyard",
-      "ids_name": 69468,
+      "ids_name": 69477,
       "traders": "tr_grp_ku"
     },
     "ku_hns_04_base": {
@@ -5489,7 +5489,7 @@
       "resale": {},
       "name_ru": "Тюрьма Вакаяма",
       "name_en": "Wakajama Prison",
-      "ids_name": 69471,
+      "ids_name": 69480,
       "traders": "tr_grp_ku"
     },
     "ku_hns_05_base": {
@@ -5514,7 +5514,7 @@
       "resale": {},
       "name_ru": "Аванпост Нара",
       "name_en": "Outpost Nara",
-      "ids_name": 69474,
+      "ids_name": 69483,
       "traders": "tr_grp_ku"
     },
     "ku_hns_06_base": {
@@ -5556,7 +5556,7 @@
       },
       "name_ru": "Торговая база Фунабаси",
       "name_en": "Trading base Funabasi",
-      "ids_name": 69477,
+      "ids_name": 69486,
       "traders": "tr_grp_ku"
     },
     "ku_tgk_01_base": {
@@ -5639,7 +5639,7 @@
       },
       "name_ru": "Станция Йокогама",
       "name_en": "Station Yokohama",
-      "ids_name": 69528,
+      "ids_name": 69537,
       "traders": "tr_grp_ku"
     },
     "ku_tgk_02_base": {
@@ -5674,7 +5674,7 @@
       "resale": {},
       "name_ru": "Станция Мацуэ",
       "name_en": "Matsue Station",
-      "ids_name": 69531,
+      "ids_name": 69540,
       "traders": "tr_grp_ku"
     },
     "ku_tgk_03_base": {
@@ -5713,7 +5713,7 @@
       },
       "name_ru": "Фрипорт Фукуяма",
       "name_en": "Freeport Fukujama",
-      "ids_name": 69534,
+      "ids_name": 69543,
       "traders": "tr_grp_ku"
     },
     "ku_hkd_01_base": {
@@ -5758,7 +5758,7 @@
       "resale": {},
       "name_ru": "Планета Хоккайдо",
       "name_en": "Planet Hokkaido",
-      "ids_name": 69592,
+      "ids_name": 69601,
       "traders": "tr_grp_ku"
     },
     "ku_hkd_02_base": {
@@ -5794,7 +5794,7 @@
       "resale": {},
       "name_ru": "Верфь Имабари",
       "name_en": "Imbari Shipyard",
-      "ids_name": 69577,
+      "ids_name": 69586,
       "traders": "tr_grp_ku"
     },
     "ku_hkd_03_base": {
@@ -5849,7 +5849,7 @@
       "resale": {},
       "name_ru": "Станция Саппоро",
       "name_en": "Sapporo Station",
-      "ids_name": 69580,
+      "ids_name": 69589,
       "traders": "tr_grp_ku"
     },
     "ku_hkd_04_base": {
@@ -5874,7 +5874,7 @@
       "resale": {},
       "name_ru": "Аванпост Синдзюку",
       "name_en": "Sinjuku Outpost",
-      "ids_name": 69583,
+      "ids_name": 69592,
       "traders": "tr_grp_ku"
     },
     "ku_hkd_05_base": {
@@ -5906,7 +5906,7 @@
       "resale": {},
       "name_ru": "Станция Ниигата",
       "name_en": "Niigata Station",
-      "ids_name": 69586,
+      "ids_name": 69595,
       "traders": "tr_grp_ku"
     },
     "ku_hkd_06_base": {
@@ -5952,7 +5952,7 @@
       },
       "name_ru": "Станция Сендай",
       "name_en": "Sendai Station",
-      "ids_name": 69589,
+      "ids_name": 69598,
       "traders": "tr_grp_ku"
     },
     "om7_01_base": {
@@ -5987,7 +5987,7 @@
       "resale": {},
       "name_ru": "Станция Харадзюку",
       "name_en": "Harajuku Station",
-      "ids_name": 69616,
+      "ids_name": 69625,
       "traders": "tr_grp_ku"
     },
     "om7_02_base": {
@@ -6022,7 +6022,7 @@
       "resale": {},
       "name_ru": "Станция Вольфсбург",
       "name_en": "Wolfsburg Station",
-      "ids_name": 69619,
+      "ids_name": 69628,
       "traders": "tr_grp_rh"
     },
     "om7_03_base": {
@@ -6048,7 +6048,7 @@
       "resale": {},
       "name_ru": "Линкор Остфрисланд",
       "name_en": "Battleship Ostfriesland",
-      "ids_name": 69622,
+      "ids_name": 69631,
       "traders": "tr_grp_rh"
     },
     "om7_04_base": {
@@ -6085,7 +6085,7 @@
       },
       "name_ru": "Фрипорт Рёдзюн",
       "name_en": "Freeport Rejun",
-      "ids_name": 69625,
+      "ids_name": 69634,
       "traders": "tr_grp_ku"
     }
   },
@@ -7707,7 +7707,7 @@
       },
       "name_ru": "Плавильня Ротбери",
       "name_en": "Rothbury Smelter",
-      "ids_name": 68949,
+      "ids_name": 68958,
       "traders": "tr_grp_br",
       "profile": "foundry"
     },
@@ -7740,7 +7740,7 @@
       },
       "name_ru": "Плавильня Тиркс",
       "name_en": "Tirks Smelter",
-      "ids_name": 68952,
+      "ids_name": 68961,
       "traders": "tr_grp_br",
       "profile": "foundry"
     },
@@ -7773,7 +7773,7 @@
       },
       "name_ru": "Плавильня Галифакс",
       "name_en": "Halafacs Smelter",
-      "ids_name": 68955,
+      "ids_name": 68964,
       "traders": "tr_grp_br",
       "profile": "foundry"
     },
@@ -7806,7 +7806,7 @@
       },
       "name_ru": "Плавильня Блекпул",
       "name_en": "Blackpool Smelter",
-      "ids_name": 68958,
+      "ids_name": 68967,
       "traders": "tr_grp_br",
       "profile": "foundry"
     },
@@ -7839,7 +7839,7 @@
       },
       "name_ru": "Плавильня Ботри",
       "name_en": "Bawtry Smelter",
-      "ids_name": 69041,
+      "ids_name": 69050,
       "traders": "tr_grp_br",
       "profile": "foundry"
     },
@@ -7872,7 +7872,7 @@
       },
       "name_ru": "Плавильня Кеттон",
       "name_en": "Ketton Smelter",
-      "ids_name": 69044,
+      "ids_name": 69053,
       "traders": "tr_grp_br",
       "profile": "foundry"
     },
@@ -7905,7 +7905,7 @@
       },
       "name_ru": "Плавильня Анкастер",
       "name_en": "Ancaster Smelter",
-      "ids_name": 69047,
+      "ids_name": 69056,
       "traders": "tr_grp_br",
       "profile": "foundry"
     },
@@ -7924,7 +7924,7 @@
       "imports": [],
       "name_ru": "Рудокоп Нефин",
       "name_en": "Roid Miner Nefyn",
-      "ids_name": 69109,
+      "ids_name": 69118,
       "traders": "tr_grp_br",
       "profile": "miner",
       "pods": {
@@ -7973,7 +7973,7 @@
       "imports": [],
       "name_ru": "Рудокоп Бангор",
       "name_en": "Roid Miner Bangor",
-      "ids_name": 69112,
+      "ids_name": 69121,
       "traders": "tr_grp_br",
       "profile": "miner",
       "pods": {
@@ -8022,7 +8022,7 @@
       "imports": [],
       "name_ru": "Рудокоп Грисби",
       "name_en": "Roid Miner Griesbie",
-      "ids_name": 69115,
+      "ids_name": 69124,
       "traders": "tr_grp_br",
       "profile": "miner",
       "pods": {
@@ -8071,7 +8071,7 @@
       "imports": [],
       "name_ru": "Рудокоп Барбридж",
       "name_en": "Roid Miner Burbridge",
-      "ids_name": 69118,
+      "ids_name": 69127,
       "traders": "tr_grp_br",
       "profile": "miner",
       "pods": {
@@ -8121,7 +8121,7 @@
       "imports": [],
       "name_ru": "Рудокоп Грантем",
       "name_en": "Roid Miner Grantham",
-      "ids_name": 69121,
+      "ids_name": 69130,
       "traders": "tr_grp_br",
       "profile": "miner",
       "pods": {
@@ -8170,7 +8170,7 @@
       "imports": [],
       "name_ru": "Рудокоп Кроуленд",
       "name_en": "Roid Miner Crowland",
-      "ids_name": 69124,
+      "ids_name": 69133,
       "traders": "tr_grp_br",
       "profile": "miner",
       "pods": {
@@ -8219,7 +8219,7 @@
       "imports": [],
       "name_ru": "Рудокоп Окен",
       "name_en": "Roid Miner Oken",
-      "ids_name": 69127,
+      "ids_name": 69136,
       "traders": "tr_grp_br",
       "profile": "miner",
       "pods": {
@@ -8283,7 +8283,7 @@
       },
       "name_ru": "Плавильня Стокпорт",
       "name_en": "Stockport Smelter",
-      "ids_name": 69157,
+      "ids_name": 69166,
       "traders": "tr_grp_br",
       "profile": "foundry"
     },
@@ -8316,7 +8316,7 @@
       },
       "name_ru": "Плавильня Олдем",
       "name_en": "Oldham Smelter",
-      "ids_name": 69160,
+      "ids_name": 69169,
       "traders": "tr_grp_br",
       "profile": "foundry"
     },
@@ -8349,7 +8349,7 @@
       },
       "name_ru": "Плавильня Амакуса",
       "name_en": "Amakusa Smelter",
-      "ids_name": 69340,
+      "ids_name": 69349,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     },
@@ -8382,7 +8382,7 @@
       },
       "name_ru": "Плавильня Оита",
       "name_en": "Oita Smelter",
-      "ids_name": 69343,
+      "ids_name": 69352,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     },
@@ -8415,7 +8415,7 @@
       },
       "name_ru": "Плавильня Вакаяма",
       "name_en": "Wakayama Smelter",
-      "ids_name": 69346,
+      "ids_name": 69355,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     },
@@ -8448,7 +8448,7 @@
       },
       "name_ru": "Плавильня Гобо",
       "name_en": "Gobo Smelter",
-      "ids_name": 69435,
+      "ids_name": 69444,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     },
@@ -8481,7 +8481,7 @@
       },
       "name_ru": "Плавильня Сирахама",
       "name_en": "Sirahama Smelter",
-      "ids_name": 69438,
+      "ids_name": 69447,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     },
@@ -8514,7 +8514,7 @@
       },
       "name_ru": "Плавильня Сусами",
       "name_en": "Susami Smelter",
-      "ids_name": 69441,
+      "ids_name": 69450,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     },
@@ -8534,7 +8534,7 @@
       "imports": [],
       "name_ru": "Рудокоп Нагато",
       "name_en": "Roid Miner Nagato",
-      "ids_name": 69496,
+      "ids_name": 69505,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -8583,7 +8583,7 @@
       "imports": [],
       "name_ru": "Рудокоп Хаги",
       "name_en": "Roid Miner Hagi",
-      "ids_name": 69499,
+      "ids_name": 69508,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -8632,7 +8632,7 @@
       "imports": [],
       "name_ru": "Рудокоп Хофу",
       "name_en": "Roid Miner Hofu",
-      "ids_name": 69502,
+      "ids_name": 69511,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -8681,7 +8681,7 @@
       "imports": [],
       "name_ru": "Рудокоп Масуда",
       "name_en": "Roid Miner Masuda",
-      "ids_name": 69505,
+      "ids_name": 69514,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -8730,7 +8730,7 @@
       "imports": [],
       "name_ru": "Рудокоп Хамада",
       "name_en": "Roid Miner Hamada",
-      "ids_name": 69508,
+      "ids_name": 69517,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -8779,7 +8779,7 @@
       "imports": [],
       "name_ru": "Рудокоп Ода",
       "name_en": "Roid Miner Oda",
-      "ids_name": 69511,
+      "ids_name": 69520,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -8829,7 +8829,7 @@
       "imports": [],
       "name_ru": "Рудокоп Идзумо",
       "name_en": "Roid Miner Ijumo",
-      "ids_name": 69514,
+      "ids_name": 69523,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -8878,7 +8878,7 @@
       "imports": [],
       "name_ru": "Рудокоп Сакаиманато",
       "name_en": "Roid Miner Sakaimanato",
-      "ids_name": 69517,
+      "ids_name": 69526,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -8927,7 +8927,7 @@
       "imports": [],
       "name_ru": "Рудокоп Йонаго",
       "name_en": "Roid Miner Yonago",
-      "ids_name": 69520,
+      "ids_name": 69529,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -8976,7 +8976,7 @@
       "imports": [],
       "name_ru": "Рудокоп Нитинан",
       "name_en": "Roid Miner Nitinanan",
-      "ids_name": 69523,
+      "ids_name": 69532,
       "traders": "tr_grp_ku",
       "profile": "miner",
       "pods": {
@@ -9039,7 +9039,7 @@
       },
       "name_ru": "Плавильня Кусиро",
       "name_en": "Kushiro Smelter",
-      "ids_name": 69556,
+      "ids_name": 69565,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     },
@@ -9072,7 +9072,7 @@
       },
       "name_ru": "Плавильня Отару",
       "name_en": "Otaru Smelter",
-      "ids_name": 69559,
+      "ids_name": 69568,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     },
@@ -9105,7 +9105,7 @@
       },
       "name_ru": "Плавильня Тоётоми",
       "name_en": "Toyotomi Smelter",
-      "ids_name": 69562,
+      "ids_name": 69571,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     },
@@ -9138,7 +9138,7 @@
       },
       "name_ru": "Плавильня Немуро",
       "name_en": "Nemuro Smelter",
-      "ids_name": 69565,
+      "ids_name": 69574,
       "traders": "tr_grp_ku",
       "profile": "foundry"
     }

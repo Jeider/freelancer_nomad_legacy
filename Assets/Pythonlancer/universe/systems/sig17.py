@@ -46,7 +46,6 @@ class Sig17StaticText(Sig17Member, main_objects.RawText):
 name = sig17
 space_color = 0, 0, 0
 local_faction = li_grp
-space_farclip = 50000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

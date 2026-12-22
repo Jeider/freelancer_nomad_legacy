@@ -57,7 +57,6 @@ class Sig22StaticText(Sig22Member, main_objects.RawText):
 name = sig22
 space_color = 2, 2, 2
 local_faction = li_grp
-space_farclip = 60000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

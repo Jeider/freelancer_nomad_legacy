@@ -42,7 +42,6 @@ class Sigma8StaticText(Sigma8Member, main_objects.RawText):
 name = sig8
 space_color = 2, 10, 5
 local_faction = rh_grp
-space_farclip = 60000
 
 [archetype]
 ship = rh_fighter

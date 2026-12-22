@@ -42,7 +42,6 @@ class TekagiStaticText(TekagiMember, main_objects.RawText):
 name = ku_tgk
 space_color = 0, 0, 0
 local_faction = ku_grp
-space_farclip = 70000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

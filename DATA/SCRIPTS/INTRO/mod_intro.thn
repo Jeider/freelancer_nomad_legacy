@@ -718,7 +718,7 @@ events={
 			target_type=ROOT,
 			spatialprops={
 				axisrot={
-					3600,
+					7200,
 					Y_AXIS
 				}
 			}

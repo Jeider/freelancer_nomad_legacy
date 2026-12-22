@@ -46,7 +46,6 @@ class BizmarkStaticText(BizmarkMember, main_objects.RawText):
 name = rh_biz
 space_color = 10, 6, 0
 local_faction = rh_grp
-space_farclip = 75000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

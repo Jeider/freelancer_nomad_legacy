@@ -21,7 +21,6 @@ class KgbRawText(KgbMember, main_objects.RawText):
     SPACE_CONTENT = '''[SystemInfo]
 name = rh_kgb
 space_color = 0, 0, 0
-space_farclip = 55000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

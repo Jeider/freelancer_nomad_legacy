@@ -1,37 +1,6 @@
-r"""Параметры для settings.py
-
-RELEASE_SOURCE = r"D:\Games\FL_MOD"
-RELEASE_LAUNCHER = r"D:\work\FLLauncher"
-RELEASE_BASE_VERSION = "1.0.0"
-RELEASE_VERSION = ""                 # Пусто — следующий номер
-RELEASE_FULL_HASH = False
-RELEASE_ONLY = None                  # Все добавления и замены или список путей
-RELEASE_DELETE = []                  # Например ["DATA/old.wav"]
-
-RELEASE_GIT_DIR = r"D:\Games\FL_MOD-Updates"  # Отдельная репа GitHub с origin
-RELEASE_SIGNING_KEY = "NomadLauncher-Stable-v1"
-RELEASE_STARTER_URL = ""             # HTTPS-страница торрента
-RELEASE_MAX_DIFF_MIB = 2048
-"""
-
 from pathlib import Path
+from types import SimpleNamespace
 import sys
-
-
-def check_settings(settings, action):
-    names = ["RELEASE_SOURCE", "RELEASE_LAUNCHER"]
-    if action in ("base", "zip", "zip_verify"):
-        names.append("RELEASE_BASE_VERSION")
-    if action == "release":
-        names.extend([
-            "RELEASE_VERSION", "RELEASE_FULL_HASH", "RELEASE_ONLY", "RELEASE_DELETE",
-            "RELEASE_GIT_DIR", "RELEASE_SIGNING_KEY", "RELEASE_STARTER_URL", "RELEASE_MAX_DIFF_MIB",
-        ])
-    missing = [name for name in names if not hasattr(settings, name)]
-    if missing:
-        message = "В settings.py отсутствуют параметры " + ", ".join(missing)
-        examples = [line for line in (__doc__ or "").splitlines() if line.partition(" = ")[0] in missing]
-        raise RuntimeError(message + ". Пример заполнения\n" + "\n".join(examples))
 
 
 def paths(values, name):
@@ -43,7 +12,19 @@ def paths(values, name):
 def run(settings, action):
     if action not in ("base", "release", "zip", "zip_list", "zip_verify"):
         raise ValueError("Ожидается base, release, zip, zip_list или zip_verify.")
-    check_settings(settings, action)
+    settings = SimpleNamespace(
+        RELEASE_SOURCE=getattr(settings, "RELEASE_SOURCE", r"D:\Games\FL_MOD"),
+        RELEASE_LAUNCHER=getattr(settings, "RELEASE_LAUNCHER", r"D:\work\FLLauncher"),
+        RELEASE_BASE_VERSION=getattr(settings, "RELEASE_BASE_VERSION", "1.0.0"),
+        RELEASE_VERSION=getattr(settings, "RELEASE_VERSION", ""),
+        RELEASE_FULL_HASH=getattr(settings, "RELEASE_FULL_HASH", False),
+        RELEASE_ONLY=getattr(settings, "RELEASE_ONLY", None),
+        RELEASE_DELETE=getattr(settings, "RELEASE_DELETE", []),
+        RELEASE_GIT_DIR=getattr(settings, "RELEASE_GIT_DIR", r"D:\Games\FL_MOD-Updates"),
+        RELEASE_SIGNING_KEY=getattr(settings, "RELEASE_SIGNING_KEY", "NomadLauncher-Stable-v1"),
+        RELEASE_STARTER_URL=getattr(settings, "RELEASE_STARTER_URL", ""),
+        RELEASE_MAX_DIFF_MIB=getattr(settings, "RELEASE_MAX_DIFF_MIB", 2048),
+    )
     tools = Path(settings.RELEASE_LAUNCHER) / "tools"
     if not (tools / "deploy.py").is_file():
         raise FileNotFoundError("Проверь RELEASE_LAUNCHER. В папке лаунчера нужен tools/deploy.py.")
@@ -84,5 +65,5 @@ if __name__ == "__main__":
     except ModuleNotFoundError as error:
         if error.name != "settings":
             raise
-        raise RuntimeError("Создай settings.py рядом с release.py. Примеры в начале скрипта.") from None
+        settings = None
     run(settings, sys.argv[1])

@@ -1,0 +1,53 @@
+# Starter ZIP and DIFF. Paths start at the FL_MOD root.
+# The external nvngx_dlssnr.dll runtime is ZIP only.
+# Client and server
+bin/freelancer.exe
+bin/FLServer.exe
+bin/alchemy.dll
+bin/Common.dll
+bin/Content.dll
+bin/d3dx9_43.dll
+bin/dacom.dll
+bin/DALib.dll
+bin/Deformable2.dll
+bin/EngBase.dll
+bin/EquipResources.dll
+bin/flmaterials.dll
+bin/imeui.dll
+bin/InfoCards.dll
+bin/lod_meshopt.dll
+bin/luaprofile.dll
+bin/MiscText.dll
+bin/MiscTextInfo2.dll
+bin/movie.dll
+bin/NameResources.dll
+bin/OfferBribeResources.dll
+bin/ReadFile.dll
+bin/RemoteClient.dll
+bin/remoteserver.dll
+bin/RendComp.dll
+bin/resources.dll
+bin/RP8.dll
+bin/RP9.dll
+bin/rpclocal.dll
+bin/Server.dll
+bin/serverresources.dll
+bin/Shading.dll
+bin/SoundManager.dll
+bin/SoundStreamer.dll
+bin/system.dll
+bin/Thorn.dll
+bin/train_courier_text.dll
+bin/x86math.dll
+bin/ximage.dll
+bin/zlib.dll
+
+# DLSS 5 Neural Rendering
+bin/fl_base_neural.addon32
+bin/neural/host64/fl_base_neural_host.exe
+bin/neural/host64/dxgi.dll
+bin/neural/host64/nvngx_dlss.dll
+bin/neural/host64/nvngx_dlssnr.dll
+bin/neural/host64/renodx-dlss5.addon64
+bin/neural/off/D3D9.dll
+bin/neural/off/dxgi.dll

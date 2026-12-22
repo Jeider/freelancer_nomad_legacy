@@ -5,6 +5,7 @@ from universe.audio.static.lines_male_military import LINES as male_mil_lines
 from universe.audio.static.lines_female_military import LINES as female_mil_lines
 from universe.audio.static.lines_male_pirate import LINES as male_pir_lines
 from universe.audio.static.lines_female_pirate import LINES as female_pir_lines
+from universe.audio.static.lines_vanilla_ru import LINES as story_lines
 
 
 STATIC_MIL01 = 'pilot_f_mil_m01'
@@ -26,6 +27,9 @@ class ShipVoice(SystemIdentifiedVoice):
     def __init_subclass__(cls, **kwargs):
         super().__init_subclass__(**kwargs)
         cls.subclasses.append(cls)
+
+    def get_story_lines(self):
+        return list(story_lines.get(self.STATIC_KIND, []))
 
 
 class MilitaryOne(ShipVoice):

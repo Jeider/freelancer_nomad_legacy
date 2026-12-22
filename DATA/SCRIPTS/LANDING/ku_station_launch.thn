@@ -1,0 +1,304 @@
+duration = 15.0
+
+entities = {
+	{
+		entity_name = "Layer_Li_06_Deck_Launch",
+		type = SCENE,
+		template_name = "",
+		lt_grp = 0,
+		srt_grp = 0,
+		usr_flg = 0,
+		spatialprops = {pos = {0, 0, 0}, orient = {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}},
+		up = Y_AXIS,
+		front = Z_AXIS,
+		ambient = {255, 255, 255}
+	},
+	{
+		entity_name = "PlayerShip_1",
+		type = COMPOUND,
+		template_name = "PlayerShip",
+		lt_grp = 3,
+		srt_grp = 0,
+		usr_flg = 0,
+		flags = LIT_DYNAMIC,
+		spatialprops = {
+			pos = {-0.136894, 0.031608, 2.001304},
+			orient = {{0.838088, 0, 0.545535}, {0, 1, 0}, {-0.545535, 0, 0.838088}}
+		},
+		userprops = {category = "Spaceship"}
+	},
+	{
+		entity_name = "Monitor_ShipLaunch",
+		type = MONITOR,
+		template_name = "",
+		lt_grp = 0,
+		srt_grp = 0,
+		usr_flg = 0
+	},
+	{
+		entity_name = "PlayerShipEngines_2",
+		type = PSYS,
+		template_name = "PlayerShipEngines",
+		lt_grp = 0,
+		srt_grp = 0,
+		usr_flg = 0,
+		flags = LIT_DYNAMIC + LIT_AMBIENT,
+		spatialprops = {pos = {0, 0, 0}, orient = {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}},
+		psysprops = {sparam = 0}
+	},
+	{
+		entity_name = "engine_playership_1",
+		type = SOUND,
+		template_name = "engine_playership_rumble",
+		lt_grp = 0,
+		srt_grp = 0,
+		usr_flg = 0,
+		flags = SPATIAL,
+		spatialprops = {pos = {0, 0, 0}, orient = {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}},
+		audioprops = {
+			attenuation = -60,
+			pan = 0,
+			dmin = 50,
+			dmax = 1000,
+			ain = 180,
+			aout = 180,
+			atout = 0,
+			rmix = 0
+		},
+		userprops = {category = "Audio"}
+	},
+	{
+		entity_name = "Char_Mk_Offscreen",
+		type = MARKER,
+		template_name = "",
+		lt_grp = 0,
+		srt_grp = 0,
+		usr_flg = 0,
+		spatialprops = {pos = {1000, 0, 0}, orient = {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}}
+	},
+	{
+		entity_name = "Char_Trent",
+		type = DEFORMABLE,
+		template_name = "trent",
+		lt_grp = 0,
+		srt_grp = 0,
+		usr_flg = 0,
+		flags = LIT_DYNAMIC + LIT_AMBIENT,
+		spatialprops = {pos = {0, 0, 0}, orient = {{1, 0, 0}, {0, 1, 0}, {0, 0, 1}}},
+		compoundprops = {floor_height = 0},
+		userprops = {actor = "player", category = "Character"}
+	},
+	{
+		entity_name = "Camera_Ship_Launch_01a",
+		type = CAMERA,
+		template_name = "",
+		spatialprops = {
+			pos = {18, 9, 12},
+			orient = {
+				{0.4827861, 0.0, -0.8757383},
+				{-0.2235686, 0.9668641, -0.1232512},
+				{0.8467199, 0.2552916, 0.4667886}
+			}
+		},
+		cameraprops = {fovh = 34, hvaspect = 1.85, nearplane = 0.1, farplane = 100000}
+	},
+	{
+		entity_name = "Camera_Ship_Launch_02",
+		type = CAMERA,
+		template_name = "",
+		spatialprops = {
+			pos = {-7, 14, -43},
+			orient = {
+				{-0.9061831, 0.0, 0.4228855},
+				{0.1840155, 0.9003615, 0.3943189},
+				{-0.3807498, 0.4351426, -0.8158924}
+			}
+		},
+		cameraprops = {fovh = 35, hvaspect = 1.85, nearplane = 0.1, farplane = 100000}
+	},
+	{
+		entity_name = "Marker_Flyby",
+		type = MARKER,
+		template_name = "",
+		spatialprops = {pos = {0, 6, -28}, orient = {{1.0, 0.0, 0.0}, {0.0, 1.0, 0.0}, {0.0, 0.0, 1.0}}}
+	}
+}
+
+events = {
+	{0, START_PSYS, {"PlayerShipEngines_2"}, {duration = 15}},
+	{0, START_PSYS_PROP_ANIM, {"PlayerShipEngines_2"}, {duration = 15, psysprops = {sparam = 0.8}}},
+	{0, SET_CAMERA, {"Monitor_ShipLaunch", "Camera_Ship_Launch_01a"}},
+	{
+		0,
+		ATTACH_ENTITY,
+		{"PlayerShipEngines_2", "PlayerShip_1"},
+		{
+			duration = 15,
+			offset = {0, 0, 0},
+			up = Y_AXIS,
+			front = NEG_Z_AXIS,
+			target_part = "hpengine01",
+			target_type = HARDPOINT,
+			flags = POSITION + ORIENTATION
+		}
+	},
+	{
+		0,
+		ATTACH_ENTITY,
+		{"Char_Trent", "Char_Mk_Offscreen"},
+		{
+			duration = 15,
+			offset = {0, 0, 0},
+			up = Y_AXIS,
+			front = NEG_Z_AXIS,
+			target_part = "",
+			target_type = ROOT,
+			flags = POSITION + ORIENTATION
+		}
+	},
+	{
+		0,
+		ATTACH_ENTITY,
+		{"engine_playership_1", "PlayerShip_1"},
+		{
+			front = NEG_Z_AXIS,
+			up = Y_AXIS,
+			offset = {0, 0, 0},
+			flags = POSITION + ORIENTATION,
+			target_part = "HpEngine01",
+			target_type = HARDPOINT,
+			duration = 14.94
+		}
+	},
+	{
+		0,
+		START_AUDIO_PROP_ANIM,
+		{"engine_playership_1"},
+		{audioprops = {attenuation = -60}, duration = 0.04}
+	},
+	{
+		0,
+		START_SPATIAL_PROP_ANIM,
+		{"PlayerShip_1"},
+		{
+			duration = 5.9,
+			spatialprops = {pos = {0, 4, 2.001304}},
+			param_curve = {CLSID = "FreeFormPCurve", points = {{0, 0, 0, 0}, {1, 1, 0, 0}}},
+			pcurve_period = -1
+		}
+	},
+	{
+		0.0,
+		START_SPATIAL_PROP_ANIM,
+		{"Camera_Ship_Launch_01a"},
+		{
+			duration = 9.699,
+			spatialprops = {pos = {13, 14, 15}},
+			param_curve = {CLSID = "FreeFormPCurve", points = {{0, 0, 0, 0}, {1, 1, 0, 0}}},
+			pcurve_period = -1
+		}
+	},
+	{
+		0.0,
+		ATTACH_ENTITY,
+		{"Camera_Ship_Launch_01a", "PlayerShip_1"},
+		{
+			duration = 9.699,
+			target_type = ROOT,
+			offset = {0, 3.5, 0},
+			flags = LOOK_AT,
+			up = Y_AXIS,
+			front = NEG_Z_AXIS
+		}
+	},
+	{0.06, START_SOUND, {"engine_playership_1"}, {flags = LOOP, duration = 14.88}},
+	{
+		0.06,
+		START_AUDIO_PROP_ANIM,
+		{"engine_playership_1"},
+		{audioprops = {attenuation = -18}, duration = 0.84}
+	},
+	{
+		0.9,
+		START_AUDIO_PROP_ANIM,
+		{"engine_playership_1"},
+		{audioprops = {attenuation = -12}, duration = 2.1}
+	},
+	{
+		0.95,
+		START_SPATIAL_PROP_ANIM,
+		{"PlayerShip_1"},
+		{
+			duration = 5.45,
+			spatialprops = {q_orient = {1.0, 0, 0.0, 0}},
+			param_curve = {CLSID = "FreeFormPCurve", points = {{0, 0, 0, 0}, {1, 1, 0, 0}}},
+			pcurve_period = -1
+		}
+	},
+	{
+		3,
+		START_AUDIO_PROP_ANIM,
+		{"engine_playership_1"},
+		{audioprops = {attenuation = -11}, duration = 4}
+	},
+	{
+		6,
+		START_SPATIAL_PROP_ANIM,
+		{"PlayerShip_1"},
+		{
+			duration = 9.0,
+			spatialprops = {pos = {0, 4, -49}},
+			param_curve = {CLSID = "FreeFormPCurve", points = {{0, 0, 0, 0}, {0.55, 0.375, 1.25, 1.25}, {1, 1, 1.5, 0}}},
+			pcurve_period = -1
+		}
+	},
+	{
+		7,
+		START_AUDIO_PROP_ANIM,
+		{"engine_playership_1"},
+		{audioprops = {attenuation = -5}, duration = 4.6}
+	},
+	{9.699, SET_CAMERA, {"Monitor_ShipLaunch", "Camera_Ship_Launch_02"}},
+	{
+		9.699,
+		START_SPATIAL_PROP_ANIM,
+		{"Camera_Ship_Launch_02"},
+		{
+			duration = 5.301,
+			spatialprops = {pos = {-4, 15, -45}},
+			param_curve = {CLSID = "FreeFormPCurve", points = {{0, 0, 0, 0}, {1, 1, 0, 0}}},
+			pcurve_period = -1
+		}
+	},
+	{
+		9.699,
+		ATTACH_ENTITY,
+		{"Camera_Ship_Launch_02", "Marker_Flyby"},
+		{
+			duration = 5.301,
+			target_type = ROOT,
+			offset = {0, 0, 0},
+			flags = LOOK_AT,
+			up = Y_AXIS,
+			front = NEG_Z_AXIS
+		}
+	},
+	{
+		11.6,
+		START_AUDIO_PROP_ANIM,
+		{"engine_playership_1"},
+		{audioprops = {attenuation = -9}, duration = 1.9}
+	},
+	{
+		13.5,
+		START_AUDIO_PROP_ANIM,
+		{"engine_playership_1"},
+		{audioprops = {attenuation = -18}, duration = 0.8}
+	},
+	{
+		14.3,
+		START_AUDIO_PROP_ANIM,
+		{"engine_playership_1"},
+		{audioprops = {attenuation = -60}, duration = 0.6}
+	}
+}

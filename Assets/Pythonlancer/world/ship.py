@@ -103,6 +103,9 @@ cargo = {nickname}, {amount}'''
     RU_NAME_FULL = MS('', '')
     RU_INFO = MS('', '')
 
+    MODULES_COUNT = 1
+    MODULES_MAX_CLASS = 10
+
     SHIP_TYPE = None
     IS_FIGHTER = False
 
@@ -512,7 +515,12 @@ item_icon = Equipment\\models\\commodities\\nn_icons\\{icon}'''
         return lines
 
     def get_generic_equip_lines(self):
-        lines = ['equipment_slot = HpHardware01, hardware, 1']
+        lines = []
+
+        i = 1
+        for module in range(1, self.MODULES_COUNT+1):
+            lines.append(f'equipment_slot = HpModule{i:02d}, hardware, {self.MODULES_MAX_CLASS}')
+            i += 1
 
         if self.THRUSTERS:
             for tier in range(1, self.get_equipment_level() + 1):

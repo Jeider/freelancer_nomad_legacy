@@ -591,7 +591,7 @@ entities={
 	{
 		entity_name="PlayerShip_engine_playership",
 		type=SOUND,
-		template_name="engine_playership",
+		template_name="engine_playership_rumble",
 		lt_grp=0,
 		srt_grp=0,
 		usr_flg=0,
@@ -621,7 +621,7 @@ entities={
 			}
 		},
 		audioprops={
-			attenuation=0,
+			attenuation=-50,
 			pan=0,
 			dmin=50,
 			dmax=1000,
@@ -741,7 +741,7 @@ entities={
 	}
 }
 
-events={
+events = {
 	{
 		0,
 		START_SPATIAL_PROP_ANIM,
@@ -980,38 +980,6 @@ events={
 	},
 	{
 		0,
-		ATTACH_ENTITY,
-		{
-			"PlayerShip_engine_playership",
-			"PlayerShip"
-		},
-		{
-			duration=18.625,
-			offset={
-				0,
-				0,
-				0
-			},
-			up=Y_AXIS,
-			front=NEG_Z_AXIS,
-			target_part="HpEngine01",
-			target_type=HARDPOINT,
-			flags=POSITION + ORIENTATION
-		}
-	},
-	{
-		0,
-		START_SOUND,
-		{
-			"PlayerShip_engine_playership"
-		},
-		{
-			duration=17.812,
-			flags=LOOP
-		}
-	},
-	{
-		0,
 		START_PATH_ANIMATION,
 		{
 			"Path_BOB",
@@ -1056,6 +1024,55 @@ events={
 		}
 	},
 	{
+		0,
+		START_IK,
+		{
+			"Char_Alaric",
+			"Playership"
+		},
+		{
+			duration=10,
+			end_effector="Body_Head",
+			count_to_root=1,
+			target_part="HpMount",
+			target_type=HARDPOINT,
+			damping=1,
+			up=NEG_Y_AXIS,
+			front=Z_AXIS,
+			point_at=1,
+			move_to=0,
+			transition_duration=1,
+			event_flags=128
+		}
+	},
+	{
+		0,
+		ATTACH_ENTITY,
+		{"PlayerShip_engine_playership", "PlayerShip"},
+		{
+			front = NEG_Z_AXIS,
+			up = Y_AXIS,
+			offset = {0, 0, 0},
+			flags = POSITION + ORIENTATION,
+			target_part = "HpEngine01",
+			target_type = HARDPOINT,
+			duration = 18.44
+		}
+	},
+	{
+		0,
+		START_AUDIO_PROP_ANIM,
+		{"PlayerShip_engine_playership"},
+		{audioprops = {attenuation = -50}, duration = 0.04}
+	},
+	{0.06, START_SOUND, {"PlayerShip_engine_playership"}, {flags = LOOP, duration = 18.38}},
+	{
+		0.06,
+		START_AUDIO_PROP_ANIM,
+		{"PlayerShip_engine_playership"},
+		{audioprops = {attenuation = -16}, duration = 0.74}
+	},
+	{
 		0.1,
 		START_SPATIAL_PROP_ANIM,
 		{
@@ -1072,6 +1089,18 @@ events={
 				}
 			}
 		}
+	},
+	{
+		0.8,
+		START_AUDIO_PROP_ANIM,
+		{"PlayerShip_engine_playership"},
+		{audioprops = {attenuation = -6}, duration = 6.7}
+	},
+	{
+		7.5,
+		START_AUDIO_PROP_ANIM,
+		{"PlayerShip_engine_playership"},
+		{audioprops = {attenuation = -10}, duration = 2.5}
 	},
 	{
 		8.122,
@@ -1189,6 +1218,12 @@ events={
 		}
 	},
 	{
+		10,
+		START_AUDIO_PROP_ANIM,
+		{"PlayerShip_engine_playership"},
+		{audioprops = {attenuation = -13}, duration = 5}
+	},
+	{
 		10.062,
 		START_SPATIAL_PROP_ANIM,
 		{
@@ -1275,6 +1310,12 @@ events={
 		}
 	},
 	{
+		15,
+		START_AUDIO_PROP_ANIM,
+		{"PlayerShip_engine_playership"},
+		{audioprops = {attenuation = -22}, duration = 2.3}
+	},
+	{
 		15.125,
 		START_SPATIAL_PROP_ANIM,
 		{
@@ -1337,27 +1378,9 @@ events={
 		}
 	},
 	{
-		0,
-		START_IK,
-		{
-			"Char_Alaric",
-			"Playership"
-		},
-		{
-			duration=10,
-			end_effector="Body_Head",
-			count_to_root=1,
-			target_part="HpMount",
-			target_type=HARDPOINT,
-			damping=1,
-			up=NEG_Y_AXIS,
-			front=Z_AXIS,
-			point_at=1,
-			move_to=0,
-			transition_duration=1,
-			event_flags=128
-		}
+		17.3,
+		START_AUDIO_PROP_ANIM,
+		{"PlayerShip_engine_playership"},
+		{audioprops = {attenuation = -60}, duration = 1.1}
 	}
 }
-
-

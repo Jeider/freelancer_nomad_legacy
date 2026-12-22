@@ -733,6 +733,8 @@ STATIC_NAMES = [
     Static(238496, MS('Вертикальная', 'Vertical')),  # TradeLaneVertical
     Static(238497, MS('Классическая', 'Classic')),  # TradeLaneClassic
     Static(238498, MS('После перезапуска игры', 'Restart required')),  # TradeLaneRestart
+    Static(239489, MS('Для взлёта установите устройство невидимости.', 'You must mount a cloaking device before launch.')),  # LaunchRequiresCloak
+    Static(239490, MS('Для взлёта установите магнитный луч.', 'You must mount a tractor beam before launch.')),  # LaunchRequiresTractor
 
     *CARGO_INTAKE,
     *CARGO_FORMATS,
@@ -880,6 +882,10 @@ STATIC_NAMES = [
 
     # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
     Static(238416, MS('Спецоборудование', 'Special equipment')),  # SpecialEquipment
+    Static(238398, MS('Сложить крылья', 'Fold wings')),  # PreviewWingsFolded
+    Static(238399, MS('Разложить крылья', 'Extend wings')),  # PreviewWingsExtended
+    Static(238488, MS('Магнит', 'Tractor magnet')),  # TractorMagnetKey
+    Static(238489, MS('Включить магнит. Повторное нажатие выключает магнит и отпускает груз.', 'Turn on the tractor magnet. Press again to switch it off and release the cargo.')),  # TractorMagnetKeyInfo
 
     Static(239300, MS('Покинуть локомотив?', 'Leave the locomotive?')),  # TrainCourier evac_title
     Static(239301, MS('<?xml version="1.0" encoding="UTF-16"?><RDL><PUSH/><TEXT>Вы вернётесь на свой корабль. Локомотив и груз останутся здесь.</TEXT><PARA/><PARA/><TEXT>У вас будет 60 секунд на возвращение. Срок доставки продолжит идти. Если локомотив будет потерян или вы не вернётесь вовремя, миссия завершится провалом, а локомотив и груз станут недоступны.</TEXT><PARA/><PARA/><TEXT>Работодатель: %F0. За локомотив: %!0. За недоставленный груз: %!1. Всего: %!2. За просрочку отдельно: %!3, один раз. Связанные фракции отреагируют согласно своим отношениям с работодателем.</TEXT><PARA/><PARA/><TEXT>При критическом повреждении спасение включается автоматически, после чего локомотив самоуничтожается. Вернуться в него уже нельзя.</TEXT><PARA/><PARA/><TEXT>Точно хотите эвакуироваться?</TEXT><PARA/><PARA/><POP/></RDL>', '<?xml version="1.0" encoding="UTF-16"?><RDL><PUSH/><TEXT>You will return to your own ship. The locomotive and cargo will remain here.</TEXT><PARA/><PARA/><TEXT>You have 60 seconds to return aboard. The delivery deadline keeps running. If the locomotive is lost or you fail to return in time, the mission fails and the locomotive and cargo become unavailable.</TEXT><PARA/><PARA/><TEXT>Employer: %F0. Locomotive loss: %!0. Undelivered cargo: %!1. Total: %!2. A separate late-delivery penalty of %!3 applies once. Related factions react according to their ties to your employer.</TEXT><PARA/><PARA/><TEXT>Critical hull damage triggers automatic evacuation, followed by locomotive self-destruction. There is no return in that case.</TEXT><PARA/><PARA/><TEXT>Are you sure you want to evacuate?</TEXT><PARA/><PARA/><POP/></RDL>')),  # TrainCourier evac_confirm_loaded
@@ -1555,6 +1561,9 @@ STATIC_NAMES = [
     Static(238239, MS('Кнопки в статусе корабля', 'Ship status buttons')),  # ShipStatusButtons
     Static(238240, MS('Автовыбор элементов крупных кораблей', 'Capship subtarget autoselect')),  # CapshipAutoselect
     Static(238241, MS('Анимация крыльев на круизе', 'Wing animation in cruise')),  # CruiseWingAnimation
+    Static(238392, MS('Вид корабля на базе', 'Ship view at base')),  # BaseShipView
+    Static(238393, MS('Сложенный', 'Folded')),  # BaseShipFolded
+    Static(238394, MS('Разложенный', 'Extended')),  # BaseShipExtended
     Static(238242, MS('Анимация корабля', 'Ship animation')),  # ShipAnimation
     Static(238243, MS('Группы орудий', 'Weapon groups')),  # WeaponGroups
     Static(238244, MS('Стандартный', 'Standard')),  # Standard

@@ -155,6 +155,8 @@ class Misson06(ingame_mission.IngameMission):
                     'Вы входите в зону патрулей, которые могут вас обнаружить. Внимательно следите за передвижением вражеских грузовиков. '
                     'Это единственные корабли, которые могут вас обнаружить. В случае приближения грузовика будет активирована сигнальная система.',
 
+                    'Ваш радар поможет вам определить местоположение вражеских грузовиков. Дальность вашего радара будет увеличена. Используйте его, чтобы построить свой маршрут движения.',
+
                     'Доклад аналитиков про зону с патрулями:',
 
                     'По периметру базы размещены телескопы. Находясь в подпространстве вы все еще можете наносить физические повреждения. Если ударить телескоп, можно '
@@ -164,6 +166,8 @@ class Misson06(ingame_mission.IngameMission):
                 ],[
                     'You are entering a patrol zone. The patrols can detect you even cloaked. You must carefully look at enemy freighters. '
                     "They are the only ships that can detect you. Special alert will be activated when enemy freighter is too close."
+                    
+                    "Your radar will help you determine the location of enemy freighters. Your radar’s range will be increased. Use it to plot your route.",
 
                     "Analytics' report about patrol zone: ",
 
@@ -177,9 +181,7 @@ class Misson06(ingame_mission.IngameMission):
             TextDialog(
                 self, 'nomad_zone', MS('Зона с номадами', 'Nomad Zone'),
                 ru_content=MultiText([
-                    'Вам потребуется выключить невидимость, чтобы вступить в схватку. Комбинация по умолчанию: Ctrl+W',
-                    'Эту комбинацию можно изменить в настройках: для этого нужно заменить ВТОРУЮ '
-                    'кнопку для события МАГН. ЛУЧ (все) / НЕВИДИМОСТЬ. Комбинация должна содержать Ctrl.',
+                    'Вам потребуется выключить невидимость, чтобы вступить в схватку. Откройте панель спецоборудования и нажмите на иконку невидимости. Это отключит устройство невидимости.',
 
                     'Доклад аналитиков про зону с кочевниками:',
 
@@ -190,9 +192,7 @@ class Misson06(ingame_mission.IngameMission):
 
                     'Загрузить стратегию в нейросеть?'
                 ],[
-                    "Now you must deactivate your cloak. Default keyboard combination: Ctrl+W",
-                    "You can change it in your settings by changing the SECOND button for action "
-                    "\'Tractor beam (all) / Invisibility\'. Combination must contain Ctrl button.",
+                    "You’ll need to disable cloaking to engage in combat. Open the special equipment panel and click the cloaking icon. This will turn off the cloaking device.",
 
                     "Analytics' report about Nomad Zone:",
 

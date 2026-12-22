@@ -46,7 +46,6 @@ class Tau29StaticText(Tau29Member, main_objects.RawText):
 name = tau29
 space_color = 60, 60, 90
 local_faction = br_grp
-space_farclip = 100000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

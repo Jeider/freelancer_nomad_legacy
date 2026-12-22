@@ -958,15 +958,19 @@ class Ship(Prop):
     COMPOUND_TEMPLATE_NAME = None
     TEMPLATE = 'ship'
 
-    def __init__(self, loadout=None, have_lights=False, *args, **kwargs):
+    def __init__(self, loadout=None, have_lights=False, *args, wings=None, **kwargs):
         super().__init__(*args, **kwargs)
         self.loadout = loadout
         self.have_lights = have_lights
+        if wings not in (None, 'folded', 'extended'):
+            raise ValueError(f'Invalid ship wings pose: {wings}')
+        self.wings = wings
 
     def get_params(self):
         params = super().get_params()
         params['loadout'] = self.loadout
         params['have_lights'] = self.have_lights
+        params['wings'] = self.wings
         return params
 
 

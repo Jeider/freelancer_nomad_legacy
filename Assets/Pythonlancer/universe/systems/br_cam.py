@@ -48,7 +48,6 @@ class CamStaticText(CamMember, main_objects.RawText):
 name = br_cam
 space_color = 0, 0, 0 ;3, 5, 8
 local_faction = br_grp
-space_farclip = 100000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini

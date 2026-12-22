@@ -1,0 +1,2790 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Strings language="ko">
+  <String id="33501">바에서 알라릭과 대화하세요</String>
+  <String id="33502">우주로 출항하세요</String>
+  <String id="33503">표시된 무역 항로를 이용하세요</String>
+  <String id="33504">표시된 점프 게이트를 이용하세요</String>
+  <String id="33505">표시된 무역 항로를 이용하세요</String>
+  <String id="33506">검사가 끝날 때까지 기다리세요</String>
+  <String id="33507">코르세어를 격파하세요</String>
+  <String id="33508">표시된 무역 항로를 이용하세요</String>
+  <String id="33509">행성에 착륙하세요</String>
+  <String id="33510">임무 1</String>
+  <String id="33511">임무 목표:
+라인란트 상선단을 호위하세요.
+
+난이도:
+쉬움
+
+보상:
+5,000 크레딧입니다.</String>
+  <String id="33512">제작자의 말</String>
+  <String id="33513">The Nomad Legacy에 오신 것을 환영합니다!
+
+캠페인을 시작하려면 ‘예’를 누르세요.
+
+제작진 소개를 건너뛰고 캠페인을 시작하려면 ‘아니요’를 누르세요.</String>
+  <String id="33514">제작자의 말</String>
+  <String id="33515">The Nomad Legacy에 오신 것을 환영합니다!
+
+Freelancer가 처음이라도 쉽게 배울 수 있습니다. 주로 마우스를 사용합니다. W는 가속, X는 후진, Tab은 부스터입니다. A와 D는 좌우 이동, Q와 E는 좌우 회전입니다. Z는 엔진을 끄고 관성 비행을 시작합니다. Shift+W는 순항 비행입니다.
+
+상단 패널이나 단축키로 자동 조종을 사용하세요. F2는 목표로 이동, F3는 목표에 도킹, F4는 목표와 편대 비행입니다.
+
+즐거운 비행 되세요!</String>
+  <String id="33516">알라릭</String>
+  <String id="33517">아델마르</String>
+  <String id="33518">우주로 출항하세요</String>
+  <String id="33519">아델마르에게 가세요</String>
+  <String id="33520">적 함선을 격파하세요</String>
+  <String id="33521">아델마르와 함께 이 형태로 들어가세요.</String>
+  <String id="33522">아델마르를 따라가세요</String>
+  <String id="33523">행성에 착륙하세요</String>
+  <String id="33524">임무 1</String>
+  <String id="33525">임무 목표:
+라인란트 상선단을 호위하세요.
+
+난이도:
+쉬움
+
+보상:
+5,000 크레딧입니다.</String>
+  <String id="33526">루츠</String>
+  <String id="33527">알라릭</String>
+  <String id="33528">아델마르</String>
+  <String id="33529">샤른호르스트 전함의 바에서 빌헬름을 찾아보세요.</String>
+  <String id="33530">우주로 출항하세요</String>
+  <String id="33531">표시된 무역 항로를 이용하세요</String>
+  <String id="33532">표시된 점프 게이트를 이용하세요</String>
+  <String id="33533">표시된 무역 항로를 이용하세요</String>
+  <String id="33534">접속하여, 마틸다라는 채굴선에 탑승해 보세요.</String>
+  <String id="33535">경유지로 이동하세요</String>
+  <String id="33536">경유지로 이동하세요</String>
+  <String id="33537">대상을 스캔하세요</String>
+  <String id="33538">정커를 격파하세요</String>
+  <String id="33539">검은색 상자를 꺼내세요.</String>
+  <String id="33540">검은색 상자를 선택해 주세요.</String>
+  <String id="33541">표시된 무역 항로를 이용하세요</String>
+  <String id="33542">블랙 박스에서 정보가 처리되기를 기다려 주세요.</String>
+  <String id="33543">경유지로 이동하세요</String>
+  <String id="33544">경유지로 이동하세요</String>
+  <String id="33545">무기 발사대들을 파괴해 버리세요.</String>
+  <String id="33546">코르세어를 격파하세요</String>
+  <String id="33547">표시된 점프 게이트로 가세요</String>
+  <String id="33548">표시된 점프 게이트를 이용하세요</String>
+  <String id="33549">표시된 무역 항로를 이용하세요</String>
+  <String id="33550">함대와의 결합을 완료하세요.</String>
+  <String id="33551">임무 2</String>
+  <String id="33552">임무 목표:
+난파선을 찾아 유용한 정보를 회수하고 빌헬름에게 전달하세요.
+
+난이도:
+낮음
+
+보상:
+5,000 크레딧입니다.</String>
+  <String id="33553">빌헬름</String>
+  <String id="33554">안녕하세요, 트렌트 씨. 저는 빌헬름입니다. 저는 라인란트 군대의 대표자입니다. 귀하가 짧은 시간 내에 라인란트 지역에서 이룬 성과에 깊이 감명받았습니다. 그래서 귀하의 전문 분야에 맞는 일자리를 제안하고 싶습니다. 먼저 말씀드리고 싶은 것은, 이 작업은 어느 정도 비밀스러운 성격을 띠고 있다는 점입니다. 만약 이 제안에 관심이 있다면, 우리는 비스마르크 시스템 내의 샤른호르스트 전함에서 직접 만날 수도 있습니다.</String>
+  <String id="33555">소행성의 채굴</String>
+  <String id="33556">로드코프에 접근하려면, 반드시 어떤 소행성에서든 열쇠를 얻어야 합니다.
+
+이것은 단순히 임무를 수행하는 것뿐만 아니라, 게임적인 활동이기도 합니다. 이러한 모든 객체들을 마찬가지로 해당 방식으로 열어야 합니다. 도움이 필요하다면, 열려야 하는 객체에 대한 설명을 확인해보세요. 이 경우에는 광부에 대한 설명이 있습니다. 교육을 시작하고 싶으신가요?</String>
+  <String id="33557">자코보</String>
+  <String id="33558">빌헬름</String>
+  <String id="33559">퍼니셔 1</String>
+  <String id="33560">퍼니셔 2</String>
+  <String id="33561">퍼니셔 3</String>
+  <String id="33562">퍼니셔 4</String>
+  <String id="33563">퍼니셔 5</String>
+  <String id="33564">쾨니히스베르크</String>
+  <String id="33565">제너레이터</String>
+  <String id="33566">제너레이터</String>
+  <String id="33567">충전 장치</String>
+  <String id="33568">충전 장치</String>
+  <String id="33569">도킹 포트 1</String>
+  <String id="33570">도킹 포트 2</String>
+  <String id="33571">슈타르케 역의 바에서 빌헬름과 만나세요.</String>
+  <String id="33572">우주로 출항하세요</String>
+  <String id="33573">코르세어를 격파하세요</String>
+  <String id="33574">적 함선을 격파하세요</String>
+  <String id="33575">경유지로 이동하세요</String>
+  <String id="33576">표시된 점프 홀로 가세요</String>
+  <String id="33577">점프 홀이 열릴 때까지 기다리세요</String>
+  <String id="33578">표시된 점프 홀을 이용하세요</String>
+  <String id="33579">경유지로 이동하세요</String>
+  <String id="33580">경유지로 이동하세요</String>
+  <String id="33581">제너레이터 쪽으로 가세요.</String>
+  <String id="33582">제너레이터를 파괴해 주세요.</String>
+  <String id="33583">경유지로 이동하세요</String>
+  <String id="33584">경유지로 이동하세요</String>
+  <String id="33585">제너레이터 쪽으로 가세요.</String>
+  <String id="33586">제너레이터를 파괴해 주세요.</String>
+  <String id="33587">디트리히를 쫓아라.</String>
+  <String id="33588">디트리히를 쫓아라.</String>
+  <String id="33589">디트리히를 쫓아라.</String>
+  <String id="33590">디트리히를 쫓아라.</String>
+  <String id="33591">디트리히를 쫓아라.</String>
+  <String id="33592">디트리히를 쫓아라.</String>
+  <String id="33593">디트리히를 쫓아라.</String>
+  <String id="33594">디트리히를 쫓아라.</String>
+  <String id="33595">디트리히를 파괴해 버려라.</String>
+  <String id="33596">화물선을 따라가세요</String>
+  <String id="33597">표시된 점프 게이트로 가세요</String>
+  <String id="33598">표시된 점프 게이트를 이용하세요</String>
+  <String id="33599">경유지로 이동하세요</String>
+  <String id="33600">비고의 기반과 연결을 이루세요.</String>
+  <String id="33601">임무 3</String>
+  <String id="33602">임무 목표:
+디트리히 장군의 전초기지 파괴 작전에 참여하세요.
+
+난이도:
+어려움
+
+보상:
+25,000 크레딧입니다.</String>
+  <String id="33603">빌헬름</String>
+  <String id="33604">하슬러</String>
+  <String id="33605">퍼니셔 1</String>
+  <String id="33606">퍼니셔 2</String>
+  <String id="33607">퍼니셔 3</String>
+  <String id="33608">퍼니셔 4</String>
+  <String id="33609">머로더 1</String>
+  <String id="33610">머로더 2</String>
+  <String id="33611">머로더 3</String>
+  <String id="33612">머로더 4</String>
+  <String id="33613">베르쿠트 1</String>
+  <String id="33614">디트리히</String>
+  <String id="33615">전함 보탄</String>
+  <String id="33616">전함의 원자로</String>
+  <String id="33617">라인란트 순양함</String>
+  <String id="33618">라인란트 순양함</String>
+  <String id="33619">라인란트 포함</String>
+  <String id="33620">라인란트 포함</String>
+  <String id="33621">라인란트 순양함</String>
+  <String id="33622">노르토르프 행성의 바에서 자코보와 만나보세요.</String>
+  <String id="33623">우주로 출항하세요</String>
+  <String id="33624">표시된 무역 항로를 이용하세요</String>
+  <String id="33625">표시된 무역 항로를 이용하세요</String>
+  <String id="33626">표시된 점프 게이트를 이용하세요</String>
+  <String id="33627">경찰관의 지시를 따르세요.</String>
+  <String id="33628">싸워라!</String>
+  <String id="33629">원자로의 측면 패널을 파괴해 주세요.</String>
+  <String id="33630">표시된 점프 홀로 가세요</String>
+  <String id="33631">표시된 점프 홀을 이용하세요</String>
+  <String id="33632">급강습함을 파괴해 버리세요.</String>
+  <String id="33633">적의 전투기를 파괴해 주세요.</String>
+  <String id="33634">경유지로 이동하세요</String>
+  <String id="33635">경유지로 이동하세요</String>
+  <String id="33636">경유지로 이동하세요</String>
+  <String id="33637">코르세어를 격파하세요</String>
+  <String id="33638">표시된 점프 홀로 가세요</String>
+  <String id="33639">표시된 점프 홀을 이용하세요</String>
+  <String id="33640">드러난 부분이 활성화될 때까지 기다려 주세요.</String>
+  <String id="33641">가장 가까운 기지에 도착하세요.</String>
+  <String id="33642">표시된 무역 항로를 이용하세요</String>
+  <String id="33643">행성에 착륙하세요</String>
+  <String id="33644">임무 4</String>
+  <String id="33645">임무 목표:
+자코보를 포브스 성계까지 호위하세요.
+
+난이도:
+알 수 없음
+
+보상:
+미정 (고액 예상)</String>
+  <String id="33646">취약점들</String>
+  <String id="33647">적의 순양함을 정면에서 공격하여 파괴하는 것은 매우 어렵습니다. 하지만, 그의 취약한 부분을 공격함으로써 공격할 수 있습니다!
+
+취약점들은 별도의 색상으로 표시되어 있습니다. 취약점을 제거하면, 순양함에 추가적인 손상을 입힐 수 있습니다.
+
+적의 함선의 구성 요소들을 당신의 인터페이스를 통해 선택하여, 해당 지점을 표적으로 삼으세요. 당신의 로켓들도 역시 적의 함선이 위치한 그 지점으로 날아갈 것입니다.</String>
+  <String id="33648">자코보</String>
+  <String id="33649">하슬러</String>
+  <String id="33650">알라릭</String>
+  <String id="33651">크레이트마이어</String>
+  <String id="33652">라인란트 순양함</String>
+  <String id="33653">라인란트 순양함</String>
+  <String id="33654">라인란트 포함</String>
+  <String id="33655">라인란트 포함</String>
+  <String id="33656">라인란트 순양함</String>
+  <String id="33657">밀수품의 구성</String>
+  <String id="33658">클라크 연구소</String>
+  <String id="33659">오메가-9의 운송 방식</String>
+  <String id="33660">포브스 행성의 바에서 해처와 만나보세요.</String>
+  <String id="33661">우주로 출항하세요</String>
+  <String id="33662">표시된 무역 항로를 이용하세요</String>
+  <String id="33663">표시된 무역 항로를 이용하세요</String>
+  <String id="33664">표시된 무역 항로를 이용하세요</String>
+  <String id="33665">표시된 무역 항로를 이용하세요</String>
+  <String id="33666">디트로이트에 도킹하세요</String>
+  <String id="33667">해적들의 기지로 가세요.</String>
+  <String id="33668">해적 기지에 도킹하세요</String>
+  <String id="33669">밀수품을 보관하는 창고로 가세요.</String>
+  <String id="33670">밀수범들을 전멸시켜라.</String>
+  <String id="33671">밀수품을 보관하는 창고와 그 창고의 중심부를 파괴해 버리세요.</String>
+  <String id="33672">열쇠를 가져가세요.</String>
+  <String id="33673">다시 데트로이트로 돌아가세요.</String>
+  <String id="33674">디트로이트에 도킹하세요</String>
+  <String id="33675">표시된 점프 게이트를 이용하세요</String>
+  <String id="33676">표시된 무역 항로를 이용하세요</String>
+  <String id="33677">표시된 무역 항로를 이용하세요</String>
+  <String id="33678">연구소에 도착하세요.</String>
+  <String id="33679">연구 정거장에 도킹하세요</String>
+  <String id="33680">경유지로 이동하세요</String>
+  <String id="33681">해적들을 전멸시켜라.</String>
+  <String id="33682">운송 수단이 있는 구조물 안으로 들어가세요.</String>
+  <String id="33683">운송수단을 동반해 주세요.</String>
+  <String id="33684">착륙 허가를 기다려 주세요.</String>
+  <String id="33685">맨드레이크를 역의 파편들로부터 구해주세요.</String>
+  <String id="33686">모든 과학자들을 구해보세요!</String>
+  <String id="33687">다시 상업로로 돌아가세요.</String>
+  <String id="33688">라인란트의 전투기를 모두 파괴해 버려라.</String>
+  <String id="33689">표시된 점프 게이트를 이용하세요</String>
+  <String id="33690">행성에 착륙하세요</String>
+  <String id="33691">임무 5</String>
+  <String id="33692">임무 목표:
+맨드레이크 박사를 찾아 포브스 행성으로 데려가세요.
+
+난이도:
+보통
+
+보상:
+12,500 크레딧입니다.</String>
+  <String id="33693">취약점이 있는 기반 시설</String>
+  <String id="33694">기지를 파괴하려면 내부로 침투해 핵을 파괴해야 합니다.
+
+기지의 문을 열려면 화면에 파란색으로 표시된 창고를 공격하세요.
+
+그런 다음 터널로 진입해 핵을 공격하세요.
+
+앞으로 바에서 받을 수 있는 무작위 임무에서도 비슷한 기지가 등장합니다.</String>
+  <String id="33695">과학자들을 구하는 것</String>
+  <String id="33696">구조용 캡슐들이 활성화되지 않았습니다!
+
+역의 파편들을 파괴하여, 구조용 캡슐을 해제하고 과학자들을 구출해야 합니다.
+
+빨리요! 현재의 시스템들은 곧 작동을 멈출 것입니다!</String>
+  <String id="33697">상금</String>
+  <String id="33698">캡슐 맨드레이크</String>
+  <String id="33699">과학자를 위한 캡슐</String>
+  <String id="33700">맨드레이크의 파편들</String>
+  <String id="33701">역의 잔해들</String>
+  <String id="33702">역의 잔해들</String>
+  <String id="33703">역의 잔해들</String>
+  <String id="33704">역의 잔해들</String>
+  <String id="33705">역의 잔해들</String>
+  <String id="33706">역의 잔해들</String>
+  <String id="33707">역의 잔해들</String>
+  <String id="33708">역의 잔해들</String>
+  <String id="33709">역의 잔해들</String>
+  <String id="33710">역의 잔해들</String>
+  <String id="33711">역의 잔해들</String>
+  <String id="33712">해처</String>
+  <String id="33713">오메가-9의 운송 방식</String>
+  <String id="33714">전함 미주리</String>
+  <String id="33715">전함 미주리</String>
+  <String id="33716">전함 미주리</String>
+  <String id="33717">전함 미주리</String>
+  <String id="33718">실험실</String>
+  <String id="33719">볼쇼이 오미크론의 점프 홀</String>
+  <String id="33720">프리포트 트리니다트</String>
+  <String id="33721">망원경</String>
+  <String id="33722">망원경</String>
+  <String id="33723">망원경</String>
+  <String id="33724">망원경</String>
+  <String id="33725">노매드 씨앗</String>
+  <String id="33726">제너레이터</String>
+  <String id="33727">방출원</String>
+  <String id="33728">문</String>
+  <String id="33729">실험실</String>
+  <String id="33730">실드 생성기</String>
+  <String id="33731">실드 생성기</String>
+  <String id="33732">블록포스트</String>
+  <String id="33733">구성 요소/항목들</String>
+  <String id="33734">해킹/침입</String>
+  <String id="33735">해킹/침입</String>
+  <String id="33736">해킹/침입</String>
+  <String id="33737">해킹/침입</String>
+  <String id="33738">해킹/침입</String>
+  <String id="33739">해킹/침입</String>
+  <String id="33740">해킹/침입</String>
+  <String id="33741">해킹/침입</String>
+  <String id="33742">라인란트 순양함</String>
+  <String id="33743">라인란트 순양함</String>
+  <String id="33744">라인란트 포함</String>
+  <String id="33745">라인란트 포함</String>
+  <String id="33746">라인란트 포함</String>
+  <String id="33747">피츠버그 행성의 바에서 해처와 만나보세요.</String>
+  <String id="33748">우주로 출항하세요</String>
+  <String id="33749">미주리로 향해 주세요.</String>
+  <String id="33750">주어진 장치를 적절히 선택해 주세요.</String>
+  <String id="33751">은폐 장치를 장착하고 출항하세요</String>
+  <String id="33752">경유지로 이동하세요</String>
+  <String id="33753">경유지로 이동하세요</String>
+  <String id="33754">경유지로 이동하세요</String>
+  <String id="33755">보이지 않는 상태에서 텔레스코프에 물리적인 충격을 가해보세요.</String>
+  <String id="33756">경유지로 이동하세요</String>
+  <String id="33757">경유지로 이동하세요</String>
+  <String id="33758">라인란트 지역의 역에 도착하세요.</String>
+  <String id="33759">스피어의 내부로 들어가세요.</String>
+  <String id="33760">해당 해협에 도착하세요.</String>
+  <String id="33761">수로를 통과해 날아가세요.</String>
+  <String id="33762">다음 해당 부분으로 이동하세요.</String>
+  <String id="33763">경유지로 이동하세요</String>
+  <String id="33764">경유지로 이동하세요</String>
+  <String id="33765">경유지로 이동하세요</String>
+  <String id="33766">경유지로 이동하세요</String>
+  <String id="33767">경유지로 이동하세요</String>
+  <String id="33768">두 번째 해당 구역을 통과해 가세요.</String>
+  <String id="33769">수로로 향해 주세요.</String>
+  <String id="33770">수로를 통과해 날아가세요.</String>
+  <String id="33771">다음 해당 부분으로 이동하세요.</String>
+  <String id="33772">경유지로 이동하세요</String>
+  <String id="33773">경유지로 이동하세요</String>
+  <String id="33774">경유지로 이동하세요</String>
+  <String id="33775">경유지로 이동하세요</String>
+  <String id="33776">경유지로 이동하세요</String>
+  <String id="33777">경유지로 이동하세요</String>
+  <String id="33778">지정된 객체를 파괴해 주세요.</String>
+  <String id="33779">즉시 현재 위치에서 떠나세요.</String>
+  <String id="33780">레이저의 영향을 받는 영역에서 벗어나세요.</String>
+  <String id="33781">노매드 씨앗을 파괴하세요</String>
+  <String id="33782">유목민용 전투기들을 파괴해 버리세요.</String>
+  <String id="33783">스피어의 핵에 침투하세요</String>
+  <String id="33784">수로로 향해 주세요.</String>
+  <String id="33785">수로를 통과해 날아가세요.</String>
+  <String id="33786">스피어의 핵으로 가세요</String>
+  <String id="33787">수로로 향해 주세요.</String>
+  <String id="33788">스피어의 핵에 침투하세요</String>
+  <String id="33789">경유지로 이동하세요</String>
+  <String id="33790">경유지로 이동하세요</String>
+  <String id="33791">경유지로 이동하세요</String>
+  <String id="33792">경유지로 이동하세요</String>
+  <String id="33793">기지를 파괴해버려라.</String>
+  <String id="33794">경유지로 이동하세요</String>
+  <String id="33795">경유지로 이동하세요</String>
+  <String id="33796">경유지로 이동하세요</String>
+  <String id="33797">기지를 파괴해버려라.</String>
+  <String id="33798">경유지로 이동하세요</String>
+  <String id="33799">경유지로 이동하세요</String>
+  <String id="33800">라이터먼으로 가세요.</String>
+  <String id="33801">라이터먼을 죽여버려라.</String>
+  <String id="33802">그 조수를 잡아서 죽여버려라.</String>
+  <String id="33803">수로로 향해 주세요.</String>
+  <String id="33804">경유지로 이동하세요</String>
+  <String id="33805">경유지로 이동하세요</String>
+  <String id="33806">경유지로 이동하세요</String>
+  <String id="33807">경유지로 이동하세요</String>
+  <String id="33808">수로로 향해 주세요.</String>
+  <String id="33809">수로를 통과해 날아가세요.</String>
+  <String id="33810">실험실 쪽으로 가세요.</String>
+  <String id="33811">실험실의 방어 시스템을 구성하는 장비들을 모두 파괴해 버리세요.</String>
+  <String id="33812">실험실과 연결을 이루세요.</String>
+  <String id="33813">스피어를 떠나세요.</String>
+  <String id="33814">경유지로 이동하세요</String>
+  <String id="33815">수로로 향해 주세요.</String>
+  <String id="33816">수로를 통과해 날아가세요.</String>
+  <String id="33817">경유지로 이동하세요</String>
+  <String id="33818">미주리호에 도킹하세요</String>
+  <String id="33819">전투가 벌어지는 곳으로 가세요.</String>
+  <String id="33820">잠수함의 어뢰들을 파괴해 주세요.</String>
+  <String id="33821">볼쇼이 오미크론의 점프 홀로 이동하세요.</String>
+  <String id="33822">볼쇼이 오미크론의 점프 홀을 사용하세요.</String>
+  <String id="33823">트리니다트 프리포트로 가세요.</String>
+  <String id="33824">자유항 트리니다드에 도킹하세요</String>
+  <String id="33825">임무 6</String>
+  <String id="33826">임무 목표:
+보안 시설에서 진행 중인 라인란트의 연구를 중단시키세요.
+
+난이도:
+위험
+
+보상:
+250,000 크레딧입니다.</String>
+  <String id="33827">가시성 장치를 설치하는 방법</String>
+  <String id="33828">해처는 여러분에게 은신 장치를 제공했습니다. 여러분은 그 장치를 자신의 방어 장치 위에 설치해야 합니다.
+
+만약, 보이지 않는 장비를 가지고 있지 않은 상태에서 출발한다면, 그 임무는 실패로 끝날 것입니다.</String>
+  <String id="33829">은폐 장치</String>
+  <String id="33830">가시성 기능이 활성화되어 있습니다. 반드시 특정 시간까지 이 기능을 끄지 않아야 합니다. 그렇지 않으면 임무가 실패하게 됩니다.</String>
+  <String id="33831">순찰대</String>
+  <String id="33832">당신은 순찰대가 있는 지역에 들어서고 있습니다. 그러므로 적의 트럭들이 어떻게 움직이는지 주의 깊게 관찰해야 합니다. 그 트럭들만이 당신을 발견할 수 있는 유일한 수단입니다. 만약 그 트럭들이 가까이 오면, 경고 시스템이 작동할 것입니다.
+
+분석가들이 보고한 순찰 구역에 관한 내용:
+
+베이스의 둘레에는 망원경들이 배치되어 있습니다. 이 공간에서는 여전히 물리적 피해를 입힐 수 있습니다. 만약 망원경을 공격한다면, 적의 순찰대를 분산시킬 수 있으며, 그렇게 하면 스피어 안으로 안전하게 진입할 수 있습니다.
+
+전략을 뉴럴넷에 불러올까요?</String>
+  <String id="33833">노매드가 있는 지역</String>
+  <String id="33834">전투에 참여하기 위해서는, 보이지 않게 하는 기능을 해제해야 합니다. 기본적인 조합은 Ctrl+W입니다.
+
+이 조합은 설정 메뉴에서 변경할 수 있습니다. 그 방법은, ‘마그넘 러시/보이지 않음’ 이벤트를 위한 두 번째 버튼을 다른 버튼으로 바꾸는 것입니다. 이 조합에는 Ctrl 키도 포함되어야 합니다.
+
+노매드 지역에 관한 분석가들의 보고서:
+
+아래쪽에는 에너지실로 이어지는 구멍이 있습니다. 만약 발전기를 고장내면, 긴급한 에너지 방출이 일어나게 되고, 그로 인해 노매드 씨앗들이 파괴되거나 손상될 수 있습니다. 중요한 점은, 이 에너지는 여러분의 우주선에도 손상을 줄 수 있다는 것입니다. 그러므로 반드시 에너지 공간에서 벗어나야 하며, 에너지 빔으로부터 멀리 떨어져 있어야 합니다.
+
+전략을 뉴럴넷에 불러올까요?</String>
+  <String id="33835">스피어의 핵</String>
+  <String id="33836">당신은 핵심 부분에 가까워지고 있습니다. 핵심 부분에 있는 레인란드 과학자들의 수에 대한 정보는 없습니다. 어쨌든, 당신은 누구도 핵심 부분에서 나가도록 허용해서는 안 됩니다. 그렇지 않으면 임무가 실패할 것입니다.
+
+만약 여러분이 그 임무를 수행할 수 없다면, 그 어려움을 덜한 것으로 전환할 수 있습니다. 그러면 목표물들이 여러분이 발견될 때 더 천천히 사라질 것입니다.
+
+분석가들이 제시한 스피어의 핵에 관한 보고서:
+
+핵 주변에는 작은 실험실들이 위치해 있으며, 라이터먼이 그곳에 숨어 있을 수 있습니다. 따라서 미리 그 실험실들의 문을 부수고 잠그는 것이 좋습니다. 과학자들이 사용하는 우주선의 센서는 그다지 강력하지 않으므로, 그들로부터 멀리 떨어져서 비행하면 눈에 띄지 않을 수 있습니다. 가까운 진지에는 감지 장치가 있으니, 반드시 마지막에 그 진지를 공격해야 합니다. 그렇지 않으면 당신이 바로 발각될 것입니다. 그 후에는 즉시 라이터먼을 공격하세요.
+
+전략을 뉴럴넷에 불러올까요?</String>
+  <String id="33837">해킹/침입</String>
+  <String id="33838">패널을 해킹하려면, 원하는 색상의 모든 블록들을 파괴해야 합니다.
+
+원하는 색상을 찾기 위해, 여러 블록들을 쏘아보세요. 각 블록은 원하는 색상까지의 거리에 따라 다양한 소리를 냅니다. 소리의 강도는 다음과 같습니다: 최대, 매우 높음, 높음, 중간, 낮음, 매우 낮음, 최소.
+
+“최대값”으로 표시되는 색상을 찾아서, 그 색상으로 표시된 모든 블록들을 삭제해 주세요.</String>
+  <String id="33839">유탄</String>
+  <String id="33840">적군의 배들은 무거운 어뢰를 사용하여 미주리호를 공격하고 있습니다.
+
+당신은 그 어뢰들을 자신의 대포로 파괴해야 합니다. 또한, 크루즈 미사일과 같은 어떤 미사일도 사용할 수 있습니다. 어뢰들은 그러한 미사일들에 의해 자폭할 수도 있습니다.
+
+자신의 방어막으로 어뢰를 막으려고 하지 마세요. 그러면 당신은 즉시 파괴될 것입니다!</String>
+  <String id="33841">해처</String>
+  <String id="33842">알라릭</String>
+  <String id="33843">알라릭</String>
+  <String id="33844">라이터먼</String>
+  <String id="33845">핀</String>
+  <String id="33846">델타 1</String>
+  <String id="33847">라인란트 순양함</String>
+  <String id="33848">라인란트 순양함</String>
+  <String id="33849">라인란트 포함</String>
+  <String id="33850">라인란트 포함</String>
+  <String id="33851">라인란트 포함</String>
+  <String id="33852">_</String>
+  <String id="33853">_</String>
+  <String id="33854">_</String>
+  <String id="33855">_</String>
+  <String id="33856">_</String>
+  <String id="33857">_</String>
+  <String id="33858">통신 장치</String>
+  <String id="33859">수리공</String>
+  <String id="33860">수리공</String>
+  <String id="33861">운송</String>
+  <String id="33862">운송</String>
+  <String id="33863">_</String>
+  <String id="33864">전함 프린스 오브 웨일스</String>
+  <String id="33865">예약된 교통수단</String>
+  <String id="33866">우주로 출항하세요</String>
+  <String id="33867">경유지로 이동하세요</String>
+  <String id="33868">경유지로 이동하세요</String>
+  <String id="33869">스타를라인 무리의 배들을 파괴해 버려라.</String>
+  <String id="33870">빌 아이론사이드를 죽여라.</String>
+  <String id="33871">경유지로 이동하세요</String>
+  <String id="33872">표시된 무역 항로를 이용하세요</String>
+  <String id="33873">표시된 무역 항로를 이용하세요</String>
+  <String id="33874">오더 전투기를 격파하세요</String>
+  <String id="33875">표시된 무역 항로를 이용하세요</String>
+  <String id="33876">표시된 무역 항로를 이용하세요</String>
+  <String id="33877">표시된 점프 게이트를 이용하세요</String>
+  <String id="33878">경유지로 이동하세요</String>
+  <String id="33879">폭탄들을 적절한 크기로 맞춰주세요.</String>
+  <String id="33880">통신기를 찾아서 사용해보세요.</String>
+  <String id="33881">통신기의 핵을 파괴하고, 폭탄을 투하하여 그 폭탄들을 폭발시켜야 합니다. (조심하시고, 적절한 거리를 유지하세요.)</String>
+  <String id="33882">토르투구를 떠나세요.</String>
+  <String id="33883">매복 장소에 도착하세요.</String>
+  <String id="33884">수집 장소에 도착하세요.</String>
+  <String id="33885">보호된 수송수단을 공격하세요.</String>
+  <String id="33886">발전기를 더 무겁게 만들기 위해, 운송수단에 가까이 다가가세요.</String>
+  <String id="33887">그 전투용 차량을 파괴해 버리세요.</String>
+  <String id="33888">아이템들을 적절히 선택해 주세요.</String>
+  <String id="33889">표시된 점프 홀로 가세요</String>
+  <String id="33890">표시된 점프 홀을 이용하세요</String>
+  <String id="33891">경유지로 이동하세요</String>
+  <String id="33892">함대와의 결합을 완료하세요.</String>
+  <String id="33893">자신의 우주선을 개선시켜서, 우주로 나아가세요.</String>
+  <String id="33894">표시된 무역 항로를 이용하세요</String>
+  <String id="33895">행성에 착륙하세요</String>
+  <String id="33896">그 악당들을 전부 파괴해버려라.</String>
+  <String id="33897">임무 7</String>
+  <String id="33898">임무 목표:
+ASF와의 통신을 복구할 방법을 찾고 유물을 되찾으세요.
+
+난이도:
+위험
+
+보상:
+약속한 250,000크레딧</String>
+  <String id="33899">초고중량 폭탄들</String>
+  <String id="33900">화물칸에 맞는 폭탄들을 선택해 주세요.
+
+폭탄들은 여러분의 슬롯, 즉 ‘탄약’ 섹션에 배치될 것입니다.
+
+통신 장치에 가까이 다가가서, 선실 안에 있는 폭탄들을 그곳에 투하해 주세요. 폭탄을 투하할 때는 조심해야 합니다. 폭탄이 다른 물체와 부딪히면 폭발할 수 있으니까요.
+
+폭탄을 폭발시키려면, 먼 곳으로 멀리 떨어져 있어야 하며, 그곳에서 대포로 폭탄을 발사해야 합니다. 폭탄은 매우 넓은 범위에서 폭발할 수 있습니다. 따라서, 대포의 최대 사거리에서 폭탄을 발사하거나, 로켓으로 폭탄을 폭발시킬 것을 권장합니다.
+
+폭탄을 선택할 때는 주의를 기울여야 합니다. 폭탄은 다른 물체와 접촉할 때마다 폭발할 수 있습니다.</String>
+  <String id="33901">제작자의 말</String>
+  <String id="33902">이 장갑차에는 너무 강력한 방어 장비가 장착되어 있습니다. 당신의 대포로는 그 장갑차를 뚫어낼 수 없을 것입니다.
+
+만약 전송기가 전기자기포를 너무 자주 사용하여 발전기가 과열될 경우, 방어막을 해제할 수 있습니다.
+
+가능한 한 전차에 가까이 있으면서, 그렇게 하면 전차가 자신의 EMP를 사용하여 당신을 공격할 것입니다.
+
+항상 EMP의 공격 범위 내에 있어야 합니다. 만약 EMP의 공격 범위를 벗어나면, 전송 장치의 기능이 정상으로 돌아옵니다.</String>
+  <String id="33903">록퍼드</String>
+  <String id="33904">빌 아이론사이드</String>
+  <String id="33905">다시</String>
+  <String id="33906">밴딧 1</String>
+  <String id="33907">예약된 교통수단</String>
+  <String id="33908">전함 프린스 오브 웨일스</String>
+  <String id="33909">전함 프린스 오브 웨일스</String>
+  <String id="33910">전함 프린스 오브 웨일스</String>
+  <String id="33911">수로의 분리판</String>
+  <String id="33912">인화물</String>
+  <String id="33913">인화물</String>
+  <String id="33914">인화물</String>
+  <String id="33915">인화물</String>
+  <String id="33916">인화물</String>
+  <String id="33917">인화물</String>
+  <String id="33918">인화물</String>
+  <String id="33919">인화물</String>
+  <String id="33920">인화물</String>
+  <String id="33921">인화물</String>
+  <String id="33922">인화물</String>
+  <String id="33923">인화물</String>
+  <String id="33924">에너지 흐름</String>
+  <String id="33925">에너지 흐름</String>
+  <String id="33926">에너지 흐름</String>
+  <String id="33927">에너지 흐름</String>
+  <String id="33928">에너지 흐름</String>
+  <String id="33929">에너지 흐름</String>
+  <String id="33930">에너지 흐름</String>
+  <String id="33931">에너지 흐름</String>
+  <String id="33932">부시 요새</String>
+  <String id="33933">제퍼슨 요새</String>
+  <String id="33934">알라모 요새</String>
+  <String id="33935">스타머 요새</String>
+  <String id="33936">로스 요새</String>
+  <String id="33937">노크스 요새</String>
+  <String id="33938">전함 오시리스</String>
+  <String id="33939">전함 미시시피</String>
+  <String id="33940">전함 오시리스</String>
+  <String id="33941">리버티 순양함</String>
+  <String id="33942">리버티 순양함</String>
+  <String id="33943">리버티 순양함</String>
+  <String id="33944">리버티 순양함</String>
+  <String id="33945">리버티 순양함</String>
+  <String id="33946">아발론 행성의 바에서 다시 만나요.</String>
+  <String id="33947">우주로 출항하세요</String>
+  <String id="33948">전함 프린스 오브 웨일스에 도킹하세요</String>
+  <String id="33949">미션에 대비하여 출발하세요.</String>
+  <String id="33950">해당 장소를 조사해보세요.</String>
+  <String id="33951">경유지로 이동하세요</String>
+  <String id="33952">경유지로 이동하세요</String>
+  <String id="33953">경유지로 이동하세요</String>
+  <String id="33954">경유지로 이동하세요</String>
+  <String id="33955">경유지로 이동하세요</String>
+  <String id="33956">경유지로 이동하세요</String>
+  <String id="33957">적의 전투기를 파괴해 주세요.</String>
+  <String id="33958">경유지로 이동하세요</String>
+  <String id="33959">경유지로 이동하세요</String>
+  <String id="33960">경유지로 이동하세요</String>
+  <String id="33961">경유지로 이동하세요</String>
+  <String id="33962">경유지로 이동하세요</String>
+  <String id="33963">경유지로 이동하세요</String>
+  <String id="33964">경유지로 이동하세요</String>
+  <String id="33965">경유지로 이동하세요</String>
+  <String id="33966">경유지로 이동하세요</String>
+  <String id="33967">경유지로 이동하세요</String>
+  <String id="33968">경유지로 이동하세요</String>
+  <String id="33969">밸브의 분리판을 파괴해 주세요.</String>
+  <String id="33970">경유지로 이동하세요</String>
+  <String id="33971">경유지로 이동하세요</String>
+  <String id="33972">경유지로 이동하세요</String>
+  <String id="33973">경유지로 이동하세요</String>
+  <String id="33974">경유지로 이동하세요</String>
+  <String id="33975">경유지로 이동하세요</String>
+  <String id="33976">경유지로 이동하세요</String>
+  <String id="33977">경유지로 이동하세요</String>
+  <String id="33978">경유지로 이동하세요</String>
+  <String id="33979">경유지로 이동하세요</String>
+  <String id="33980">경유지로 이동하세요</String>
+  <String id="33981">경유지로 이동하세요</String>
+  <String id="33982">경유지로 이동하세요</String>
+  <String id="33983">경유지로 이동하세요</String>
+  <String id="33984">터널을 통과해 보세요.</String>
+  <String id="33985">경유지로 이동하세요</String>
+  <String id="33986">경유지로 이동하세요</String>
+  <String id="33987">경유지로 이동하세요</String>
+  <String id="33988">경유지로 이동하세요</String>
+  <String id="33989">경유지로 이동하세요</String>
+  <String id="33990">경유지로 이동하세요</String>
+  <String id="33991">경유지로 이동하세요</String>
+  <String id="33992">경유지로 이동하세요</String>
+  <String id="33993">경유지로 이동하세요</String>
+  <String id="33994">경유지로 이동하세요</String>
+  <String id="33995">경유지로 이동하세요</String>
+  <String id="33996">경유지로 이동하세요</String>
+  <String id="33997">전투에 참여해 보세요.</String>
+  <String id="33998">에너지 기반의 구조물들을 파괴해 버리세요.</String>
+  <String id="33999">경유지로 이동하세요</String>
+  <String id="34000">해처의 지시에 따라 행동하세요.</String>
+  <String id="34001">경유지로 이동하세요</String>
+  <String id="34002">스프레이그 행성에 착륙하세요</String>
+  <String id="34003">임무 8</String>
+  <String id="34004">임무 목표:
+ASF 통제 구역에 있는 IRA 전초기지의 상황을 조사하세요.
+
+난이도:
+보통
+
+보상:
+50,000 크레딧</String>
+  <String id="34005">급강화된 전함이 이미 그 자리에 도착했습니다.</String>
+  <String id="34006">함대는 이미 목적지에 도착했습니다. 이제 여러분은 자신의 함선을 준비한 후, 준비가 되면 즉시 출발할 수 있습니다.</String>
+  <String id="34007">에너지 열기관들</String>
+  <String id="34008">에너지 기둥들을 공격하세요. 그 기둥들은 노매드의 서식지의 적도 부분에 위치해 있습니다.</String>
+  <String id="34009">임무가 완료되었습니다.</String>
+  <String id="34010">이 유물은 성공적으로 과학 기관으로 전달되었습니다. 임무는 완료되었습니다. 해처로부터 소식을 기대해 주세요.</String>
+  <String id="34011">다시</String>
+  <String id="34012">해처</String>
+  <String id="34013">리버티 순양함</String>
+  <String id="34014">리버티 순양함</String>
+  <String id="34015">리버티 순양함</String>
+  <String id="34016">리버티 순양함</String>
+  <String id="34017">리버티 순양함</String>
+  <String id="34018">크리소템마</String>
+  <String id="34019">센서</String>
+  <String id="34020">전함 무사시</String>
+  <String id="34021">구축함 사라센</String>
+  <String id="34022">구축함 모호크</String>
+  <String id="34023">구축함 키플링</String>
+  <String id="34024">구축함 마오리</String>
+  <String id="34025">구축함 누비안</String>
+  <String id="34026">구축함 킴벌리</String>
+  <String id="34027">구축함 바이킹</String>
+  <String id="34028">구축함 주피터</String>
+  <String id="34029">구축함 넵튠</String>
+  <String id="34030">구축함 우라노스</String>
+  <String id="34031">구축함 마스</String>
+  <String id="34032">구축함 비너스</String>
+  <String id="34033">구축함 플루토</String>
+  <String id="34034">구축함 머큐리</String>
+  <String id="34035">구축함 새턴</String>
+  <String id="34036">구축함 몬트로즈</String>
+  <String id="34037">구축함 매케이</String>
+  <String id="34038">구축함 해벅</String>
+  <String id="34039">브레토니아 포함</String>
+  <String id="34040">브레토니아 포함</String>
+  <String id="34041">브레토니아 포함</String>
+  <String id="34042">브레토니아 포함</String>
+  <String id="34043">브레토니아 포함</String>
+  <String id="34044">브레토니아 포함</String>
+  <String id="34045">브레토니아 포함</String>
+  <String id="34046">브레토니아 포함</String>
+  <String id="34047">브레토니아 포함</String>
+  <String id="34048">요코하마 역에서 정보원과 만나세요. 오메가-3에 위치한 곳입니다.</String>
+  <String id="34049">우주로 출항하세요</String>
+  <String id="34050">표시된 무역 항로를 이용하세요</String>
+  <String id="34051">표시된 무역 항로를 이용하세요</String>
+  <String id="34052">표시된 점프 홀로 가세요</String>
+  <String id="34053">표시된 점프 홀을 이용하세요</String>
+  <String id="34054">경유지로 이동하세요</String>
+  <String id="34055">기차가 있는 구조물에 들어가세요.</String>
+  <String id="34056">기차를 따라가세요.</String>
+  <String id="34057">센서에 도달할 수 있도록 해주세요.</String>
+  <String id="34058">센서에 가능한 한 가까운 위치에 있도록 하세요.</String>
+  <String id="34059">적군의 순찰대를 저지해 주세요.</String>
+  <String id="34060">적의 순찰대를 파괴해 버리세요.</String>
+  <String id="34061">ASF 구축함들을 격추시키세요.</String>
+  <String id="34062">ASF 함선을 격파하세요</String>
+  <String id="34063">ASF형 구축함들을 격추시키세요.</String>
+  <String id="34064">적의 에스미니함들을 파괴해 주세요.</String>
+  <String id="34065">잠수함의 어뢰를 격추시키세요.</String>
+  <String id="34066">히스타마를 담은 캡슐을 가져가세요.</String>
+  <String id="34067">경유지로 이동하세요</String>
+  <String id="34068">전함 무사시에 도킹하세요</String>
+  <String id="34069">임무 9</String>
+  <String id="34070">임무 목표:
+오더가 ASF에 관한 중요 정보를 입수하도록 도우세요.
+
+난이도:
+어려움
+
+보상:
+오더의 약속 이행</String>
+  <String id="34071">에스미니함</String>
+  <String id="34072">에스미니함들은 어뢰 발사에 대비하고 있습니다. 그들이 발사하기 전에, 당신이 그들을 공격해야 합니다.
+
+에스미네의 1단계 엔진들을 파괴할 수 있습니다. 만약 그 엔진들이 발사 지점에 도달하지 못한다면, 그들은 전투에 참여할 수 없게 됩니다.
+
+에스미니가 전투 위치에 도달한 후에는, 더 이상 그 엔진을 공격할 수 없습니다. 하지만, 어뢰 발사 장치를 손상시켜서 에스미니를 전투에서 벗어나게 할 수는 있습니다. 물론, 에스미니를 완전히 파괴하지는 않아도 됩니다.
+
+가능한 한 많은 수의 에스미네를 파괴하는 것이 좋습니다. 에스미네의 수가 많을수록, 필요한 어뢰의 수도 줄어듭니다. 따라서, 얼마나 적은 수의 에스미네가 어뢰를 발사할 수 있는지에 따라, 필요한 어뢰의 수도 결정됩니다.
+
+만약 여러분이 이 임무를 수행할 수 없다면, 론처를 사용하여 난이도를 낮출 수 있습니다. 이 경우, 히아신스를 파괴하지 않도록 더 적은 수의 어뢰를 파괴해야 합니다.</String>
+  <String id="34073">김</String>
+  <String id="34074">마토메</String>
+  <String id="34075">다시</String>
+  <String id="34076">크리소템마</String>
+  <String id="34077">꽃을 싣는 트럭</String>
+  <String id="34078">꽃을 꽂는 도구</String>
+  <String id="34079">사쿠라 1</String>
+  <String id="34080">사쿠라 2</String>
+  <String id="34081">사쿠라 3</String>
+  <String id="34082">사쿠라 4</String>
+  <String id="34083">사쿠라 5</String>
+  <String id="34084">스즈키 1</String>
+  <String id="34085">스즈키 2</String>
+  <String id="34086">스즈키 3</String>
+  <String id="34087">스즈키 4</String>
+  <String id="34088">스즈키 5</String>
+  <String id="34089">스즈키 1</String>
+  <String id="34090">스즈키 2</String>
+  <String id="34091">스즈키 3</String>
+  <String id="34092">스즈키 4</String>
+  <String id="34093">스즈키 5</String>
+  <String id="34094">야나기 1</String>
+  <String id="34095">야나기 2</String>
+  <String id="34096">야나기 3</String>
+  <String id="34097">야나기 4</String>
+  <String id="34098">야나기 5</String>
+  <String id="34099">야나기 1</String>
+  <String id="34100">야나기 2</String>
+  <String id="34101">야나기 3</String>
+  <String id="34102">야나기 4</String>
+  <String id="34103">야나기 5</String>
+  <String id="34104">구축함 사라센</String>
+  <String id="34105">구축함 모호크</String>
+  <String id="34106">구축함 키플링</String>
+  <String id="34107">구축함 마오리</String>
+  <String id="34108">구축함 누비안</String>
+  <String id="34109">구축함 킴벌리</String>
+  <String id="34110">구축함 바이킹</String>
+  <String id="34111">구축함 주피터</String>
+  <String id="34112">구축함 넵튠</String>
+  <String id="34113">구축함 우라노스</String>
+  <String id="34114">구축함 마스</String>
+  <String id="34115">구축함 비너스</String>
+  <String id="34116">구축함 플루토</String>
+  <String id="34117">구축함 머큐리</String>
+  <String id="34118">구축함 새턴</String>
+  <String id="34119">구축함 몬트로즈</String>
+  <String id="34120">구축함 매케이</String>
+  <String id="34121">구축함 해벅</String>
+  <String id="34122">브레토니아 포함</String>
+  <String id="34123">브레토니아 포함</String>
+  <String id="34124">브레토니아 포함</String>
+  <String id="34125">브레토니아 포함</String>
+  <String id="34126">브레토니아 포함</String>
+  <String id="34127">브레토니아 포함</String>
+  <String id="34128">브레토니아 포함</String>
+  <String id="34129">브레토니아 포함</String>
+  <String id="34130">브레토니아 포함</String>
+  <String id="34131">문</String>
+  <String id="34132">해킹/침입</String>
+  <String id="34133">해킹/침입</String>
+  <String id="34134">해킹/침입</String>
+  <String id="34135">해킹/침입</String>
+  <String id="34136">전함 무사시</String>
+  <String id="34137">전함 무사시</String>
+  <String id="34138">공구를 보관하는 플랫폼</String>
+  <String id="34139">공구를 보관하는 플랫폼</String>
+  <String id="34140">공구를 보관하는 플랫폼</String>
+  <String id="34141">공구를 보관하는 플랫폼</String>
+  <String id="34142">공구를 보관하는 플랫폼</String>
+  <String id="34143">공구를 보관하는 플랫폼</String>
+  <String id="34144">예약된 교통수단</String>
+  <String id="34145">예약된 교통수단</String>
+  <String id="34146">우주로 출항하세요</String>
+  <String id="34147">경유지로 이동하세요</String>
+  <String id="34148">대형 구름에 도착할 수 있도록, 순찰대를 피해 가세요.</String>
+  <String id="34149">경유지로 이동하세요</String>
+  <String id="34150">문을 파괴해 버리세요.</String>
+  <String id="34151">제어판을 해킹해보세요.</String>
+  <String id="34152">다시와 로키의 만남이 있을 장소에 도착하세요.</String>
+  <String id="34153">크세노소스의 기지로 가세요.</String>
+  <String id="34154">무기 발사대들을 파괴해 버리세요.</String>
+  <String id="34155">송신 장비의 결합을 확실히 해주세요.</String>
+  <String id="34156">교통수단이 도착하기를 기다려 주세요.</String>
+  <String id="34157">전투 지역을 떠날 때까지, 운송 수단을 보호해 주세요.</String>
+  <String id="34158">경유지로 이동하세요</String>
+  <String id="34159">경유지로 이동하세요</String>
+  <String id="34160">전함 무사시에 도킹하세요</String>
+  <String id="34161">임무 10</String>
+  <String id="34162">임무 목표:
+제노스 기지 감옥에서 수감자들을 구출하세요.
+
+난이도:
+어려움
+
+보상:
+알라릭 석방 및 계약 이행.</String>
+  <String id="34163">다시</String>
+  <String id="34164">로키 1</String>
+  <String id="34165">로키 2</String>
+  <String id="34166">로키 3</String>
+  <String id="34167">로키 4</String>
+  <String id="34168">오딘 1</String>
+  <String id="34169">오딘 2</String>
+  <String id="34170">오딘 3</String>
+  <String id="34171">오딘 4</String>
+  <String id="34172">오딘 5</String>
+  <String id="34173">오딘 6</String>
+  <String id="34174">예약된 교통수단</String>
+  <String id="34175">예약된 교통수단</String>
+  <String id="34176">전함 무사시</String>
+  <String id="34177">전함 그나이제나우</String>
+  <String id="34178">전함 무사시</String>
+  <String id="34179">베네수엘라의 점프 게이트</String>
+  <String id="34180">시리우스에 있는 점프 게이트들</String>
+  <String id="34181">전함 무사시</String>
+  <String id="34182">연구용 컨테이너</String>
+  <String id="34183">연구용 컨테이너</String>
+  <String id="34184">연구용 컨테이너</String>
+  <String id="34185">연구용 컨테이너</String>
+  <String id="34186">연구용 컨테이너</String>
+  <String id="34187">연구용 컨테이너</String>
+  <String id="34188">연구용 컨테이너</String>
+  <String id="34189">연구용 컨테이너</String>
+  <String id="34190">연구용 컨테이너</String>
+  <String id="34191">연구용 컨테이너</String>
+  <String id="34192">연구용 컨테이너</String>
+  <String id="34193">연구용 컨테이너</String>
+  <String id="34194">연구용 컨테이너</String>
+  <String id="34195">연구용 컨테이너</String>
+  <String id="34196">연구용 컨테이너</String>
+  <String id="34197">연구용 컨테이너</String>
+  <String id="34198">에네르고야드 노매드</String>
+  <String id="34199">라인란트 순양함</String>
+  <String id="34200">라인란트 순양함</String>
+  <String id="34201">라인란트 순양함</String>
+  <String id="34202">라인란트 순양함</String>
+  <String id="34203">쿠사리 구축함</String>
+  <String id="34204">쿠사리 구축함</String>
+  <String id="34205">쿠사리 구축함</String>
+  <String id="34206">쿠사리 구축함</String>
+  <String id="34207">라인란트 순양함</String>
+  <String id="34208">라인란트 순양함</String>
+  <String id="34209">라인란트 순양함</String>
+  <String id="34210">쿠사리 구축함</String>
+  <String id="34211">쿠사리 구축함</String>
+  <String id="34212">록퍼드</String>
+  <String id="34213">빌헬름</String>
+  <String id="34214">전함 그나이제나우</String>
+  <String id="34215">우주로 출항하세요</String>
+  <String id="34216">표시된 무역 항로를 이용하세요</String>
+  <String id="34217">하라주쿠에 도킹하세요</String>
+  <String id="34218">록퍼드를 쫓아가세요.</String>
+  <String id="34219">록퍼드를 쫓아가세요.</String>
+  <String id="34220">록퍼드를 쫓아가세요.</String>
+  <String id="34221">록퍼드를 쫓아가세요.</String>
+  <String id="34222">표시된 점프 게이트로 가세요</String>
+  <String id="34223">표시된 점프 게이트를 이용하세요</String>
+  <String id="34224">경유지로 이동하세요</String>
+  <String id="34225">경유지로 이동하세요</String>
+  <String id="34226">경유지로 이동하세요</String>
+  <String id="34227">라인란트의 배들을 파괴해 버려라.</String>
+  <String id="34228">경유지로 이동하세요</String>
+  <String id="34229">경유지로 이동하세요</String>
+  <String id="34230">표시된 점프 게이트를 이용하세요</String>
+  <String id="34231">경유지로 이동하세요</String>
+  <String id="34232">연구용 컨테이너들을 파괴해 주세요.</String>
+  <String id="34233">라인란트의 기치를 파괴해 버려라.</String>
+  <String id="34234">전함 무사시에 도킹하세요</String>
+  <String id="34235">해당 유물을 적절한 것으로 선택해 주세요.</String>
+  <String id="34236">경유지로 이동하세요</String>
+  <String id="34237">경유지로 이동하세요</String>
+  <String id="34238">표시된 점프 게이트를 이용하세요</String>
+  <String id="34239">표시된 무역 항로를 이용하세요</String>
+  <String id="34240">스프레이그 행성에 착륙하세요</String>
+  <String id="34241">임무 11</String>
+  <String id="34242">임무 목표:
+오더가 록퍼드를 제거하도록 도우세요.
+
+난이도:
+위험
+
+보상:
+평판 완전 회복</String>
+  <String id="34243">김</String>
+  <String id="34244">람다 1</String>
+  <String id="34245">람다 2</String>
+  <String id="34246">람다 3</String>
+  <String id="34247">에디슨 트렌트</String>
+  <String id="34248">라인란트 순양함</String>
+  <String id="34249">라인란트 순양함</String>
+  <String id="34250">라인란트 순양함</String>
+  <String id="34251">라인란트 순양함</String>
+  <String id="34252">쿠사리 구축함</String>
+  <String id="34253">쿠사리 구축함</String>
+  <String id="34254">쿠사리 구축함</String>
+  <String id="34255">쿠사리 구축함</String>
+  <String id="34256">라인란트 순양함</String>
+  <String id="34257">라인란트 순양함</String>
+  <String id="34258">라인란트 순양함</String>
+  <String id="34259">쿠사리 구축함</String>
+  <String id="34260">쿠사리 구축함</String>
+  <String id="34261">록퍼드</String>
+  <String id="34262">빌헬름</String>
+  <String id="34263">전함 그나이제나우</String>
+  <String id="34264">유목민의 열쇠</String>
+  <String id="34265">코하야라는 공학용 선박입니다.</String>
+  <String id="34266">수인선이라는 공학용 선박</String>
+  <String id="34267">우랄이라는 공학용 선박</String>
+  <String id="34268">부시 요새</String>
+  <String id="34269">제퍼슨 요새</String>
+  <String id="34270">알라모 요새</String>
+  <String id="34271">스타머 요새</String>
+  <String id="34272">로스 요새</String>
+  <String id="34273">노크스 요새</String>
+  <String id="34274">카운터</String>
+  <String id="34275">카운터</String>
+  <String id="34276">오시리스의 에미</String>
+  <String id="34277">전함 로고스</String>
+  <String id="34278">전함 오시리스</String>
+  <String id="34279">로고스의 방어막 생성기</String>
+  <String id="34280">로고스의 방어막 생성기</String>
+  <String id="34281">로고스의 파괴</String>
+  <String id="34282">로고스의 파괴</String>
+  <String id="34283">로고스 원자로</String>
+  <String id="34284">전함 무쓰</String>
+  <String id="34285">전함 코네티컷</String>
+  <String id="34286">구축함 아마기</String>
+  <String id="34287">구축함 곤고</String>
+  <String id="34288">순양함 오마하</String>
+  <String id="34289">순양함 델라웨어</String>
+  <String id="34290">순양함 유타</String>
+  <String id="34291">전함 나가토</String>
+  <String id="34292">전함 가와치</String>
+  <String id="34293">전함 버몬트</String>
+  <String id="34294">전함 야마토</String>
+  <String id="34295">전함 도사</String>
+  <String id="34296">전함 이세</String>
+  <String id="34297">구축함 가토리</String>
+  <String id="34298">구축함 시키시마</String>
+  <String id="34299">구축함 후지</String>
+  <String id="34300">구축함 전위안</String>
+  <String id="34301">순양함 테네시</String>
+  <String id="34302">순양함 몬태나</String>
+  <String id="34303">전함 오시리스</String>
+  <String id="34304">전함 네부카드네자르</String>
+  <String id="34305">전함 브라흐마</String>
+  <String id="34306">전함 카두케우스</String>
+  <String id="34307">전함 비질런트</String>
+  <String id="34308">전함 가네샤</String>
+  <String id="34309">전함 이카루스</String>
+  <String id="34310">전함 아르타크세르크세스</String>
+  <String id="34311">전함 해머</String>
+  <String id="34312">전함 오리건</String>
+  <String id="34313">전함 켄터키</String>
+  <String id="34314">전함 신시내티</String>
+  <String id="34315">전함 리오그란데</String>
+  <String id="34316">예약된 교통수단</String>
+  <String id="34317">예약된 교통수단</String>
+  <String id="34318">우주로 출항하세요</String>
+  <String id="34319">표시된 점프 게이트로 가세요</String>
+  <String id="34320">표시된 점프 게이트를 이용하세요</String>
+  <String id="34321">경유지로 이동하세요</String>
+  <String id="34322">경유지로 이동하세요</String>
+  <String id="34323">공학용 선박들을 파괴해 버리세요.</String>
+  <String id="34324">경유지로 이동하세요</String>
+  <String id="34325">경유지로 이동하세요</String>
+  <String id="34326">경유지로 이동하세요</String>
+  <String id="34327">경유지로 이동하세요</String>
+  <String id="34328">경유지로 이동하세요</String>
+  <String id="34329">경유지로 이동하세요</String>
+  <String id="34330">쿠사리 전함의 엔진들을 파괴해 버려라.</String>
+  <String id="34331">엔터프라이즈 스테이션의 구역 안으로 들어가세요.</String>
+  <String id="34332">경유지로 이동하세요</String>
+  <String id="34333">경유지로 이동하세요</String>
+  <String id="34334">경유지로 이동하세요</String>
+  <String id="34335">로고스에 도착하세요.</String>
+  <String id="34336">오시리스라는 전함이 도착할 때까지 기다려 주세요.</String>
+  <String id="34337">로고스의 방어막을 생성하는 장치를 파괴해 주세요.</String>
+  <String id="34338">로고스의 지휘실을 파괴해 버려라.</String>
+  <String id="34339">로고스의 원자를 파괴해 버려라.</String>
+  <String id="34340">상륙선의 안전을 보장해 주세요.</String>
+  <String id="34341">야마모토가 함정에 빠질 것이라고 예상하세요.</String>
+  <String id="34342">야마모토가 오시리스에게 배달될 때까지 기다려 주세요.</String>
+  <String id="34343">전함 오시리스에 도킹하세요</String>
+  <String id="34344">임무 12</String>
+  <String id="34345">임무 목표:
+엔터프라이즈 정거장과 ASF 본부가 파괴되지 않도록 지키세요.
+
+난이도:
+인류를 구하세요.
+
+보상:
+생존</String>
+  <String id="34346">해처</String>
+  <String id="34347">다시</String>
+  <String id="34348">알라릭</String>
+  <String id="34349">전함 무쓰</String>
+  <String id="34350">전함 코네티컷</String>
+  <String id="34351">구축함 아마기</String>
+  <String id="34352">구축함 곤고</String>
+  <String id="34353">순양함 오마하</String>
+  <String id="34354">순양함 델라웨어</String>
+  <String id="34355">순양함 유타</String>
+  <String id="34356">전함 나가토</String>
+  <String id="34357">전함 가와치</String>
+  <String id="34358">전함 버몬트</String>
+  <String id="34359">전함 야마토</String>
+  <String id="34360">전함 도사</String>
+  <String id="34361">전함 이세</String>
+  <String id="34362">구축함 가토리</String>
+  <String id="34363">구축함 시키시마</String>
+  <String id="34364">구축함 후지</String>
+  <String id="34365">구축함 전위안</String>
+  <String id="34366">순양함 테네시</String>
+  <String id="34367">순양함 몬태나</String>
+  <String id="34368">전함 오시리스</String>
+  <String id="34369">전함 네부카드네자르</String>
+  <String id="34370">전함 브라흐마</String>
+  <String id="34371">전함 카두케우스</String>
+  <String id="34372">전함 비질런트</String>
+  <String id="34373">전함 가네샤</String>
+  <String id="34374">전함 이카루스</String>
+  <String id="34375">전함 아르타크세르크세스</String>
+  <String id="34376">전함 해머</String>
+  <String id="34377">전함 오리건</String>
+  <String id="34378">전함 켄터키</String>
+  <String id="34379">전함 신시내티</String>
+  <String id="34380">전함 리오그란데</String>
+  <String id="34381">예약된 교통수단</String>
+  <String id="34382">예약된 교통수단</String>
+  <String id="34383">test</String>
+  <String id="34384">test</String>
+  <String id="34385">test</String>
+  <String id="34386">test</String>
+  <String id="34387">test</String>
+  <String id="34388">test</String>
+  <String id="34389">test</String>
+  <String id="34390">test</String>
+  <String id="34391">test</String>
+  <String id="34392">제너레이터</String>
+  <String id="34393">제너레이터</String>
+  <String id="34394">제너레이터</String>
+  <String id="34395">제너레이터</String>
+  <String id="34396">제너레이터</String>
+  <String id="34397">제너레이터</String>
+  <String id="34398">제너레이터</String>
+  <String id="34399">제너레이터</String>
+  <String id="34400">제너레이터</String>
+  <String id="34401">제너레이터</String>
+  <String id="34402">제너레이터</String>
+  <String id="34403">제너레이터</String>
+  <String id="34404">제너레이터</String>
+  <String id="34405">제너레이터</String>
+  <String id="34406">제너레이터</String>
+  <String id="34407">제너레이터</String>
+  <String id="34408">제너레이터</String>
+  <String id="34409">제너레이터</String>
+  <String id="34410">제너레이터</String>
+  <String id="34411">제너레이터</String>
+  <String id="34412">제너레이터</String>
+  <String id="34413">제너레이터</String>
+  <String id="34414">나가는 방법/경로</String>
+  <String id="34415">크리크</String>
+  <String id="34416">크리크</String>
+  <String id="34417">크리크</String>
+  <String id="34418">크리크</String>
+  <String id="34419">크리크</String>
+  <String id="34420">타격!</String>
+  <String id="34421">제너레이터</String>
+  <String id="34422">제너레이터</String>
+  <String id="34423">제너레이터</String>
+  <String id="34424">공구를 보관하는 플랫폼</String>
+  <String id="34425">공구를 보관하는 플랫폼</String>
+  <String id="34426">공구를 보관하는 플랫폼</String>
+  <String id="34427">공구를 보관하는 플랫폼</String>
+  <String id="34428">공구를 보관하는 플랫폼</String>
+  <String id="34429">공구를 보관하는 플랫폼</String>
+  <String id="34430">공구를 보관하는 플랫폼</String>
+  <String id="34431">공구를 보관하는 플랫폼</String>
+  <String id="34432">공구를 보관하는 플랫폼</String>
+  <String id="34433">공구를 보관하는 플랫폼</String>
+  <String id="34434">공구를 보관하는 플랫폼</String>
+  <String id="34435">공구를 보관하는 플랫폼</String>
+  <String id="34436">공구를 보관하는 플랫폼</String>
+  <String id="34437">공구를 보관하는 플랫폼</String>
+  <String id="34438">공구를 보관하는 플랫폼</String>
+  <String id="34439">공구를 보관하는 플랫폼</String>
+  <String id="34440">공구를 보관하는 플랫폼</String>
+  <String id="34441">공구를 보관하는 플랫폼</String>
+  <String id="34442">공구를 보관하는 플랫폼</String>
+  <String id="34443">공구를 보관하는 플랫폼</String>
+  <String id="34444">공구를 보관하는 플랫폼</String>
+  <String id="34445">공구를 보관하는 플랫폼</String>
+  <String id="34446">공구를 보관하는 플랫폼</String>
+  <String id="34447">공구를 보관하는 플랫폼</String>
+  <String id="34448">공구를 보관하는 플랫폼</String>
+  <String id="34449">공구를 보관하는 플랫폼</String>
+  <String id="34450">공구를 보관하는 플랫폼</String>
+  <String id="34451">공구를 보관하는 플랫폼</String>
+  <String id="34452">공구를 보관하는 플랫폼</String>
+  <String id="34453">공구를 보관하는 플랫폼</String>
+  <String id="34454">공구를 보관하는 플랫폼</String>
+  <String id="34455">전함 오시리스</String>
+  <String id="34456">전함 오시리스</String>
+  <String id="34457">에너지의 흐름 – 스피어</String>
+  <String id="34458">에너지의 흐름 – 스피어</String>
+  <String id="34459">노매드 전함</String>
+  <String id="34460">노매드 전함</String>
+  <String id="34461">노매드 전함</String>
+  <String id="34462">노매드 전함</String>
+  <String id="34463">노매드 전함</String>
+  <String id="34464">에너지 원자로가 탑재된 컨테이너</String>
+  <String id="34465">스테인 스피어</String>
+  <String id="34466">스테인 스피어</String>
+  <String id="34467">스테인 스피어</String>
+  <String id="34468">스테인 스피어</String>
+  <String id="34469">전함 오시리스</String>
+  <String id="34470">노매드 씨앗</String>
+  <String id="34471">노매드 씨앗</String>
+  <String id="34472">노매드 씨앗</String>
+  <String id="34473">노매드 씨앗</String>
+  <String id="34474">노매드 씨앗</String>
+  <String id="34475">노매드 씨앗</String>
+  <String id="34476">노매드 씨앗</String>
+  <String id="34477">노매드 씨앗</String>
+  <String id="34478">노매드 씨앗</String>
+  <String id="34479">노매드 씨앗</String>
+  <String id="34480">노매드 씨앗</String>
+  <String id="34481">노매드 씨앗</String>
+  <String id="34482">노매드 씨앗</String>
+  <String id="34483">노매드 씨앗</String>
+  <String id="34484">노매드 씨앗</String>
+  <String id="34485">노매드 씨앗</String>
+  <String id="34486">노매드 씨앗</String>
+  <String id="34487">노매드 씨앗</String>
+  <String id="34488">노매드 씨앗</String>
+  <String id="34489">노매드 씨앗</String>
+  <String id="34490">노매드 씨앗</String>
+  <String id="34491">노매드 씨앗</String>
+  <String id="34492">노매드 씨앗</String>
+  <String id="34493">노매드 씨앗</String>
+  <String id="34494">노매드 씨앗</String>
+  <String id="34495">노매드 씨앗</String>
+  <String id="34496">노매드 씨앗</String>
+  <String id="34497">노매드 씨앗</String>
+  <String id="34498">노매드 씨앗</String>
+  <String id="34499">노매드 씨앗</String>
+  <String id="34500">노매드 씨앗</String>
+  <String id="34501">노매드 씨앗</String>
+  <String id="34502">노매드 씨앗</String>
+  <String id="34503">노매드 씨앗</String>
+  <String id="34504">노매드 씨앗</String>
+  <String id="34505">노매드 씨앗</String>
+  <String id="34506">노매드 씨앗</String>
+  <String id="34507">노매드 씨앗</String>
+  <String id="34508">노매드 씨앗</String>
+  <String id="34509">노매드 씨앗</String>
+  <String id="34510">노매드 씨앗</String>
+  <String id="34511">노매드 씨앗</String>
+  <String id="34512">노매드 씨앗</String>
+  <String id="34513">노매드 씨앗</String>
+  <String id="34514">노매드 씨앗</String>
+  <String id="34515">노매드 씨앗</String>
+  <String id="34516">노매드 씨앗</String>
+  <String id="34517">노매드 씨앗</String>
+  <String id="34518">노매드 씨앗</String>
+  <String id="34519">노매드 씨앗</String>
+  <String id="34520">노매드 씨앗</String>
+  <String id="34521">노매드 씨앗</String>
+  <String id="34522">노매드 씨앗</String>
+  <String id="34523">노매드 씨앗</String>
+  <String id="34524">노매드 씨앗</String>
+  <String id="34525">노매드 씨앗</String>
+  <String id="34526">노매드 씨앗</String>
+  <String id="34527">노매드 씨앗</String>
+  <String id="34528">노매드 씨앗</String>
+  <String id="34529">노매드 씨앗</String>
+  <String id="34530">노매드 씨앗</String>
+  <String id="34531">노매드 씨앗</String>
+  <String id="34532">노매드 씨앗</String>
+  <String id="34533">노매드 씨앗</String>
+  <String id="34534">노매드 씨앗</String>
+  <String id="34535">노매드 씨앗</String>
+  <String id="34536">노매드 씨앗</String>
+  <String id="34537">노매드 씨앗</String>
+  <String id="34538">노매드 씨앗</String>
+  <String id="34539">노매드 씨앗</String>
+  <String id="34540">터널의 분리판</String>
+  <String id="34541">터널의 분리판</String>
+  <String id="34542">터널의 분리판</String>
+  <String id="34543">터널의 분리판</String>
+  <String id="34544">터널의 분리판</String>
+  <String id="34545">터널의 분리판</String>
+  <String id="34546">터널의 분리판</String>
+  <String id="34547">터널의 분리판</String>
+  <String id="34548">소행성</String>
+  <String id="34549">소행성</String>
+  <String id="34550">크리크</String>
+  <String id="34551">노매드 전함</String>
+  <String id="34552">노매드 전함</String>
+  <String id="34553">노매드 전함</String>
+  <String id="34554">노매드 전함</String>
+  <String id="34555">노매드 전함</String>
+  <String id="34556">노매드 전함</String>
+  <String id="34557">노매드 전함</String>
+  <String id="34558">노매드 전함</String>
+  <String id="34559">노매드 전함</String>
+  <String id="34560">블랙홀</String>
+  <String id="34561">루트박스</String>
+  <String id="34562">유목민의 종양</String>
+  <String id="34563">유목민의 종양</String>
+  <String id="34564">유목민의 종양</String>
+  <String id="34565">제너레이터</String>
+  <String id="34566">제너레이터</String>
+  <String id="34567">제너레이터</String>
+  <String id="34568">제너레이터</String>
+  <String id="34569">제너레이터</String>
+  <String id="34570">제너레이터</String>
+  <String id="34571">제너레이터</String>
+  <String id="34572">공구를 보관하는 플랫폼</String>
+  <String id="34573">공구를 보관하는 플랫폼</String>
+  <String id="34574">공구를 보관하는 플랫폼</String>
+  <String id="34575">공구를 보관하는 플랫폼</String>
+  <String id="34576">공구를 보관하는 플랫폼</String>
+  <String id="34577">공구를 보관하는 플랫폼</String>
+  <String id="34578">공구를 보관하는 플랫폼</String>
+  <String id="34579">공구를 보관하는 플랫폼</String>
+  <String id="34580">공구를 보관하는 플랫폼</String>
+  <String id="34581">공구를 보관하는 플랫폼</String>
+  <String id="34582">공구를 보관하는 플랫폼</String>
+  <String id="34583">공구를 보관하는 플랫폼</String>
+  <String id="34584">전함 미주리</String>
+  <String id="34585">총소리</String>
+  <String id="34586">전함 오시리스</String>
+  <String id="34587">우주로 출항하세요</String>
+  <String id="34588">경유지로 이동하세요</String>
+  <String id="34589">경유지로 이동하세요</String>
+  <String id="34590">레이저 장비의 발전기를 파괴해 주세요.</String>
+  <String id="34591">경유지로 이동하세요</String>
+  <String id="34592">경유지로 이동하세요</String>
+  <String id="34593">경유지로 이동하세요</String>
+  <String id="34594">경유지로 이동하세요</String>
+  <String id="34595">경유지로 이동하세요</String>
+  <String id="34596">경유지로 이동하세요</String>
+  <String id="34597">경유지로 이동하세요</String>
+  <String id="34598">경유지로 이동하세요</String>
+  <String id="34599">경유지로 이동하세요</String>
+  <String id="34600">경유지로 이동하세요</String>
+  <String id="34601">에너지 흐름을 파괴해 버리세요.</String>
+  <String id="34602">에너지 흐름을 파괴해 버리세요.</String>
+  <String id="34603">경유지로 이동하세요</String>
+  <String id="34604">경유지로 이동하세요</String>
+  <String id="34605">에너지원이 담긴 용기를 파괴해 주세요.</String>
+  <String id="34606">에너지 핵을 적절히 선택해 주세요.</String>
+  <String id="34607">경유지로 이동하세요</String>
+  <String id="34608">경유지로 이동하세요</String>
+  <String id="34609">오시리스에 도킹하세요</String>
+  <String id="34610">경유지로 이동하세요</String>
+  <String id="34611">경유지로 이동하세요</String>
+  <String id="34612">경유지로 이동하세요</String>
+  <String id="34613">경유지로 이동하세요</String>
+  <String id="34614">경유지로 이동하세요</String>
+  <String id="34615">경유지로 이동하세요</String>
+  <String id="34616">경유지로 이동하세요</String>
+  <String id="34617">경유지로 이동하세요</String>
+  <String id="34618">경유지로 이동하세요</String>
+  <String id="34619">경유지로 이동하세요</String>
+  <String id="34620">경유지로 이동하세요</String>
+  <String id="34621">경유지로 이동하세요</String>
+  <String id="34622">경유지로 이동하세요</String>
+  <String id="34623">경유지로 이동하세요</String>
+  <String id="34624">경유지로 이동하세요</String>
+  <String id="34625">경유지로 이동하세요</String>
+  <String id="34626">경유지로 이동하세요</String>
+  <String id="34627">경유지로 이동하세요</String>
+  <String id="34628">경유지로 이동하세요</String>
+  <String id="34629">경유지로 이동하세요</String>
+  <String id="34630">경유지로 이동하세요</String>
+  <String id="34631">경유지로 이동하세요</String>
+  <String id="34632">경유지로 이동하세요</String>
+  <String id="34633">경유지로 이동하세요</String>
+  <String id="34634">경유지로 이동하세요</String>
+  <String id="34635">경유지로 이동하세요</String>
+  <String id="34636">경유지로 이동하세요</String>
+  <String id="34637">이 분리판을 파괴해 주세요.</String>
+  <String id="34638">이 분리판을 파괴해 주세요.</String>
+  <String id="34639">핵을 파괴하세요</String>
+  <String id="34640">이 분리판을 파괴해 주세요.</String>
+  <String id="34641">이 분리판을 파괴해 주세요.</String>
+  <String id="34642">이 분리판을 파괴해 주세요.</String>
+  <String id="34643">이 분리판을 파괴해 주세요.</String>
+  <String id="34644">이 분리판을 파괴해 주세요.</String>
+  <String id="34645">이 분리판을 파괴해 주세요.</String>
+  <String id="34646">유목민용 전투기들을 파괴해 버리세요.</String>
+  <String id="34647">씨앗을 파괴하세요</String>
+  <String id="34648">에너지 핵을 적절히 선택해 주세요.</String>
+  <String id="34649">검은 구멍으로 향해 가세요.</String>
+  <String id="34650">이 지역에서 적합한 나노봇과 배터리를 선택해 주세요.</String>
+  <String id="34651">크리크로 이동하세요</String>
+  <String id="34652">방어하세요!</String>
+  <String id="34653">블랙홀의 에너지를 얻어보세요.</String>
+  <String id="34654">크리크 위에 있는 유목민들이 만든 성장물들을 모두 파괴해 주세요.</String>
+  <String id="34655">크리크의 자궁을 떠나세요.</String>
+  <String id="34656">임무 13</String>
+  <String id="34657">임무 목표:
+스피어에서 록퍼드의 계획을 저지하세요.
+
+난이도:
+인류를 구하세요.
+
+보상:
+생존</String>
+  <String id="34658">임무가 완료되었습니다.</String>
+  <String id="34659">여러분은 ‘나스레디아 노매드’의 주요 캠페인을 성공적으로 완료하셨습니다! 하지만 그렇다고 해서 여러분의 임무가 끝난 것은 아닙니다. 앞으로 무엇이 있을까요? 아직은 알 수 없습니다!
+
+주인공은 신비한 구원자에게 의지하여 구조를 받았습니다. 그 후, 그는 블랙홀 안에 있을 때 세계에서 일어났던 많은 일들에 대해 알게 되었습니다. 실제로 많은 일들이 일어났습니다. 왜냐하면 플레이어는 밀러 행성과 같은 효과를 얻었으며, 블랙홀에 들어간 지 10년 후에 미래로 이동하게 되었기 때문입니다!
+
+그럼, 이 영웅이 앞으로 어떻게 될지, 또 어떤 모험에 휘말릴지 알고 싶으신가요? 그렇다면, 웹사이트나 프로젝트 설명서에 나와 있는 방법들을 통해 이 프로젝트를 지원해 주세요. 모든 작업의 대부분이 한 사람에 의해 이루어졌으며, 이는 상당한 노력이 필요한 일입니다. 그러므로 저자는 여러분이 이 프로젝트를 계속 진행할 수 있도록 도와주길 바랍니다.
+
+현재로서는, 시리우스의 주요 세계들에서 계속해서 비행을 할 수 있습니다. 하지만 외부 세계들과 유목민들이 사는 세계들은 현재는 접근할 수 없습니다. 그 세계들은 아직 개선 작업이 진행 중이며, 그곳에서는 지루할 것입니다. 그러므로, 주요 세계들만 계속 탐험하고, 자신의 우주선을 발전시키며, 앞으로의 업데이트를 기다릴 수 있습니다. 행운을 빕니다!</String>
+  <String id="34660">블랙홀에서의 에너지 수집</String>
+  <String id="34661">에너지 덩어리들을 공격하여 얻은 에너지를 모아서, 그 에너지를 검은 구체의 에너지원에 충전해 주세요.</String>
+  <String id="34662">블랙홀의 에너지</String>
+  <String id="34663">에너지의 덩어리</String>
+  <String id="34664">에너지의 덩어리</String>
+  <String id="34665">에너지의 덩어리</String>
+  <String id="34666">에너지의 덩어리</String>
+  <String id="34667">에너지의 덩어리</String>
+  <String id="34668">에너지의 덩어리</String>
+  <String id="34669">에너지의 덩어리</String>
+  <String id="34670">에너지의 덩어리</String>
+  <String id="34671">에너지의 덩어리</String>
+  <String id="34672">에너지의 덩어리</String>
+  <String id="34673">에너지의 덩어리</String>
+  <String id="34674">에너지의 덩어리</String>
+  <String id="34675">에너지의 덩어리</String>
+  <String id="34676">에너지의 덩어리</String>
+  <String id="34677">에너지의 덩어리</String>
+  <String id="34678">에너지의 덩어리</String>
+  <String id="34679">에너지의 덩어리</String>
+  <String id="34680">에너지의 덩어리</String>
+  <String id="34681">에너지의 덩어리</String>
+  <String id="34682">에너지의 덩어리</String>
+  <String id="34683">에너지의 덩어리</String>
+  <String id="34684">에너지의 덩어리</String>
+  <String id="34685">에너지의 덩어리</String>
+  <String id="34686">에너지의 덩어리</String>
+  <String id="34687">에너지의 덩어리</String>
+  <String id="34688">에너지의 덩어리</String>
+  <String id="34689">에너지의 덩어리</String>
+  <String id="34690">에너지의 덩어리</String>
+  <String id="34691">에너지의 덩어리</String>
+  <String id="34692">에너지의 덩어리</String>
+  <String id="34693">에너지의 덩어리</String>
+  <String id="34694">에너지의 덩어리</String>
+  <String id="34695">에너지의 덩어리</String>
+  <String id="34696">에너지의 덩어리</String>
+  <String id="34697">해처</String>
+  <String id="34698">다시</String>
+  <String id="34699">알라릭</String>
+  <String id="34700">알파 1</String>
+  <String id="34701">알파 2</String>
+  <String id="34702">알파 3</String>
+  <String id="34703">알파 4</String>
+  <String id="34704">알파 5</String>
+  <String id="34705">에디슨 트렌트</String>
+  <String id="34706">크리크</String>
+  <String id="34707">크리크</String>
+  <String id="34708">전함 미주리</String>
+  <String id="34709">총소리</String>
+  <String id="34710">전함 오시리스</String>
+  <String id="33331">임무 1. 베를린, 브란덴부르크 전초기지</String>
+  <String id="32000">임무 1. 시그마 13, 가스 채굴선 마그데부르크</String>
+  <String id="33332">임무 1. 시그마 8, 소행성 지대</String>
+  <String id="32100">임무 1. 베를린 행성</String>
+  <String id="33333">임무 2. 오메가 15, 정커</String>
+  <String id="33334">임무 2. 오메가 15, 퍼니셔와 합류</String>
+  <String id="33335">임무 2. 오메가 15, 코르세어 기지 강습</String>
+  <String id="32200">임무 2. 비스마르크, 전함 샤른호르스트</String>
+  <String id="33336">임무 3. 쾨니히스베르크 접근</String>
+  <String id="33337">임무 3. 쾨니히스베르크 보호막 파괴</String>
+  <String id="32300">임무 3. 시그마 8, 슈타르케 정거장</String>
+  <String id="33338">임무 4. 베를린, 쾰른 정거장</String>
+  <String id="33339">임무 4. 시그마 8, 포브스행 점프 홀</String>
+  <String id="32400">임무 4. 뮌헨, 노르토르프 행성</String>
+  <String id="33340">임무 5. 포브스, 밀수품 창고</String>
+  <String id="33341">임무 5. 시그마 17, 수송선 오메가 9</String>
+  <String id="33342">임무 5. 시그마 17, 연구 정거장 폭발</String>
+  <String id="33343">임무 5. 시그마 17, 전함 그리핀</String>
+  <String id="32500">임무 5. 포브스 행성</String>
+  <String id="33344">임무 6. 스피어 접근</String>
+  <String id="33345">임무 6. 스피어, 첫 번째 에어록 통과 후</String>
+  <String id="33346">임무 6. 스피어, 노매드 구역</String>
+  <String id="33347">임무 6. 스피어의 핵</String>
+  <String id="33348">임무 6. 연구소</String>
+  <String id="32600">임무 6. 뉴욕, 피츠버그 행성</String>
+  <String id="33349">임무 7. 몰타, 빌 아이언사이드 발견</String>
+  <String id="33350">임무 7. 오미크론 마이너, 파괴 공작 직전</String>
+  <String id="33351">임무 7. 오미크론 마이너, 수송선 요격</String>
+  <String id="32700">임무 7. 몰타, 자유항 트리니다드</String>
+  <String id="33352">임무 8. 리버티 순찰대</String>
+  <String id="32800">임무 8. 아발론 행성</String>
+  <String id="33353">임무 9. 시리우스, 전투기 순찰대</String>
+  <String id="33354">임무 9. 시리우스, 포함 순찰대</String>
+  <String id="33355">임무 9. 시리우스, 구축함들</String>
+  <String id="32900">임무 9. 오메가 3, 요코하마 정거장</String>
+  <String id="33356">임무 10. 제노스, 주 성운 내부</String>
+  <String id="33357">임무 10. 제노스, 기지 인근</String>
+  <String id="33000">임무 10. 제노스 성계, 전함 무사시</String>
+  <String id="33358">임무 11. 오더 본부, 바빌론 정거장 전투</String>
+  <String id="33359">임무 11. 빈 정거장, 록퍼드의 유물 탈취</String>
+  <String id="33100">임무 11. 오메가 7, 전함 무사시</String>
+  <String id="33360">임무 12. ASF 본부, 부시 요새 구역 전투</String>
+  <String id="33361">임무 12. 프로메테우스, 전함 로고스 무력화</String>
+  <String id="33200">임무 12. 시리우스, 스프레이그 행성</String>
+  <String id="33362">임무 13. 스피어, 크리크의 부활</String>
+  <String id="33363">임무 13. 오메가 13, 고치</String>
+  <String id="33364">임무 13. 오메가 13, 두 번째 고치</String>
+  <String id="33365">임무 13. 오메가 13, 두 번째 고치 이후</String>
+  <String id="33366">임무 13. 블랙홀</String>
+  <String id="33300">임무 13. 스피어 인근, 전함 오시리스</String>
+  <String id="45001">*개인 일지:
+이제 일기를 쓰는 시간이 되었습니다! 이건 프리랜서들에게 인기 있는 주제입니다. 우주에서는 위험이 따르는데, 당신의 우주선이 폭발할 수도 있습니다. 하지만 어쨌든, 어떤 기억이라도 남기기 위해, 검은 상자 옆에는 당신의 일기가 남아 있을 것입니다. 그 일기를 나중에 읽을 수 있을 테니까요. 여기서 뭔가를 써보도록 하겠습니다. 바로 그때가 바로 삶을 바꿀 수 있는 기회인데, 지금은 이미 선박에 탑승할 준비를 하고 있어요.</String>
+  <String id="45002">*개인 일지:
+아마도 그 일기에는 그 일기 자체의 ‘전개’가 있어야 할 것 같아요. 솔직히 말해서, 저는 마치 병렬 세계에 살고 있는 것 같은 느낌이 듭니다. 일을 하면서, 사람들의 이름을 보며 생각해보죠. 혹시 다른 세계에서는 그 상황이 조금 달랐을지도 모른다고… 제 이름은 에디슨 트렌트입니다. 제가 한 번도 만난 적 없는 어머니가, 그 옛 영웅의 이름을 따서 그 아이를 이름으로 지으려고 했어요. 오랫동안 우리는 그 아이가 단지 이야기 속의 인물일 뿐이라고 생각했죠. 50년 전에 에디슨 트렌트라는 사람이 살았다고 하고, 그의 여자친구는 주니였으며, 그들을 보호해주는 사람은 킹이었다고 생각했어요. 그리고 제가 태어난 그 지역의 어떤 사람이, 그림에서 보던 그 영웅과 닮았다고 생각하게 되었어요. 그래서 그 사람은 그 영웅의 이름을 그대로 사용하기 시작했죠. 이제는 사람들이 저를 그 영웅으로 착각하는 경우가 많아졌어요. 실제로는 닮은 점이 있긴 하지만요. 그래서 지금은 계속해서 제가 그 영웅인지 확인받고 있어요. 그리고 슬프게도, 그렇지 않습니다. 그 사람이 아닙니다. 정말 그랬으면 좋겠어요. 물론이죠!</String>
+  <String id="45003">*개인 일지:
+이것은 제가 처음으로 프리랜서로 일해보는 시도가 아닙니다. 제가 가본 곳들에서는 거의 모든 사람들이 프리랜서로 일을 시작했습니다. 제 친구 알라릭과 저는 바로 비행학교에 진학했지만, 그의 경력은 더 성공적이었습니다. 우리는 꽤 잘 비행했지만, 저는 불운하게도 화물을 잃어버렸고, 그로 인해 돈을 잃게 되었습니다. 캘리포니아에 있는 그 사람은 어떻게든 빚을 갚으려고 애쓰고 있었습니다. 최근에는 그저 현지 바텐더에게 일을 시키는 것만 하고 있었습니다. 그 바텐더는 간단한 주문만 받았고, 돈을 적게 받았지만, 그래도 꾸준히 돈을 지불했습니다. 이제는 빚을 모두 갚았으니, 다시 새로운 삶을 시작할 수 있게 되었습니다. 그때, 알라릭과 다시 연락이 닿았습니다. 그는 자신에게 흥미로운 일이 있다고 말했습니다. 그 점에 대해서는 의심의 여지가 없습니다. 그는 분명히 각종 비밀기관에서 일하는 것을 좋아하는 사람일 것입니다. 하지만 이번에는 그다지 단순한 일이 아닐 것입니다. 왜냐하면 그는 저에게 배를 주겠다고 약속했거든요. 네, 단순한 배일 수도 있겠지만, 적어도 날아다닐 수 있는 배가 될 것입니다.</String>
+  <String id="45004">*개인 일지:
+캐세터 운송이라니, 정말 즐거운 일이네요. 옆에는 냄새나는 사람들이 앉아 있었어요. 그들은 뭔가 복잡한 일에 대해 이야기하고 있었어요. 아마도 그들은 단순한 밀수업자일 거예요… 디키스 갱단의 조직원이 아닐 거예요. 다행히도, 우리를 납치하는 사람들은 없었어요. 심지어 경찰조차 그 사건을 다시 조사하지 않았습니다.</String>
+  <String id="45005">*개인 일지:
+마그데부르크… 정말 형편없는 곳이야. 그런 곳에서 사람들이 어떻게 살고 있을까? 다행히도, 나는 여기서 오래 머물지 않을 거야. 알라릭이 현지 바에서 나를 기다려줄 거라고 했어. 그가 나에게 어떤 일을 제안할지 봐야겠어.</String>
+  <String id="45006">*개인 일지:
+오늘 알라릭은 매우 관대한 태도를 보였습니다. 그는 자신이 오랫동안 이야기해왔던 그 낡은 배를 나에게 선물해 주었습니다. 그 배는 한때 그의 삼촌이 타던 배였습니다. 그는 그 배를 “그란 토리노”라고 불렀습니다. 왜 그런지는 잘 모르겠습니다. 그 시절에는 그 배가 그다지 좋은 상태가 아니었겠죠. 하지만 엔진과 발전기도 아직 작동하는 것 같습니다. 그는 비행할 수 있을 거예요. 아직도 확인해보아야겠어요. 혹시 바로 교체해야 할 부분이 있을지도 모르겠어요. 시작할 때는 더 강력한 파워풀러를 사용하는 것이 좋을 것 같아요. 그러면 엔진의 약한 성능을 보완할 수 있을 거예요. 만약 이 희귀한 항공기가 베를린까지 도착한다면, 나는 정말 행운아가 될 거예요.</String>
+  <String id="45007">*개인 일지:
+시그마-13. 비행은 정상적으로 진행되고 있습니다. 해적도 없고, 무역 항로도 제대로 작동하고 있습니다. 점프 게이트도 활성화되어 있습니다. 하지만 베를린으로 향하는 도중에 뭔가 문제가 생겼습니다. 여기서 테러 방지 작전이 진행되고 있는 것 같습니다. 모든 사람들을 조사하고 있습니다. 저는 아무런 문제가 없지만, 그래도 불편한 상태입니다. 혹시 내가 불필요한 것을 더 추가해서 말하는 것 같다면, 그때는 그걸 증명해보세요. 그리고 당신이 히말라야 역의 그런 사람이 아니라는 것을 증명해야 합니다.</String>
+  <String id="45008">*개인 일지:
+자, 바로 그 테러리스트들입니다! 공격적인 성격을 가진 사람들입니다. 왜인지 모르게 한 척의 순양함을 파괴해버렸습니다. 그리고 그 테러리스트들을 조종하는 사람도 있는 것 같습니다. 궁금한 것은, 그 사람이 왜 이런 짓을 하는지입니다. 그 순양함에는 분명히 현지 군인들이 탑승하고 있었을 텐데… 만약 자신에게 특별한 칭호를 주고 싶다면, 그 후에 그 사람에게 감사의 말을 전할 수는 없을 것입니다. 분명히 그 사람은 아주 큰 계획을 가지고 있는 것 같습니다.</String>
+  <String id="45009">*개인 일지:
+우리는 그 두 명의 사람들을 찾아냈습니다. 그들을 비스마르크까지 데려가야 합니다. 겉보기에는 괜찮아 보이는 사람들입니다. 평범한 상인들일 뿐입니다. 그 중 더 나이가 많은 사람은 말을 할 때 약간 어색해 보이지만, 그건 전혀 눈에 띄지 않습니다. 베를린 안에서 충분히 돌아다닌 적이 없군요. 정말 거대한 산업 도시입니다. 가격들을 꼭 기억해두는 것이 좋습니다. 나중에 이곳에서 산 제품들을 다시 팔아서 수익을 얻을 수 있을 테니까요.</String>
+  <String id="45010">*개인 일지:
+우리는 여기서 테러리스트인 디트리히와 이야기를 나누었지만, 그래도 아무것도 이해할 수 없었습니다. 그는 반대파 사람들에게는 너무 공격적인 사람이었습니다. 하지만, 제가 지역 정치에 간섭하지 말라고 요청받았으니, 그냥 그러지 않을 생각입니다. 제가 더 걱정하는 것은, 그렇게 내부에 위치한 장소까지도 해적들이 쉽게 도달할 수 있다는 점입니다. 이는 좋은 일이 아닙니다.</String>
+  <String id="45011">*개인 일지:
+우리가 호위하는 그 아이들은 정말 무모한 사람들입니다. 우리는 그들에게 “상업용 도로를 따라 날아가세요”라고 말하지만, 그건 안전하지 않은 방법입니다. 적어도 도움을 받을 수는 없을 것입니다. 하지만 그들은 그냥 소행성으로 날아가 버립니다! 혹은 그들은 자신들이 운반하는 짐에 대해 아무 말도 하지 않습니다. 아니면, 슈타르케로 가는 길에서 누군가가 자신들을 기다리고 있다는 것을 분명히 알고 있습니다. 가장 재미있는 것은, 그들도 소행성들 앞에서도 같은 상황을 겪었다는 것입니다. 위기는 꽤 심각했고, 기지도 매우 멀리 떨어져 있었습니다. 하지만 결국 그들은 버티고 나왔습니다. 비록 내 생각에는, 내가 숨을 쉬지 못할 때쯤이면 우주선의 발전기가 완전히 고장날 것 같았지만요. 하지만 결국 그들은 버텼습니다. 계속해서 비행을 이어갑니다.</String>
+  <String id="45012">*개인 일지:
+알라릭은 글로 써서, 내가 루츠를 경찰에 보내는 것을 잘못된 결정이라고 말했습니다. 하지만 나는 알라릭의 의견에 동의하지 않습니다. 겉보기에는 루츠의 비행 능력이 나보다 훨씬 뛰어나 보이지만, 사실 루츠는 비행하는 데 전혀 능숙하지 않습니다. 나는 루츠가 누군가와 충돌할까 봐 걱정했으며, 혹은 루츠가 나보다 더 빨리 불에 타버릴까 봐도 걱정했습니다. 아델마르는 괜찮아요. 그에게는 갑옷이 있으니까요. 하지만 가장 어려운 일은 이제 끝난 것 같아요. 바라건대요. 이제는 경찰이 모든 곳에 있을 테니, 아무도 낮에 공격할 수 없을 거예요. 물론, 그 테러리스트의 부하들이 다시 나타나지 않는다면 말이죠.</String>
+  <String id="45013">*개인 일지:
+화물이 도착했고, 비스마르크 바에서 사람들과 잠시 이야기를 나누었습니다. 전체적으로 꽤 괜찮은 대가를 받았습니다. 하지만 그들이 어떤 화물을 가지고 있었는지는 궁금합니다. 루츠는 제가 타는 배가 마음에 들지 않았습니다. 차라리 처음부터 자신의 배를 타고 비행하는 법을 배우는 게 낫겠어요! 게다가 그는 계속해서 비판을 해댑니다. 하지만 알라릭과는 동의할 수 있습니다. 제 배도 아무런 능력이 없다는 점에서 말이죠. 중요한 것은, 지금 당장 배의 여러 요소들을 개선할 수 있다는 점입니다. 발전기는 아마 약할 수 있겠지만, 적절한 수준으로 개선할 수는 있습니다. 방어막도 마찬가지입니다. 계속 시도해야 합니다. 하지만 가장 중요한 것은, 배에서 가장 중요한 것이 바로 발전기라는 점을 항상 기억해야 합니다. 만약 강력한 엔진이나, 약한 발전기를 가진 방어구를 사용한다면, 이 모든 것을 가지고도 멀리 날아갈 수는 없을 것입니다. 그러므로 장비를 선택할 때는 신중해야 합니다. 하지만, 일부 해적들이 제공한 장비들 중에서, 제가 사용할 수 있는 것들이 있을 것 같습니다. 이 장비를 단지 수리하는 것만 필요할 뿐입니다.</String>
+  <String id="45014">*개인 일지:
+나는 평화롭게 치료를 받고 있어요. 그런데, 이상한 이름을 가진 사람이 보내온 메시지가 나타나네요. 그 사람의 이름은 빌헬름입니다. 그는 레인란트의 전함에서 일할 기회를 제안하고 있어요. 아마도 군인일 거예요. 군인들은 돈을 잘 주는 것 같아요.</String>
+  <String id="45015">*개인 일지:
+이 빌헬름은 정말 뛰어난 능력을 가진 사람이야. 그는 음모를 꾸미고, 내 KPC 계정의 메시지도 삭제해버렸어. 하지만 이번 임무는 그리 어렵지 않아. 어딘가에 있는 무언가를 찾아서 빌헬름에게 다시 가져다주면 돼. 찾아야 할 정보를 알고 있는 정보원도 있어. 내 임무는 단지 라인란트의 배지를 숨기지 않는 것뿐이야. 별로 어려운 일은 아니야.</String>
+  <String id="45016">*개인 일지:
+광부들의 공동체입니다. 오늘은 광부로서의 역할을 해보겠습니다. 이런 곳에서는 항상 무언가를 발견해야 합니다. 아직 소행성에서 플래티넘 같은 귀중한 물질을 찾지 못하면, 당신은 탑승할 수 없습니다. 그건 그다지 어려운 일이 아닙니다. 그냥 소행성의 일부를 부수기만 하면 됩니다. 만약 내 인터페이스가 그 소행성이 정확하다고 알려준다면, 우리는 필요한 플래티넘 조각을 찾을 때까지 계속 추출 작업을 계속할 것입니다. 그러면 바로 채굴선에 탑승할 수 있습니다. 여전히 그들이 왜 이런 행동을 하는지 이해할 수 없습니다. 아마도 그들은 당신에게 일종의 시험을 주고 싶은 것 같습니다. 모든 사람들이 너무 많이 들어오는 것을 막기 위해서겠죠. 그리고 모든 공동체에서도 마찬가지입니다. 가스 생산자들도, 쓰레기를 처리하는 사람들도 모두 같은 상황입니다. 다만, 침입하는 경우는 조금 더 복잡합니다. 그럴 때는 현지의 패널을 열어서 필요한 색상의 버튼을 활성화해야 합니다. 제가 생각하기에 가장 쉬운 방법은, 지뢰밭에서 조각들이 떨어진 곳에서 열쇠를 찾는 것입니다. 아주 적은 사람들만이, 열쇠가 인터페이스에 표시되어 있다는 것을 알고 있습니다. 멀리 있는 물체들을 스캔할 수 있으며, ‘T’ 버튼을 사용하여 물체들을 선택할 수 있습니다. 파란색 아이콘이 있는 물체를 찾아서 그곳으로 날아가면, 그곳에서 열쇠를 가져와서 현지 기지에 착륙할 수 있습니다. 들어본 바에 따르면, 극도로 절망한 프리랜서들이 모든 배들을 직접 만져보며 찾아내려고 했던 것 같습니다. 뉴스에서는, 검은색 옷을 입은 사람들로 구성된 무리가 발굴 작업 중에 지뢰에 부딪혀 사망했다고 보도되었습니다. 그런 절망적인 모험가들을 떠올려보세요.</String>
+  <String id="45017">*개인 일지:
+휴대용 컴퓨터를 가지고 있는 전형적인 히칸 프로그래머입니다. 바로 이 사람이 바로 우리의 자코보입니다. 하지만 그는 실제로 정보 기술 분야의 전문가이며, 빌헬름이라는 이름이 그에게 큰 영향을 미쳤습니다. 그래서 그는 금방 몇 개의 부품을 준비해서, 필요한 전투기의 부품들을 보여주러 갔습니다. 이제 출발하겠습니다.</String>
+  <String id="45018">*개인 일지:
+처음에는 자코보가 말한 그 말에 별로 주의를 기울이지 않았어요. 그 말은 빌헬름이 멀리 떨어져서 다른 사람들에게 더러운 일을 맡기고 싶어한다는 것이었죠. 하지만 그 일은 정말 더러웠어요! 마치 기계에 발라진 기름으로 덮여 있는 것 같았어요. 왜냐하면 우리를 정커들이 맞이했거든요! 그들의 수가 엄청 많았어요. 하지만 저는 그들을 모두 물리쳤어요. 필요한 배를 찾았으니, 그 배에서 검은색 상자를 꺼내서 빌헬름에게 가져다줄 예정입니다. 참고로, 자코보는 제 연락처를 잘 보관해달라고 부탁했어요. 그래야 나중에 어떤 일을 제안할 수 있으니까요. 꽤 유망한 계획이네요. 바로 이런 식으로 사회적 연결망이 작동하는 거죠!</String>
+  <String id="45019">*개인 일지:
+만남의 자리에서 빌헬름은 모든 무기를 갖추고 있었습니다. 전쟁을 위해 준비된 라인란트의 군함들이 그곳에 있었습니다. 그들이 준비한 것은 결코 헛된 것이 아니었습니다. 내 검은 상자에서 그들은 뭔가를 발견했거든요. 빌헬름은 나에게 함께 참여해달라고 제안했습니다. 나는 이미 망설였습니다… 하지만… 사회적 관계도 고려해야 하니까요. 만약 지금 도와준다면, 내일은 두 배의 보상을 받게 될 것입니다. 그래서 결심했습니다. 레인란트 사람들이 어떻게 행동하는지 한번 보도록 하겠습니다.</String>
+  <String id="45020">*개인 일지:
+우리는 몇몇 창고들을 급습했습니다. 하지만 그 창고 안에 있던 해적들은 모두 도망쳤습니다. 우리는 가장 작은 규모의 해적들을 잡았지만, 화물트럴은 도망쳤습니다. 겉보기에는 문제가 없는 것 같았습니다. 하지만 빌헬름은 바보가 아니었습니다. 그는 화물트럴을 찾아내기 위해 정찰병을 보냈습니다. 정찰병은 성공적으로 그를 추격했고, 결국 어떤 기지를 찾아냈습니다. 네, 바로 그 라인란트 출신의 전사가 “기지가 보인다”고 외쳤습니다. 우리는 모두 모여서 정찰병을 도우러 갔습니다.</String>
+  <String id="45021">*개인 일지:
+여기서는 해적들의 거점이 정말 잘 세워져 있군요. 그 거점은 대포들로 둘러싸여 있었고, 나는 그 거점을 무력화시키는 임무를 받았습니다. 적들은 많았고, 대포들도 매우 강력했습니다. 하지만 결국 우리는 그곳을 공격하여 무너뜨릴 수 있었습니다. 그 후, 빌헬름의 부하들이 어뢰를 발사하여 그 거점을 완전히 파괴해버렸습니다. 이제는 해적들이 이 지역의 사람들을 더 이상 괴롭히지 않을 것 같습니다. 겉보기에는 제 임무가 완료된 것 같지만, 빌헬름은 제가 다시 샤른호르스트로 돌아가라고 요청했습니다. 이런 제안을 거절할 이유가 없어 보입니다.</String>
+  <String id="45022">*개인 일지:
+샤른호르스트에서 우리는 라이히만이라는 라인란트 출신의 고위 장교를 만났습니다. 정말 중요한 인물이었죠. 대머리였고, 뇌신경망도 연결되어 있었습니다. 아마도 그는 직접 전화로 자신의 함대에 명령을 내리는 것 같았습니다. 그는 매우 친절했으며, 마지막에는 빌헬름에게 제 보수를 두 배로 올려달라고 말했습니다. 정말 대단한 사람이군요! 사회적 연결망이 잘 작동하고 있어요. 이런 방식으로 계속 진행된다면, 곧 저는 단순한 라인란트의 프리랜서가 아니라, 진짜 장군이 될 수 있을 거예요. 그렇게 되면 좋겠어요! 대장이 되는 사람이 누가 있겠어요? 아무도 없나요? 그렇다면 제가 가장 먼저 그 자리에 오게 될 거예요!</String>
+  <String id="45023">*개인 일지:
+빌헬름이 다시 연락을 취했습니다. 그는 임무를 제안했는데, 이번에는 전혀 다른 장소에서 진행될 예정입니다. 그 장소는 시그마-8 시스템이 있는 곳, 즉 슈타르케 기지입니다. 분명히 무언가 흥미로운 일이 계획되고 있는 것 같습니다.</String>
+  <String id="45024">*개인 일지:
+빌헬름이 나에게 그 지역의 지도자인 하슬러라는 사람을 소개해 주었습니다. 그들은 디트리히를 찾아내고, 그가 현재 머물고 있는 곳을 공격할 계획입니다. 그곳은 쾨니히스베르크라는 알려지지 않은 행성에 위치한 버려진 기지입니다. 그런 곳에 대해서는 들어본 적이 없지만, 레겐스부르크 기지의 폐허에 대해서는 들어본 적이 있습니다. 한때 라인란트에는 쿠사리와 관련된 즐거운 소동이 있었습니다. 하지만 쾨니히스베르크역은 아무도 파괴하지 않았습니다. 그곳에는 디트리히도 정착했습니다. 그러니까, 우리의 임무는 그를 그곳에서 쫓아내는 것입니다.</String>
+  <String id="45025">*개인 일지:
+여기에는 레인란트 연합군 전체가 모여 있군요. 심지어 전함까지 있군요! 꽤 대단한 전력이군요. 저와 하슬러는 이동식 기동부대를 구성할 것입니다. 주력 함대가 도착하기 전에 그 기지의 작동을 방해해보려고 합니다. 사실, 이 작업은 꽤 위험한 일입니다. 바라건대, 그들이 프리랜서를 고용한 것은 그 사람을 단순히 이용하기 위한 것이 아니었으면 좋겠습니다. 물론, 예외적인 경우도 있었겠지만요.</String>
+  <String id="45026">*개인 일지:
+하슬러에게는 흥미로운 장치가 있어요. 그 장치 덕분에 쾨니히스베르크에 구멍이 생겼죠. 그 장치를 어디서 구했는지 알게 된다면 정말 재미있을 것 같아요. 만약 그 장치가 바로 아델마르와 함께 운반했던 그 화물이었다면 더욱 좋았겠지만, 그건 정말 우연의 일치였어요. 하지만 앞으로도 그런 장치가 필요할 것 같아요.</String>
+  <String id="45027">*개인 일지:
+자, 이제 쾨니히스베르크가 보입니다. 시스템에 진입할 때, 우리는 시스템을 방어하는 적들과 싸워야 했습니다. 그래서 적들은 우리의 존재를 이미 알고 있으며, 방어막을 준비하기 시작했습니다. 쾨니히스베르크의 방어막은 정말 강력합니다. 그런데, 왜 그렇게 큰 방어막을 가지고 있는지 알고 싶군요. 그곳에는 한 척의 함대가 들어갈 수 있을 뿐만 아니라, 보급품을 실을 수 있는 또 다른 두 척의 선박도 들어갈 수 있습니다. 아마도 이 방어막이 그만큼 크기 때문에 가능한 일일 것입니다. 하지만 이 점은 장점이기도 하고 단점이기도 합니다. 초기 단계에서는 이 방어막이 너무 약해서, 아직도 그 방어막의 발전기를 공격할 수 있습니다. 제가 첫 번째 발전기를 향해 가고 있어요. 반면에, 강도들의 두 번째 그룹은 두 번째 발전기를 파괴하러 갔어요. 곧 디트리히에게는 불행이 닥칠 거예요.</String>
+  <String id="45028">*개인 일지:
+우리는 첫 번째 발전기를 파괴할 수 있었지만, 디트리히는 그렇게 간단한 사람이 아니었어요. 그는 항상 이상한 성격을 가진 사람이었거든요. 그래서 그는 우리의 두 번째 장비도 파괴해버렸습니다. 참고로, 대화를 듣자니, 그와 하슬러는 예전에 친구였던 것 같습니다. 다행히, 하슬러는 탈영을 할 계획이 없으니, 우리는 그곳에서 약탈자로서의 임무를 수행할 것입니다. 그곳에는 분명히 해적들과 디트리히의 부하들이 있을 테지만, 어쨌든 우리는 그들을 쉽게 물리칠 수 있을 것입니다.</String>
+  <String id="45029">*개인 일지:
+제발, 그 공격을 멈춰주세요! 빌헬름과 라이히만도 도착했습니다. 방어선이 약해질 때까지, 우리는 해적들을 모두 처리할 수 있었습니다. 그 후에는 모두 도망쳤습니다. 쾨니히스베르크의 모든 병력도 사방으로 흩어졌고, 디트리히도 그 중 한 명이었습니다. 저는 그 테러범을 추격해야 하는 임무를 받았습니다. 어떤 순간에 디트리히는 브레이크를 밟고 방향을 바꿔 우리를 공격했습니다. 그동안 그의 부대가 계속해서 움직이기만 했습니다. 이건 꽤 이상한 상황이었지만, 일단 디트리히를 처리해야 합니다. 그에게는 일시적으로 작동하는 초강력 방어막이 있는 것 같으니, 그 방어막을 파괴하려고 해야 합니다. 디트리히가 여전히 취약한 상태인 한, 나는 그의 배에 장착된 장비들을 계속해서 손상시킬 수 있습니다. 만약 그의 스포일러를 파괴한다면, 그는 포탑과 미사일 발사장을 모두 잃게 됩니다. 그렇게 되면 그를 파괴하는 것이 훨씬 쉬워질 것입니다. 한번 시도해보아야겠습니다.</String>
+  <String id="45030">*개인 일지:
+디트리히는 이미 끝났어! 그 유명한 방어 시스템도 그를 구해주지 못했어. 하지만 라이히만은 트럭이 떠나는 것을 전혀 기뻐하지 않았어. 그래서 하슬러는 벌을 받았고, 우리는 그 트럭을 따라가기 위해 일제히 달렸어. 나는 그 성공 가능성에 전혀 믿음이 없어. 디트리히를 오랫동안 다루어왔지만, 트럭을 공격할 계획은 아무도 세우지 않았어. 그건 잘못된 일이에요!</String>
+  <String id="45031">*개인 일지:
+내가 맞았어. 그 트럭은 도망쳤어. 이제 우리는 현지 기지로 향하고 있어. 네, 바로 해적들을 찾아갈 거야. 분명히 하슬러는 연줄이 매우 좋군. 해적들조차도 그를 두려워하는 것 같아.</String>
+  <String id="45032">*개인 일지:
+이것이 바로 사회적 연결망입니다. 임무를 완수했으니, 디트리히를 죽였으니, 이제 영웅이 될 수 있습니다. 하지만 그 트럭 때문에, 나에게는 전액을 지급해주지 않을 계획입니다. 겨우 2코페이를 주었을 뿐이고, 하슬러는 이 문제를 처리해주겠다고 약속했죠. 그가 처리하도록 두는 게 좋겠습니다. 결국, 나는 다시 한 번 속았군요. 솔직히 말해서, 이런 친절하고 다정한 제독들에 대한 믿음은 더 이상 없어요. 언젠가는 알라릭과 연락을 취해서, 좀 더 흥미로운 일을 찾아야겠어요. 라인란트에서 성공적인 경력을 쌓을 수 있을지에 대해서는 조금 의심스러워요.</String>
+  <String id="45033">*개인 일지:
+자코보로부터 온 메시지입니다. 긴급히 도움을 요청하고 있습니다. 그는 뮌헨 항성계 내의 어떤 행성에 있는 것 같습니다. 곧 갈 예정입니다. 그는 매우 불안해 보였습니다. 이상한 일입니다.</String>
+  <String id="45034">*개인 일지:
+이제 자코보가 왜 불안해하는지 이해했습니다. 그는 당국의 감시를 받고 있던 것입니다. 제가 그 바에 갔을 때, 그곳에는 레인란드 군인들로 가득 찬 군중들이 있었습니다. 결국 저는 자코보를 찾아낼 수 있었습니다. 그는 제게 레인란드를 떠나게 해주고, 중요한 문서들을 안전하게 전달해달라고 간청했습니다. 힘들었지만, 결국 저는 그의 요청을 받아들였습니다. 그는 보상을 약속했고, 게다가 그 소년을 버리고 싶지도 않았습니다. 바라건대, 우리는 순찰대를 피할 수 있을 것입니다.</String>
+  <String id="45035">*개인 일지:
+자코보는 본래 자살을 원하는 사람이에요. 그는 드로마더를 구입했죠. 음, 그의 동기는 이해할 수 있어요. 그의 오래된 배는 낡아서 사용하기에 적합하지 않았지만, 그래도 드로마더는 조용하고 안전한 교통수단이에요. 하지만 그는 적어도 전투기라도 구입할 수 있었을 텐데…</String>
+  <String id="45036">*개인 일지:
+우리의 계획은 성공적이었습니다. 자코보는 어리석은 결심으로 쿠사리로 가는 대신, 우리를 라인란트 지역으로 데려갔습니다. 저는 그와 동의할 수 있었습니다. 혼슈에 있는 점프 게이트에서는 우리를 기다리고 있는 적들이 있을 수도 있었으니까요. 하지만 그를 설득해서 점프 홀을 찾도록 해야 했습니다. 결국, 우리는 비스마르크에서 거의 바로 붙잡혔습니다. 이제, 어떤 크레이트마이어가 우리를 곧장 쾰른역으로 이끌고 있어요. 아마도 처형장으로 가는 길은 아닐 거예요. 하지만, 이제는 아무것도 놀랄 일이 없을 것 같아요.</String>
+  <String id="45037">*개인 일지:
+네, 결국 처형당하는 수밖에 없었어요. 다행히 하슬러와 알라릭이 도착해서 호송대를 제압할 수 있었어요. 하지만 안타깝게도, 우리는 그 오래된 전함 보탄을 파괴해야 했어요. 제가 어떻게 해야 할지 잘 모르겠어요. 인터페이스의 마크가 없었다면, 그 전함을 고칠 때 오랜 시간을 보내야 했을 거예요.</String>
+  <String id="45038">*개인 일지:
+우리는 거의 비스마르크를 떠났습니다. 비행하는 동안, 하슬러는 어떤 음모에 대해 이야기했습니다. 그 음모 때문에 쾨니히스베르크에서 수행 중인 작전에 참여하는 모든 사람들이 체포되거나 구금될 것이라고 했습니다. 하슬러는 그 사실을 알아내고, 알라릭을 찾아냈습니다. 그리고 그들은 이미 쾰른으로 날아갔습니다. 그곳에서 나를 찾을 수 있을 것이라고 생각했기 때문입니다. 그들이 제때에 도착해서 다행이에요. 그렇지 않았다면, 그 검은색 상자 속에 있는 그 일기장을 찾아야 했을 테니까요!</String>
+  <String id="45039">*개인 일지:
+공격하세요! 시그마-8 앞에는 이미 레일랜드급 전함을 비롯한 부대가 기다리고 있어요. 이제 그들을 파괴해야 합니다. 네, 우리는 비행학교에서도 이런 전술을 배웠습니다. 그들의 취약한 부분을 정확하게 공격해야 합니다. 선수, 포탑, 그리고 엔진 같은 부분들이죠. 그러면 그 전함은 빠르게 파괴될 것입니다! 이 목표들은 인터페이스에 표시되어 있지만, 대부분의 경우 그 목표들을 직접 표시하는 것이 더 간단합니다. 그렇게 하면, 로켓들도 원하는 곳으로 잘 날아갈 것입니다!</String>
+  <String id="45040">*개인 일지:
+함선은 거의 무너질 뻔했어요. 하지만 그 순간, 레인드랜더들이 자코보를 가로막았죠. 하지만 나는 드로마더가 그저 망가진 배라는 것을 알고 있었어요. 슬프지만, 자코보가 내 선박의 컴퓨터에 운반해야 할 문서들을 두 번 복사해두는 것이 옳은 결정이었어요. 그런데 하슬러는 이 소식에 대해 너무 성급하게 반응했습니다. 아마도 그건 바로 그 디트리히 화물차에서 나온 문서들일 거라고 생각하는 것 같습니다. 그럴 수도 있겠죠. 하지만 이제는 더 이상 물러설 수 없습니다. 만약 제가 멈추면, 군인들이 곧 저를 잡아갈 것입니다. 그러므로 가능한 한 빨리 리버티로 도망쳐야 합니다. 그리고 가능한 한 빨리 움직여야 합니다.</String>
+  <String id="45041">*개인 일지:
+우리는 이미 포브스에 도착했는데, 그때 해적들이 우리의 여정을 방해했습니다. 그 후, 하슬러는 자신의 장치를 사용하여 우리를 점프 홀가 활성화된 상태로 리버티로 보냈습니다. 하슬러 자신은 우리와 함께 날아가기를 거부했는데, 그건 이상한 일이었습니다. 하지만 그가 무사하길 바랍니다. 하지만 이제는 그의 개인적인 문제일 뿐입니다. 포브스는 자코보로부터 정보를 받은 사람과 연락을 취했습니다. 그녀는 해처라는 사람입니다. 그녀는 포브스 행성의 바에서 우리를 초대했습니다. 거절하는 것은 정말 나쁜 짓이에요!</String>
+  <String id="45042">*개인 일지:
+자코보의 죽음으로 인한 슬픔에도 불구하고, 그 여행 자체만으로도 충분히 가치가 있었습니다. 이제 저는 라인란트나 그곳의 상대적으로 안전한 환경에서 멀리 떨어져 있습니다. 그리고 알라릭과 함께 그 여행을 할 수 있었던 것도 좋은 보상을 받은 셈입니다. 처음에는 모든 것이 마음에 들었지만, 나중에 알라릭에게 그의 얼굴에 나타난 그 만족스러운 미소가 왜 나온 것인지 물어보기로 했습니다. 알고 보니, 그 여자는 현지 정보기관에서 일하는 사람이었습니다! 또 한 명의 교활한 여자였죠. 또다시 불운이었습니다. 생각해보면, 지옥에서 벗어나서 평화롭게 살 수 있을 것 같았는데… 그리고 또 다시, 또 다른 천재적인 계획이 제 머릿속에 떠오릅니다. 하지만 알라릭는 해처가 매우 비밀스러운 특수부대에서 일하고 있다고 선언했습니다. 아마도 이는 에디슨 트렌트의 모험담에서 언급된 오더와 관련이 있을 것입니다. 비록 모든 곳에서 오더의 황금시대는 이미 지나갔으며, 이제는 그저 옛날 이야기로만 남아 있다고 쓰여 있지만, 어쩌면 그렇지 않을 수도 있겠죠. 시간이 말해줄 거예요.</String>
+  <String id="45043">*개인 일지:
+해처가 다시 연락을 해왔습니다. 그는 그 문서들을 잘 살펴보았다고 말했습니다. 그 문서들은 매우 좋은 것 같지만, 해처가 있는 지역의 사람들은 너무 어리석어서 그 문서들의 내용을 완전히 이해할 수 없다고 합니다. 그래서 해처는 제가 그 문서들에 담긴 내용을 이해할 수 있는 유능한 학자를 찾아주길 바라고 있습니다. 하지만 이제는 그녀가 누구를 위해 일하는지 알게 되었습니다. 그곳은 오더가 아니라, 연합의 보안 기관입니다. 네, 그곳은 리버티의 보안 기관도 아닙니다. 하지만 혹시 이것이 여전히 오더와 관련이 있을 수도 있겠죠. 앞으로 알아보겠습니다. 해처 자신도 말하길, ASF 마크가 있는 그녀를 제외시키면, 혹시 문제가 생겼을 때 모든 문의 열쇠를 얻는 데 도움이 될 거라고 합니다. 아직은 테러리스트들을 처리할 필요가 없으니, 이 임무는 꽤 간단하고 매력적인 것 같습니다. 한번 시도해보는 게 좋겠어요.</String>
+  <String id="45044">*개인 일지:
+첫 번째 조건입니다. 제가 도착해야 하는 데트로이트 역은 전체적으로 폐쇄된 상태입니다. 여기에 앉을 수 없습니다. 저는 알라릭에게 도움을 요청했습니다. 그는 해적들을 찾아가서 그곳에 있는 열쇠에 대해 알아보라고 제안했습니다. 그래서 저는 몽고메리 창고로 갔습니다. 정말 위험한 곳이죠. 그곳에서 분명히 이에 관한 정보가 있을 것입니다.</String>
+  <String id="45045">*개인 일지:
+몽고메리에서, 나는 그곳에서 일하는 어떤 남자를 만났습니다. 그 남자는 모든 열쇠들을 훔치고 있었습니다. 나는 마치 디트로이트에서 중요한 물건을 잊어버린 척하며, 그들의 감시 체계를 우회하여 그 물건을 손에 넣으려고 했습니다. 그 남자는 친절하게도 자신의 동료들의 위치 정보를 알려주었습니다. 이제 일이 훨씬 쉬워졌습니다. 이제 문제는, 이들과 함께 일하는 사람들이 얼마나 악의적인지입니다.</String>
+  <String id="45046">*개인 일지:
+그 공범들은 정말 못된 사람들이었어요! 알고 보니, 그들의 친구도 이미 여러 번 그런 짓을 했더군요. 그들은 내가 도착한 것에 대해 만족하지 않았지만, 그때 해처가 직접 와서 나에게 해적들을 처리하는 데 도와달라고 부탁했어요. 하지만 여전히 열쇠를 찾아야 해요. 여기에는 밀수품을 숨기는 창고가 있는 것 같아요. 그 안의 내용물을 모두 밖으로 내보내려면, 우선 그 문을 열어야 합니다. 그 전에, 먼저 아래쪽에 있는 세 개의 상자를 파괴해야 합니다. 그 다음에야 핵 부분으로 들어가서 그곳을 폭발시킬 수 있습니다. 어쩔 수 없군요, 그럼 시작하겠습니다.</String>
+  <String id="45047">*개인 일지:
+핵이 폭발했어요! 열쇠는 제 손에 있어요. 해처와 함께 우리는 데트로이트로 날아갔습니다. 제 생각에, 이번 성과 검사에서는 성공적으로 통과한 것 같아요. 비록 그녀는 제 의도를 이해하지 못했지만, 그냥 그녀가 일을 잘 해냈다고 생각하겠습니다. 이제 남은 것은, 그 과학자를 찾아서 그 문서들 앞에 데려오는 것뿐입니다. 그러면 그 과학자가 현미경을 사용하여 그 문서들을 자세히 관찰할 수 있을 것입니다.</String>
+  <String id="45048">*개인 일지:
+사실, ASF라는 로고는 정말로 작동하고 있어요! 현지 바텐더는 처음에는 조금 놀랐지만, 그 로고를 보고는 곧 프로페서 맨드레이크에 대해 사실대로 말해주었어요. 프로페서 맨드레이크는 클라크 역에 살고 있어요. 그 역은 시그마-17에 위치해 있죠. 그곳은 바로 옆에 있는 시스템이에요. 자, 이제 출발합시다!</String>
+  <String id="45049">*개인 일지:
+저는 마치 무언가가 계속해서 제 주변을 맴도는 것 같은 느낌이 들어요. 마치 검은 고양이들이 제 옆을 빠르게 달리는 것 같아요. 클라크 역은 폐쇄된 상태입니다! 이제 그곳으로도 가야 해요. 그때, 우리 근처에서 공격을 받은 운송수단에 대한 메시지가 도착했습니다. 우리는 그곳으로 도와주러 가야 합니다. 모르겠어요. 그 수송수단이 우리를 클라크에 탑승시키는 데 도움이 될지는 모르겠지만, 분명히 그 사람을 구해야 해요!</String>
+  <String id="45050">*개인 일지:
+비뇨! 운송업자들은 우리가 탑승하는 것을 도와주려고 합니다. 이제는 그를 클라크까지 데려가야 합니다. 사회적 유대감, 친절함, 그리고 예의 바른 태도는 항상 유용합니다. 항상 칼을 휘두르는 것만으로는 충분하지 않습니다.</String>
+  <String id="45051">*개인 일지:
+전혀 무슨 일이 일어나고 있는지 이해할 수 없어요. 하지만 운송수단이 그 역에 잘못된 물건을 가져왔고, 그 물건이 폭발해버렸어요! 파편들이 사방으로 흩어졌고, 그 파편들 속에는 구명캡슐들이 박혀 있었어요. 맨드레이크가 그런 구명캡슐에 탈 수 있기를 바랍니다! 문제는 간단합니다. 파편들을 공격하여 캡슐을 파괴하고, 그 캡슐들을 선박의 선실로 가져가는 것입니다. 제 생각에, 맨드레이크만을 구출하는 것보다는, 모든 과학자들을 구하는 것이 더 낫다고 생각합니다.</String>
+  <String id="45052">*개인 일지:
+이제야 왜 해처가 리버티에서 발생할 수 있는 이해관계의 충돌에 대해 걱정했는지 이해할 수 있어요. 우리를 가로채려고 했고, 나도 체포하려고 했던 거죠! 이제야 왜 그게 연합의 보안 부서의 역할인지 알겠어요. 왜냐하면 리버티는 그들의 일에 전혀 관여하지 않으니까요! 제 생각에, 그 기사단과는 전혀 관련이 없는 것 같습니다. 그 기사단을 마치 성적인 도구처럼 취급하는 것 같아요. 모든 유목민들의 신들에게 영광을 돌립니다. 하지만 제가 구해준 사람들은 라인란트 사람들이었습니다. 바로 그 순간, 저에게 수갑을 채우려는 순간에, 보이지 않는 곳에서 라인란트의 배들이 나타나서 저를 죽이려고 했습니다. 그리고 리버티의 조종사들에게도 나는 마치 맛있는 음식과 같았기 때문에, 그들은 나와 헤어지는 것을 원하지 않았습니다. 우리가 라인란트인들과 싸우고 있을 때, 현지 지휘관인 틸턴의 전화기가 울렸습니다. ASF는 분명히 가치 있는 존재이기 때문에, 해처는 제가 틸턴이 마음을 바꾸기 전에 즉시 그 전장을 떠나야 한다고 요구했습니다. 그리고 저는 그녀의 의견에 전적으로 동의했습니다.</String>
+  <String id="45053">*개인 일지:
+그래도 ASF는 오더와 관련이 있습니다. 그냥 ‘잔해’라고 부르는 게 더 적절할 것 같습니다. 하지만 오늘의 사건 이후로는 그냥 ‘잔해’라고 부르는 게 더 적절할 것 같습니다. 마치 라인란트의 특수부대가 리버티의 ASF보다 더 많은 권력을 가지고 있는 것 같습니다. 하지만 그들은 여전히 노매드나 아티팩트, 그리고 그 밖의 외계 물건들에 대해 뭔가를 조작하고 있어요. 사실, 아직은 아무것도 이해하지 못했지만, 그래도 제가 일을 해냈다는 보상을 받았습니다. 하지만 이번에도 그들은 제가 말하는 이야기가 전혀 농담이 아니라는 것을 다시 한 번 증명해 보였습니다. 물론 그건 기쁜 일이지만, 이런 모험들이 실제로 생명에 위협이 될 수 있다는 생각은 전혀 하지 못했습니다.</String>
+  <String id="45054">*개인 일지:
+해처가 다시 연락을 주었습니다. 아마도 그들은 자신들의 과학자들을 처리한 것 같습니다. 그녀는 나를 맨해튼계에 위치한 피츠버그 행성으로 초대했습니다.</String>
+  <String id="45055">*개인 일지:
+피츠버그의 바에서, 나는 해처뿐만 아니라 알라릭도 만났습니다. 그녀는 우리가 그 스피어를 폐쇄하는 작업을 해야 한다고 제안했습니다. 그렇게 하면 레인란드 사람들이 그곳에서 외계인들과 무슨 위험한 일도 할 수 없게 될 것입니다. 나도 그녀의 의견에 동의할 수밖에 없어요. 왜냐하면, 바로 라인란트 탐험이 바로 노매드에게 문제를 일으킨 원인이 되었기 때문이죠. 지금까지는 모든 것이 괜찮아 보입니다.</String>
+  <String id="45056">*개인 일지:
+네, 해처는 분명히 거짓말을 하고 있어요. 처음에는 그냥 게임을 할 거라고 했는데, 이제는 음반을 바꿔서 다시 신조이와 암살자 게임을 시작하게 되었어요. 이번에는 단순히 암살자로서 행동하는 것만으로는 충분하지 않습니다. 반드시 매우 위험한 ‘보이지 않는 장치’를 자신에게 부착해야 합니다. 그리고 혼잡한 군중들 사이를 빠져나가야 합니다. 그 후에는 어디로 가야 할지도 모르는 상황에서, 도대체 누구를 죽여야 할지도 모릅니다. 알라릭은 이번 작전이 매우 유리한 작전이라고 생각하지만, 저는 우리가 이미 너무 멀리 나아갔다고 생각합니다. 저는 정말로 그 돈을 모으려고 생각했지만, 알라릭을 위해서는 아직 그런 것에 서두르지 않기로 결심했습니다. 게다가 해처는 이미 우리에게 너무 많은 비밀 정보를 제공했기 때문에, 이제는 앞으로만 나아가야 합니다. 그리고 그녀는 이 작전을 위해 엄청난 금액을 제안했지만, 저는 그 돈을 받을 수 있을지 확신할 수 없습니다.</String>
+  <String id="45057">*개인 일지:
+우리는 매우 복잡한 시스템에 빠져버렸습니다. 하처가 알라릭에게 전한 정보에 따르면, 우리는 외계인들이 만든 이상한 구조물 속에 있는 것 같습니다. 그 구조물은 마치 지구상의 파라오의 무덤과 비슷해 보입니다. 피라미드도 있고, 무덤으로 이어지는 통로도 있습니다. 오직 이번에만, 피라미드로 들어가는 것은 레인란드인들의 군중이 감시하고 있습니다. 해처는 우리가 특별한 전략을 사용할 수 있도록 제안했습니다. 이러한 전략들은 어려운 상황에서 벗어나는 방법을 제공합니다. 하지만 저는 언제나 직접적으로 접근해보는 것도 가능합니다. 예를 들어, 이 지역에서는 순찰대가 항상 돌아다닙니다. 만약 순찰대를 피할 수 있다면, 아무런 문제 없이 무사히 비행할 수 있습니다. 여기에는 총 다섯 개의 순찰대가 있습니다. 하나는 스피어 내부에 있고, 두 개는 함부르크 조선소 주변을 순찰합니다. 나머지 두 개의 순찰대는 스피어 안쪽의 터널을 통해 순찰합니다.</String>
+  <String id="45058">*개인 일지:
+우리는 터널을 통과했습니다. 그곳은 정말 끔찍한 곳이었습니다. 그 웅장한 조각상들 때문에 몸이 떨릴 정도였습니다. 우리는 라이넬란드 연구소를 찾았지만, 그 전에 먼저 라이터먼 교수를 죽여야 합니다. 그 교수를 죽인 후에야 비로소 다음 단계로 넘어갈 수 있을 것입니다. 이건 내가 맡은 일이 될 것입니다. 그리고 알라릭은 현지의 방어 체계를 뚫고 실험실에 침입하는 방법을 생각해야 할 것입니다.</String>
+  <String id="45059">*개인 일지:
+이제, 영웅적인 행동을 시작할 수 있습니다. 노매드들아! 그들은 마치 어떤 곡물 주위를 날아다니고 있어요. 그 곡물 때문에, 현지 방어 체계가 내가 더 멀리 날아가는 것을 막고 있어요. 정말 짜증나는 상황이에요. 그냥 무작정 전진해서 노매드들의 함선들을 파괴할 수도 있겠죠. 아니면, 다른 전략을 사용할 수도 있겠죠. 여기 아래쪽에 어떤 발전기가 있는데, 그 발전기를 작동시키면 노매드들이 손상을 입을 수 있습니다. 하지만 가장 중요한 것은, 자신이 그 에너지에 의해 피해를 입지 않도록 하는 것입니다. 곡물을 파괴할 때는, 그 곡물이 노매드 선박을 만들 수 있다는 점을 기억해야 합니다. 그러므로 곡물을 더 빨리 파괴할수록, 노매드들과 싸울 필요가 줄어듭니다.</String>
+  <String id="45060">*개인 일지:
+곡물들은 모두 파괴되었고, 이제는 계속 전진해야 합니다. 길이 열려 있으니, 그 길을 따라가면 목적지에 도착할 수 있을 것입니다. 흥미로운 것은, 그 스피어의 핵 안에 무엇이 있는지입니다… 해처의 정보에 따르면, 여기에는 두 개의 기지가 있습니다. 하나는 라이터먼의 작은 기지이고, 다른 하나는 그의 조수들의 기지입니다. 만약 내가 라이터먼을 방해한다면, 그들은 분명히 보조원을 보내서 도와달라고 요청할 것이다. 여기의 벽은 너무 두껍기 때문에, 도움을 요청하는 신호를 보낼 수 없다. 그러므로 라이터먼을 막는 것뿐만 아니라, 보조원이 자신의 부하들에게 도달하지 못하도록 해야 한다. 그렇지 않으면, 나와 알라릭은 실험실을 정리할 시간이 없을 것이다. 그러니 어서 행동해야 한다. 최악의 경우에는, 그 전략을 사용할 수 있습니다.</String>
+  <String id="45061">*개인 일지:
+아수나이의 임무는 완료되었으니, 이제 알라릭에게 돌아가야 합니다. 이제는 모든 것이 평화롭습니다… 아무도 없습니다… 오직 레이저들 사이에 있는 그 이상한 구형 물체만이 남아 있을 뿐입니다.</String>
+  <String id="45062">*개인 일지:
+우리는 실험실을 떠났습니다. 알라릭은 빠르게 폭발물을 설치했고, 나는 그 유물들을 가져갔습니다. 그 유물 중에는 이상한 열쇠와 유명한 ‘프로테아의 책’도 있었습니다. 그 열쇠가 있다면, 그건 이해할 수 있습니다. 그 열쇠로 스피어의 입구를 열 수 있으니까요. 하지만 그 책이 왜 필요한지는 모르겠습니다. 하지만 이 유물들은 모두 귀중한 것들이니까, 실험실을 폭파시켰으니, 저는 위험을 감수하지 않기로 결정했습니다. 모든 것이 내 편이 되길 바랍니다. 그러면 해처도 기뻐할 거예요.</String>
+  <String id="45063">*개인 일지:
+제 생각에는 임무가 끝난 것 같았습니다. 하지만 그렇지 않았습니다. 적의 어뢰정이 다가오고 있다는 신호가 들렸습니다. 따라서, 어뢰를 무력화시키기 위한 장비나 어떤 미사일도 준비해야 합니다. 그렇게 하면 어뢰를 쉽게 파괴할 수 있습니다.</String>
+  <String id="45064">*개인 일지:
+이상한 일이 벌어지고 있어요. 겉보기에는 어뢰를 막은 것 같지만, 미주리는 아직 스피어를 떠날 수 없어요. 그래서 저에게는 델타 그룹과 함께 직접 출발하라는 명령이 내려졌어요. 그렇게 하면 유물들을 잃어버리지 않을 수 있을 거예요.</String>
+  <String id="45065">*개인 일지:
+발견되었어요… 도착했습니다.</String>
+  <String id="45066">*개인 일지:
+오랜 시간이 지난 후에 다시 일기장을 쓰게 되었습니다. 여기서는 여러 가지 사건들이 일어났습니다. 결국 그 오더와 마주하게 되었습니다. 하지만 그는 감옥에 갇혀 있었습니다. 기적적으로 탈출할 수 있었습니다. 하지만 모든 것이 순조롭게 진행되었습니다. 처음에는 스피어 시스템에서 나오는 순간에 우리를 잡았습니다. 그 배는 나부후도노소르라는 이름의 전함이었습니다. 우리를 전함에 태우고, 그곳으로 보냈습니다. 그 후, 시드 소속의 한 선장이 나타나서 자신을 두 명의 요원이라고 소개했습니다. 그는 우리에게 옷을 주고, 제 함선을 타고 전함을 떠날 수 있도록 허락해 주었습니다. 하지만 그 장비들은 우리에게 주지 않았습니다. 그렇지 않았다면, 그 선장은 직위에서 쫓겨났을 것입니다. 하지만 그건 여전히 최선의 선택이에요. 그곳에서 죽게 될 줄 알았어요. 하지만 델타 그룹의 사람들은 전혀 기쁘지 않았어요. 보상도 전혀 없고, 지금은 완전히 파멸 상태에 빠져 있어요. 그러니까 리버티로 돌아가면 분명히 벌을 받게 될 거예요. 그러니까 반드시 뭔가를 해야 해요. 그 유물들을 가져와서 해처에 넣어야 해요. 하지만 어떻게 해야 할까요? 그 유물들이 어디에 있는지 모르겠어요. 그래서 일단은 현지에서 일을 하며 돈을 모으는 데 집중하기로 했습니다. 또 다른 암살 임무가 주어졌는데, 그 임무는 빌 아이론사이드를 상대하는 것이었습니다. 잘못 알고 있지 않다면, 그는 불법적인 조직인 ‘리버티 CHVK’에서 일하고 있어요. 하지만 그들은 리버티의 적들도 포함되어 있으니, 걱정할 필요는 없어요. 우리가 그들을 죽이면, 그 대가를 받게 될 거예요.</String>
+  <String id="45067">*개인 일지:
+올바른 말을 해주는 사람들이 있었습니다. 그 프리포르트에서 일하는 바텐더들을 믿어서는 안 된다고요. 외부 세계에서는 더욱 그렇습니다. 빌 아이론사이드에게 받은 돈이 너무 적어서, 이제는 말할 것도 없습니다. 사실, 그 바텐더를 때리고 싶었지만, 그때 록퍼드라는 사람이 연락을 해왔습니다. 그는 자신이 ASF 소속이라고 말했으며, 제가 필요한 아이템들을 되찾는 데 도와줄 수 있다고 했습니다. 그를 믿을 수 있을까요? 전혀 모르겠습니다. 하지만 어쨌든, 선택의 여지가 없습니다. 어쩔 수 없는 상황입니다.</String>
+  <String id="45068">*개인 일지:
+그 록퍼드는 사실 현지의 슈퍼스타였습니다. 내가 몰타의 바에 들어가자, 곧 살인자들이 달려왔습니다. 하지만 그들은 나를 죽이려는 것이 아니라, 그 록퍼드를 죽이려고 했던 것입니다. 조금만 더 시간이 지났다면, 나도 고문을 받았을 것입니다. 하지만 그 록퍼드가 나타나서 모든 사람들을 쏘아버렸습니다. 그리고 그는 “이제 그만 가자”라고 말했습니다. 내가 할 수 있는 일이라고는 그게 전부였어.</String>
+  <String id="45069">*개인 일지:
+무언가 끊임없이 계속되는 액션이 벌어지고 있어요. 우리는 오더의 부대를 몰타 궤도에 배치한 뒤, 소형 오미크론 쪽으로 향했습니다. 록퍼드는 그곳에 유물들이 있다고 말했습니다. 작은 오미크론에서는 그가 나에게 폭탄들을 제공했어요. 그 폭탄들을 사용하면 토르투가 기지에서 기습 공격을 할 수 있어요. 그 기지에는 지금도 유물들이 보관되어 있죠. 그 폭탄들은 정말 이상한 것들이에요. 폭발 반경이 엄청나서, 가능한 한 멀리 떨어진 곳에서 그 폭탄들을 설치하고 폭발시켜야 해요. 차라리 이 기지에서 완전히 떠나는 게 낫겠어요. 그렇지 않으면, 이 폭탄들 때문에 저도 파괴될 거예요.</String>
+  <String id="45070">*개인 일지:
+록퍼드의 말이 맞았습니다. 토르투가는 유물들을 인근 기지로 운반하기 위해 호위대를 보냈습니다. 저는 제때에 도착했습니다. 하지만 그 수송차는 정말 강력한 장비였습니다. 그 수송차는 전자기포를 발사할 수 있었으며, 강력한 방어막도 갖추고 있었습니다. 저는 그 수송차와 함께 있어야 했습니다. 그렇지 않으면 발전기가 과부하될 것입니다. 이건 위험한 일이지만, 다른 방법이 없어요. 만약 제가 회복된다면, 그랜저는 다시 작동할 것입니다.</String>
+  <String id="45071">*개인 일지:
+일이 끝났습니다. 프로테아는 제 손에 있고, 록퍼드는 유목민들의 열쇠를 가져갔습니다. 록퍼드는 자신에게 오메가-13 시스템 내에 근처에 기지가 있다고 말했습니다. 그곳에서 우리는 휴식을 취하고, 유물들을 ASF로 보내는 방법을 생각해낼 수 있을 것입니다.</String>
+  <String id="45072">*개인 일지:
+내가 살아 있다고 생각해요. 다시 한 번, 나는 그 일기장 앞에 서서, 내 이야기가 기적적으로 계속되고 있다는 생각을 해봅니다. 록퍼드는 결코 ASF의 요원이 아니었어요. 어떤 순간에, 그는 나를 죽이려고 했지만, 이상하게도 내가 받은 장비 중 하나가 활성화되어서, 마지막 순간에 나를 시리우스 섹터의 다른 곳으로 옮겨주었다. 어떻게 그런 일이 일어났는지는 모르겠다. 하지만 이제는 브레토니아에 있는 것 같다. 근처에는 전함도 있고, 아마도 나를 도와줄 사람들이 있을 것이다.</String>
+  <String id="45073">*개인 일지:
+왕자호에 타고 있을 때, 나는 다시를 만났습니다. 그녀는 프로테아라는 책이 진짜인 경우에만, ASF를 찾는 데 도와주겠다고 약속했습니다. 그리고 그 책이 진짜인지 확인하기 위해, 그녀는 아발론 행성에 있는 친한 사람을 이용할 수 있습니다. 그러니 출발할 수 있습니다. 물론, 현지의 전함에서라면 다른 배를 구입할 수도 있겠죠. 저렴하지만, 그래도 현재 가지고 있는 것보다 더 좋습니다. 게다가, 이 이상한 텔레포트 기능도 없습니다.</String>
+  <String id="45074">*개인 일지:
+네, 그 노인은 자신의 일을 잘 알고 있군요. 그의 소장품들은 정말 멋진 것들이에요. 특히, 항아리 속에 있는 쥐와 “일론”이라는 글자가 적힌 남자 모습이 정말 재미있었습니다. 그 외에도, 자바는 그 책의 진위를 확인해 주었지만, 그의 반응은 다시는 마음에 들지 않았습니다. 왜 그럴까요? 이제 그녀는 내가 거짓말을 하지 않았다는 것을 분명히 알고 있으니까요.</String>
+  <String id="45075">*개인 일지:
+이것이 바로 다시가 혼란에 빠진 이유입니다. 우주 공간에는 이미 자바브의 사람들이 기다리고 있었습니다. 하지만 이번에는 반대로, 다시는 기꺼이 자바브를 붙잡고 그를 호위하여 내보냈습니다. 아마도 자바브는 오랫동안 현지 당국의 눈엣가시였을 테고, 나는 그들에게 그런 기회를 주었던 것 같습니다. 그의 소장품들이 팔려나가지 않기를 바랍니다. 어쩌면 그 소장품들을 박물관에 전시할 수도 있을 것 같아요. 아니면 그와 비슷한 방식으로 활용할 수도 있겠죠.</String>
+  <String id="45076">*개인 일지:
+다시로부터 메시지를 받았습니다. 아발론 행성에서 만나기로 했습니다. 그녀가 ASF와 연락할 수 있는 방법을 찾아낼 수 있기를 바랍니다.</String>
+  <String id="45077">*개인 일지:
+다시 아발론의 바에서 그녀를 찾았습니다. 그녀 덕분에 두 명의 흥미로운 사람들을 만날 수 있었습니다. 그 사람들은 케이틀린 공주와 브라이턴 제독이었습니다. 케이틀린 공주는 꽤 이상한 사람이었어요. 마치 우리가 무엇을 하는지 전혀 신경 쓰지 않는 것 같았습니다. 그리고 브라이턴은, 금지된 시스템 내에서 일어나는 현지 테러리스트들의 모험에 대해 이야기했습니다. 그 시스템은 오더와 외계인과 관련이 있습니다. 그래서 저를 불러낸 것입니다. 왜냐하면 이제 저는 오더에 대한 전문가로 여겨지기 때문입니다. 대체 왜 그런 걸까요? 하지만 거절하는 것은 잘못된 일입니다. 왜냐하면, 올림픽 원칙에 따라 훌륭한 보상을 제안받았기 때문입니다. 그렇게 하면, 저는 많은 돈을 받을 수 있을 것입니다.</String>
+  <String id="45078">*개인 일지:
+타우-44 시스템은 그 자체로 매우 위협적인 시스템입니다. 우리는 테러리스트들의 기지와 버려진 실험실의 유적만을 발견할 수 있었습니다. 그곳에서는… 무언가를 연구하고 있었던 것 같습니다. 아주 큰 그릇이었죠. 그 그릇이 바로 로고프 노매드였던 것 같습니다. 로고프의 입구에서 우리는 다시 리버티 부대의 경찰들을 발견했습니다. 그는 아무런 예고도 없이 우리와 전투를 시작했습니다. 그 후, 우리는 그들의 은신처로 들어가라는 명령을 받았습니다. 비록 나는 스피어에서 경험을 쌓았고, 상당히 무모한 성격이긴 하지만, 이건 전혀 다른 종류의 상황이었습니다. 만약 여기에 노매드들이 있다면, 그들의 수는 상당히 많을 것입니다.</String>
+  <String id="45079">*개인 일지:
+이 모든 일들은 정말 어리석은 짓들일 뿐이야. 나는 오시리스와 함께 날아가면서 비로소 그 일기장을 손에 넣을 수 있었어. 우리는 그곳에 도착했고, 그곳에서 틸턴을 찾았어. 그는 우리를 묶어두고 자신을 신이라고 여겼지. 그는 로고프 노매드의 본거지를 순양함에서 공격했고, 그로 인해 연쇄적인 반응이 일어나서 로고프의 본거지와 틸턴, 그리고 그의 부하들이 파괴되었습니다. 우리도 겨우 도망칠 수 있었어요. 밖에서는 상황이 더욱 악화되었죠. 그곳에는 리버티호와 같은 함대가 있었지만, 우리에게는 브라이턴호가 도착했습니다. 우리는 그 함대의 파괴를 막으려고 노력했지만, 연쇄 반응으로 인해 브라이턴호도 손상되었습니다. 모두가 그 시스템을 떠나라는 명령을 받았지만, 브라이턴은 그대로 함선에 남기로 결심했습니다. 그리고 그는 영웅적인 죽음을 맞이했습니다. 다시 매우 실망했지만, 그건 끝이 아니었습니다. 폭발 소리가 들리자, 해처가 달려왔습니다. 한편으로는 제 목적을 달성했고, ASF를 찾아냈습니다. 하지만 다른 한편으로는 다시 ‘장애물’을 마주하게 되었고, ASF와의 대화를 위해 다시 수행부와 함께 가야 했습니다. 해처는 제가 찾아냈다는 사실에 분명히 기뻐했습니다. 그녀는 내가 목을 조르는다면 훨씬 더 행복해질 거예요. 그녀 덕분에 우리는 ASF의 지도자인 킹 장군과 만날 수 있었어요. 네, 그 사람은 정말로 존재하며, 현재 ASF를 이끌고 있죠. 그 사람의 나이는 대체 몇 살일까요? 아마도 100살은 넘었을 거예요. 저는 그에게 록퍼드와의 만남에 대해, 그리고 제가 어떤 방식으로 유물들을 잃어버렸는지에 대해 이야기했어요. 마치, 곧 내가 자신의 일을 위해 그곳을 떠날 것 같았어요. 하지만 그들도 계속해서 음모를 꾸미고 있더군요. 솔직히, 이제는 누가 무엇을 왜 하고 있는지, 그리고 그들이 어떤 정치적 음모를 꾸미고 있는지에 대해서는 전혀 신경 쓰지 않게 되었어요. 하지만 여기서 사람들이 말하길, 알라릭은 오더의 포로가 되었다고 합니다. 그리고 평소와 마찬가지로, 그를 구출할 수 있는 사람은 오직 나뿐이라고 합니다. 선택의 여지가 없군요. 그러니 다음 목적지는 오더 안으로 들어가는 것입니다. 어떻게 해야 할지는 아직 모릅니다. 해처가 곧 방법을 알려줄 것입니다.</String>
+  <String id="45080">*개인 일지:
+해처로부터 전화가 왔습니다. 그들은 오더와 연락을 취할 방법을 찾아냈습니다. 만남의 장소는 오메가-3 시스템 내의 요코하마 역입니다. 그리고 그곳에서 다시 나를 기다리고 있을 것입니다. 이제 출발합니다.</String>
+  <String id="45081">*개인 일지:
+요코하마역은 겉보기에는 평범한, 다만 규모가 큰 상업용 역일 뿐입니다. 하지만 실제로는 오더의 본부와 같은 곳입니다. 시리우스 섹터의 중간쯤에 위치해 있죠. 저는 이 역에 자주 들렀었는데, 그때는 이 사실을 전혀 눈치채지 못했습니다. 하지만 이제는 반대로, 저를 모두 알아보는 것 같습니다. 그들의 눈빛이 나를 꿰뚫어버리는 것 같았다. 그 순간, 하슬러가 다시 우리에게 다가왔다. 이제 그는 오더의 요원이 되었다. 사실, 그건 당연한 일이다. 왜냐하면 이제 그는 라인란트에서는 일할 수 없으니까. 그는 나를 오더라는 리더인 야마모토와의 만남에 초대했습니다. 하슬러는 안전을 보장해주겠다고 했고, 그를 신뢰할 이유도 없었습니다. 그래서 우리는 실제로 요코하마의 한 바로 갔습니다. 그리고… 아, 그 바는 정말 멋졌어요. 춤도 추고, 즐거운 시간을 보냈습니다. 아쉽게도, 웃을 여유가 전혀 없었어요. 나는 야마모토와 함께 테이블에 앉혔고, 여전히 평소와 같은 상황이었어요. 그는 계속해서 음모를 꾸미기 시작했죠. 그는 록퍼드를 도와주는 데 동의했지만, 그 대가로 나는 ASF에 반대하는 행동을 해야 했어요. 사실 별다른 범죄적인 행동은 아니었지만, 그래도 그 일로 인해 나는 다시 큰 걱정을 하게 되었어요. 하지만, 내게는 선택의 여지가 있을까요?</String>
+  <String id="45082">*개인 일지:
+보기에는 그런 사람들이 그렇게 나쁘지 않아 보입니다. 그들은 열심히 일하고 있으며, 각자 자신만의 목표와 신념을 가지고 있습니다. 제가 ASF에서 일할 때는, 그곳의 사람들이 자신이 무엇을 하고 있는지조차 모르는 것처럼 느껴졌습니다. 그들은 일을 망치지 않도록 철저히 관리했습니다. 아무것도 건드리지 않았죠. 그리고 오더스도 이에 대해 같은 말을 합니다. 분명히, ASF의 이러한 “제한적인 정책”도 그들에게는 불편한 일일 것입니다. 하지만 뭔가 느껴지는데, 그들의 결정적인 동기는 그런 것만은 아닌 것 같습니다.</String>
+  <String id="45083">*개인 일지:
+그 애들은 정말 무모한 놈들이야! 우리는 간단하게 그곳을 떠날 기회가 있었는데, 그런데 현지 엔지니어가 달려들어 그 지역의 전함을 산산조각냈어! 그들이 어떤 ‘애국적인’ 영화를 보여주는지도 모르겠어. 진짜 무모한 놈들이야. 이제야 하슬러가 왜 그들을 위해 일하는지 이해할 수 있어요. 다만, 그의 경우에는 김이라는 새로운 캐릭터와 관련된 문제가 있어요. 그 김이라는 캐릭터는 정말 무서운 전사예요. 그냥 손가락을 물어뜯는 것만으로도 상대방의 손을 완전히 부러뜨릴 수 있어요. 그의 반응을 보면, 우리의 작전을 계획한 사람은 바로 하슬러였습니다. 그리고 하슬러가 오더를 이런 위험을 감수하도록 설득한 것도 바로 하슬러였습니다. 왜일까요? 그들은 엔터프라이즈와 관련된 그 데이터들을 이용해서 무엇을 할 생각이었을까요? 그건 미스터리입니다.</String>
+  <String id="45084">*개인 일지:
+오늘은 쿠사리가 제작한 성벽이 두꺼운 성벽으로 둘러싸인 군함 안에서 “아침”이 밝아졌습니다. 우리는 다시 만나서 하슬러의 바로 갔습니다. 그는 마침내 내가 정말로 알아야 할 것에 대해 이야기하기 시작했습니다. 알라릭을 어떻게 구할 수 있을지에 대한 이야기였죠. 내 오랜 친구는 기묘한 감옥에 갇혀 있었습니다. 그가 어떻게 그곳에 도착했는지, 그리고 왜 그랬는지는 알 수 없습니다. 이 감옥에서 나는 다른 사람을 구해야 해요. 그리고 알라릭은 그냥 더 큰 문제가 될 뿐이죠. 아마도 그는 그냥 처벌받게 될 거예요. 물론, 만약 내가 그런 목표를 세우지 않았다면 알라릭에게 무슨 일이 일어났을지 궁금하군요. 하지만 여기서 분명히 알 수 있는 것은, 이 중요한 포로가 너무나 소중한 존재라는 점입니다. 그래서 오더는 이 작전을 위해 상당한 자원을 투입할 준비가 되어 있습니다. 이는 흥미로운 사실입니다.</String>
+  <String id="45085">*개인 일지:
+제 배는 이제 출발할 준비가 되었습니다. 배는 특수한 미미키라이제이션 재료로 처리되었습니다. 앞으로 몇 시간 동안 작업을 해야 하므로, 빠르게 작업을 진행해야 합니다. 이 성운에는 여러 종류의 가스가 존재합니다. 밀도가 높은 가스와, 밀도가 낮은 가스도 있습니다. 밀도가 높은 가스의 경우, 저는 전혀 보이지 않을 것입니다. 내 우주선의 인터페이스와 작동 상태를 주의 깊게 관찰해야 합니다. 인터페이스가 “나는 구름에서 벗어났다”고 알려주기 전까지는, 나는 보이지 않습니다. 또한, 엔진의 작동 상태도 확인해야 합니다. 아직 밀집된 가스 속에 있기 때문에, 내 우주선의 속도는 느립니다. 조심스럽게 행동해야 하며, 성급하게 움직이지 않아야 합니다. 만약 모든 것이 잘 진행된다면, 곧 치료를 끝낼 수 있을 것입니다.</String>
+  <String id="45086">*개인 일지:
+나는 희미한 가스층을 통과했습니다. 이제 우리는 주로 안개가 자욱한 구름 속에 있습니다. 제노시들은 여기저기에 미사일을 설치해 놓았습니다. 이제는 그 미사일들을 피해가며 진행해야 합니다. 서두르지 않는 것이 중요합니다. 조금 물러서서 기다릴 수도 있습니다. 그러면 방어막이 다시 형성될 때까지 기다릴 수 있을 것입니다. 그러면 모든 것이 순조롭게 진행될 것입니다.</String>
+  <String id="45087">*개인 일지:
+다시 한 번, 패널을 해킹하는 작업이 필요합니다. 평소와 같이, 필요한 색상을 찾는 것만 필요합니다. 그 색상은 “최대값”이라는 단어로 표시됩니다. 조심스럽게 작업해야 하며, 정확하게 올바른 색상을 공격해야 합니다. 그렇지 않으면, 현지의 보안 시스템이 작동할 수 있습니다.</String>
+  <String id="45088">*개인 일지:
+케노소스의 기지를 공격하는 작전은 매우 활발하게 진행되었습니다. 우리는 달려서 중앙 지역으로 진입했고, 그곳의 포대들을 파괴했습니다. 그 순간, 갑옷을 입은 전투용 차량이 우리에게로 도착했습니다. 하지만 그들도 매우 빠르게 움직였고, 몇 번의 교전 끝에 그들은 포로들을 데리고 도망쳤습니다. 이제 남은 것은, 그 화물을 무사시까지 운반시키고, 그곳에서 어떤 중요한 물건들을 가져왔는지 확인하는 것뿐입니다.</String>
+  <String id="45089">*개인 일지:
+이야기가 이렇게 전개된군요. 결국 나는 알라릭을 구출했을 뿐만 아니라, 나 자신도 구출할 수 있었던 것 같습니다. 바로 에디슨 트렌트를 말입니다! 물론, 그는 더 이상 킹처럼 잘생긴 모습은 아닙니다. 아마도 케노소스의 감옥에는 엔터프라이즈에 있는 것처럼 성형외과 의사가 없기 때문일 것입니다. 그의 외모는… 음, 그를 배신자라고 부를 수밖에 없습니다. 그냥 왠지 그런 생각이 들었어요. 하지만 그와 만나는 것은 정말 흥미로웠습니다. 그는 매우 자신감 있고 독립적인 사람이었어요. 분명히, 그에게도 정부나 특수부대 같은 것들은 이미 지긋지긋한 존재였겠죠. 지금도 저와 마찬가지예요. 아쉽게도 그와 대화를 나눌 수는 없었어요. 하슬러가 또 다른 소식을 전하러 왔거든요. 록퍼드를 찾았다고 하더군요. 그는 오메가-7 시스템 내의 한 기지에서 그곳에 있습니다. 하지만 그가 그곳에서 무엇을 하고 있는지는 잘 모르겠습니다. 혹시 쉬고 있을까요? 제게 주어진 임무는, 오더가 매복을 설치하기 전에 그를 제거하는 것입니다. 하지만 이건 정말 위험한 일입니다. 사실, 그 임무를 거절하고 싶은 생각이 들었습니다. 갑자기 록퍼드가 그 순간에 권총을 꺼내서 총을 쏘아버릴 수도 있겠군요. 마치 몰타의 그 술집에서 그런 일이 일어났던 것처럼요. 하지만 알라릭은 위험을 감수해야 한다고 설득했습니다. 그는 포로가 된 후로 완전히 약해졌지만, 내가 록퍼드를 도와주지 않는다면, 다른 누군가가 나를 도와줄 것이라고 판단했습니다. 아마도 그 사람이 바로 김일일 것입니다. 아니면 해처일 수도 있겠죠. 뒤에서 다가와서 “야마모토 씨가 인사를 전합니다”라고 말하며 총을 쏠 것입니다. 물론, 저는 그걸 확인하지는 않을 것입니다.</String>
+  <String id="45090">*개인 일지:
+실수를 했어요. 록퍼드를 멈추지 못했고, 그는 너무 일찍 바에서 나갔어요. 하지만 다행히도 저는 살아 있어요. 그리고 그는 아무런 문제도 일으키지 않았어요. 아마도 저는 그의 관심 대상이 아니었던 것 같아요. 하지만 그가 왜 그 바에 있었는지, 그리고 왜 그렇게 빠르게 떠났는지 모르겠어요. 아마도 그는 무언가를 기다리고 있었던 것 같아요. 만약 우리가 더 일찍 도착했다면, 준비를 할 수 있었을 텐데… 아무래도 또 다른 일이 일어난 것 같아요. 지금은 내 우주선이 이미 우주로 나가고 있어요. 저와 김은 우주에서 록퍼드를 따라잡으려고 노력할 거예요. 설령 그를 죽이지 못한다 해도, 적어도 그가 무엇을 하려는지 알 수는 있을 거예요. 그러면 기병대를 보내서 그를 처리할 수 있을 거예요.</String>
+  <String id="45091">*개인 일지:
+도대체 무슨 일이 벌어진 거야? 우선, 여기에 오더라는 조직이 있다는 것도 몰랐어. 게다가 그 조직은 공격을 받고 있었어. 라인란트 함대가 도착해서 여기서 큰 소동을 일으켰어! 그들은 어떤 발전기를 훔쳐갔고, 야마모토는 그걸 매우 싫어했어. 예를 들어, 평온한 성격을 가진 일본인에게는 그 정도의 공격성은 충분했을 것입니다. 하지만 김에게는 그런 반응이 당연한 것이었겠죠. 오더 사령부와 함께 있는 이 시스템 자체도 매우 흥미롭습니다. 여기에는 거대한 메가베이스가 있으며, 또한 지형을 변형시키는 장비들도 배치되어 있습니다. 그들은 그 행성을 잘 관리하고 있으며, 앞으로 그 행성에 사람들을 정착시키는 계획도 가지고 있군요. 그들도 잘 자리를 잡았고, 이제는 몇 천만 명의 사람들을 그곳으로 이주시키는 일만 남았습니다.</String>
+  <String id="45092">*개인 일지:
+이제 나는 록퍼드가 여기서 무엇을 기다리고 있었는지 알게 되었습니다. 아마도 그가 직접 그를 보낸 것 같습니다. 아니면 그저 알고 있었던 것 같습니다. 하지만 우리가 레인란드인들의 손에 있던 그 발전기를 찾아낸 직후, 록퍼드는 바로 나타나서 그 전달자를 죽이고 그 발전기를 빼앗아 갔습니다! 오더는 중요한 유물을 잃게 되었고, 록퍼드는 원하는 것을 얻고는 무사히 도망쳤습니다! 솔직히 말해서, 나는 정말 지쳐버렸어요. 이건 내가 할 일이 아니에요. 또다시 뭔가가 실패로 끝나고, 내일은 분명히 많은 장교들이 나를 잡아서 “가세요”라고 말할 거예요. 그리고 또 다시 처벌을 받게 될 거예요! 이번에는 야마모토가 정말 화가 난 것 같았어요. 록퍼드가 그 발전기를 훔쳐간 바로 그 순간, 라이히만이 자신의 녹색 우주선을 타고 도착했습니다. 그는 무언가 중얼거렸고, 야마모토는 우리에게 그 네이즐나우 전함을 산산조각내라고 명령했습니다. 사실, 라인란트인들은 이미 항복할 준비가 되어 있었지만, 야마모토는 그 전함을 완전히 파괴하여 그들에게 경고를 주기로 결심했습니다! 이건 정말 형편없는 짓이야. 솔직히 말해서, 이런 정치적 싸움에 참여하고 싶지 않아. 이제 충분해.</String>
+  <String id="45093">*개인 일지:
+내 계획도 다시 바뀌었어요. 아무리 화가 나도 어쩔 수 없다고 생각했을 때, 내 동생이 나타나서 아직은 움직이기에는 이른 때라고 말했어요. 사실 상황은 우리가 생각했던 것보다 훨씬 심각했어요. 록퍼드는 그냥 발전기를 훔친 게 아니에요. 그에게는 세상을 구할 계획이 있었고, 그 계획을 막아야 해요. 제 손에는 그 일을 수행할 수 있는 모든 열쇠가 있어요. 겉보기에는 별로 어려운 일처럼 보이지 않아요. 중요한 것은, 필요한 사람들이 올바른 결정을 내리도록 설득하는 것뿐이에요. 굳이 누군가를 죽일 필요도 없어요. 오히려 그걸 시도해보는 것도 재미있을 것 같아요!</String>
+  <String id="45094">*개인 일지:
+나는 모든 친구들을 스프레이그로 초대했다. 비행 중에 김은 나에 대해 기억해냈다. 트렌트 씨와의 대화 전에, 김은 내가 진정하고 신호가 올 때까지 기다려달라고 부탁했다. 그 후 나는 그곳을 떠났다. 그 신호는 야마모토가 현재 진행하고 있는 어떤 작전과 관련된 것이었다. 이건 정말 최악의 상황이다. 특수 작전은 그냥 그들이 직접 수행해야 합니다. 그보다 더 중요한 일들이 있으니까요.</String>
+  <String id="45095">*개인 일지:
+그리고 다시 한 번 전개가 바뀌었습니다. 이제 그 특수 작전이 무엇인지 알게 되었습니다! 그 하슬러라는 자는 ASF의 사령부에 대한 정보를 수집해왔고, 그들은 전체 기사단과 함께 엔터프라이즈를 공격하여 그곳을 파괴하려고 했습니다! 나는 해처가 록퍼드를 도와주도록 설득하는 것조차 할 수 없었습니다. 모두가 급히 엔터프라이즈로 도망쳤습니다. 그렇게 하면 그들이 계획한 일을 실행할 수 없게 되기 때문입니다. 이제 우리는 모두 함께 비행할 것입니다. 다시 브레토니아와 연락을 시도해보았지만, 그놈들은 우리를 도와주려고도 하지 않고 있습니다. 분명히, 만약 오더가 승리하여 킹을 이긴다면, 브레토니아는 그와 평화를 맺고 자신의 영역을 분할하는 데 동의할 것입니다. 정말 흥미로운 상황이군요. 그렇다면 이제 우리는 오더와 단독으로 맞서게 됩니다. 그리고 저는 그 오더의 놈들이 록퍼드를 전혀 신경 쓰지 않을 것이라고 확신합니다. 물론, 이상한 생각도 있을 수 있겠죠. 혹시 오더가 바로 록퍼드를 상대로 나를 도와줄 수도 있지 않을까? 하지만 저는 오더가 바로 제 동명이인인 에디슨 트렌트를 감옥에서 구해준 것도 우연이 아니라고 생각합니다. 그러니까, 분명히 누군가는 그런 일이 일어날 것이라는 것을 알고 있었고, 야마모토를 설득하려고 시도했던 것 같습니다. 즉, 이제 나는 킹을 설득해야 합니다. 그런데 그렇게 하려면, 킹이 살아남도록 해야 합니다.</String>
+  <String id="45096">*개인 일지:
+그것은 매우 공격적인 작전이었지만, 우리는 성공적으로 수행할 수 있었습니다. 야마모토는 우리의 포로가 되었고, 또한 우리는 킹을 설득하여 록퍼드의 계획을 중단시키도록 할 수 있었습니다. 우리는 이미 스피어로 향하고 있습니다. 알고 보니, ‘스피어’란 그저 단순한 큐브들의 집합이 아니라, 매우 위험한 존재입니다. 그런 존재는 엄청난 충격을 줄 수 있으며, 그 충격은 아무도 견딜 수 없을 정도입니다. 마치 작은 규모의 초신성과 같은 것이죠.</String>
+  <String id="45097">*개인 일지:
+오시리스 전함입니다. 우리는 이미 스피어를 떠났습니다. 사건들은 매우 빠르게 진행되고 있었습니다. 우리는 록퍼드가 만든 방사기를 파괴할 수 있었지만, 이미 너무 늦었습니다. 그 방사기는 스피어의 중심부에 있는 그 구체를 맞추고 말았습니다. 맨드레이크는 그게 끔찍하고 무서운 외계인이라고 말했습니다. 그는 그 외계인을 ‘크릭’이라고 불렀습니다. 거의 원형과 같았어요. 단, 크리크라는 이름이 달랐죠. 우리는 그 크리크가 활성화되는 것을 막을 수 있었지만, 그 크리크는 노매드와 손을 잡고 우리를 공격하려고 했어요. 그때, 제 동료가 우리를 도와주었어요. 그는 비상구를 열어주었고, 우리는 오시리스에게로 날아갔습니다. 이제, 내가 만들어낸 그 유목민형 발전기를 사용해서 그 검은 구멍 안으로 보내야 합니다. 그렇게 하면 크리가는 영원히 그곳에 갇히게 될 것입니다. 어떻게 작동하는지는 잘 모르겠습니다. 제가 알기로는, 그 발전기는 크리가를 위한 것이며, 올바르게 조작하면 특별한 페로몬을 방출할 수 있다고 합니다. 맨드레이크는 크리크가 그런 유혹에 넘어가서, 마지못해 그 제작자와 함께 블랙홀으로 떠나게 될 것이라고 생각합니다. 말하자면, 지옥 같은 곳으로 말입니다.</String>
+  <String id="45098">*개인 일지:
+평소와 마찬가지로, 모든 것이 계획대로 진행되지 않았습니다. 겉보기에는 간단한 작업처럼 보였습니다. 소행성대를 통과하여 블랙홀까지 도달하는 것이었죠. 하지만 노매드는 자신의 ‘알갱이들’로 모든 것을 방해했습니다. 그리고 크리크는 그 알갱이들을 더욱 강화시켰습니다. 제 우주선은 그 부담을 견딜 수 있었지만, 그 우주선과 이름이 같은 또 다른 우주선은 망가졌습니다. 그 사람의 상태는 괜찮은 편이에요. 이미 대피 신호를 보냈지만, 이제는 더 이상 비행할 수 없어요. 그래서 그 발전기를 블랙홀 안으로 가져가야 해요. 하지만 우주선 안에는 발전기를 운반할 수 있는 카테터가 없으니, 저는 직접 우주선을 타고 가야 합니다. 이론적으로, 나는 블랙홀에 들어가서 살아서 나오는 것은 불가능합니다. 그러므로 이 잡지는 더 이상 선박에서 버리지 않고, 여기에 남겨두기로 하겠습니다. 만약 내가 블랙홀에서 살아남는다면, 그건 나와 같은 바보 같은 사람에게는 흥미로운 발견이 될 것입니다. 안녕히 계세요, 세상!</String>
+  <String id="150001">알라릭</String>
+  <String id="150002">알라릭</String>
+  <String id="150003">알라릭</String>
+  <String id="150004">알라릭</String>
+  <String id="150005">정보 제공자</String>
+  <String id="150006">트렌트</String>
+  <String id="150007">알라릭</String>
+  <String id="150008">알라릭</String>
+  <String id="150009">트렌트</String>
+  <String id="150010">브란덴부르크</String>
+  <String id="150011">알라릭</String>
+  <String id="150012">브란덴부르크</String>
+  <String id="150013">알라릭</String>
+  <String id="150014">디트리히</String>
+  <String id="150015">디트리히</String>
+  <String id="150016">순양함</String>
+  <String id="150017">디트리히</String>
+  <String id="150018">트렌트</String>
+  <String id="150019">알라릭</String>
+  <String id="150020">브란덴부르크</String>
+  <String id="150021">브란덴부르크</String>
+  <String id="150022">알라릭</String>
+  <String id="150023">알라릭</String>
+  <String id="150024">알라릭</String>
+  <String id="150025">아델마르</String>
+  <String id="150026">아델마르</String>
+  <String id="150027">루츠</String>
+  <String id="150028">루츠</String>
+  <String id="150029">알라릭</String>
+  <String id="150030">트렌트</String>
+  <String id="150031">루츠</String>
+  <String id="150032">알라릭</String>
+  <String id="150033">루츠</String>
+  <String id="150034">아델마르</String>
+  <String id="150035">아델마르</String>
+  <String id="150036">루츠</String>
+  <String id="150037">루츠</String>
+  <String id="150038">알라릭</String>
+  <String id="150039">루츠</String>
+  <String id="150040">알라릭</String>
+  <String id="150041">알라릭</String>
+  <String id="150042">알라릭</String>
+  <String id="150043">루츠</String>
+  <String id="150044">알라릭</String>
+  <String id="150045">루츠</String>
+  <String id="150046">트렌트</String>
+  <String id="150047">루츠</String>
+  <String id="150048">트렌트</String>
+  <String id="150049">루츠</String>
+  <String id="150050">알라릭</String>
+  <String id="150051">알라릭</String>
+  <String id="150052">루츠</String>
+  <String id="150053">아델마르</String>
+  <String id="150054">트렌트</String>
+  <String id="150055">알라릭</String>
+  <String id="150056">트렌트</String>
+  <String id="150057">아델마르</String>
+  <String id="150058">트렌트</String>
+  <String id="150059">알라릭</String>
+  <String id="150060">아델마르</String>
+  <String id="150061">알라릭</String>
+  <String id="150062">아델마르</String>
+  <String id="150063">아델마르</String>
+  <String id="150064">루츠</String>
+  <String id="150065">루츠</String>
+  <String id="150066">트렌트</String>
+  <String id="150067">알라릭</String>
+  <String id="150068">알라릭</String>
+  <String id="150069">빌헬름</String>
+  <String id="150070">트렌트</String>
+  <String id="150071">빌헬름</String>
+  <String id="150072">빌헬름</String>
+  <String id="150073">빌헬름</String>
+  <String id="150074">트렌트</String>
+  <String id="150075">빌헬름</String>
+  <String id="150076">빌헬름</String>
+  <String id="150077">자코보</String>
+  <String id="150078">트렌트</String>
+  <String id="150079">자코보</String>
+  <String id="150080">자코보</String>
+  <String id="150081">자코보</String>
+  <String id="150082">자코보</String>
+  <String id="150083">트렌트</String>
+  <String id="150084">트렌트</String>
+  <String id="150085">자코보</String>
+  <String id="150086">자코보</String>
+  <String id="150087">트렌트</String>
+  <String id="150088">정커</String>
+  <String id="150089">정커</String>
+  <String id="150090">정커</String>
+  <String id="150091">정커</String>
+  <String id="150092">자코보</String>
+  <String id="150093">트렌트</String>
+  <String id="150094">트렌트</String>
+  <String id="150095">자코보</String>
+  <String id="150096">트렌트</String>
+  <String id="150097">자코보</String>
+  <String id="150098">트렌트</String>
+  <String id="150099">자코보</String>
+  <String id="150100">트렌트</String>
+  <String id="150101">빌헬름</String>
+  <String id="150102">빌헬름</String>
+  <String id="150103">트렌트</String>
+  <String id="150104">빌헬름</String>
+  <String id="150105">퍼니셔</String>
+  <String id="150106">빌헬름</String>
+  <String id="150107">트렌트</String>
+  <String id="150108">빌헬름</String>
+  <String id="150109">트렌트</String>
+  <String id="150110">퍼니셔</String>
+  <String id="150111">빌헬름</String>
+  <String id="150112">퍼니셔</String>
+  <String id="150113">빌헬름</String>
+  <String id="150114">퍼니셔</String>
+  <String id="150115">퍼니셔</String>
+  <String id="150116">빌헬름</String>
+  <String id="150117">빌헬름</String>
+  <String id="150118">빌헬름</String>
+  <String id="150119">빌헬름</String>
+  <String id="150120">퍼니셔</String>
+  <String id="150121">빌헬름</String>
+  <String id="150122">퍼니셔</String>
+  <String id="150123">빌헬름</String>
+  <String id="150124">빌헬름</String>
+  <String id="150125">트렌트</String>
+  <String id="150126">빌헬름</String>
+  <String id="150127">트렌트</String>
+  <String id="150128">빌헬름</String>
+  <String id="150129">뉴로네트워크</String>
+  <String id="150130">뉴로네트워크</String>
+  <String id="150131">뉴로네트워크</String>
+  <String id="150132">뉴로네트워크</String>
+  <String id="150133">뉴로네트워크</String>
+  <String id="150134">빌헬름</String>
+  <String id="150135">하슬러</String>
+  <String id="150136">빌헬름</String>
+  <String id="150137">하슬러</String>
+  <String id="150138">빌헬름</String>
+  <String id="150139">라이히만</String>
+  <String id="150140">라이히만</String>
+  <String id="150141">라이히만</String>
+  <String id="150142">라이히만</String>
+  <String id="150143">라이히만</String>
+  <String id="150144">하슬러</String>
+  <String id="150145">마라도르</String>
+  <String id="150146">하슬러</String>
+  <String id="150147">하슬러</String>
+  <String id="150148">하슬러</String>
+  <String id="150149">하슬러</String>
+  <String id="150150">마라도르</String>
+  <String id="150151">하슬러</String>
+  <String id="150152">하슬러</String>
+  <String id="150153">마라도르</String>
+  <String id="150154">하슬러</String>
+  <String id="150155">하슬러</String>
+  <String id="150156">마라도르</String>
+  <String id="150157">하슬러</String>
+  <String id="150158">라이히만</String>
+  <String id="150159">디트리히</String>
+  <String id="150160">하슬러</String>
+  <String id="150161">디트리히</String>
+  <String id="150162">하슬러</String>
+  <String id="150163">하슬러</String>
+  <String id="150164">라이히만</String>
+  <String id="150165">빌헬름</String>
+  <String id="150166">하슬러</String>
+  <String id="150167">하슬러</String>
+  <String id="150168">트렌트</String>
+  <String id="150169">하슬러</String>
+  <String id="150170">라이히만</String>
+  <String id="150171">하슬러</String>
+  <String id="150172">하슬러</String>
+  <String id="150173">트렌트</String>
+  <String id="150174">하슬러</String>
+  <String id="150175">퍼니셔</String>
+  <String id="150176">하슬러</String>
+  <String id="150177">라이히만</String>
+  <String id="150178">하슬러</String>
+  <String id="150179">라이히만</String>
+  <String id="150180">하슬러</String>
+  <String id="150181">퍼니셔</String>
+  <String id="150182">하슬러</String>
+  <String id="150183">트렌트</String>
+  <String id="150184">하슬러</String>
+  <String id="150185">뉴로네트워크</String>
+  <String id="150186">뉴로네트워크</String>
+  <String id="150187">뉴로네트워크</String>
+  <String id="150188">뉴로네트워크</String>
+  <String id="150189">뉴로네트워크</String>
+  <String id="150190">뉴로네트워크</String>
+  <String id="150191">뉴로네트워크</String>
+  <String id="150192">뉴로네트워크</String>
+  <String id="150193">뉴로네트워크</String>
+  <String id="150194">뉴로네트워크</String>
+  <String id="150195">뉴로네트워크</String>
+  <String id="150196">자코보</String>
+  <String id="150197">트렌트</String>
+  <String id="150198">자코보</String>
+  <String id="150199">트렌트</String>
+  <String id="150200">자코보</String>
+  <String id="150201">트렌트</String>
+  <String id="150202">자코보</String>
+  <String id="150203">자코보</String>
+  <String id="150204">트렌트</String>
+  <String id="150205">자코보</String>
+  <String id="150206">트렌트</String>
+  <String id="150207">크레이트마이어</String>
+  <String id="150208">크레이트마이어</String>
+  <String id="150209">트렌트</String>
+  <String id="150210">크레이트마이어</String>
+  <String id="150211">자코보</String>
+  <String id="150212">크레이트마이어</String>
+  <String id="150213">트렌트</String>
+  <String id="150214">라이히만</String>
+  <String id="150215">라이히만</String>
+  <String id="150216">크레이트마이어</String>
+  <String id="150217">라이히만</String>
+  <String id="150218">하슬러</String>
+  <String id="150219">알라릭</String>
+  <String id="150220">라이히만</String>
+  <String id="150221">크레이트마이어</String>
+  <String id="150222">트렌트</String>
+  <String id="150223">하슬러</String>
+  <String id="150224">하슬러</String>
+  <String id="150225">하슬러</String>
+  <String id="150226">하슬러</String>
+  <String id="150227">하슬러</String>
+  <String id="150228">알라릭</String>
+  <String id="150229">트렌트</String>
+  <String id="150230">하슬러</String>
+  <String id="150231">트렌트</String>
+  <String id="150232">하슬러</String>
+  <String id="150233">하슬러</String>
+  <String id="150234">하슬러</String>
+  <String id="150235">하슬러</String>
+  <String id="150236">자코보</String>
+  <String id="150237">트렌트</String>
+  <String id="150238">하슬러</String>
+  <String id="150239">자코보</String>
+  <String id="150240">하슬러</String>
+  <String id="150241">하슬러</String>
+  <String id="150242">알라릭</String>
+  <String id="150243">순양함</String>
+  <String id="150244">자코보</String>
+  <String id="150245">자코보</String>
+  <String id="150246">트렌트</String>
+  <String id="150247">하슬러</String>
+  <String id="150248">하슬러</String>
+  <String id="150249">트렌트</String>
+  <String id="150250">하슬러</String>
+  <String id="150251">트렌트</String>
+  <String id="150252">하슬러</String>
+  <String id="150253">트렌트</String>
+  <String id="150254">하슬러</String>
+  <String id="150255">알라릭</String>
+  <String id="150256">하슬러</String>
+  <String id="150257">트렌트</String>
+  <String id="150258">하슬러</String>
+  <String id="150259">트렌트</String>
+  <String id="150260">하슬러</String>
+  <String id="150261">전초기지</String>
+  <String id="150262">하슬러</String>
+  <String id="150263">전초기지</String>
+  <String id="150264">트렌트</String>
+  <String id="150265">알라릭</String>
+  <String id="150266">하슬러</String>
+  <String id="150267">알라릭</String>
+  <String id="150268">하슬러</String>
+  <String id="150269">하슬러</String>
+  <String id="150270">알라릭</String>
+  <String id="150271">트렌트</String>
+  <String id="150272">하슬러</String>
+  <String id="150273">하슬러</String>
+  <String id="150274">알라릭</String>
+  <String id="150275">트렌트</String>
+  <String id="150276">하슬러</String>
+  <String id="150277">알라릭</String>
+  <String id="150278">트렌트</String>
+  <String id="150279">트렌트</String>
+  <String id="150280">알라릭</String>
+  <String id="150281">해처</String>
+  <String id="150282">트렌트</String>
+  <String id="150283">해처</String>
+  <String id="150284">트렌트</String>
+  <String id="150285">트렌트</String>
+  <String id="150286">해처</String>
+  <String id="150287">트렌트</String>
+  <String id="150288">해처</String>
+  <String id="150289">해처</String>
+  <String id="150290">트렌트</String>
+  <String id="150291">트렌트</String>
+  <String id="150292">데트로이트</String>
+  <String id="150293">트렌트</String>
+  <String id="150294">데트로이트</String>
+  <String id="150295">트렌트</String>
+  <String id="150296">트렌트</String>
+  <String id="150297">트렌트</String>
+  <String id="150298">알라릭</String>
+  <String id="150299">트렌트</String>
+  <String id="150300">트렌트</String>
+  <String id="150301">밀수업자</String>
+  <String id="150302">밀수업자</String>
+  <String id="150303">트렌트</String>
+  <String id="150304">밀수업자</String>
+  <String id="150305">밀수업자</String>
+  <String id="150306">해처</String>
+  <String id="150307">트렌트</String>
+  <String id="150308">해처</String>
+  <String id="150309">트렌트</String>
+  <String id="150310">해처</String>
+  <String id="150311">트렌트</String>
+  <String id="150312">해처</String>
+  <String id="150313">트렌트</String>
+  <String id="150314">해처</String>
+  <String id="150315">트렌트</String>
+  <String id="150316">트렌트</String>
+  <String id="150317">해처</String>
+  <String id="150318">트렌트</String>
+  <String id="150319">해처</String>
+  <String id="150320">트렌트</String>
+  <String id="150321">해처</String>
+  <String id="150322">트렌트</String>
+  <String id="150323">해처</String>
+  <String id="150324">트렌트</String>
+  <String id="150325">트렌트</String>
+  <String id="150326">클라크 역</String>
+  <String id="150327">트렌트</String>
+  <String id="150328">상인</String>
+  <String id="150329">클라크 역</String>
+  <String id="150330">트렌트</String>
+  <String id="150331">해처</String>
+  <String id="150332">상인</String>
+  <String id="150333">트렌트</String>
+  <String id="150334">상인</String>
+  <String id="150335">상인</String>
+  <String id="150336">상인</String>
+  <String id="150337">클라크 역</String>
+  <String id="150338">상인</String>
+  <String id="150339">맨드레이크</String>
+  <String id="150340">상인</String>
+  <String id="150341">맨드레이크</String>
+  <String id="150342">상인</String>
+  <String id="150343">클라크 역</String>
+  <String id="150344">클라크 역</String>
+  <String id="150345">클라크 역</String>
+  <String id="150346">해처</String>
+  <String id="150347">해처</String>
+  <String id="150348">트렌트</String>
+  <String id="150349">해처</String>
+  <String id="150350">경찰관</String>
+  <String id="150351">트렌트</String>
+  <String id="150352">경찰관</String>
+  <String id="150353">해처</String>
+  <String id="150354">틸턴</String>
+  <String id="150355">틸턴</String>
+  <String id="150356">트렌트</String>
+  <String id="150357">틸턴</String>
+  <String id="150358">해처</String>
+  <String id="150359">경찰관</String>
+  <String id="150360">암살자</String>
+  <String id="150361">경찰관</String>
+  <String id="150362">틸턴</String>
+  <String id="150363">틸턴</String>
+  <String id="150364">해처</String>
+  <String id="150365">틸턴</String>
+  <String id="150366">해처</String>
+  <String id="150367">틸턴</String>
+  <String id="150368">해처</String>
+  <String id="150369">틸턴</String>
+  <String id="150370">트렌트</String>
+  <String id="150371">해처</String>
+  <String id="150372">트렌트</String>
+  <String id="150373">트렌트</String>
+  <String id="150374">해처</String>
+  <String id="150375">트렌트</String>
+  <String id="150376">해처</String>
+  <String id="150377">트렌트</String>
+  <String id="150378">해처</String>
+  <String id="150379">트렌트</String>
+  <String id="150380">해처</String>
+  <String id="150381">해처</String>
+  <String id="150382">트렌트</String>
+  <String id="150383">해처</String>
+  <String id="150384">트렌트</String>
+  <String id="150385">해처</String>
+  <String id="150386">트렌트</String>
+  <String id="150387">해처</String>
+  <String id="150388">해처</String>
+  <String id="150389">트렌트</String>
+  <String id="150390">해처</String>
+  <String id="150391">트렌트</String>
+  <String id="150392">해처</String>
+  <String id="150393">해처</String>
+  <String id="150394">해처</String>
+  <String id="150395">알라릭</String>
+  <String id="150396">전초기지</String>
+  <String id="150397">알라릭</String>
+  <String id="150398">트렌트</String>
+  <String id="150399">알라릭</String>
+  <String id="150400">알라릭</String>
+  <String id="150401">트렌트</String>
+  <String id="150402">알라릭</String>
+  <String id="150403">트렌트</String>
+  <String id="150404">알라릭</String>
+  <String id="150405">알라릭</String>
+  <String id="150406">알라릭</String>
+  <String id="150407">트렌트</String>
+  <String id="150408">알라릭</String>
+  <String id="150409">트렌트</String>
+  <String id="150410">보조원/동반자</String>
+  <String id="150411">알라릭</String>
+  <String id="150412">알라릭</String>
+  <String id="150413">해처</String>
+  <String id="150414">선장</String>
+  <String id="150415">선장</String>
+  <String id="150416">해처</String>
+  <String id="150417">해처</String>
+  <String id="150418">트렌트</String>
+  <String id="150419">해처</String>
+  <String id="150420">알라릭</String>
+  <String id="150421">트렌트</String>
+  <String id="150422">델타-1</String>
+  <String id="150423">오더 조종사</String>
+  <String id="150424">시드</String>
+  <String id="150425">트렌트</String>
+  <String id="150426">델타-1</String>
+  <String id="150427">트렌트</String>
+  <String id="150428">델타-3</String>
+  <String id="150429">델타-1</String>
+  <String id="150430">델타-1</String>
+  <String id="150431">라이터먼</String>
+  <String id="150432">핀</String>
+  <String id="150433">핀</String>
+  <String id="150434">핀</String>
+  <String id="150435">핀</String>
+  <String id="150436">핀</String>
+  <String id="150437">전초기지</String>
+  <String id="150438">해처</String>
+  <String id="150439">해처</String>
+  <String id="150440">선장</String>
+  <String id="150441">트렌트</String>
+  <String id="150442">바텐더</String>
+  <String id="150443">바텐더</String>
+  <String id="150444">바텐더</String>
+  <String id="150445">트렌트</String>
+  <String id="150446">트렌트</String>
+  <String id="150447">록퍼드</String>
+  <String id="150448">록퍼드</String>
+  <String id="150449">록퍼드</String>
+  <String id="150450">트렌트</String>
+  <String id="150451">록퍼드</String>
+  <String id="150452">트렌트</String>
+  <String id="150453">록퍼드</String>
+  <String id="150454">트렌트</String>
+  <String id="150455">록퍼드</String>
+  <String id="150456">트렌트</String>
+  <String id="150457">록퍼드</String>
+  <String id="150458">트렌트</String>
+  <String id="150459">록퍼드</String>
+  <String id="150460">록퍼드</String>
+  <String id="150461">트렌트</String>
+  <String id="150462">록퍼드</String>
+  <String id="150463">록퍼드</String>
+  <String id="150464">록퍼드</String>
+  <String id="150465">트렌트</String>
+  <String id="150466">록퍼드</String>
+  <String id="150467">트렌트</String>
+  <String id="150468">록퍼드</String>
+  <String id="150469">록퍼드</String>
+  <String id="150470">록퍼드</String>
+  <String id="150471">트렌트</String>
+  <String id="150472">록퍼드</String>
+  <String id="150473">록퍼드</String>
+  <String id="150474">토르투가</String>
+  <String id="150475">토르투가</String>
+  <String id="150476">트렌트</String>
+  <String id="150477">록퍼드</String>
+  <String id="150478">록퍼드</String>
+  <String id="150479">록퍼드</String>
+  <String id="150480">록퍼드</String>
+  <String id="150481">트렌트</String>
+  <String id="150482">록퍼드</String>
+  <String id="150483">록퍼드</String>
+  <String id="150484">트렌트</String>
+  <String id="150485">록퍼드</String>
+  <String id="150486">록퍼드</String>
+  <String id="150487">록퍼드</String>
+  <String id="150488">록퍼드</String>
+  <String id="150489">트렌트</String>
+  <String id="150490">록퍼드</String>
+  <String id="150491">트렌트</String>
+  <String id="150492">록퍼드</String>
+  <String id="150493">트렌트</String>
+  <String id="150494">록퍼드</String>
+  <String id="150495">록퍼드</String>
+  <String id="150496">트렌트</String>
+  <String id="150497">다시</String>
+  <String id="150498">다시</String>
+  <String id="150499">다시</String>
+  <String id="150500">밴딧</String>
+  <String id="150501">다시</String>
+  <String id="150502">다시</String>
+  <String id="150503">다시</String>
+  <String id="150504">다시</String>
+  <String id="150505">다시</String>
+  <String id="150506">브라이턴</String>
+  <String id="150507">브라이턴</String>
+  <String id="150508">브라이턴</String>
+  <String id="150509">트렌트</String>
+  <String id="150510">브라이턴</String>
+  <String id="150511">다시</String>
+  <String id="150512">트렌트</String>
+  <String id="150513">다시</String>
+  <String id="150514">트렌트</String>
+  <String id="150515">다시</String>
+  <String id="150516">트렌트</String>
+  <String id="150517">다시</String>
+  <String id="150518">트렌트</String>
+  <String id="150519">트렌트</String>
+  <String id="150520">다시</String>
+  <String id="150521">트렌트</String>
+  <String id="150522">다시</String>
+  <String id="150523">트렌트</String>
+  <String id="150524">다시</String>
+  <String id="150525">브라이턴</String>
+  <String id="150526">다시</String>
+  <String id="150527">트렌트</String>
+  <String id="150528">브라이턴</String>
+  <String id="150529">다시</String>
+  <String id="150530">트렌트</String>
+  <String id="150531">다시</String>
+  <String id="150532">다시</String>
+  <String id="150533">트렌트</String>
+  <String id="150534">트렌트</String>
+  <String id="150535">브라이턴</String>
+  <String id="150536">브라이턴</String>
+  <String id="150537">트렌트</String>
+  <String id="150538">다시</String>
+  <String id="150539">다시</String>
+  <String id="150540">트렌트</String>
+  <String id="150541">다시</String>
+  <String id="150542">트렌트</String>
+  <String id="150543">다시</String>
+  <String id="150544">트렌트</String>
+  <String id="150545">다시</String>
+  <String id="150546">트렌트</String>
+  <String id="150547">다시</String>
+  <String id="150548">트렌트</String>
+  <String id="150549">틸턴</String>
+  <String id="150550">트렌트</String>
+  <String id="150551">틸턴</String>
+  <String id="150552">다시</String>
+  <String id="150553">트렌트</String>
+  <String id="150554">틸턴</String>
+  <String id="150555">워피시</String>
+  <String id="150556">틸턴</String>
+  <String id="150557">틸턴</String>
+  <String id="150558">틸턴</String>
+  <String id="150559">틸턴</String>
+  <String id="150560">틸턴</String>
+  <String id="150561">워피시</String>
+  <String id="150562">틸턴</String>
+  <String id="150563">다시</String>
+  <String id="150564">트렌트</String>
+  <String id="150565">틸턴</String>
+  <String id="150566">워피시</String>
+  <String id="150567">틸턴</String>
+  <String id="150568">다시</String>
+  <String id="150569">트렌트</String>
+  <String id="150570">다시</String>
+  <String id="150571">다시</String>
+  <String id="150572">다시</String>
+  <String id="150573">다시</String>
+  <String id="150574">다시</String>
+  <String id="150575">다시</String>
+  <String id="150576">브라이턴</String>
+  <String id="150577">다시</String>
+  <String id="150578">브라이턴</String>
+  <String id="150579">트렌트</String>
+  <String id="150580">브라이턴</String>
+  <String id="150581">트렌트</String>
+  <String id="150582">브라이턴</String>
+  <String id="150583">브라이턴</String>
+  <String id="150584">브라이턴</String>
+  <String id="150585">브라이턴</String>
+  <String id="150586">트렌트</String>
+  <String id="150587">다시</String>
+  <String id="150588">브라이턴</String>
+  <String id="150589">트렌트</String>
+  <String id="150590">다시</String>
+  <String id="150591">브라이턴</String>
+  <String id="150592">다시</String>
+  <String id="150593">브라이턴</String>
+  <String id="150594">다시</String>
+  <String id="150595">브라이턴</String>
+  <String id="150596">브라이턴</String>
+  <String id="150597">다시</String>
+  <String id="150598">트렌트</String>
+  <String id="150599">해처</String>
+  <String id="150600">트렌트</String>
+  <String id="150601">해처</String>
+  <String id="150602">트렌트</String>
+  <String id="150603">해처</String>
+  <String id="150604">붉은 리더</String>
+  <String id="150605">해처</String>
+  <String id="150606">다시</String>
+  <String id="150607">다시</String>
+  <String id="150608">해처</String>
+  <String id="150609">해처</String>
+  <String id="150610">붉은 리더</String>
+  <String id="150611">해처</String>
+  <String id="150612">다시</String>
+  <String id="150613">해처</String>
+  <String id="150614">트렌트</String>
+  <String id="150615">해처</String>
+  <String id="150616">다시</String>
+  <String id="150617">해처</String>
+  <String id="150618">다시</String>
+  <String id="150619">해처</String>
+  <String id="150620">트렌트</String>
+  <String id="150621">다시</String>
+  <String id="150622">트렌트</String>
+  <String id="150623">해처</String>
+  <String id="150624">트렌트</String>
+  <String id="150625">해처</String>
+  <String id="150626">트렌트</String>
+  <String id="150627">해처</String>
+  <String id="150628">해처</String>
+  <String id="150629">해처</String>
+  <String id="150630">해처</String>
+  <String id="150631">다시</String>
+  <String id="150632">트렌트</String>
+  <String id="150633">다시</String>
+  <String id="150634">해처</String>
+  <String id="150635">김</String>
+  <String id="150636">김</String>
+  <String id="150637">마토메</String>
+  <String id="150638">트렌트</String>
+  <String id="150639">김</String>
+  <String id="150640">트렌트</String>
+  <String id="150641">김</String>
+  <String id="150642">김</String>
+  <String id="150643">트렌트</String>
+  <String id="150644">다시</String>
+  <String id="150645">다시</String>
+  <String id="150646">김</String>
+  <String id="150647">마토메</String>
+  <String id="150648">트렌트</String>
+  <String id="150649">김</String>
+  <String id="150650">김</String>
+  <String id="150651">김</String>
+  <String id="150652">김</String>
+  <String id="150653">김</String>
+  <String id="150654">김</String>
+  <String id="150655">트렌트</String>
+  <String id="150656">다시</String>
+  <String id="150657">트렌트</String>
+  <String id="150658">김</String>
+  <String id="150659">트렌트</String>
+  <String id="150660">마토메</String>
+  <String id="150661">마토메</String>
+  <String id="150662">트렌트</String>
+  <String id="150663">마토메</String>
+  <String id="150664">사쿠라</String>
+  <String id="150665">김</String>
+  <String id="150666">다시</String>
+  <String id="150667">김</String>
+  <String id="150668">사쿠라</String>
+  <String id="150669">김</String>
+  <String id="150670">김</String>
+  <String id="150671">김</String>
+  <String id="150672">김</String>
+  <String id="150673">마토메</String>
+  <String id="150674">사쿠라</String>
+  <String id="150675">김</String>
+  <String id="150676">김</String>
+  <String id="150677">김</String>
+  <String id="150678">크리소템마</String>
+  <String id="150679">김</String>
+  <String id="150680">트렌트</String>
+  <String id="150681">김</String>
+  <String id="150682">김</String>
+  <String id="150683">김</String>
+  <String id="150684">크리소템마</String>
+  <String id="150685">김</String>
+  <String id="150686">김</String>
+  <String id="150687">김</String>
+  <String id="150688">김</String>
+  <String id="150689">김</String>
+  <String id="150690">크리소템마</String>
+  <String id="150691">크리소템마</String>
+  <String id="150692">크리소템마</String>
+  <String id="150693">크리소템마</String>
+  <String id="150694">크리소템마</String>
+  <String id="150695">크리소템마</String>
+  <String id="150696">크리소템마</String>
+  <String id="150697">크리소템마</String>
+  <String id="150698">김</String>
+  <String id="150699">김</String>
+  <String id="150700">마토메</String>
+  <String id="150701">마토메</String>
+  <String id="150702">마토메</String>
+  <String id="150703">마토메</String>
+  <String id="150704">김</String>
+  <String id="150705">김</String>
+  <String id="150706">김</String>
+  <String id="150707">사쿠라</String>
+  <String id="150708">마토메</String>
+  <String id="150709">김</String>
+  <String id="150710">마토메</String>
+  <String id="150711">김</String>
+  <String id="150712">마토메</String>
+  <String id="150713">마토메</String>
+  <String id="150714">김</String>
+  <String id="150715">다시</String>
+  <String id="150716">김</String>
+  <String id="150717">하슬러</String>
+  <String id="150718">김</String>
+  <String id="150719">하슬러</String>
+  <String id="150720">하슬러</String>
+  <String id="150721">트렌트</String>
+  <String id="150722">하슬러</String>
+  <String id="150723">하슬러</String>
+  <String id="150724">다시</String>
+  <String id="150725">트렌트</String>
+  <String id="150726">트렌트</String>
+  <String id="150727">다시</String>
+  <String id="150728">다시</String>
+  <String id="150729">트렌트</String>
+  <String id="150730">다시</String>
+  <String id="150731">다시</String>
+  <String id="150732">다시</String>
+  <String id="150733">다시</String>
+  <String id="150734">트렌트</String>
+  <String id="150735">트렌트</String>
+  <String id="150736">다시</String>
+  <String id="150737">트렌트</String>
+  <String id="150738">다시</String>
+  <String id="150739">다시</String>
+  <String id="150740">다시</String>
+  <String id="150741">다시</String>
+  <String id="150742">다시</String>
+  <String id="150743">다시</String>
+  <String id="150744">다시</String>
+  <String id="150745">다시</String>
+  <String id="150746">토르</String>
+  <String id="150747">하슬러</String>
+  <String id="150748">다시</String>
+  <String id="150749">토르</String>
+  <String id="150750">다시</String>
+  <String id="150751">하슬러</String>
+  <String id="150752">다시</String>
+  <String id="150753">다시</String>
+  <String id="150754">김</String>
+  <String id="150755">김</String>
+  <String id="150756">트렌트</String>
+  <String id="150757">김</String>
+  <String id="150758">트렌트</String>
+  <String id="150759">김</String>
+  <String id="150760">김</String>
+  <String id="150761">야마모토</String>
+  <String id="150762">김</String>
+  <String id="150763">야마모토</String>
+  <String id="150764">김</String>
+  <String id="150765">트렌트</String>
+  <String id="150766">김</String>
+  <String id="150767">김</String>
+  <String id="150768">김</String>
+  <String id="150769">선장</String>
+  <String id="150770">김</String>
+  <String id="150771">선장</String>
+  <String id="150772">김</String>
+  <String id="150773">트렌트</String>
+  <String id="150774">김</String>
+  <String id="150775">김</String>
+  <String id="150776">선장</String>
+  <String id="150777">야마모토</String>
+  <String id="150778">야마모토</String>
+  <String id="150779">김</String>
+  <String id="150780">트렌트</String>
+  <String id="150781">김</String>
+  <String id="150782">트렌트</String>
+  <String id="150783">김</String>
+  <String id="150784">김</String>
+  <String id="150785">김</String>
+  <String id="150786">트렌트</String>
+  <String id="150787">김</String>
+  <String id="150788">야마모토</String>
+  <String id="150789">김</String>
+  <String id="150790">트렌트</String>
+  <String id="150791">김</String>
+  <String id="150792">야마모토</String>
+  <String id="150793">트렌트</String>
+  <String id="150794">야마모토</String>
+  <String id="150795">라이히만</String>
+  <String id="150796">야마모토</String>
+  <String id="150797">라이히만</String>
+  <String id="150798">야마모토</String>
+  <String id="150799">라이히만</String>
+  <String id="150800">김</String>
+  <String id="150801">야마모토</String>
+  <String id="150802">야마모토</String>
+  <String id="150803">김</String>
+  <String id="150804">트렌트</String>
+  <String id="150805">에디슨 트렌트</String>
+  <String id="150806">에디슨 트렌트</String>
+  <String id="150807">트렌트</String>
+  <String id="150808">에디슨 트렌트</String>
+  <String id="150809">에디슨 트렌트</String>
+  <String id="150810">트렌트</String>
+  <String id="150811">에디슨 트렌트</String>
+  <String id="150812">에디슨 트렌트</String>
+  <String id="150813">에디슨 트렌트</String>
+  <String id="150814">에디슨 트렌트</String>
+  <String id="150815">에디슨 트렌트</String>
+  <String id="150816">에디슨 트렌트</String>
+  <String id="150817">트렌트</String>
+  <String id="150818">에디슨 트렌트</String>
+  <String id="150819">트렌트</String>
+  <String id="150820">에디슨 트렌트</String>
+  <String id="150821">트렌트</String>
+  <String id="150822">에디슨 트렌트</String>
+  <String id="150823">에디슨 트렌트</String>
+  <String id="150824">트렌트</String>
+  <String id="150825">에디슨 트렌트</String>
+  <String id="150826">에디슨 트렌트</String>
+  <String id="150827">트렌트</String>
+  <String id="150828">에디슨 트렌트</String>
+  <String id="150829">트렌트</String>
+  <String id="150830">해처</String>
+  <String id="150831">트렌트</String>
+  <String id="150832">해처</String>
+  <String id="150833">트렌트</String>
+  <String id="150834">다시</String>
+  <String id="150835">트렌트</String>
+  <String id="150836">다시</String>
+  <String id="150837">트렌트</String>
+  <String id="150838">알라릭</String>
+  <String id="150839">트렌트</String>
+  <String id="150840">알라릭</String>
+  <String id="150841">트렌트</String>
+  <String id="150842">알라릭</String>
+  <String id="150843">트렌트</String>
+  <String id="150844">알라릭</String>
+  <String id="150845">트렌트</String>
+  <String id="150846">김</String>
+  <String id="150847">트렌트</String>
+  <String id="150848">김</String>
+  <String id="150849">김</String>
+  <String id="150850">트렌트</String>
+  <String id="150851">김</String>
+  <String id="150852">트렌트</String>
+  <String id="150853">김</String>
+  <String id="150854">해처</String>
+  <String id="150855">해처</String>
+  <String id="150856">크루거</String>
+  <String id="150857">크루거</String>
+  <String id="150858">해처</String>
+  <String id="150859">해처</String>
+  <String id="150860">다시</String>
+  <String id="150861">트렌트</String>
+  <String id="150862">다시</String>
+  <String id="150863">트렌트</String>
+  <String id="150864">해처</String>
+  <String id="150865">해처</String>
+  <String id="150866">크루거</String>
+  <String id="150867">해처</String>
+  <String id="150868">오마하</String>
+  <String id="150869">해처</String>
+  <String id="150870">해처</String>
+  <String id="150871">해처</String>
+  <String id="150872">부시 요새</String>
+  <String id="150873">해처</String>
+  <String id="150874">킹</String>
+  <String id="150875">부시 요새</String>
+  <String id="150876">트렌트</String>
+  <String id="150877">해처</String>
+  <String id="150878">해처</String>
+  <String id="150879">다시</String>
+  <String id="150880">해처</String>
+  <String id="150881">킹</String>
+  <String id="150882">해처</String>
+  <String id="150883">킹</String>
+  <String id="150884">해처</String>
+  <String id="150885">킹</String>
+  <String id="150886">킹</String>
+  <String id="150887">해처</String>
+  <String id="150888">킹</String>
+  <String id="150889">킹</String>
+  <String id="150890">해처</String>
+  <String id="150891">알라릭</String>
+  <String id="150892">해처</String>
+  <String id="150893">해처</String>
+  <String id="150894">다시</String>
+  <String id="150895">해처</String>
+  <String id="150896">알라릭</String>
+  <String id="150897">해처</String>
+  <String id="150898">해처</String>
+  <String id="150899">킹</String>
+  <String id="150900">친친나티</String>
+  <String id="150901">리오그란데</String>
+  <String id="150902">해처</String>
+  <String id="150903">킹</String>
+  <String id="150904">해처</String>
+  <String id="150905">해처</String>
+  <String id="150906">해처</String>
+  <String id="150907">알라릭</String>
+  <String id="150908">친친나티</String>
+  <String id="150909">해처</String>
+  <String id="150910">킹</String>
+  <String id="150911">알라릭</String>
+  <String id="150912">해처</String>
+  <String id="150913">해처</String>
+  <String id="150914">킹</String>
+  <String id="150915">해처</String>
+  <String id="150916">해처</String>
+  <String id="150917">트렌트</String>
+  <String id="150918">맨드레이크</String>
+  <String id="150919">알라릭</String>
+  <String id="150920">다시</String>
+  <String id="150921">맨드레이크</String>
+  <String id="150922">해처</String>
+  <String id="150923">맨드레이크</String>
+  <String id="150924">맨드레이크</String>
+  <String id="150925">맨드레이크</String>
+  <String id="150926">맨드레이크</String>
+  <String id="150927">맨드레이크</String>
+  <String id="150928">트렌트</String>
+  <String id="150929">맨드레이크</String>
+  <String id="150930">해처</String>
+  <String id="150931">다시</String>
+  <String id="150932">트렌트</String>
+  <String id="150933">맨드레이크</String>
+  <String id="150934">맨드레이크</String>
+  <String id="150935">트렌트</String>
+  <String id="150936">록퍼드</String>
+  <String id="150937">해처</String>
+  <String id="150938">록퍼드</String>
+  <String id="150939">알라릭</String>
+  <String id="150940">록퍼드</String>
+  <String id="150941">알라릭</String>
+  <String id="150942">다시</String>
+  <String id="150943">알라릭</String>
+  <String id="150944">다시</String>
+  <String id="150945">킹</String>
+  <String id="150946">알라릭</String>
+  <String id="150947">다시</String>
+  <String id="150948">해처</String>
+  <String id="150949">해처</String>
+  <String id="150950">알라릭</String>
+  <String id="150951">해처</String>
+  <String id="150952">킹</String>
+  <String id="150953">맨드레이크</String>
+  <String id="150954">트렌트</String>
+  <String id="150955">킹</String>
+  <String id="150956">해처</String>
+  <String id="150957">킹</String>
+  <String id="150958">해처</String>
+  <String id="150959">킹</String>
+  <String id="150960">해처</String>
+  <String id="150961">킹</String>
+  <String id="150962">해처</String>
+  <String id="150963">해처</String>
+  <String id="150964">알라릭</String>
+  <String id="150965">맨드레이크</String>
+  <String id="150966">맨드레이크</String>
+  <String id="150967">맨드레이크</String>
+  <String id="150968">트렌트</String>
+  <String id="150969">킹</String>
+  <String id="150970">해처</String>
+  <String id="150971">트렌트</String>
+  <String id="150972">해처</String>
+  <String id="150973">알라릭</String>
+  <String id="150974">맨드레이크</String>
+  <String id="150975">다시</String>
+  <String id="150976">맨드레이크</String>
+  <String id="150977">알라릭</String>
+  <String id="150978">맨드레이크</String>
+  <String id="150979">트렌트</String>
+  <String id="150980">트렌트</String>
+  <String id="150981">해처</String>
+  <String id="150982">에디슨 트렌트</String>
+  <String id="150983">해처</String>
+  <String id="150984">다시</String>
+  <String id="150985">해처</String>
+  <String id="150986">트렌트</String>
+  <String id="150987">맨드레이크</String>
+  <String id="150988">해처</String>
+  <String id="150989">알라릭</String>
+  <String id="150990">에디슨 트렌트</String>
+  <String id="150991">에디슨 트렌트</String>
+  <String id="150992">맨드레이크</String>
+  <String id="150993">맨드레이크</String>
+  <String id="150994">에디슨 트렌트</String>
+  <String id="150995">맨드레이크</String>
+  <String id="150996">킹</String>
+  <String id="150997">킹</String>
+  <String id="150998">에디슨 트렌트</String>
+  <String id="150999">킹</String>
+  <String id="151000">에디슨 트렌트</String>
+  <String id="151001">에디슨 트렌트</String>
+  <String id="151002">트렌트</String>
+  <String id="151003">에디슨 트렌트</String>
+  <String id="151004">에디슨 트렌트</String>
+  <String id="151005">에디슨 트렌트</String>
+  <String id="151006">에디슨 트렌트</String>
+  <String id="151007">에디슨 트렌트</String>
+  <String id="151008">에디슨 트렌트</String>
+  <String id="151009">에디슨 트렌트</String>
+  <String id="151010">에디슨 트렌트</String>
+  <String id="151011">에디슨 트렌트</String>
+  <String id="151012">트렌트</String>
+  <String id="151013">트렌트</String>
+  <String id="151014">트렌트</String>
+  <String id="151015">에디슨 트렌트</String>
+  <String id="151016">에디슨 트렌트</String>
+  <String id="151017">트렌트</String>
+  <String id="151018">에디슨 트렌트</String>
+  <String id="151019">에디슨 트렌트</String>
+  <String id="151020">에디슨 트렌트</String>
+  <String id="151021">킹</String>
+  <String id="151022">에디슨 트렌트</String>
+  <String id="151023">에디슨 트렌트</String>
+  <String id="151024">에디슨 트렌트</String>
+  <String id="151025">에디슨 트렌트</String>
+  <String id="151026">에디슨 트렌트</String>
+  <String id="151027">트렌트</String>
+  <String id="151028">에디슨 트렌트</String>
+  <String id="151029">에디슨 트렌트</String>
+  <String id="151030">에디슨 트렌트</String>
+  <String id="151031">트렌트</String>
+  <String id="151032">에디슨 트렌트</String>
+  <String id="151033">에디슨 트렌트</String>
+  <String id="151034">에디슨 트렌트</String>
+  <String id="151035">에디슨 트렌트</String>
+  <String id="151036">트렌트</String>
+  <String id="151037">에디슨 트렌트</String>
+  <String id="151038">에디슨 트렌트</String>
+  <String id="151039">트렌트</String>
+  <String id="151040">에디슨 트렌트</String>
+  <String id="151041">트렌트</String>
+  <String id="151042">에디슨 트렌트</String>
+  <String id="151043">트렌트</String>
+  <String id="151044">에디슨 트렌트</String>
+  <String id="151045">트렌트</String>
+  <String id="151046">에디슨 트렌트</String>
+  <String id="151047">트렌트</String>
+  <String id="151048">에디슨 트렌트</String>
+  <String id="151049">맨드레이크</String>
+  <String id="151050">트렌트</String>
+  <String id="151051">에디슨 트렌트</String>
+  <String id="151052">트렌트</String>
+  <String id="151053">에디슨 트렌트</String>
+  <String id="151054">트렌트</String>
+  <String id="151055">해처</String>
+  <String id="151056">트렌트</String>
+  <String id="151057">해처</String>
+  <String id="151058">트렌트</String>
+  <String id="151059">해처</String>
+  <String id="151060">트렌트</String>
+  <String id="151061">해처</String>
+  <String id="151062">트렌트</String>
+  <String id="151063">해처</String>
+  <String id="151064">해처</String>
+  <String id="151065">트렌트</String>
+  <String id="151066">해처</String>
+  <String id="151067">트렌트</String>
+  <String id="151068">트렌트</String>
+  <String id="151069">해처</String>
+  <String id="151070">트렌트</String>
+  <String id="151071">트렌트</String>
+  <String id="151072">뉴로네트워크</String>
+  <String id="151073">트렌트</String>
+  <String id="151074">뉴로네트워크</String>
+  <String id="151075">트렌트</String>
+  <String id="151076">트렌트</String>
+  <String id="151077">트렌트</String>
+  <String id="151078">뉴로네트워크</String>
+  <String id="151079">트렌트</String>
+  <String id="151080">뉴로네트워크</String>
+  <String id="151081">트렌트</String>
+  <String id="151082">뉴로네트워크</String>
+  <String id="151083">트렌트</String>
+  <String id="151084">트렌트</String>
+  <String id="151085">뉴로네트워크</String>
+  <String id="151086">트렌트</String>
+  <String id="151087">트렌트</String>
+  <String id="151088">뉴로네트워크</String>
+  <String id="151089">트렌트</String>
+  <String id="151090">트렌트</String>
+  <String id="151091">뉴로네트워크</String>
+  <String id="151092">트렌트</String>
+  <String id="151093">뉴로네트워크</String>
+  <String id="151094">트렌트</String>
+  <String id="151095">트렌트</String>
+  <String id="151096">뉴로네트워크</String>
+  <String id="151097">트렌트</String>
+  <String id="151098">뉴로네트워크</String>
+  <String id="151099">트렌트</String>
+  <String id="151100">뉴로네트워크</String>
+  <String id="151101">트렌트</String>
+  <String id="151102">트렌트</String>
+  <String id="151103">뉴로네트워크</String>
+  <String id="151104">뉴로네트워크</String>
+  <String id="151105">뉴로네트워크</String>
+  <String id="151106">트렌트</String>
+  <String id="151107">뉴로네트워크</String>
+  <String id="151108">트렌트</String>
+  <String id="151109">뉴로네트워크</String>
+  <String id="151110">트렌트</String>
+  <String id="807">경유지 모두 삭제</String>
+  <String id="943">경로 표시기</String>
+  <String id="1045">임무 표시기 보기</String>
+  <String id="1090">항로 지점</String>
+  <String id="1091">임무 지점</String>
+  <String id="1092">플레이어 경유지 %d</String>
+  <String id="1101">임무 지점</String>
+  <String id="1102">플레이어 경유지</String>
+  <String id="1125">플레이어 경유지</String>
+  <String id="1239">경유지 설정</String>
+  <String id="1240">경유지 해제</String>
+  <String id="1280">경유지 표시</String>
+  <String id="1347">경유지별로 정렬</String>
+  <String id="1354">플레이어 경유지</String>
+  <String id="1355">플레이어 경로 %d</String>
+  <String id="1368">임무 경유지</String>
+  <String id="89999">주의!</String>
+  <String id="90000">귀하는 거래 경로를 활성화하지 않았습니다.</String>
+  <String id="90001">당신들은 목적지에 도착하지 못했습니다.</String>
+  <String id="90002">당신은 전투가 벌어지는 장소를 떠났습니다.</String>
+  <String id="90003">점프 게이트를 활성화하지 않았습니다.</String>
+  <String id="90004">당신은 기지와의 연결을 성공시키지 못했습니다.</String>
+  <String id="987">임무 실패:
+</String>
+  <String id="1039">임무 정보 없음</String>
+  <String id="1042">임무 상태:
+실패</String>
+  <String id="1231">임무 결과:
+성공</String>
+  <String id="1552">함선 컴퓨터 기록</String>
+  <String id="1574">목표:
+</String>
+  <String id="1575">임무 브리핑</String>
+  <String id="1576">임무</String>
+  <String id="1577">일지</String>
+  <String id="1827">사망했습니다.
+다음에는 행운을 빕니다.</String>
+</Strings>

@@ -41,7 +41,6 @@ class CurStaticText(CurMember, main_objects.RawText):
 name = co_cur
 space_color = 10, 15, 35
 local_faction = co_grp
-space_farclip = 70000
 
 [TexturePanels]
 file = universe\\heavens\\shapes.ini
@@ -357,32 +356,9 @@ class CurBaseSolarPlant(main_objects.SolarPlant):
     }
 
 
-class CurBaseMinesZone(zones.AsteroidZone):
-    ASTEROID_DEFINITION_CLASS = asteroid_definition.SpaceMines
-    SPACEDUST = Dust.DEBRIS
-    SPACEDUST_MAXPARTICLES = 100
-    MUSIC = Ambience.MINE_AST
-    INTERFERENCE = 0.1
-    DRAG_MODIFIER = 1.5
-    PROPERTY_FLAGS = 4128
-
-
-class CurSolarMinesZone1(CurMember, CurBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 1
-
-
-class CurSolarMinesZone2(CurMember, CurBaseMinesZone):
-    ALIAS = 'solar'
-    INDEX = 2
-
-
 class CurSolarPlant1(CurMember, CurBaseSolarPlant):
     INDEX = 1
     BASE_INDEX = 61
-    ASTEROID_ZONES = [
-        CurSolarMinesZone1,
-    ]
     RU_NAME = MS('Солн.генератор Барбадос', 'Solar Plant Barbados')
     MISC_EQUIP_TYPE = BR_PIRATE
     EQUIP_SET = markets.EquipSet(
@@ -394,9 +370,6 @@ class CurSolarPlant1(CurMember, CurBaseSolarPlant):
 class CurSolarPlant2(CurMember, CurBaseSolarPlant):
     INDEX = 2
     BASE_INDEX = 62
-    ASTEROID_ZONES = [
-        CurSolarMinesZone2,
-    ]
     RU_NAME = MS('Солн.генератор Аруба', "Solar Plant Aruba")
     MISC_EQUIP_TYPE = BR_PIRATE
     EQUIP_SET = markets.EquipSet(
