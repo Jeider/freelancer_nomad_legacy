@@ -410,15 +410,15 @@ Wenn Sie ohne eingebaute Tarnvorrichtung starten, scheitert die Mission.</String
   <String id="33831">Patrouillen</String>
   <String id="33832">Sie erreichen ein Patrouillengebiet. Achten Sie genau auf die feindlichen Frachter. Nur diese Schiffe können Sie orten. Nähert sich ein Frachter, ertönt ein Warnsignal.
 
+Die Reichweite Ihres Radars wird erhöht. Orten Sie damit die feindlichen Frachter und planen Sie Ihre Route.
+
 Lagebericht zum Patrouillengebiet:
 
 Rund um die Basis stehen Teleskope. Trotz des Flugs im Subraum können Sie bei einem Zusammenstoß Schäden verursachen. Rammen Sie ein Teleskop, um die Patrouille abzulenken und unbehelligt in die Sphäre zu gelangen.
 
 Einsatzplan ins Neuralnetz laden?</String>
   <String id="33833">Nomadengebiet</String>
-  <String id="33834">Um zu kämpfen, müssen Sie die Tarnung ausschalten. Die Standardbelegung ist Ctrl+W.
-
-In den Einstellungen können Sie die ZWEITE Taste für TRAKTORSTRAHL (alle) / TARNUNG ändern. Die Kombination muss Ctrl enthalten.
+  <String id="33834">Um in den Kampf einzugreifen, müssen Sie die Tarnung ausschalten. Öffnen Sie die Leiste für Spezialausrüstung und klicken Sie auf das Tarnsymbol. Dadurch wird die Tarnvorrichtung deaktiviert.
 
 Lagebericht zum Nomadengebiet:
 
@@ -721,7 +721,7 @@ Sobald die Zerstörer in Stellung sind, können Sie ihre Antriebe nicht mehr ang
 
 Beschädigen Sie die Pylonen möglichst vieler Zerstörer. Es werden zahlreiche Schiffe erwartet. Je weniger Zerstörer feuern können, desto weniger Torpedos müssen Sie abfangen.
 
-Falls die Mission zu schwer ist, können Sie im Launcher „Leicht“ wählen. Dann müssen Sie weniger Torpedos abfangen, um die Chrysantheme zu retten.</String>
+Die Reichweite Ihres Radars wird erhöht. Orten Sie damit die feindlichen Zerstörer und ihre Torpedos.</String>
   <String id="34073">Kym</String>
   <String id="34074">Matome</String>
   <String id="34075">Darcy</String>

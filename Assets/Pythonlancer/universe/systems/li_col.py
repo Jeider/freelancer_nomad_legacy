@@ -467,7 +467,7 @@ class ColDockring(ColMember, main_objects.LargePlanetDockring):
     REL = BOTTOM
     INTERIOR_CLASS = interior.CustomFullSplitRoomInterior
     DEALERS = dealers.LibertyPlanetDealers
-    SHIP_SET = markets.ShipSet('bh_fighter', 'bh_elite2', 'bw_freighter')
+    SHIP_SET = markets.ShipSet('bh_fighter', 'bh_elite2', 'li_freighter_pir')
     RU_NAME = MS('Планета Колумбия', 'Planet Columbia')
 
     BASE_PROPS = meta.LargePlanet(

@@ -410,15 +410,15 @@ Si despegas sin el dispositivo de invisibilidad instalado, fracasarás en la mis
   <String id="33831">Patrullas</String>
   <String id="33832">Entras en una zona donde las patrullas podrían detectarte. Vigila los movimientos de los cargueros enemigos. Son las únicas naves que pueden detectarte. Si se acerca un carguero, se activará una alarma.
 
+El alcance de tu radar aumentará. Úsalo para localizar los cargueros enemigos y trazar tu ruta.
+
 Informe de los analistas sobre la zona de patrullas:
 
 Hay telescopios distribuidos por el perímetro de la base. Incluso en el subespacio puedes causar daños físicos. Si chocas contra un telescopio, distraerás a la patrulla enemiga y podrás entrar en la Esfera sin problemas.
 
 ¿Cargar la estrategia en la red neuronal?</String>
   <String id="33833">Zona de los Nómadas</String>
-  <String id="33834">Para entrar en combate tendrás que desactivar la invisibilidad. La combinación predeterminada es Ctrl+W.
-
-Puedes cambiar este atajo en las opciones. Cambia la SEGUNDA asignación de la acción RAYO TRACTOR (todo) / INVISIBILIDAD. La combinación debe incluir Ctrl.
+  <String id="33834">Para entrar en combate, tienes que desactivar el camuflaje. Abre el panel de equipo especial y haz clic en el icono de camuflaje para apagar el dispositivo.
 
 Informe de los analistas sobre la zona de los Nómadas:
 
@@ -721,7 +721,7 @@ Cuando los destructores alcancen la posición de tiro, ya no podrás atacar sus 
 
 Procura dañar los pilones de tantos destructores como puedas. Habrá muchos. Cuantos menos destructores puedan disparar, menos torpedos tendrás que interceptar.
 
-Si te cuesta completar la misión, puedes seleccionar la dificultad fácil en el lanzador del juego. Así tendrás que destruir menos torpedos para salvar el Crisantemo.</String>
+El alcance de tu radar aumentará. Úsalo para detectar los destructores enemigos y sus torpedos.</String>
   <String id="34073">Kym</String>
   <String id="34074">Matome</String>
   <String id="34075">Darcy</String>

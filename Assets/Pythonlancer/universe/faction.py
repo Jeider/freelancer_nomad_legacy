@@ -723,6 +723,17 @@ class RheinlandSecondFleet:
     ELITE = ship.Stiletto
 
 
+class PirateRheinlandMainFleet:
+    INTERCEPTOR = ship.PirateBanshee
+    ELITE = ship.PirateValkyrie
+    FREIGHTER = ship.PirateHumpback
+
+
+class PirateRheinlandSecondFleet:
+    INTERCEPTOR = ship.PirateDagger
+    ELITE = ship.PirateStiletto
+
+
 class LibertyMainFleet:
     INTERCEPTOR = ship.Patriot
     ELITE = ship.Defender
@@ -1044,7 +1055,7 @@ class RheinlandTraders(LawfulFaction, CivilianFleet, BaseRheinland, RheinlandCiv
     COMMODITY_PRODS = RH_COMMS_PRODS
 
 
-class RheinlandHunters(LawfulFaction, RheinlandSecondFleet, BaseRheinland, RheinlandCivEquip, Faction):
+class RheinlandHunters(LawfulFaction, PirateRheinlandSecondFleet, BaseRheinland, RheinlandCivEquip, Faction):
     CODE = 'bh_grp_rh'
     WEAPON = gun.RheinlandHuntergun
     AFTERBURN = misc.RH_MAIN
@@ -1077,7 +1088,7 @@ class RheinlandPirate(UnlawfulFaction, RheinlandSecondFleet, BaseRheinland, Rhei
     RANDOM_MISSIONS = False
 
 
-class Hessians(UnlawfulFaction, RheinlandSecondFleet, BaseRheinland, RheinlandPirateEquip, Faction):
+class Hessians(UnlawfulFaction, PirateRheinlandMainFleet, BaseRheinland, RheinlandPirateEquip, Faction):
     CODE = 'rx_grp'
     WEAPON = gun.RheinlandHessiangun
     GUEST_APPEARANCE = bodyparts.PIRATE
@@ -1091,7 +1102,7 @@ class Hessians(UnlawfulFaction, RheinlandSecondFleet, BaseRheinland, RheinlandPi
     HELMET2 = bodyparts.COMM_PI_PIRATE
 
 
-class Junkers(UnlawfulFaction, CivilianFleet, BaseRheinland, RheinlandPirateEquip, Faction):
+class Junkers(UnlawfulFaction, PirateRheinlandSecondFleet, BaseRheinland, RheinlandPirateEquip, Faction):
     CODE = 'junk_grp'
     WEAPON = gun.RheinlandJunkergun
     GUEST_APPEARANCE = bodyparts.PEASANT

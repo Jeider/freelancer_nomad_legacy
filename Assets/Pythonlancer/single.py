@@ -511,8 +511,8 @@ def scene():
     # mission_index = 99
     # scene_name = 'debug'
 
-    mission_index = 6
-    scene_name = 'briefing'
+    mission_index = 8
+    scene_name = 'sprague'
 
 
 

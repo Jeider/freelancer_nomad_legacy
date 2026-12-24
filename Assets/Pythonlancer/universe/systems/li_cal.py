@@ -488,7 +488,7 @@ class CalDockring(CalMember, main_objects.LargePlanetDockring):
     REL = TOP
     INTERIOR_CLASS = interior.CustomFullSplitRoomInterior
     DEALERS = dealers.LibertyPlanetDealers
-    SHIP_SET = markets.ShipSet('bh_fighter', 'bh_elite', 'ge_csv')
+    SHIP_SET = markets.ShipSet('bh_fighter', 'bh_elite', 'bh_freighter')
 
     BASE_PROPS = meta.LargePlanet(
         objectives=[
@@ -551,7 +551,7 @@ class CalBattleship(CalMember, main_objects.LibertyBattleship):
     REL = RIGHT
     INTERIOR_CLASS = interior.BattleshipInterior
     DEALERS = dealers.LibertyMilitaryDealers
-    SHIP_SET = markets.ShipSet('li_elite')
+    SHIP_SET = markets.ShipSet('li_elite_pir')
     RU_NAME = MS('Линкор Нью-Мексико', 'Battleship New Mexico')
 
 

@@ -33,7 +33,7 @@ class StoryManager:
         self.core = lancer_core
         self.universe = self.core.universe
         self.population = self.core.population
-        self.shiparch = self.core.shiparch
+        self.shiparch = self.core.shiparch_v2
         self.ids = self.core.ids.story
         self.ids_save = self.core.ids.story_save
         self.history_manager = HistoryManager(ids=self.core.ids.history)

@@ -89,7 +89,7 @@ def build(build_props: BuildProp):
 
     data_folder.sync_equip('select_equip', GENERATED, core.npc_armor.get_select_equip())
 
-    data_folder.sync_equip('ship_packages', GENERATED, core.shiparch.get_ship_goods())
+    data_folder.sync_equip('ship_packages', GENERATED, core.shiparch_v2.get_ship_goods())
 
     data_folder.sync_equip('market_misc', GENERATED, core.universe.get_market_equip())
     data_folder.sync_equip('market_ships', GENERATED, core.universe.get_market_ships())

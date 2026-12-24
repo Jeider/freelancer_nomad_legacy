@@ -320,7 +320,7 @@ class WarwickDockring(WarwickMember, main_objects.LargePlanetDockring):
     REL = TOP
     INTERIOR_CLASS = interior.CustomFullSplitRoomInterior
     DEALERS = dealers.BretoniaPlanetDealers
-    SHIP_SET = markets.ShipSet('co_fighter', 'co_elite2', 'ge_csv')
+    SHIP_SET = markets.ShipSet('co_fighter', 'co_elite2', 'bw_freighter')
     RU_NAME = MS('Планета Уорик', 'Warwick Planet')
 
     BASE_PROPS = meta.LargePlanet(

@@ -410,21 +410,23 @@ JUTALOM:
   <String id="33829">Álcázóberendezés</String>
   <String id="33830">Az álcázóberendezés működik. Csak akkor kapcsold ki, ha erre utasítást kapsz, különben a küldetés kudarcot vall.</String>
   <String id="33831">Őrjáratok</String>
-  <String id="33832">Belépsz egy járőrzónába. A járőrök még az álcádat is észreveszik. Alaposan meg kell néznie az ellenséges teherhajókat. Ők az egyetlen hajók, amelyek képesek észlelni téged. A különleges riasztás akkor lép életbe, ha az ellenséges teherhajó túl közel van. 
+  <String id="33832">Járőrözött területre érsz. Tartsd szemmel az ellenséges teherhajókat. Csak ezek képesek észlelni álcázás közben. Ha egy teherhajó túl közel kerül, figyelmeztető jelzést kapsz.
 
-Van néhány teleszkóp telepítve. A hajóddal is megütöd őket (a hajód még mindig fizikailag itt van). Ez az akció eltereli az ellenséges járőrök figyelmét, és lehetővé teszi, hogy a Gömb probléma nélkül
+Megnő a radar hatótávolsága. A radar segítségével határozd meg az ellenséges teherhajók helyzetét, és tervezd meg az útvonaladat.
 
-Betölteni ezt a stratégiát a NeuralNet-be?</String>
+Az elemzők jelentése a járőrzónáról
+
+A bázis körül távcsöveket helyeztek el. A hajód a szubtérben is képes fizikai kárt okozni. Ütközz neki egy távcsőnek, hogy eltereld a járőr figyelmét, és zavartalanul bejuthass a Gömbbe.
+
+Betöltöd a tervet a NeuralNetbe?</String>
   <String id="33833">Nomád zóna</String>
-  <String id="33834">Most ki kell kapcsolnia a köpenyét. Alapértelmezett billentyűzet kombináció: Ctrl + W
+  <String id="33834">A harchoz ki kell kapcsolnod az álcázást. Nyisd meg a különleges felszerelések paneljét, és kattints az álcázás ikonjára. Ezzel kikapcsolod az álcázóberendezést.
 
-A beállítások megváltoztathatók a "Traktor sugár (minden) / láthatatlanság" művelet MÁSODIK gombjának megváltoztatásával. A kombinációnak Ctrl gombot kell tartalmaznia.
+Az elemzők jelentése a nomádok területéről
 
-Analytics 's report on Nomád Zone:
+Alul egy nyílás vezet az energiakamrába. A generátor megsemmisítésekor felszabaduló energia elpusztíthatja vagy megrongálhatja a nomád magot. A saját hajód is veszélyben lesz. Hagyd el a kamrát, és térj ki az energiasugár elől.
 
-Ennek a zónának van egy átjárója, az alján, egy energiaterembe. Elpusztíthatja az energia generátort, hogy veszélyes energiasugarat generáljon. Ez a sugár árthat a nomád kernel és nomád vadászoknak. De figyelmeztetlek, hogy ez az energiasugár elpusztíthatja a hajódat, el kell hagynod az energiatermet, amilyen hamar csak lehet.
-
-Betölteni ezt a stratégiát a NeuralNet-be?</String>
+Betöltöd a tervet a NeuralNetbe?</String>
   <String id="33835">A Gömb magja</String>
   <String id="33836">Közeledsz a maghoz. Nincs adat arról, hogy hány Rheinland tudós van bent. Ne hagyd, hogy bárki is elhagyja a magot, különben a küldetés kudarcot vall.
 
@@ -711,13 +713,15 @@ Magas.
 JUTALOM:
 A szerződés végrehajtása a Rend részéről</String>
   <String id="34071">Rombolók</String>
-  <String id="34072">A rombolók tüzelési pozícióba állnak. Meg kell bántanod őket, mielőtt kilövik az első torpedókat.
+  <String id="34072">A rombolók torpedósortűzre készülnek. Még a kilövés előtt tegyél kárt bennük.
 
-Elpusztíthatod az első rombolók motorjait. Ha a detonátorok nem érik el a tüzelési pozíciót, soha nem fognak torpedókat kilőni.
+Az első kötelék hajtóműveit megsemmisítheted. Ha a rombolók nem érik el a tüzelőállást, nem tudnak bekapcsolódni a harcba.
 
-Az első torpedó indítása után nem támadhatja meg a hajtóműveket. De még mindig elpusztíthatod a torpedóvetők hegyeit. Ez semlegesítheti a rombolókat anélkül, hogy felrobbanna az egész hajó.
+Amint elfoglalják a tüzelőállást, a hajtóműveket már nem támadhatod. A torpedóvetők rögzítőit azonban továbbra is megrongálhatod. Így a hajó megsemmisítése nélkül is harcképtelenné teheted a rombolót.
 
-Nagyon ajánlott elpusztítani a torpedócsatokat a lehető legtöbb rombolótól. Sok romboló érkezik erre a küldetésre, így meg kell akadályozni minden lehetséges torpedó kilövését. Kevesebb torpedó kilövése - kevesebb torpedót kell elfognia térben. Ha nem tudja kezelni ezt a küldetést: mindig meg tudja változtatni a nehézséget, hogy könnyű a kilövője. Ebben az esetben kevesebb torpedót kell elpusztítani, hogy a Chrysantemum működőképes maradjon.</String>
+Sok romboló érkezik. Minél több hajón tedd tönkre a torpedóvetők tartóit. Minél kevesebb romboló tud tüzelni, annál kevesebb torpedót kell elfognod.
+
+Megnő a radar hatótávolsága. A radarral derítsd fel az ellenséges rombolókat és a torpedóikat.</String>
   <String id="34073">Kym</String>
   <String id="34074">Matome</String>
   <String id="34075">Darcy</String>

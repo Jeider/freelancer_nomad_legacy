@@ -265,7 +265,7 @@ class ShipSet:
         items = []
         for archetype in self.archetypes:
             items.append(
-                core.shiparch.get_ship_by_archetype(archetype)
+                core.shiparch_v2.get_ship_by_archetype(archetype)
             )
 
         return items

@@ -311,7 +311,7 @@ class ManhMiningDockring(ManhMember, main_objects.MiningPlanetDockring):
     REL = RIGHT
     INTERIOR_CLASS = interior.CustomFullSingleRoomInterior
     DEALERS = dealers.LibertyPlanetDealers
-    SHIP_SET = markets.ShipSet('ge_csv')
+    SHIP_SET = markets.ShipSet('li_freighter_pir')
     RU_NAME = MS('Планета Питсбург', 'Planet Pittsburgh')
 
     BASE_PROPS = meta.MiningPlanet(

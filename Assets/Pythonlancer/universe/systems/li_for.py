@@ -339,7 +339,7 @@ class ForbesDockring(ForbesMember, main_objects.LargePlanetDockring):
     REL = RIGHT
     INTERIOR_CLASS = interior.CustomFullSplitRoomInterior
     DEALERS = dealers.LibertyPlanetDealers
-    SHIP_SET = markets.ShipSet('bh_fighter', 'bh_elite', 'ge_csv')
+    SHIP_SET = markets.ShipSet('bh_fighter', 'bh_elite', 'bh_freighter')
     RU_NAME = MS('Планета Форбс', 'Forbes Planet')
 
     BASE_PROPS = meta.LargePlanet(

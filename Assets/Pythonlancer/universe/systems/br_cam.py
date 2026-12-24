@@ -418,7 +418,7 @@ class CamDockring(CamMember, main_objects.LargePlanetDockring):
     REL = BOTTOM
     INTERIOR_CLASS = interior.CustomFullSplitRoomInterior
     DEALERS = dealers.BretoniaPlanetDealers
-    SHIP_SET = markets.ShipSet('br_fighter', 'ge_fighter3', 'bw_freighter')
+    SHIP_SET = markets.ShipSet('br_fighter', 'ge_fighter3', 'bw_freighter_pir')
     RU_NAME = MS('Планета Кембридж', "Planet Cambridge")
 
     BASE_PROPS = meta.LargePlanet(

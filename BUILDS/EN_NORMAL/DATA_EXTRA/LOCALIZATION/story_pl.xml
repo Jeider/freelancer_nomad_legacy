@@ -410,15 +410,15 @@ Jeśli wystartujesz bez zamontowanego urządzenia maskującego, misja zakończy 
   <String id="33831">Patrole</String>
   <String id="33832">Wkraczasz do strefy patroli, które mogą cię wykryć. Uważnie obserwuj ruchy wrogich frachtowców. Tylko one mogą cię wykryć. Gdy zbliży się frachtowiec, włączy się alarm.
 
+Zasięg twojego radaru zostanie zwiększony. Użyj go, by ustalić położenie wrogich frachtowców i wytyczyć trasę.
+
 Raport analityków o strefie patroli:
 
 Wokół bazy rozmieszczono teleskopy. Nawet w podprzestrzeni możesz powodować uszkodzenia przy zderzeniu. Jeśli staranujesz teleskop, odciągniesz uwagę wrogiego patrolu i spokojnie wlecisz do Sfery.
 
 Wczytać strategię do sieci neuronowej?</String>
   <String id="33833">Strefa Nomadów</String>
-  <String id="33834">Aby przystąpić do walki, musisz wyłączyć maskowanie. Domyślny skrót to Ctrl+W.
-
-Możesz go zmienić w ustawieniach. Zmień DRUGI klawisz przypisany do polecenia PROMIEŃ ŚCIĄGAJĄCY (wszystko) / MASKOWANIE. Skrót musi zawierać Ctrl.
+  <String id="33834">Aby włączyć się do walki, musisz wyłączyć maskowanie. Otwórz panel wyposażenia specjalnego i kliknij ikonę maskowania. Spowoduje to wyłączenie urządzenia maskującego.
 
 Raport analityków o strefie Nomadów:
 
@@ -721,7 +721,7 @@ Gdy niszczyciele zajmą pozycje, nie będzie już można atakować ich silników
 
 Postaraj się uszkodzić pylony jak największej liczby niszczycieli. Będzie ich wiele. Im mniej niszczycieli odpali torpedy, tym mniej torped trzeba będzie przechwycić.
 
-Jeśli masz kłopoty z ukończeniem misji, wybierz niski poziom trudności w programie startowym. Wówczas do ocalenia Chryzantemy wystarczy zniszczyć mniej torped.</String>
+Zasięg twojego radaru zostanie zwiększony. Użyj go do wykrywania wrogich niszczycieli i ich torped.</String>
   <String id="34073">Kym</String>
   <String id="34074">Matome</String>
   <String id="34075">Darcy</String>

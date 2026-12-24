@@ -34,7 +34,7 @@ class UniverseManager:
 
         self.misc_equip = self.core.misc_equip
         self.weapons = self.core.weapons
-        self.shiparch = self.core.shiparch
+        self.shiparch = self.core.shiparch_v2
         self.population = self.core.population
 
         self.bases_db = {}

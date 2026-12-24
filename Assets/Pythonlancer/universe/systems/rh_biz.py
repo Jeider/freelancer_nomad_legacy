@@ -269,7 +269,7 @@ class BizmarkTrading(BizmarkMember, main_objects.TradingBase):
 
     INTERIOR_CLASS = interior.OutpostShipdealerInterior
     DEALERS = dealers.RheinlandCivilianDealers
-    SHIP_SET = markets.ShipSet('rh_freighter')
+    SHIP_SET = markets.ShipSet('rh_freighter_pir')
     RU_NAME = MS('Станция Бремен', "Bremen Station")
 
     BASE_PROPS = meta.LargeTradingBase(

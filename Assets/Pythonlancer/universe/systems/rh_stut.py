@@ -344,7 +344,7 @@ class StutDockring(StutMember, main_objects.LargePlanetDockring):
     REL = TOP
     INTERIOR_CLASS = interior.CustomFullSingleRoomInterior
     DEALERS = dealers.RheinlandPlanetDealers
-    SHIP_SET = markets.ShipSet('ge_fighter2', 'bw_elite2', 'rh_freighter')
+    SHIP_SET = markets.ShipSet('bw_fighter_pir', 'bw_elite2', 'rh_freighter_pir')
     RU_NAME = MS('Планета Штутгарт', "Planet Stuttgart")
 
     BASE_PROPS = meta.LargePlanet(
@@ -425,7 +425,7 @@ class StutLuxuryDockring(StutMember, main_objects.ResortPlanetDockring):
     REL = TOP
     INTERIOR_CLASS = interior.CustomFullSingleRoomInterior
     DEALERS = dealers.RheinlandPlanetDealers
-    SHIP_SET = markets.ShipSet('bw_fighter')
+    SHIP_SET = markets.ShipSet('bw_elite2_pir')
     RU_NAME = MS('Планета Баден-Баден', 'Planet Baden-Baden')
 
     BASE_PROPS = meta.ResortPlanet(

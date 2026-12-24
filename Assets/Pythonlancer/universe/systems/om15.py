@@ -481,7 +481,7 @@ class Om15MiningStation(Omega15Member, main_objects.RoidMinerStation):
     SPACE_OBJECT_TEMPLATE = roid_mining.RheinlandRoidMining
     INTERIOR_CLASS = interior.OutpostShipdealerInterior
     DEALERS = dealers.RheinlandCivilianDealers
-    SHIP_SET = markets.ShipSet('ge_csv')
+    SHIP_SET = markets.ShipSet('bw_freighter_pir')
     RU_NAME = MS('Станция Лейпциг', "Leipzig Station")
 
     BASE_PROPS = meta.RoidMiningStation(

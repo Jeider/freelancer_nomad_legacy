@@ -410,15 +410,15 @@ Pokud odstartujete bez namontovaného zařízení na zneviditelnění, mise skon
   <String id="33831">Hlídky</String>
   <String id="33832">Vstupujete do oblasti střežené hlídkami, které vás mohou odhalit. Pozorně sledujte pohyb nepřátelských nákladních lodí. Jedině ty vás dokážou zaznamenat. Pokud se některá přiblíží, spustí se výstraha.
 
+Dosah vašeho radaru se zvýší. Pomocí radaru zjistěte polohu nepřátelských nákladních lodí a naplánujte si trasu.
+
 Hlášení analytiků o oblasti s hlídkami:
 
 Po obvodu základny jsou rozmístěny teleskopy. I v podprostoru můžete do jiných objektů fyzicky narazit a poškodit je. Nárazem do teleskopu odlákáte nepřátelskou hlídku a můžete nerušeně vletět do Sféry.
 
 Nahrát postup do neuronové sítě?</String>
   <String id="33833">Oblast nomádů</String>
-  <String id="33834">Před bojem musíte vypnout neviditelnost. Výchozí klávesová zkratka je Ctrl+W.
-
-Zkratku můžete změnit v nastavení. Změňte DRUHOU klávesu u akce TAŽNÝ PAPRSEK (vše) / NEVIDITELNOST. Kombinace musí obsahovat Ctrl.
+  <String id="33834">Abyste se mohli zapojit do boje, musíte vypnout maskování. Otevřete panel speciálního vybavení a klikněte na ikonu maskování. Tím maskovací zařízení vypnete.
 
 Hlášení analytiků o oblasti nomádů:
 
@@ -721,7 +721,7 @@ Jakmile torpédoborce zaujmou palebnou pozici, na motory už útočit nemůžete
 
 Doporučujeme poškodit pylony co největšímu počtu torpédoborců. Přiletí jich hodně. Čím méně jich bude schopno střílet, tím méně torpéd budete muset zneškodnit.
 
-Pokud máte s touto misí potíže, můžete ve spouštěči přepnout na lehkou obtížnost. K záchraně Chryzantémy pak stačí sestřelit méně torpéd.</String>
+Dosah vašeho radaru se zvýší. Použijte ho k odhalení nepřátelských torpédoborců a jejich torpéd.</String>
   <String id="34073">Kym</String>
   <String id="34074">Matome</String>
   <String id="34075">Darcy</String>

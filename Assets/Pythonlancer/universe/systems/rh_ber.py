@@ -287,7 +287,7 @@ class BerlinDockring(BerlinMember, main_objects.LargePlanetDockring):
     REL = RIGHT
     INTERIOR_CLASS = interior.CustomFullSplitRoomInterior
     DEALERS = dealers.RheinlandPlanetDealers
-    SHIP_SET = markets.ShipSet('rh_fighter', 'bw_elite', 'ge_csv')
+    SHIP_SET = markets.ShipSet('rh_fighter_pir', 'bw_elite', 'rh_freighter')
     RU_NAME = MS('Планета Берлин', "Planet Berlin")
 
     BASE_PROPS = meta.LargePlanet(

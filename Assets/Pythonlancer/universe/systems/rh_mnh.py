@@ -352,7 +352,7 @@ class MunchDockring(MunchMember, main_objects.WaterPlanetDockring):
     REL = BOTTOM
     INTERIOR_CLASS = interior.CustomFullSingleRoomInterior
     DEALERS = dealers.RheinlandPlanetDealers
-    SHIP_SET = markets.ShipSet('bw_elite')
+    SHIP_SET = markets.ShipSet('bw_elite_pir')
     RU_NAME = MS('Планета Норторф', "Planet Nortorf")
 
     BASE_PROPS = meta.WaterPlanet(

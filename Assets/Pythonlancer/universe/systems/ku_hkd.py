@@ -392,7 +392,7 @@ class HokkDockring(HokkMember, main_objects.LargePlanetDockring):
     REL = TOP
     INTERIOR_CLASS = interior.CustomFullSplitRoomInterior
     DEALERS = dealers.KusariPlanetDealers
-    SHIP_SET = markets.ShipSet('ge_fighter4', 'ge_fighter6', 'bw_freighter')
+    SHIP_SET = markets.ShipSet('ge_fighter4', 'ge_fighter6', 'bw_freighter_pir')
 
     BASE_PROPS = meta.LargePlanet(
         objectives=[

@@ -161,7 +161,7 @@ class Tau31Battleship(Tau31Member, main_objects.LibertyBattleship):
     REL_DRIFT = 500
     INTERIOR_CLASS = interior.BattleshipInterior
     DEALERS = dealers.LibertyMilitaryDealers
-    SHIP_SET = markets.ShipSet('li_elite')
+    SHIP_SET = markets.ShipSet('li_elite_pir')
 
     RU_NAME = MS('Линкор Луизиана', 'Battleship Louisiana')
 

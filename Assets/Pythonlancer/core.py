@@ -69,7 +69,7 @@ class LancerCore:
         self.chars = CharacterManager(self)
         self.misc_equip = MiscEquipManager(self)
         self.weapons = WeaponManager(self)
-        self.shiparch = ShiparchManager(self)
+        # self.shiparch = ShiparchManager(self)
         self.shiparch_v2 = ShiparchManagerV2(self)
         self.npc_armor = NPCArmorManager(self)
         self.factions = FactionManager(self)

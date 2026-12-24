@@ -410,15 +410,15 @@ Si vous décollez sans l’avoir installé, la mission échouera.</String>
   <String id="33831">Patrouilles</String>
   <String id="33832">Vous entrez dans une zone patrouillée. Surveillez de près les cargos ennemis. Ce sont les seuls vaisseaux capables de vous détecter. Une alarme vous préviendra dès que l’un d’eux s’approchera.
 
+La portée de votre radar va augmenter. Servez-vous-en pour repérer les cargos ennemis et tracer votre itinéraire.
+
 Rapport d’analyse de la zone de patrouille
 
 Des télescopes entourent la base. Même dans le sous-espace, votre vaisseau peut provoquer des dégâts par collision. Percutez un télescope pour détourner l’attention de la patrouille et vous glisser dans la Sphère.
 
 Charger cette stratégie dans le réseau neuronal ?</String>
   <String id="33833">Zone nomade</String>
-  <String id="33834">Pour engager le combat, désactivez l’occultation avec Ctrl+W, le raccourci par défaut.
-
-Pour le modifier dans les options, changez la DEUXIÈME commande de l’action RAYON TRACTEUR (tout) / OCCULTATION. La combinaison doit inclure Ctrl.
+  <String id="33834">Pour engager le combat, vous devez désactiver le camouflage. Ouvrez le panneau des équipements spéciaux et cliquez sur l’icône de camouflage pour couper le dispositif.
 
 Rapport d’analyse de la zone nomade
 
@@ -721,7 +721,7 @@ Une fois les destroyers en position, vous ne pourrez plus viser leurs moteurs. V
 
 Les destroyers seront nombreux. Endommagez les pylônes du plus grand nombre possible. Moins il y aura de destroyers en état de tirer, moins vous aurez de torpilles à intercepter.
 
-En cas de difficulté, vous pouvez passer en mode facile dans le lanceur. Vous aurez alors moins de torpilles à détruire pour sauver le Chrysanthème.</String>
+La portée de votre radar va augmenter. Utilisez-le pour repérer les destroyers ennemis et leurs torpilles.</String>
   <String id="34073">Kym</String>
   <String id="34074">Matome</String>
   <String id="34075">Darcy</String>
