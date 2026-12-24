@@ -745,6 +745,17 @@ class LibertySecondFleet:
     ELITE = ship.Barracuda
 
 
+class LibertyPirateMainFleet:
+    INTERCEPTOR = ship.Patriot
+    ELITE = ship.PirateDefender
+    FREIGHTER = ship.Rhino
+
+
+class LibertyPirateSecondFleet:
+    INTERCEPTOR = ship.Piranha
+    ELITE = ship.Barracuda
+
+
 class BretoniaMainFleet:
     INTERCEPTOR = ship.Cavalier
     ELITE = ship.Crusader
@@ -1205,13 +1216,13 @@ class LibertyHunters(LawfulFaction, LibertySecondFleet, BaseLiberty, LibertyCivE
     EXTRA_NPC_SHIPS = ['li_grp_ge_armored_main_01']
 
 
-class LibertyPirate(UnlawfulFaction, LibertySecondFleet, BaseLiberty, LibertyPirateEquip, Faction):
+class LibertyRogues(UnlawfulFaction, LibertySecondFleet, BaseLiberty, LibertyPirateEquip, Faction):
     CODE = 'pi_grp_li'
-    WEAPON = gun.LibertyPirategun
+    WEAPON = gun.LibertyRoguegun
     GUEST_APPEARANCE = bodyparts.PIRATE
-    RU_NAME = MS('Д+икси', "Dixie")
-    RU_NAME_FULL = MS('Конфедеративные мятежники', "Confederate rebels")
-    RU_INFO = MS(RU.L_PI, EN.L_PI)
+    RU_NAME = MS('Разбойники Л+иберти', "Liberty Rogues")
+    RU_NAME_FULL = MS('Разбойники Л+иберти', "Liberty Rogues")
+    RU_INFO = MS(RU.LX, EN.LX)
     MC_COSTUME = 'mc_rebel'
     IS_PIRATE = True
     COMM_TEMPLATE = COMM_HISPANIA
@@ -1219,13 +1230,13 @@ class LibertyPirate(UnlawfulFaction, LibertySecondFleet, BaseLiberty, LibertyPir
     HELMET2 = bodyparts.COMM_PI_PIRATE
 
 
-class LibertyRogues(UnlawfulFaction, LibertySecondFleet, BaseLiberty, LibertyPirateEquip, Faction):
+class LibertyPirate(UnlawfulFaction, LibertyPirateMainFleet, BaseLiberty, LibertyPirateEquip, Faction):
     CODE = 'lx_grp'
-    WEAPON = gun.LibertyRoguegun
+    WEAPON = gun.LibertyPirategun
     GUEST_APPEARANCE = bodyparts.PIRATE
-    RU_NAME = MS('Разбойники Л+иберти', "Liberty Rogues")
-    RU_NAME_FULL = MS('Разбойники Л+иберти', "Liberty Rogues")
-    RU_INFO = MS(RU.LX, EN.LX)
+    RU_NAME = MS('Д+икси', "Dixie")
+    RU_NAME_FULL = MS('Конфедеративные мятежники', "Confederate rebels")
+    RU_INFO = MS(RU.L_PI, EN.L_PI)
     MC_COSTUME = 'mc_rebel'
     IS_PIRATE = True
     COMM_TEMPLATE = COMM_HISPANIA

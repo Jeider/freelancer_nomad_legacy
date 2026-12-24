@@ -12,10 +12,6 @@ HOW_TO_HACK = ('\\n\\n'
                'Find maximal color and destroy all blocks of such color. Access to base will be granted after '
                'collecting the dropped key.')
 
-ROID_MINER = ('In order to access to roid miner, you need to find key in one of the nearest asteroids. '
-              'Correct asteroid will be marked by green color and sound of your interface. Attack and check '
-              'asteroids, find correct asteroid, destroy it, get the key and access to roid miner will be granted')
-
 GAS_MINING_GUNS = (
     'Not all your guns can liquify the gas. Looks at description of your guns. Some guns marked as effective for '
     'liquefaction job. You need a lot of time to liquify the gas without such guns. Recommended to have at least one '
@@ -28,27 +24,20 @@ DEBRIS_MISSILES = (
     'Hint: all missiles, mines and torpedoes (including cheap) have big efficiency with mining of static debris.'
 )
 
-GAS_MINER_OLD = ('In order to access to this gas miner you need to find key on of the nearest ice '
-                 'asteroids. You need to destroy segments of ice asteroids and get free gas puffs. Next you must '
-                 'liquefy the gas by your guns. Each successful liquefaction of gas will appear correct asteroid. It '
-                 'will be marked by color and sound of your interface. Liquify all gas inside correct asteroid, collect '
-                 'dropped key and access to gas miner will be granted'
-                 '\\n\\n' + GAS_MINING_GUNS +
+ROID_MINER = ('In order to access to roid miner, you need to find key in one of the nearest asteroids. '
+              'Correct asteroid will be marked by green color and sound of your interface. Attack and check '
+              'asteroids, find correct asteroid, destroy it, get the key and access to roid miner will be granted'
                  '\\n\\n' + AST_MISSILES)
-
-ASTEROID_ICE = ('In order to access to this abandoned research base you need to find key on of the nearest ice '
-                'asteroids. You need to destroy segments of ice asteroids and get free gas puffs. Next you must '
-                'liquefy the gas by your guns. Each successful liquefaction of gas will appear correct asteroid. It '
-                'will be marked by color and sound of your interface. Liquify all gas inside correct asteroid, collect '
-                'dropped key and access to base will be granted'
-                '\\n\\n' + GAS_MINING_GUNS +
-                '\\n\\n' + AST_MISSILES)
 
 ASTEROID_ROCK = ('In order to get access to abandoned research base you need to find the key in one of the nearest '
                  'asteroids. Correct asteroid will be marked by green color and sound of your interface. '
                  'Attack and check asteroids, find correct asteroid, destroy it, get the key and then gain access '
                  'to the base '
                  '\\n\\n' + AST_MISSILES)
+
+GAS_MINER_OLD = ROID_MINER
+
+ASTEROID_ICE = ASTEROID_ROCK
 
 DEBRIS_MANUFACTORING = ('In order to get access to this smelter you should attack debris box racks. '
                         'Destroy the boxes until you get the access key. '
@@ -82,10 +71,11 @@ HACKABLE_SOLAR_PLANT = ('In order to get access to this power plant, you should 
                         'dock to the base after successful hack.'
                         '' + HOW_TO_HACK)
 
-SOLAR_PLANT = ('In order to get access to this power plant, you should collect the key from one of the ship '
-               'wrecks placed near this base. Use your interface to easily find correct ship: access key is '
-               'a blue mounted component on the ship. Switch targets and look at visual projection of wreck. '
-               'Attack correct fighter with your guns, collect the key and gain access.')
+SOLAR_PLANT = ('To get the key to the solar plant, you must find the correct single generator located near the base and start it. Use '
+               'the magnetic mode of your tractor beam, which is unlocked through special equipment, to turn the generator’s central rod. '
+               'If the generator shows a green light signal, then it is the correct one. Use the magnet to move the batteries into the correct generator '
+               'and fill all 3 battery slots in the generator. After that, turn the generator’s central rod once more. If successful, you will get a yellow light signal, and the key will drop nearby. '
+               'Pick up the key to unlock access to the solar plant.')
 
 STATION_RUINS = 'You can find hackable docking points near this ruins.'
 

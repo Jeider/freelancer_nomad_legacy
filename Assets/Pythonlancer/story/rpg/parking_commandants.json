@@ -374,7 +374,7 @@
     {
       "base": "li_for_08_base",
       "system": "li_for",
-      "faction": "lx_grp",
+      "faction": "pi_grp_li",
       "name_ru": "База Монтгомери",
       "name_en": "Montgomery Base",
       "locked": false,
