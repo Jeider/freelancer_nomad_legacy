@@ -1,0 +1,1 @@
+This is a base release with mission 6 still broken. If you don’t have your own saves, you can use the save files from DEV_saves. Just launch the game, put them into SAVE/Accts/SinglePlayer, and restart the game.

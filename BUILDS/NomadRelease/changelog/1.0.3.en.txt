@@ -1,0 +1,1 @@
+Fixed mission 6, should work. Added animations of exteriors of nebulae, a lot of edits on the radar. The audio is aligned. I remind you that if you want to just try trading, then use the slave saves in the DEV_saves and throw them in the SAVE/Accts/SinglePlayer.
