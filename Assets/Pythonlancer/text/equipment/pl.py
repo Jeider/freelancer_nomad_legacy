@@ -394,5 +394,5 @@ DEVICES = {
 }
 
 CLOAK_INFO_1 = 'Zapewnia statkowi długotrwałą niewidzialność.'
-CLOAK_INFO_2 = 'Montaż wyłącznie w gnieździe wyrzutni wabików.'
-CLOAK_INFO_3 = 'Aby przełączyć kamuflaż, użyj drugiego skrótu polecenia „Promień ściągający (wszystko) / Kamuflaż”. Skrót musi zawierać klawisz Ctrl.'
+CLOAK_INFO_2 = "Montaż w gnieździe wyposażenia specjalnego."
+CLOAK_INFO_3 = "Kliknij ikonę maskowania w menu wyposażenia specjalnego, aby włączyć lub wyłączyć urządzenie."

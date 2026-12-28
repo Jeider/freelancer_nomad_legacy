@@ -22,3 +22,11 @@ class RpgAvalonParkingOfficer(Actor):
     STEOS_SPEED = 1
     COMM_APPEARANCE = 'br_captain_head, br_male_elite_body'
     # Own reference: Assets/VOICE_SOURCE_EN/RpgAvalonParkingOfficer.wav.
+
+
+class RpgFreeportBroker(Actor):
+    NAME = 'rpg_freeport_broker'
+    TYPE = ACTOR_MALE
+    RU_NAME = MS('Посредник', 'Broker')
+    VOICE_DELIVERY = NEUTRAL
+    STEOS_SPEED = 1

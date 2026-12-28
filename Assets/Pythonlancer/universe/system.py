@@ -358,7 +358,9 @@ distance = {tlr_distance}
         return self.trade_connections_db[item_class.__name__]
 
     def add_mineable(self, item):
-        self.mineable.append(item(self))
+        mineable = item(self)
+        self.mineable.append(mineable)
+        self.dynamic_zones.extend(mineable.get_dynamic_zones())
 
     def add_static_zone(self, item):
         zone = item(self)

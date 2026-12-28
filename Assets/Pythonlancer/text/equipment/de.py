@@ -394,5 +394,5 @@ DEVICES = {
 }
 
 CLOAK_INFO_1 = 'Hält Ihr Schiff für längere Zeit unsichtbar.'
-CLOAK_INFO_2 = 'Nur am Platz für den Täuschkörperwerfer montierbar.'
-CLOAK_INFO_3 = 'Verwenden Sie zum Umschalten der Tarnung die zweite Tastenbelegung für „Traktorstrahl (alle) / Tarnung“. Die Kombination muss Ctrl enthalten.'
+CLOAK_INFO_2 = "Wird in einem Platz für Spezialausrüstung installiert."
+CLOAK_INFO_3 = "Klicke zum Ein- oder Ausschalten auf das Tarnsymbol unter Spezialausrüstung."

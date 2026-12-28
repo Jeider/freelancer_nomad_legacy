@@ -38,24 +38,24 @@
         "minimum": 0,
         "strict": true
       },
-      "first_greeting": "rm0216_frag0043",
+      "first_greeting": "rm0216_frag0049",
       "rotation": "shuffle_bag_no_immediate_repeat",
       "escape_during_speech": "skip_current_fragment"
     },
     "fragments": [
       {
-        "id": "rm0216_frag0043",
+        "id": "rm0216_frag0049",
         "role": "vendor",
         "pool": "greeting",
-        "ru": "Привет, Трент. Есть работа по перевозке грузов. Хочешь взять рейс или сначала рассказать, как всё устроено?",
-        "en": "Hi, Trent. I've got freight jobs available. Want a run, or should I show you how it works first?"
+        "ru": "Привет, Трент. Оформим торговую лицензию? Или хочешь сперва узнать, как у нас работают перевозчики?",
+        "en": "Hello, Trent. Here for a trade license? Or would you like to hear how the freight business works first?"
       },
       {
-        "id": "rm0216_frag0048",
+        "id": "rm0216_frag0050",
         "role": "vendor",
         "pool": "issued",
-        "ru": "Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны. Нажми «Выбор транспорта».",
-        "en": "Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left. Click Select transport."
+        "ru": "Лицензия твоя. Подлети к терминалу А на восемьсот метров или ближе. Выбери его, нажми «Связь», потом «Выбор транспорта». Заказ возьмёшь там же.",
+        "en": "Your license is ready. Get within eight hundred metres of terminal A. Target it, click Hail, then Select transport. Pick up a contract there too."
       },
       {
         "id": "rm0216_frag0004",
@@ -170,18 +170,18 @@
         "en": "What else would you like to know, Trent?"
       },
       {
-        "id": "rm0216_frag0021",
+        "id": "rm0216_frag0051",
         "role": "vendor",
         "pool": "busy",
-        "ru": "У тебя уже есть задание. Могу подсказать, как вызвать терминал или перегрузить контейнеры.",
-        "en": "You've already got an assignment. I can still explain how to hail a terminal or move containers."
+        "ru": "Ты уже занят другим заданием. Закончишь с ним, заходи за лицензией. Пока могу ответить на вопросы.",
+        "en": "You already have another assignment. Come back for a license when you’re done. I can still answer your questions."
       },
       {
-        "id": "rm0216_frag0046",
+        "id": "rm0216_frag0052",
         "role": "vendor",
         "pool": "failed",
-        "ru": "Сейчас выдать транспорт не получится. Загляни позже. Остались вопросы по работе с грузом?",
-        "en": "I can't get you a transport right now. Come back later. Any questions about handling freight?"
+        "ru": "Не удалось оформить лицензию. Попробуй позже. Если хочешь, пока расскажу про рейсы.",
+        "en": "I couldn’t issue the license. Try again later. In the meantime, I can explain how the runs work."
       },
       {
         "id": "rm0216_frag0023",
@@ -191,11 +191,11 @@
         "en": "Safe travels, Trent."
       },
       {
-        "id": "rm0216_frag0047",
+        "id": "rm0216_frag0071",
         "role": "player",
         "pool": "ask_missions",
-        "ru": "Хочу получить миссии",
-        "en": "I'd like to take on a job."
+        "ru": "Мне нужна торговая лицензия.",
+        "en": "I’d like a trade license."
       },
       {
         "id": "rm0216_frag0026",
@@ -315,6 +315,251 @@
         "pool": "ask_leave",
         "ru": "Спасибо, до встречи.",
         "en": "Thanks. See you around."
+      },
+      {
+        "id": "rm0216_frag0086",
+        "role": "vendor",
+        "pool": "poor_rating",
+        "ru": "Пока не могу выдать тебе лицензию, Трент. Рейтинг низковат. Открой «Торговлю» в статусе и посмотри, какие штрафы можно возместить.",
+        "en": "I can’t issue you a license yet, Trent. Your rating’s too low. Check the Trade tab in your status panel for fines you can settle."
+      },
+      {
+        "id": "rm0216_frag0054",
+        "role": "vendor",
+        "pool": "licensed",
+        "ru": "У тебя уже есть лицензия. Лети к отмеченному терминалу. По связи выбери транспорт, затем открой «Грузовые контракты».",
+        "en": "You already have a license. Fly to the marked terminal. Hail it, choose a transport, then open Cargo contracts."
+      },
+      {
+        "id": "rm0216_frag0055",
+        "role": "vendor",
+        "pool": "running",
+        "ru": "Ты уже в рейсе. Открой вкладку «Рейс» рядом с дневником и сверь маршрут. За следующей лицензией приходи после расчёта.",
+        "en": "You’re already on a run. Check the route on the Freight tab beside the diary. Come back for your next license once you’ve been paid."
+      },
+      {
+        "id": "rm0216_frag0056",
+        "role": "vendor",
+        "pool": "outstanding",
+        "ru": "Лицензия оформлена. За тобой ещё числится транспорт. Посмотри, где он, во вкладке «Торговля». Можешь сдать его у терминала или взять на нём рейс.",
+        "en": "License issued. You still have a transport out. Check its location under Trade. You can return it at a terminal or take a job with it."
+      },
+      {
+        "id": "rm0216_frag0057",
+        "role": "vendor",
+        "pool": "career",
+        "ru": "Я выдаю лицензию на рейс. Транспорт и заказ выбираешь у терминала. Для лицензии важен торговый рейтинг, а выбор машин зависит от класса.",
+        "en": "I issue your license for a run. You pick a transport and a job at the terminal. Your trade rating determines eligibility. Your class determines what you can fly."
+      },
+      {
+        "id": "rm0216_frag0058",
+        "role": "vendor",
+        "pool": "rating",
+        "ru": "В статусе открой «Торговлю». Там увидишь свой рейтинг и порог для лицензии. За каждый рейс без нарушений получаешь одинаковую прибавку к рейтингу.",
+        "en": "Open Trade in your status panel to see your rating and the license threshold. Every clean run earns the same increase in your rating."
+      },
+      {
+        "id": "rm0216_frag0059",
+        "role": "vendor",
+        "pool": "grade",
+        "ru": "За целый груз в завершённом рейсе получаешь опыт. Чем выше класс, тем вместительнее транспорт и больше выбор рейсов. Штрафы опыт не отнимают.",
+        "en": "You earn experience for intact cargo on completed runs. Higher classes unlock bigger transports and more jobs. Fines won’t cost you experience."
+      },
+      {
+        "id": "rm0216_frag0060",
+        "role": "vendor",
+        "pool": "terms",
+        "ru": "До старта сверь маршрут и награду. После подтверждения пойдёт время. Следи за сроком и береги груз. В конце не забудь сдать транспорт.",
+        "en": "Check the route and pay first. The clock starts when you confirm. Watch the deadline, take care of the cargo and remember to return the transport."
+      },
+      {
+        "id": "rm0216_frag0061",
+        "role": "vendor",
+        "pool": "payment",
+        "ru": "Половину награды делим на все контейнеры, включая догрузки. За каждый принятый контейнер сразу получаешь его долю. Вторую половину платим за финиш.",
+        "en": "We divide half the reward among all containers, including later pickups. You get each share on delivery. The other half is paid when you finish the run."
+      },
+      {
+        "id": "rm0216_frag0062",
+        "role": "vendor",
+        "pool": "penalties",
+        "ru": "Нарушения портят торговый рейтинг и отношения с выдавшей лицензию фракцией. Штрафы из оплаты за рейс не вычитаем. Возмещать их или нет, решаешь сам.",
+        "en": "Violations hurt your trade rating and your standing with the faction that issued the license. We don’t deduct fines from your pay. Settling them is up to you."
+      },
+      {
+        "id": "rm0216_frag0063",
+        "role": "vendor",
+        "pool": "return",
+        "ru": "Когда нет активного заказа, подведи весь пустой состав к торговому терминалу. Нажми «Связь», потом «Сдать транспорт». Просто выйти из кабины мало.",
+        "en": "With no active job, bring the entire empty transport or train to a trade terminal. Hail it and select Return transport. Leaving the cockpit isn’t enough."
+      },
+      {
+        "id": "rm0216_frag0064",
+        "role": "vendor",
+        "pool": "replace",
+        "ru": "По связи с терминалом можно вызвать транспорт даже без рейса. Если старый не сдан, увидишь штраф и потери груза. Подтвердишь замену, старый спишут.",
+        "en": "Hail a terminal to call a transport even between runs. If one is still out, check the penalty and cargo losses. Confirming writes off the old one."
+      },
+      {
+        "id": "rm0216_frag0065",
+        "role": "vendor",
+        "pool": "abandon",
+        "ru": "Через два игровых часа без работы с транспортом его спишут и выпишут крупный штраф. Считают от последнего использования, даже если рейс уже оплачен.",
+        "en": "After two hours of game time without use, your transport is written off and you get a heavy fine. Time runs from the last use, even after you’ve been paid."
+      },
+      {
+        "id": "rm0216_frag0066",
+        "role": "vendor",
+        "pool": "fines",
+        "ru": "В разделе «Торговля» выбери штраф. Перед оплатой увидишь, сколько очков вернётся. Возместить можно до половины потери. Отношения с фракцией это не исправит.",
+        "en": "Select a fine under Trade to see how many points you’ll recover before you pay. You can get back up to half the loss. Faction standing won’t change."
+      },
+      {
+        "id": "rm0216_frag0091",
+        "role": "vendor",
+        "pool": "broker",
+        "ru": "Загляни в бар на фрипорте. Спроси там посредника. Если рейтинг ниже нормы, за деньги он за тебя поручится. Только моего имени не называй.",
+        "en": "Try a freeport bar. Ask for the broker. If your trade rating’s below normal, he’ll put in a good word for a price. Keep my name out of it."
+      },
+      {
+        "id": "rm0216_frag0068",
+        "role": "vendor",
+        "pool": "deadline",
+        "ru": "За опоздание, час простоя или отказ от заказа штрафуют один раз за рейс. Если опоздал, всё равно довези груз. За него заплатят.",
+        "en": "Being late, leaving a job idle for an hour or cancelling it incur a single penalty per run. If you’re late, deliver the cargo anyway. You’ll still get paid."
+      },
+      {
+        "id": "rm0216_frag0069",
+        "role": "vendor",
+        "pool": "damage",
+        "ru": "За порчу и потерю груза штрафуют. Если потерял повреждённый контейнер, засчитают только потерю. За несданный груз аванса не будет.",
+        "en": "Damage and loss carry penalties. Lose a damaged container and only the loss counts. You don’t earn an advance for cargo you never deliver."
+      },
+      {
+        "id": "rm0216_frag0070",
+        "role": "vendor",
+        "pool": "route",
+        "ru": "Открой вкладку «Рейс» рядом с дневником. Там маршрут, партии груза и расчёт. В полёте ориентируйся на ближайшую цель.",
+        "en": "Open the Freight tab beside the diary. You’ll find the route, cargo batches and pay there. In flight, follow the current objective."
+      },
+      {
+        "id": "rm0216_frag0072",
+        "role": "player",
+        "pool": "ask_career",
+        "ru": "Как у вас всё устроено?",
+        "en": "How does the freight business work?"
+      },
+      {
+        "id": "rm0216_frag0073",
+        "role": "player",
+        "pool": "ask_rating",
+        "ru": "Как поднять торговый рейтинг?",
+        "en": "How do I raise my trade rating?"
+      },
+      {
+        "id": "rm0216_frag0074",
+        "role": "player",
+        "pool": "ask_grade",
+        "ru": "От чего зависит мой торговый класс?",
+        "en": "What determines my trade class?"
+      },
+      {
+        "id": "rm0216_frag0075",
+        "role": "player",
+        "pool": "ask_terms",
+        "ru": "Что нужно знать перед рейсом?",
+        "en": "What should I know before taking a job?"
+      },
+      {
+        "id": "rm0216_frag0076",
+        "role": "player",
+        "pool": "ask_payment",
+        "ru": "Когда мне заплатят?",
+        "en": "When do I get paid?"
+      },
+      {
+        "id": "rm0216_frag0077",
+        "role": "player",
+        "pool": "ask_penalties",
+        "ru": "За что меня могут оштрафовать?",
+        "en": "What can I get fined for?"
+      },
+      {
+        "id": "rm0216_frag0078",
+        "role": "player",
+        "pool": "ask_return",
+        "ru": "Как вернуть транспорт?",
+        "en": "How do I return a transport?"
+      },
+      {
+        "id": "rm0216_frag0079",
+        "role": "player",
+        "pool": "ask_replace",
+        "ru": "А если мне нужен другой транспорт?",
+        "en": "What if I need another transport?"
+      },
+      {
+        "id": "rm0216_frag0080",
+        "role": "player",
+        "pool": "ask_abandon",
+        "ru": "А если я оставлю транспорт и улечу?",
+        "en": "What if I leave the transport behind?"
+      },
+      {
+        "id": "rm0216_frag0081",
+        "role": "player",
+        "pool": "ask_fines",
+        "ru": "Что даст оплата штрафа?",
+        "en": "What happens if I pay a fine?"
+      },
+      {
+        "id": "rm0216_frag0087",
+        "role": "player",
+        "pool": "ask_broker",
+        "ru": "А если этого мало?",
+        "en": "And if that’s not enough?"
+      },
+      {
+        "id": "rm0216_frag0083",
+        "role": "player",
+        "pool": "ask_deadline",
+        "ru": "А если я не уложусь в срок?",
+        "en": "What if I miss the deadline?"
+      },
+      {
+        "id": "rm0216_frag0084",
+        "role": "player",
+        "pool": "ask_damage",
+        "ru": "А если я поврежу или потеряю груз?",
+        "en": "What if I damage or lose cargo?"
+      },
+      {
+        "id": "rm0216_frag0085",
+        "role": "player",
+        "pool": "ask_route",
+        "ru": "Где посмотреть весь маршрут?",
+        "en": "Where can I see the entire route?"
+      },
+      {
+        "id": "rm0216_frag0088",
+        "role": "vendor",
+        "pool": "no_advice",
+        "ru": "Я выдаю лицензии, Трент. Всё, что я мог тебе посоветовать, я уже сказал.",
+        "en": "I issue licenses, Trent. I’ve given you all the advice I can."
+      },
+      {
+        "id": "rm0216_frag0089",
+        "role": "vendor",
+        "pool": "discretion",
+        "ru": "Ладно, Трент, тебе я скажу. Только мы с тобой этого разговора не вели. Договорились?",
+        "en": "Well… I suppose I can trust you. But you and I never had this conversation. Understood?"
+      },
+      {
+        "id": "rm0216_frag0090",
+        "role": "player",
+        "pool": "ask_discreetly",
+        "ru": "Договорились. Я слушаю.",
+        "en": "Understood. I’m listening."
       }
     ],
     "nodes": {
@@ -416,32 +661,134 @@
       "farewell": {
         "pool": "farewell",
         "terminal": true
+      },
+      "career": {
+        "pool": "career",
+        "choices": "career",
+        "escape": "resume"
+      },
+      "rating": {
+        "pool": "rating",
+        "choices": "rating",
+        "escape": "resume"
+      },
+      "grade": {
+        "pool": "grade",
+        "choices": "grade",
+        "escape": "resume"
+      },
+      "terms": {
+        "pool": "terms",
+        "choices": "terms",
+        "escape": "resume"
+      },
+      "payment": {
+        "pool": "payment",
+        "choices": "payment",
+        "escape": "resume"
+      },
+      "penalties": {
+        "pool": "penalties",
+        "choices": "penalties",
+        "escape": "resume"
+      },
+      "return": {
+        "pool": "return",
+        "choices": "return",
+        "escape": "resume"
+      },
+      "replace": {
+        "pool": "replace",
+        "choices": "replace",
+        "escape": "resume"
+      },
+      "abandon": {
+        "pool": "abandon",
+        "choices": "abandon",
+        "escape": "resume"
+      },
+      "fines": {
+        "pool": "fines",
+        "choices": "fines",
+        "escape": "resume"
+      },
+      "broker": {
+        "pool": "broker",
+        "choices": "broker",
+        "escape": "resume"
+      },
+      "deadline": {
+        "pool": "deadline",
+        "choices": "deadline",
+        "escape": "resume"
+      },
+      "damage": {
+        "pool": "damage",
+        "choices": "damage",
+        "escape": "resume"
+      },
+      "route": {
+        "pool": "route",
+        "choices": "route",
+        "escape": "resume"
+      },
+      "poor_rating": {
+        "pool": "poor_rating",
+        "text_ru": "Торговый рейтинг {rating}. Для лицензии нужно {required}. Открой «Торговлю» в статусе и посмотри, какие штрафы можно возместить.",
+        "text_en": "Your trade rating is {rating}. You need {required} for a license. Check the Trade tab in your status panel for fines you can settle.",
+        "choices": "poor_rating",
+        "escape": "resume"
+      },
+      "licensed": {
+        "pool": "licensed",
+        "choices": "licensed",
+        "escape": "resume"
+      },
+      "running": {
+        "pool": "running",
+        "choices": "running",
+        "escape": "resume"
+      },
+      "outstanding": {
+        "pool": "outstanding",
+        "choices": "outstanding",
+        "escape": "resume"
+      },
+      "no_advice": {
+        "pool": "no_advice",
+        "choices": "no_advice",
+        "escape": "resume"
+      },
+      "discretion": {
+        "pool": "discretion",
+        "choices": "discretion",
+        "escape": "resume"
       }
     },
     "choice_sets": {
       "main": [
         "missions",
+        "career",
         "hail",
-        "magnet",
         "leave"
       ],
       "help": [
+        "career",
         "hail",
         "magnet",
-        "delivery",
         "leave"
       ],
       "terminal": [
         "contracts",
         "pickup",
-        "delivery",
+        "return",
         "back"
       ],
       "orders": [
         "pickup",
-        "hail",
-        "back",
-        "leave"
+        "route",
+        "terms",
+        "back"
       ],
       "collection": [
         "magnet",
@@ -499,9 +846,9 @@
       ],
       "handoff": [
         "backhaul",
-        "hail",
-        "back",
-        "leave"
+        "return",
+        "route",
+        "back"
       ],
       "problems": [
         "hail",
@@ -512,21 +859,141 @@
       "issued": [
         "contracts",
         "magnet",
+        "return",
+        "leave"
+      ],
+      "poor_rating": [
+        "fines",
+        "rating",
+        "leave"
+      ],
+      "licensed": [
+        "contracts",
+        "hail",
+        "replace",
+        "leave"
+      ],
+      "running": [
+        "route",
         "delivery",
+        "replace",
+        "leave"
+      ],
+      "outstanding": [
+        "contracts",
+        "return",
+        "replace",
+        "leave"
+      ],
+      "career": [
+        "rating",
+        "grade",
+        "terms",
+        "back"
+      ],
+      "rating": [
+        "fines",
+        "grade",
+        "back"
+      ],
+      "grade": [
+        "contracts",
+        "rating",
+        "terms",
+        "back"
+      ],
+      "terms": [
+        "payment",
+        "penalties",
+        "return",
+        "back"
+      ],
+      "payment": [
+        "route",
+        "penalties",
+        "damage",
+        "back"
+      ],
+      "penalties": [
+        "deadline",
+        "damage",
+        "fines",
+        "back"
+      ],
+      "return": [
+        "replace",
+        "abandon",
+        "disembark",
+        "back"
+      ],
+      "replace": [
+        "return",
+        "abandon",
+        "penalties",
+        "back"
+      ],
+      "abandon": [
+        "return",
+        "deadline",
+        "fines",
+        "back"
+      ],
+      "fines": [
+        "rating",
+        "penalties",
+        "broker",
+        "back"
+      ],
+      "broker": [
+        "fines",
+        "rating",
+        "back",
+        "leave"
+      ],
+      "deadline": [
+        "route",
+        "abandon",
+        "penalties",
+        "back"
+      ],
+      "damage": [
+        "payment",
+        "fines",
+        "penalties",
+        "back"
+      ],
+      "route": [
+        "delivery",
+        "payment",
+        "terms",
+        "back"
+      ],
+      "no_advice": [
+        "rating",
+        "back",
+        "leave"
+      ],
+      "discretion": [
+        "discreetly",
+        "back",
         "leave"
       ]
     },
     "choices": {
       "missions": {
         "pool": "ask_missions",
-        "ru": "Хочу получить миссии",
-        "en": "I'd like to take on a job.",
+        "ru": "Мне нужна торговая лицензия.",
+        "en": "I’d like a trade license.",
         "action": "start_train_courier",
         "first_wagons": 0,
         "outcomes": {
           "started": "issued",
           "busy": "busy",
-          "failed": "failed"
+          "failed": "failed",
+          "poor_rating": "poor_rating",
+          "licensed": "licensed",
+          "running": "running",
+          "outstanding": "outstanding"
         }
       },
       "hail": {
@@ -630,37 +1097,135 @@
         "ru": "Спасибо, до встречи.",
         "en": "Thanks. See you around.",
         "goto": "farewell"
+      },
+      "career": {
+        "pool": "ask_career",
+        "ru": "Как у вас всё устроено?",
+        "en": "How does the freight business work?",
+        "goto": "career"
+      },
+      "rating": {
+        "pool": "ask_rating",
+        "ru": "Как поднять торговый рейтинг?",
+        "en": "How do I raise my trade rating?",
+        "goto": "rating"
+      },
+      "grade": {
+        "pool": "ask_grade",
+        "ru": "От чего зависит мой торговый класс?",
+        "en": "What determines my trade class?",
+        "goto": "grade"
+      },
+      "terms": {
+        "pool": "ask_terms",
+        "ru": "Что нужно знать перед рейсом?",
+        "en": "What should I know before taking a job?",
+        "goto": "terms"
+      },
+      "payment": {
+        "pool": "ask_payment",
+        "ru": "Когда мне заплатят?",
+        "en": "When do I get paid?",
+        "goto": "payment"
+      },
+      "penalties": {
+        "pool": "ask_penalties",
+        "ru": "За что меня могут оштрафовать?",
+        "en": "What can I get fined for?",
+        "goto": "penalties"
+      },
+      "return": {
+        "pool": "ask_return",
+        "ru": "Как вернуть транспорт?",
+        "en": "How do I return a transport?",
+        "goto": "return"
+      },
+      "replace": {
+        "pool": "ask_replace",
+        "ru": "А если мне нужен другой транспорт?",
+        "en": "What if I need another transport?",
+        "goto": "replace"
+      },
+      "abandon": {
+        "pool": "ask_abandon",
+        "ru": "А если я оставлю транспорт и улечу?",
+        "en": "What if I leave the transport behind?",
+        "goto": "abandon"
+      },
+      "fines": {
+        "pool": "ask_fines",
+        "ru": "Что даст оплата штрафа?",
+        "en": "What happens if I pay a fine?",
+        "goto": "fines"
+      },
+      "broker": {
+        "pool": "ask_broker",
+        "ru": "А если этого мало?",
+        "en": "And if that’s not enough?",
+        "action": "ask_trade_advice",
+        "goto": "discretion",
+        "outcomes": {
+          "failed": "no_advice"
+        }
+      },
+      "deadline": {
+        "pool": "ask_deadline",
+        "ru": "А если я не уложусь в срок?",
+        "en": "What if I miss the deadline?",
+        "goto": "deadline"
+      },
+      "damage": {
+        "pool": "ask_damage",
+        "ru": "А если я поврежу или потеряю груз?",
+        "en": "What if I damage or lose cargo?",
+        "goto": "damage"
+      },
+      "route": {
+        "pool": "ask_route",
+        "ru": "Где посмотреть весь маршрут?",
+        "en": "Where can I see the entire route?",
+        "goto": "route"
+      },
+      "discreetly": {
+        "pool": "ask_discreetly",
+        "ru": "Договорились. Я слушаю.",
+        "en": "Understood. I’m listening.",
+        "action": "ask_trade_advice",
+        "goto": "broker",
+        "outcomes": {
+          "failed": "no_advice"
+        }
       }
     }
   },
   "fragments": [
     {
-      "id": "rm0216_frag0043",
+      "id": "rm0216_frag0049",
       "role": "vendor",
       "pool": "greeting",
-      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0043.thn",
-      "sha256": "53ab7371f26cea79dcac0e596c33ffeb54ba61813b7fb7568f3e8ba99e52a0cf",
-      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0043_l001_vendor.wav",
-      "audio_sha256": "c5669a22588cda273c937a8284ee4c8d3fed39fdb3f2d5541c1fc914c1fcbded",
-      "sound": "DX_rm0216_frag0043_l001_vendor_ru",
-      "speech_seconds": 5.846958333333333,
-      "scene_seconds": 7.296958333333333,
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0049.thn",
+      "sha256": "0a5fa7192f694a85e1e9a1e44c2d9a221cf8693281025420aff5b5799aa6ca16",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0049_l001_vendor.wav",
+      "audio_sha256": "4d7cbfcf1300b7ea609a10f0c47d8a0259f58e886729cf7b6d4b2e59c1e7cee0",
+      "sound": "DX_rm0216_frag0049_l001_vendor_ru",
+      "speech_seconds": 5.417625,
+      "scene_seconds": 6.867625,
       "facial_timing": "Character.facial(auto_lip=True)",
-      "text": "Привет, Трент. Есть работа по перевозке грузов. Хочешь взять рейс или сначала рассказать, как всё устроено?"
+      "text": "Привет, Трент. Оформим торговую лицензию? Или хочешь сперва узнать, как у нас работают перевозчики?"
     },
     {
-      "id": "rm0216_frag0048",
+      "id": "rm0216_frag0050",
       "role": "vendor",
       "pool": "issued",
-      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0048.thn",
-      "sha256": "7f967f053d0b43c41dde73f21b59dca27afaa30ca97a348e2c0f96fec9dc9c65",
-      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0048_l001_vendor.wav",
-      "audio_sha256": "d216837a821dbad678cbc6da73b94aaa0ec1b30df5ce1844b61dba19f3bddc53",
-      "sound": "DX_rm0216_frag0048_l001_vendor_ru",
-      "speech_seconds": 7.963666666666667,
-      "scene_seconds": 9.413666666666668,
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0050.thn",
+      "sha256": "18d1132e11aece418183270f458397a7e69d413c51a10abdec4744a9447055e8",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0050_l001_vendor.wav",
+      "audio_sha256": "d71c803e95b7f840641178fc8669fac8c5826c33b8efb6d28c9ccdbe8a421345",
+      "sound": "DX_rm0216_frag0050_l001_vendor_ru",
+      "speech_seconds": 7.609291666666667,
+      "scene_seconds": 9.059291666666667,
       "facial_timing": "Character.facial(auto_lip=True)",
-      "text": "Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны. Нажми «Выбор транспорта»."
+      "text": "Лицензия твоя. Подлети к терминалу А на восемьсот метров или ближе. Выбери его, нажми «Связь», потом «Выбор транспорта». Заказ возьмёшь там же."
     },
     {
       "id": "rm0216_frag0004",
@@ -887,32 +1452,32 @@
       "text": "Что ещё хочешь узнать, Трент?"
     },
     {
-      "id": "rm0216_frag0021",
+      "id": "rm0216_frag0051",
       "role": "vendor",
       "pool": "busy",
-      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0021.thn",
-      "sha256": "9877b96ca0915ea600771f97f6ab7330f4d28734cb9c3884286c052cb59d2e03",
-      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0021_l001_vendor.wav",
-      "audio_sha256": "c27057cc3db2a70ff8b5aece15b89f944e17f7e61278031c4a5227d574828888",
-      "sound": "DX_rm0216_frag0021_l001_vendor_ru",
-      "speech_seconds": 5.002291666666666,
-      "scene_seconds": 6.4522916666666665,
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0051.thn",
+      "sha256": "bcc1dda7297ab7af3b5f50812535ff5fbaa0d315c815a6228940a06fb659956b",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0051_l001_vendor.wav",
+      "audio_sha256": "ae217e5ac1c61b6c9d2471cda8cc23d596c3a410a6c122c4710ea4fbd7ae89d1",
+      "sound": "DX_rm0216_frag0051_l001_vendor_ru",
+      "speech_seconds": 5.287833333333333,
+      "scene_seconds": 6.737833333333334,
       "facial_timing": "Character.facial(auto_lip=True)",
-      "text": "У тебя уже есть задание. Могу подсказать, как вызвать терминал или перегрузить контейнеры."
+      "text": "Ты уже занят другим заданием. Закончишь с ним, заходи за лицензией. Пока могу ответить на вопросы."
     },
     {
-      "id": "rm0216_frag0046",
+      "id": "rm0216_frag0052",
       "role": "vendor",
       "pool": "failed",
-      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0046.thn",
-      "sha256": "b61b0c8bbb2d1730af4502b96fb63eaa2d240f31efc9ed1b7a8b91d9003ccd33",
-      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0046_l001_vendor.wav",
-      "audio_sha256": "fced72da69856b7cf710ea072f2c5989805708d205edb3a3ace281ad6b9dbced",
-      "sound": "DX_rm0216_frag0046_l001_vendor_ru",
-      "speech_seconds": 4.781833333333333,
-      "scene_seconds": 6.231833333333333,
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0052.thn",
+      "sha256": "ed0336811bf446428af0ebb98f71687e41d3b62628f469ff6001e4fe6873e9f1",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0052_l001_vendor.wav",
+      "audio_sha256": "e5b0a934677ededa770a32dd3dd35518b087e30c93750c30432bd39426b4ee8b",
+      "sound": "DX_rm0216_frag0052_l001_vendor_ru",
+      "speech_seconds": 4.529958333333333,
+      "scene_seconds": 5.979958333333333,
       "facial_timing": "Character.facial(auto_lip=True)",
-      "text": "Сейчас выдать транспорт не получится. Загляни позже. Остались вопросы по работе с грузом?"
+      "text": "Не удалось оформить лицензию. Попробуй позже. Если хочешь, пока расскажу про рейсы."
     },
     {
       "id": "rm0216_frag0023",
@@ -929,18 +1494,18 @@
       "text": "Удачного рейса, Трент."
     },
     {
-      "id": "rm0216_frag0047",
+      "id": "rm0216_frag0071",
       "role": "player",
       "pool": "ask_missions",
-      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0047.thn",
-      "sha256": "ef58b814c2cbf870bb2911d58389217325a2a5ab3ea97866c90d3ffd167a3061",
-      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0047_l001_player.wav",
-      "audio_sha256": "65e695274b0d8597c68c1a78924b19bc95c018089e4947c22ddeb751485c785a",
-      "sound": "DX_rm0216_frag0047_l001_player_ru",
-      "speech_seconds": 1.701125,
-      "scene_seconds": 3.151125,
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0071.thn",
+      "sha256": "971d8170157c5b5ee8b759b711076f1fd294d04082d40fb7de6dad2a7b6985de",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0071_l001_player.wav",
+      "audio_sha256": "f8f29b247b94c55b761a4dac319e4bfa84c68281e2e9ada867e4e0aee01bdc44",
+      "sound": "DX_rm0216_frag0071_l001_player_ru",
+      "speech_seconds": 2.148375,
+      "scene_seconds": 3.598375,
       "facial_timing": "Character.facial(auto_lip=True)",
-      "text": "Хочу получить миссии"
+      "text": "Мне нужна торговая лицензия."
     },
     {
       "id": "rm0216_frag0026",
@@ -1179,6 +1744,496 @@
       "scene_seconds": 2.9761249999999997,
       "facial_timing": "Character.facial(auto_lip=True)",
       "text": "Спасибо, до встречи."
+    },
+    {
+      "id": "rm0216_frag0086",
+      "role": "vendor",
+      "pool": "poor_rating",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0086.thn",
+      "sha256": "ac5b439f333d99c27d97077c22d478969560165d268bd3d7eda11693c2c0de70",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0086_l001_vendor.wav",
+      "audio_sha256": "60e4e3d8b1fbf8fa5b7ed061c007b2eeb9c6ffd5a7ebea89c2cb98e10a81359b",
+      "sound": "DX_rm0216_frag0086_l001_vendor_ru",
+      "speech_seconds": 6.851333333333334,
+      "scene_seconds": 8.301333333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Пока не могу выдать тебе лицензию, Трент. Рейтинг низковат. Открой «Торговлю» в статусе и посмотри, какие штрафы можно возместить."
+    },
+    {
+      "id": "rm0216_frag0054",
+      "role": "vendor",
+      "pool": "licensed",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0054.thn",
+      "sha256": "42905631d0a3dfcd0bc3844adf1791ea592e5a140db57cd3147a4c70ae9635d6",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0054_l001_vendor.wav",
+      "audio_sha256": "946dc664dd6585e482615cc6faa5fa7cf946974cb5f1209f9fcbe582bb2e1147",
+      "sound": "DX_rm0216_frag0054_l001_vendor_ru",
+      "speech_seconds": 6.324541666666667,
+      "scene_seconds": 7.774541666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "У тебя уже есть лицензия. Лети к отмеченному терминалу. По связи выбери транспорт, затем открой «Грузовые контракты»."
+    },
+    {
+      "id": "rm0216_frag0055",
+      "role": "vendor",
+      "pool": "running",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0055.thn",
+      "sha256": "5e0e050802164dff57c021504cc0680dd0d813dcfdac59e7fd16544ed138397a",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0055_l001_vendor.wav",
+      "audio_sha256": "4ef7cf7a0a3fd478d27c1e571f06d22adf494535c1621e3c316ec5672f6d21d9",
+      "sound": "DX_rm0216_frag0055_l001_vendor_ru",
+      "speech_seconds": 6.172416666666667,
+      "scene_seconds": 7.622416666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Ты уже в рейсе. Открой вкладку «Рейс» рядом с дневником и сверь маршрут. За следующей лицензией приходи после расчёта."
+    },
+    {
+      "id": "rm0216_frag0056",
+      "role": "vendor",
+      "pool": "outstanding",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0056.thn",
+      "sha256": "7e7f0bcd860060e5213bde07b884e2487b6698361eb844e0fb05e9aa45ca2b1e",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0056_l001_vendor.wav",
+      "audio_sha256": "72b4225a81daa038dc55de2f94b40201c785f972c9ad67ecfdf61d3ce3c1a3b9",
+      "sound": "DX_rm0216_frag0056_l001_vendor_ru",
+      "speech_seconds": 7.618541666666666,
+      "scene_seconds": 9.068541666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Лицензия оформлена. За тобой ещё числится транспорт. Посмотри, где он, во вкладке «Торговля». Можешь сдать его у терминала или взять на нём рейс."
+    },
+    {
+      "id": "rm0216_frag0057",
+      "role": "vendor",
+      "pool": "career",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0057.thn",
+      "sha256": "f97059aa04141bfa77df8251b65108f4b4e75d56ea01dfe85c3c08155846b231",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0057_l001_vendor.wav",
+      "audio_sha256": "ffa49feb7c27aa77cc249f62e7a8336a167048c7a1228050c766b075bf3ef6cc",
+      "sound": "DX_rm0216_frag0057_l001_vendor_ru",
+      "speech_seconds": 7.139166666666667,
+      "scene_seconds": 8.589166666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Я выдаю лицензию на рейс. Транспорт и заказ выбираешь у терминала. Для лицензии важен торговый рейтинг, а выбор машин зависит от класса."
+    },
+    {
+      "id": "rm0216_frag0058",
+      "role": "vendor",
+      "pool": "rating",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0058.thn",
+      "sha256": "9155e4353c575b3e5fbf04f3afc1572022c54c6cb5d0cc046bf4f43ca793cfbc",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0058_l001_vendor.wav",
+      "audio_sha256": "2d0bd294b618190878d0bb8084d1486e1e8d9b51d7b1483d0c3f7208941c7b7e",
+      "sound": "DX_rm0216_frag0058_l001_vendor_ru",
+      "speech_seconds": 7.954958333333333,
+      "scene_seconds": 9.404958333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "В статусе открой «Торговлю». Там увидишь свой рейтинг и порог для лицензии. За каждый рейс без нарушений получаешь одинаковую прибавку к рейтингу."
+    },
+    {
+      "id": "rm0216_frag0059",
+      "role": "vendor",
+      "pool": "grade",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0059.thn",
+      "sha256": "e9f3592ca835778ae64b92e20a3ffe96b464d7e77058b0a919b0e358d85f8653",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0059_l001_vendor.wav",
+      "audio_sha256": "e7d41b751f4fca96e7ce39be4e8f9bd357ea571dc46b7d30e8097d7e4becc434",
+      "sound": "DX_rm0216_frag0059_l001_vendor_ru",
+      "speech_seconds": 7.483291666666666,
+      "scene_seconds": 8.933291666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "За целый груз в завершённом рейсе получаешь опыт. Чем выше класс, тем вместительнее транспорт и больше выбор рейсов. Штрафы опыт не отнимают."
+    },
+    {
+      "id": "rm0216_frag0060",
+      "role": "vendor",
+      "pool": "terms",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0060.thn",
+      "sha256": "c93ad14e31e4f6900f96b278cfd3fb335863906c71e3a1921da0e55cbc6e6827",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0060_l001_vendor.wav",
+      "audio_sha256": "a4b8799e930f930472dd5333e45a5c354f0271bb59213f5ed075360cd7538b01",
+      "sound": "DX_rm0216_frag0060_l001_vendor_ru",
+      "speech_seconds": 7.1262083333333335,
+      "scene_seconds": 8.576208333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "До старта сверь маршрут и награду. После подтверждения пойдёт время. Следи за сроком и береги груз. В конце не забудь сдать транспорт."
+    },
+    {
+      "id": "rm0216_frag0061",
+      "role": "vendor",
+      "pool": "payment",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0061.thn",
+      "sha256": "df1f659aa50427201546f3d5e47fd94d5fce6c10a4ab284f40c4a57bd7624861",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0061_l001_vendor.wav",
+      "audio_sha256": "6c4ac3118401eb145f78e05fc26131a2db8d8b700172df0a1baeb1caeb11a232",
+      "sound": "DX_rm0216_frag0061_l001_vendor_ru",
+      "speech_seconds": 7.999708333333333,
+      "scene_seconds": 9.449708333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Половину награды делим на все контейнеры, включая догрузки. За каждый принятый контейнер сразу получаешь его долю. Вторую половину платим за финиш."
+    },
+    {
+      "id": "rm0216_frag0062",
+      "role": "vendor",
+      "pool": "penalties",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0062.thn",
+      "sha256": "e7ebe08b05c5f98f25f4e72d6b114b5b77cc6bd11bf14e7c9d6fe71e49961962",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0062_l001_vendor.wav",
+      "audio_sha256": "889b17c74aaac91f89c5aada9beca468a0bd9fb9fd230ee2dd12aa1c3d7232ed",
+      "sound": "DX_rm0216_frag0062_l001_vendor_ru",
+      "speech_seconds": 7.967708333333333,
+      "scene_seconds": 9.417708333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Нарушения портят торговый рейтинг и отношения с выдавшей лицензию фракцией. Штрафы из оплаты за рейс не вычитаем. Возмещать их или нет, решаешь сам."
+    },
+    {
+      "id": "rm0216_frag0063",
+      "role": "vendor",
+      "pool": "return",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0063.thn",
+      "sha256": "7c7d354da9453321ed173d193c233516d7e925f6b91711f6c2b5576ded419632",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0063_l001_vendor.wav",
+      "audio_sha256": "fc59733075a6f3c90c0aa9fca023be8d2d4cccf31f07203b19d27f5efe5de349",
+      "sound": "DX_rm0216_frag0063_l001_vendor_ru",
+      "speech_seconds": 7.856208333333333,
+      "scene_seconds": 9.306208333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Когда нет активного заказа, подведи весь пустой состав к торговому терминалу. Нажми «Связь», потом «Сдать транспорт». Просто выйти из кабины мало."
+    },
+    {
+      "id": "rm0216_frag0064",
+      "role": "vendor",
+      "pool": "replace",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0064.thn",
+      "sha256": "3b398cf99e3cd29509f406ab052647dd406b9686ca544fa4ed27b846b0c4344c",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0064_l001_vendor.wav",
+      "audio_sha256": "4f0298c5832217ee45f10c7aa8977ebcf6b771323753aec2d8f43f8714b30eb7",
+      "sound": "DX_rm0216_frag0064_l001_vendor_ru",
+      "speech_seconds": 7.791125,
+      "scene_seconds": 9.241125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "По связи с терминалом можно вызвать транспорт даже без рейса. Если старый не сдан, увидишь штраф и потери груза. Подтвердишь замену, старый спишут."
+    },
+    {
+      "id": "rm0216_frag0065",
+      "role": "vendor",
+      "pool": "abandon",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0065.thn",
+      "sha256": "1b9919f5d637d7e44ecef0e52051f0f7fb984448fe6f277d2b0b5e2a44ffb736",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0065_l001_vendor.wav",
+      "audio_sha256": "4b149bc49d23de3a92fb57b0523df33ac9011905d81ba840ec40974a0d3b6988",
+      "sound": "DX_rm0216_frag0065_l001_vendor_ru",
+      "speech_seconds": 8.0055,
+      "scene_seconds": 9.4555,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Через два игровых часа без работы с транспортом его спишут и выпишут крупный штраф. Считают от последнего использования, даже если рейс уже оплачен."
+    },
+    {
+      "id": "rm0216_frag0066",
+      "role": "vendor",
+      "pool": "fines",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0066.thn",
+      "sha256": "713a88c8a7a9e82cec9460d861dd06b3f49a54d05b63d0b880b591b5f79db28d",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0066_l001_vendor.wav",
+      "audio_sha256": "52a846027e677e7f9a6be0ba769c97a1102c116bc9e88d9675c681d8888626cc",
+      "sound": "DX_rm0216_frag0066_l001_vendor_ru",
+      "speech_seconds": 8.371833333333333,
+      "scene_seconds": 9.821833333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "В разделе «Торговля» выбери штраф. Перед оплатой увидишь, сколько очков вернётся. Возместить можно до половины потери. Отношения с фракцией это не исправит."
+    },
+    {
+      "id": "rm0216_frag0091",
+      "role": "vendor",
+      "pool": "broker",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0091.thn",
+      "sha256": "c6ada2e5e9ee8acce85d29b009176fed076cf4b633c8a1f48248626609883528",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0091_l001_vendor.wav",
+      "audio_sha256": "bfebb6340b6cdeb29c7d435333e28d57d4031d875c76aebc4a5963a01af7ac02",
+      "sound": "DX_rm0216_frag0091_l001_vendor_ru",
+      "speech_seconds": 7.2484166666666665,
+      "scene_seconds": 8.698416666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Загляни в бар на фрипорте. Спроси там посредника. Если рейтинг ниже нормы, за деньги он за тебя поручится. Только моего имени не называй."
+    },
+    {
+      "id": "rm0216_frag0068",
+      "role": "vendor",
+      "pool": "deadline",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0068.thn",
+      "sha256": "d5fb6911e289077687b2f6b94ddcfdbac74c286825ee6772ee24c7f4e9c355bd",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0068_l001_vendor.wav",
+      "audio_sha256": "7f0ddfba3dea99b1a15860717c765146da61c6e5510fe34761cf9c0c21d8bf47",
+      "sound": "DX_rm0216_frag0068_l001_vendor_ru",
+      "speech_seconds": 6.792041666666667,
+      "scene_seconds": 8.242041666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "За опоздание, час простоя или отказ от заказа штрафуют один раз за рейс. Если опоздал, всё равно довези груз. За него заплатят."
+    },
+    {
+      "id": "rm0216_frag0069",
+      "role": "vendor",
+      "pool": "damage",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0069.thn",
+      "sha256": "b2bfdf3d4b56b2aee65a4200507d916e3d3ee8ea29058b14663bab5f36a6706d",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0069_l001_vendor.wav",
+      "audio_sha256": "49a64822a1b5779e1f6edd92ae28962f444fd4808396c5dd492cbc3ea151438b",
+      "sound": "DX_rm0216_frag0069_l001_vendor_ru",
+      "speech_seconds": 7.16975,
+      "scene_seconds": 8.61975,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "За порчу и потерю груза штрафуют. Если потерял повреждённый контейнер, засчитают только потерю. За несданный груз аванса не будет."
+    },
+    {
+      "id": "rm0216_frag0070",
+      "role": "vendor",
+      "pool": "route",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0070.thn",
+      "sha256": "3259a8d61beaabdbf1660a84bc6378857c727a1016ca342f0774ec624ca221a8",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0070_l001_vendor.wav",
+      "audio_sha256": "2a23f3be3f79b76b4901bd4db68f4816c35bf22e0c847e26aa0d940c0bb589b0",
+      "sound": "DX_rm0216_frag0070_l001_vendor_ru",
+      "speech_seconds": 6.160333333333333,
+      "scene_seconds": 7.610333333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Открой вкладку «Рейс» рядом с дневником. Там маршрут, партии груза и расчёт. В полёте ориентируйся на ближайшую цель."
+    },
+    {
+      "id": "rm0216_frag0072",
+      "role": "player",
+      "pool": "ask_career",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0072.thn",
+      "sha256": "fdd6330e6f45d860cc1fdfd9dae0e4b4eef4b84bac51ac702a00ae734e62132d",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0072_l001_player.wav",
+      "audio_sha256": "b1f84051f2613ab76be38cba3a5d0f81658fbdcadb6558bdb640b20c8d05e091",
+      "sound": "DX_rm0216_frag0072_l001_player_ru",
+      "speech_seconds": 1.7874166666666667,
+      "scene_seconds": 3.2374166666666664,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как у вас всё устроено?"
+    },
+    {
+      "id": "rm0216_frag0073",
+      "role": "player",
+      "pool": "ask_rating",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0073.thn",
+      "sha256": "6d95dd4583caa92954c108f5dd10a133e95dd5fbf6f2a150e33b9b45ad11fc36",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0073_l001_player.wav",
+      "audio_sha256": "a23559c6ae1fdcbddcfcd622526ed36abfa9c9df7ce02f40376441e20d56c193",
+      "sound": "DX_rm0216_frag0073_l001_player_ru",
+      "speech_seconds": 2.2718333333333334,
+      "scene_seconds": 3.721833333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как поднять торговый рейтинг?"
+    },
+    {
+      "id": "rm0216_frag0074",
+      "role": "player",
+      "pool": "ask_grade",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0074.thn",
+      "sha256": "943b52fcb036a7acb1a9f98a1d396f8ba89a67f9a9adb6e294badf42f9462a11",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0074_l001_player.wav",
+      "audio_sha256": "cdfff601622ac290c20db784837a9065280753db111f68bbb1eff043712c4aad",
+      "sound": "DX_rm0216_frag0074_l001_player_ru",
+      "speech_seconds": 2.598,
+      "scene_seconds": 4.048,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "От чего зависит мой торговый класс?"
+    },
+    {
+      "id": "rm0216_frag0075",
+      "role": "player",
+      "pool": "ask_terms",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0075.thn",
+      "sha256": "a9dd6e007aebb1e1b28241543c6d7511d393486a6903744ce17e6866470d665c",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0075_l001_player.wav",
+      "audio_sha256": "9a92a78f0c182793ef6bc79f5a3a3843f6790a0787d1470bc222e80587cd98cc",
+      "sound": "DX_rm0216_frag0075_l001_player_ru",
+      "speech_seconds": 1.753,
+      "scene_seconds": 3.203,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Что нужно знать перед рейсом?"
+    },
+    {
+      "id": "rm0216_frag0076",
+      "role": "player",
+      "pool": "ask_payment",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0076.thn",
+      "sha256": "0b729f84e703782b36e12ddf03f988176c9cbd4f9a69b98a9b8710b2cc8b9c93",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0076_l001_player.wav",
+      "audio_sha256": "b06ff18b8d8bebfea46fca8407552836320643a1b3485e7a849641a6091ee25a",
+      "sound": "DX_rm0216_frag0076_l001_player_ru",
+      "speech_seconds": 1.82475,
+      "scene_seconds": 3.27475,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Когда мне заплатят?"
+    },
+    {
+      "id": "rm0216_frag0077",
+      "role": "player",
+      "pool": "ask_penalties",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0077.thn",
+      "sha256": "26234b8188cd69b639369159505aa123ad7710ecc7e589cf3d51edd7587909c3",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0077_l001_player.wav",
+      "audio_sha256": "b0a726dda957c5fc75912058476f2fbe92653eef80ac6b12050e805c81a1022a",
+      "sound": "DX_rm0216_frag0077_l001_player_ru",
+      "speech_seconds": 2.073583333333333,
+      "scene_seconds": 3.523583333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "За что меня могут оштрафовать?"
+    },
+    {
+      "id": "rm0216_frag0078",
+      "role": "player",
+      "pool": "ask_return",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0078.thn",
+      "sha256": "0e25a3c8cce1b8da249a068ce570ccf5493a84ec043f167d62229e1a8bc08f14",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0078_l001_player.wav",
+      "audio_sha256": "e9f212565b94df625581387c2ce25c8fcafb79702b5b2236d54cd93e9894e198",
+      "sound": "DX_rm0216_frag0078_l001_player_ru",
+      "speech_seconds": 1.8803333333333334,
+      "scene_seconds": 3.3303333333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Как вернуть транспорт?"
+    },
+    {
+      "id": "rm0216_frag0079",
+      "role": "player",
+      "pool": "ask_replace",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0079.thn",
+      "sha256": "966dc0cf183723983d103443893701724581cc402749c29b67cf9e641357d6f2",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0079_l001_player.wav",
+      "audio_sha256": "075843545fadf04945b10fec1fa9f7f44fe98f0796dd34b4a90963103e006253",
+      "sound": "DX_rm0216_frag0079_l001_player_ru",
+      "speech_seconds": 2.395,
+      "scene_seconds": 3.8449999999999998,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "А если мне нужен другой транспорт?"
+    },
+    {
+      "id": "rm0216_frag0080",
+      "role": "player",
+      "pool": "ask_abandon",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0080.thn",
+      "sha256": "a3d2c7722fb588ef2e3bc50f832a53a1daaacbd6a6df9ddcba1d496f673c95df",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0080_l001_player.wav",
+      "audio_sha256": "f713c71d6c9db7f78a7381f4c7c30426b3b069bf19228ad6746a40b6b6fe4b55",
+      "sound": "DX_rm0216_frag0080_l001_player_ru",
+      "speech_seconds": 2.540125,
+      "scene_seconds": 3.990125,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "А если я оставлю транспорт и улечу?"
+    },
+    {
+      "id": "rm0216_frag0081",
+      "role": "player",
+      "pool": "ask_fines",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0081.thn",
+      "sha256": "8e7e16a633606ff6aeb2e940ab5dc44dbc903e66a832359202af1a6ef66fba1f",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0081_l001_player.wav",
+      "audio_sha256": "068cea05fe543e994f5b5ab9830704284b8db6be4b2e3304bd1bae745882614e",
+      "sound": "DX_rm0216_frag0081_l001_player_ru",
+      "speech_seconds": 1.9404166666666667,
+      "scene_seconds": 3.3904166666666664,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Что даст оплата штрафа?"
+    },
+    {
+      "id": "rm0216_frag0087",
+      "role": "player",
+      "pool": "ask_broker",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0087.thn",
+      "sha256": "b0c8d31b3452117063514c8d2393948c04a2b716edab668704a1983abe9cf624",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0087_l001_player.wav",
+      "audio_sha256": "5a3d43c488cb605ac680ebc9a055c072400d3204af4e8b8f467f60425cbaef52",
+      "sound": "DX_rm0216_frag0087_l001_player_ru",
+      "speech_seconds": 1.5894583333333334,
+      "scene_seconds": 3.0394583333333336,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "А если этого мало?"
+    },
+    {
+      "id": "rm0216_frag0083",
+      "role": "player",
+      "pool": "ask_deadline",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0083.thn",
+      "sha256": "e5d6976a07e569b89c51e523efe8117f34fd69d5ea83e18e0d73311144fddfea",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0083_l001_player.wav",
+      "audio_sha256": "bac3d17c41e8d7b0b1a5372cfb1d78b4328a06d9445fe00eb560dfd25df855e4",
+      "sound": "DX_rm0216_frag0083_l001_player_ru",
+      "speech_seconds": 1.9770416666666666,
+      "scene_seconds": 3.4270416666666663,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "А если я не уложусь в срок?"
+    },
+    {
+      "id": "rm0216_frag0084",
+      "role": "player",
+      "pool": "ask_damage",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0084.thn",
+      "sha256": "d47cf848e806b47040d2545a3446b24760d352c65266d3b384c5dacb714dfb16",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0084_l001_player.wav",
+      "audio_sha256": "616044b6b438155e1dca42f1616dae258615133883e2d52404b225b3c35df408",
+      "sound": "DX_rm0216_frag0084_l001_player_ru",
+      "speech_seconds": 2.506666666666667,
+      "scene_seconds": 3.9566666666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "А если я поврежу или потеряю груз?"
+    },
+    {
+      "id": "rm0216_frag0085",
+      "role": "player",
+      "pool": "ask_route",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0085.thn",
+      "sha256": "f8d630f10dafa3c2c31cd0c573dda2fb316f4390890466ed85e06aab95db3cf0",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0085_l001_player.wav",
+      "audio_sha256": "da7dc6f15fbf8045e2106a7eb0999b66467085ba655fbf780454d2b23b563eb6",
+      "sound": "DX_rm0216_frag0085_l001_player_ru",
+      "speech_seconds": 1.890875,
+      "scene_seconds": 3.340875,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Где посмотреть весь маршрут?"
+    },
+    {
+      "id": "rm0216_frag0088",
+      "role": "vendor",
+      "pool": "no_advice",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0088.thn",
+      "sha256": "de7989bfebf50e136425c064bc74469dc3e42b16f35b79b8cfeec2bbc8553355",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0088_l001_vendor.wav",
+      "audio_sha256": "32403c40a470a195cea0bb256ce12c7e57012249342c0d2b2309c4103f2b6d0c",
+      "sound": "DX_rm0216_frag0088_l001_vendor_ru",
+      "speech_seconds": 3.8140416666666668,
+      "scene_seconds": 5.264041666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Я выдаю лицензии, Трент. Всё, что я мог тебе посоветовать, я уже сказал."
+    },
+    {
+      "id": "rm0216_frag0089",
+      "role": "vendor",
+      "pool": "discretion",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0089.thn",
+      "sha256": "2cb648a692aa482e82916159061115146fdc6d8522a2b989abdd6e331f20f8b1",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0089_l001_vendor.wav",
+      "audio_sha256": "e78933c2faa4718f634e5eb44d39334ebf1bbee832d7b470643259077a89e46a",
+      "sound": "DX_rm0216_frag0089_l001_vendor_ru",
+      "speech_seconds": 4.466708333333333,
+      "scene_seconds": 5.916708333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Ладно, Трент, тебе я скажу. Только мы с тобой этого разговора не вели. Договорились?"
+    },
+    {
+      "id": "rm0216_frag0090",
+      "role": "player",
+      "pool": "ask_discreetly",
+      "path": "SCRIPTS/RPG/rm0216/ru/rm0216_frag0090.thn",
+      "sha256": "9309987dfd03ab89d3fb9d54601cfd3326a2b5fd043b7dc837bef342ff3d3327",
+      "audio": "AUDIO/MOD/RPG/rm0216/rm0216_frag0090_l001_player.wav",
+      "audio_sha256": "0a2d5dbe608e2b309b849ea73f1156e82e0e0632ea83c2a3e065cb5def48cb04",
+      "sound": "DX_rm0216_frag0090_l001_player_ru",
+      "speech_seconds": 1.7818333333333334,
+      "scene_seconds": 3.2318333333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Договорились. Я слушаю."
     }
   ],
   "gestures": [

@@ -271,7 +271,7 @@ class Sig42Dockring(Sig42Member, Sig42Bretonia, main_objects.MiningPlanetDockrin
     REL = BOTTOM
     INTERIOR_CLASS = interior.CustomFullSplitRoomInteriorSecond
     DEALERS = dealers.BretoniaCivilianDealers
-    SHIP_SET = markets.ShipSet('br_fighter')
+    SHIP_SET = markets.ShipSet('bh_elite_pir')
     RU_NAME = MS('Планета Спрага', 'Planet Sprague')
 
     BASE_PROPS = meta.MiningPlanet(

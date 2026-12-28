@@ -74,7 +74,7 @@ class Misson07(ingame_mission.IngameMission):
     def get_dialogs(self):
         return [
             TextDialog(
-                self, 'bombs', MS('Сверхтяжелые бомбы', 'Ultra heavy bombs'),
+                self, 'bombs', MS('Сверхтяжелые бомбы', 'Ultra-heavy bombs'),
                 ru_content=MultiText([
                     'Подберите бомбы в свой грузовой отсек.',
 
@@ -89,20 +89,21 @@ class Misson07(ingame_mission.IngameMission):
 
                     'Будьте осторожны при выбраывании бомб. Они могут взорваться от любого касания о другие объекты.',
                 ],[
-                    'Collect the bombs and pick up them into your cargo hold.',
+                    'Tractor the bombs into your cargo hold.',
 
-                    'Bombs will be appeared in Ammo section of your equipment.',
+                    'You will find them under Ammo in your inventory.',
 
-                    'Fly to communicator and jettison the bombs near communicator. Be careful: bombs can be detonated '
-                    'by hits with other objects.',
+                    'Fly up to the communicator and jettison the bombs beside it. Leave enough room for them to drift clear '
+                    'of other objects.',
 
-                    'To detonate the bombs you must fly to safe distance and detonate the bombs by your guns. '
-                    "Bombs have extremely large explosion range. It's recommend to stay on far possible zone from "
-                    "bombs. You can do by guns and by missiles."
+                    'Back away before firing. The blast radius is enormous. Detonate the bombs from the limit of your gun '
+                    'range or use a missile.',
+
+                    'Be careful when jettisoning the bombs. Any collision can set them off.',
                 ]),
             ),
             TextDialog(
-                self, 'emi_cannon', MS('От автора', 'From author'),
+                self, 'emi_cannon', MS('От автора', 'A note from the author'),
                 ru_content=MultiText([
                     'Броневик оборудован слишком мощным щитом. Вы не сможете пробить его своими пушками',
 
@@ -115,15 +116,14 @@ class Misson07(ingame_mission.IngameMission):
                     'транспорта придёт в норму.',
 
                 ],[
-                    'Armored transport has too powerful shield. You can not broke it by your guns.',
+                    'The armored transport has a shield too strong for your guns to penetrate.',
 
-                    'You can broke this shield only when armored transport will use it EMI-cannon too much time and '
-                    'its generator will be overheated (EMI - electro-magnetic impulse).',
+                    'Repeated fire from its electromagnetic pulse (EMP) cannon will overheat the generator and bring down '
+                    'the shield.',
 
-                    'You should stay near armored transport to be attacked by its EMI-cannon.',
+                    'Stay close to the transport to draw fire from its EMP cannon.',
 
-                    'You must stay in EMI-cannon damage zone longer as possible. Armored tranport will restore '
-                    'generator when you leave EMI-cannon damage zone.'
+                    'Keep within range. If you move out of reach, the generator will cool down.',
                 ]),
             ),
         ]

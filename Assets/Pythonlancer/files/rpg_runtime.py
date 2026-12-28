@@ -42,7 +42,8 @@ def dialog_ini(script, voiced_fragments=None):
             if target:
                 lines.append('goto = ' + target)
             lines += [outcome + ' = ' + target for outcome, target in outcomes.items()
-                      if outcome in ('bad_reputation', 'busy', 'failed')]
+                      if outcome in ('bad_reputation', 'busy', 'failed', 'poor_rating',
+                                     'licensed', 'running', 'outstanding')]
     return '\n'.join(lines) + '\n'
 
 

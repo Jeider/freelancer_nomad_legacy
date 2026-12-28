@@ -394,5 +394,5 @@ DEVICES = {
 }
 
 CLOAK_INFO_1 = 'Hosszabb időre láthatatlanná teszi a hajódat.'
-CLOAK_INFO_2 = 'Csak a csalivető helyére szerelhető fel.'
-CLOAK_INFO_3 = 'Az álcázás kapcsolásához használd a „Vonósugár (mind) / Álcázás” parancs másodlagos billentyűkombinációját. A kombinációnak tartalmaznia kell a Ctrl billentyűt.'
+CLOAK_INFO_2 = "A speciális felszerelés helyére szerelhető."
+CLOAK_INFO_3 = "A készülék be- és kikapcsolásához kattints az álcázás ikonjára a speciális felszerelések között."

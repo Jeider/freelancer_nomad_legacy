@@ -27,7 +27,18 @@ entities={
 		up=Y_AXIS,
 		front=Z_AXIS,
 		--ambient={255, 255, 255}
-		ambient={128,128,128}
+		userprops={
+			nebula_file="solar\\nebula_mod\\sig8_green_nebula.ini",
+			nebula_style="edge",
+			nebula_density="1.0",
+			nebula_fog_distance="350",
+			nebula_fog_start="5",
+			nebula_fog_ramp="150",
+			nebula_light="Light_SCENE",
+			nebula_room_puffs="ambi_nebula_puff_",
+			nebula_fallback="ambi_skydome_clouds_snow"
+		},
+		ambient={40,80,65}
 	},
 	{
 		entity_name="Monitor_1",
@@ -77,9 +88,9 @@ entities={
 				255
 			},
 			diffuse={
-				0.8,
-				0.3,
-				0.7
+				1,
+				0.490196,
+				0.941176
 			},
 			specular={
 				0,
@@ -87,9 +98,9 @@ entities={
 				0
 			},
 			ambient={
-				0.2,
-				0.4,
-				0.35
+				0,
+				0,
+				0
 			},
 			direction={
 				-1,

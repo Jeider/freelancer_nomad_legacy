@@ -49,41 +49,41 @@ shield_rebuilt_sound = shield_rebuilt'''
 DA_archetype = equipment\\models\\st\\rh_radiation_shield.3db
 material_library = equipment\\models\\rh_equip.mat
 shield_collapse_particle = rh_shield_offline
-shield_hit_effects = {hit_one}, gf_rh_shield01
-shield_hit_effects = {hit_two}, gf_rh_shield02
-shield_hit_effects = {hit_three}, gf_rh_shield03'''
+shield_hit_effects = {hit_one}, {hit_effect}01
+shield_hit_effects = {hit_two}, {hit_effect}02
+shield_hit_effects = {hit_three}, {hit_effect}03'''
 
     LI_SHIELD_CORE = '''
 DA_archetype = equipment\\models\\st\\li_disruptor_shield.3db
 material_library = equipment\\models\\li_equip.mat
 shield_collapse_particle = li_shield_offline
-shield_hit_effects = {hit_one}, gf_li_shield01
-shield_hit_effects = {hit_two}, gf_li_shield02
-shield_hit_effects = {hit_three}, gf_li_shield03'''
+shield_hit_effects = {hit_one}, {hit_effect}01
+shield_hit_effects = {hit_two}, {hit_effect}02
+shield_hit_effects = {hit_three}, {hit_effect}03'''
 
     BR_SHIELD_CORE = '''
 DA_archetype = equipment\\models\\st\\br_conversion_shield.3db
 material_library = equipment\\models\\br_equip.mat
 shield_collapse_particle = br_shield_offline
-shield_hit_effects = {hit_one}, gf_br_shield01
-shield_hit_effects = {hit_two}, gf_br_shield02
-shield_hit_effects = {hit_three}, gf_br_shield03'''
+shield_hit_effects = {hit_one}, {hit_effect}01
+shield_hit_effects = {hit_two}, {hit_effect}02
+shield_hit_effects = {hit_three}, {hit_effect}03'''
 
     KU_SHIELD_CORE = '''
 DA_archetype = equipment\\models\\st\\ku_displacement_shield.3db
 material_library = equipment\\models\\ku_equip.mat
 shield_collapse_particle = ku_shield_offline
-shield_hit_effects = {hit_one}, gf_ku_shield01
-shield_hit_effects = {hit_two}, gf_ku_shield02
-shield_hit_effects = {hit_three}, gf_ku_shield03'''
+shield_hit_effects = {hit_one}, {hit_effect}01
+shield_hit_effects = {hit_two}, {hit_effect}02
+shield_hit_effects = {hit_three}, {hit_effect}03'''
 
     CO_SHIELD_CORE = '''
 DA_archetype = equipment\\models\\st\\li_refractor_shield.3db
 material_library = equipment\\models\\li_equip.mat
 shield_collapse_particle = co_shield_offline
-shield_hit_effects = {hit_one}, gf_pi_shield01
-shield_hit_effects = {hit_two}, gf_pi_shield02
-shield_hit_effects = {hit_three}, gf_pi_shield03'''
+shield_hit_effects = {hit_one}, {hit_effect}01
+shield_hit_effects = {hit_two}, {hit_effect}02
+shield_hit_effects = {hit_three}, {hit_effect}03'''
 
     RH_SHIELD_ICON = 'equipment\\models\\icons\\{0}\\rh_shield.3db'
     LI_SHIELD_ICON = 'equipment\\models\\icons\\{0}\\li_shield.3db'
@@ -99,8 +99,15 @@ shield_hit_effects = {hit_three}, gf_pi_shield03'''
     def get_market_level(self):
         return level.SHIELD_LEVEL_PER_CLASS[self.equipment_class]
 
+    def get_shield_hit_effect(self):
+        if self.equip_type == self.CO_CORSAIR:
+            return 'gf_pi_shield'
+
+        return f'gf_{self.get_base_nickname()}_shield'
+
     def get_shield_core_template_params(self):
         return {
+            'hit_effect': self.get_shield_hit_effect(),
             'hit_one': 0,
             'hit_two': 100,
             'hit_three': 500,

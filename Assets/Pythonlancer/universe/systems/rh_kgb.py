@@ -150,6 +150,8 @@ class KgbSig8Jumphole(KgbMember, main_objects.Jumphole):
 
     TARGET_SYSTEM_NAME = 'sig8'
 
+    LOCKED_DOCK = True
+
     LOADOUT = JumpholeEffect.GREEN
 
     NEBULA_EXCLUSION_ZONE_SIZE = 2500
@@ -164,6 +166,8 @@ class KgbMunchenJumpgate(KgbMember, main_objects.JumpgateAlt):
     FACTION = faction.RheinlandMain
 
     TARGET_SYSTEM_NAME = 'rh_mnh'
+
+    LOCKED_DOCK = True
 
     NEBULA_EXCLUSION_ZONE_SIZE = 2500
     EXCLUSION_PARAMS = BLUE_EXCLUSION_PARAMS

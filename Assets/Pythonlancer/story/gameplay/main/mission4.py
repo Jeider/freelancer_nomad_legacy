@@ -92,23 +92,34 @@ class Misson04(ingame_mission.IngameMission):
     def get_dialogs(self):
         return [
             TextDialog(
-                self, 'capital', MS('Уязвимые точки', 'Vulnerable points'),
+                self, 'capital', MS('Уязвимые точки', 'Weak points'),
                 ru_content=MultiText([
-                    'Вражеский крейсер очень тяжело уничтожить, атакуя в лоб. Но вы можете атаковать его уязвимые точки!',
-
-                    'Уязвимые точки выделены отдельным цветом. Уничтожив уязвимую точку вы нанесёте крейсеру '
-                    'дополнительные повреждения.',
-
-                    'Выбирайте элементы корабля противника с помощью вашего интерфейса, чтобы навести прицел на '
-                    'указанную точку. Ваши ракеты тоже будут лететь в наведенную точку корабля противника.',
+                    '<RDL><PUSH/>'
+                    '<TEXT>Вражеский крейсер очень тяжело уничтожить, атакуя в лоб. Но вы можете атаковать его уязвимые точки!</TEXT>',
+                    '<PARA/><PARA/>'
+                    '<TEXT>Уязвимые точки выделены отдельным цветом. Уничтожив уязвимую точку вы нанесёте крейсеру дополнительные повреждения.</TEXT><PARA/>'
+                    '<PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/weak_points.jpg" width="70&#37;"/>'
+                    '<PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Вы можете выбирать элементы крейсера как с помощью вашего интерфейса (окно "Статус цели"), так и с помощью автовыделения, просто кликнув на уязвимый элемент вражеского крейсера. </TEXT> '
+                    '<PARA/><PARA/>'
+                    '<TEXT>Выделение объекта так же переключит прицел и будет наводить ваши ракеты и торпеды на этот элемент. Ракеты, мины и торпеды наносят дополнительные повреждения по уязвимым точкам крейсера.</TEXT> '
+                    '<POP/></RDL>'
                 ],[
-                    "It's very difficulty to destroy cruiser by direct attacks. But you can attact vulnerable points!",
-
-                    "Vulnerable points have special colors: by default it's orange. Cruiser will get extra damage "
-                    "after loosing of vulnerable point.",
-
-                    "You can also select vulnerable point by clicking on interface. If will set your crosshair on "
-                    "this point. Your missiles also will be targeted on this point."
+                    '<RDL><PUSH/>'
+                    '<TEXT>The enemy cruiser can withstand a frontal assault. Target its weak points instead.</TEXT>',
+                    '<PARA/><PARA/>'
+                    '<TEXT>Weak points are highlighted in a different color. Destroying one deals extra damage to the cruiser.</TEXT><PARA/><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/weak_points.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Select a component in the Target Status window or click the weak point directly on the cruiser.</TEXT> '
+                    '<PARA/><PARA/>'
+                    '<TEXT>Your reticle will move to the selected component. Missiles and torpedoes will home in on it. Missiles, '
+                    'mines and torpedoes all deal extra damage to weak points.</TEXT> '
+                    '<POP/></RDL>',
                 ]),
             ),
         ]

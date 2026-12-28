@@ -735,6 +735,7 @@ entities={
 
 	{
 		entity_name="blackhole_ring",
+		userprops={lens_background="starsphere"},
 		type=PSYS,
 		template_name="Intro_volcanoplanet_sun",
 		lt_grp=7,
@@ -1699,6 +1700,27 @@ entities={
 	
 	
 	{
+		entity_name="player_exterior_chair",
+		type=COMPOUND,
+		template_name="m7_pilot_chair",
+		lt_grp=4,
+		srt_grp=0,
+		usr_flg=0,
+		flags=LIT_DYNAMIC + LIT_AMBIENT,
+		spatialprops={
+			pos={0,0,0},
+			orient={
+				{1,0,0},
+				{0,1,0},
+				{0,0,1}
+			}
+		},
+		userprops={
+			category="Prop"
+		}
+	},
+
+	{
 		entity_name="rockford_chair",
 		type=COMPOUND,
 		template_name="m7_pilot_chair",
@@ -2062,7 +2084,7 @@ entities={
 			fovh=12,
 			hvaspect=1.85,
 			nearplane=0.2,
-			farplane=5000
+			farplane=200000
 		}
 	},
 	{
@@ -2120,7 +2142,7 @@ entities={
 			fovh=12,
 			hvaspect=1.85,
 			nearplane=0.2,
-			farplane=5000
+			farplane=200000
 		}
 	},
 	{
@@ -2252,7 +2274,7 @@ entities={
 			fovh=12,
 			hvaspect=1.85,
 			nearplane=0.2,
-			farplane=5000
+			farplane=200000
 		}
 	},
 	{
@@ -2270,11 +2292,17 @@ entities={
 			fovh=12,
 			hvaspect=1.85,
 			nearplane=0.2,
-			farplane=5000
+			farplane=200000
 		}
 	},
 	{
 		entity_name="cam_player_disappeared_marker",
+		userprops={
+			refraction_peak="59",
+			refraction_rise="1.65",
+			refraction_fall="0.85",
+			refraction_radius="13"
+		},
 		type=MARKER,
 		template_name="",
 		template_id=0,
@@ -2303,7 +2331,7 @@ entities={
 			fovh=10,
 			hvaspect=1.85,
 			nearplane=0.2,
-			farplane=5000
+			farplane=200000
 		}
 	},
 	{
@@ -2808,6 +2836,9 @@ events={
 	{0,START_PSYS_PROP_ANIM,{"fx_rockford_engine02"},{duration=0.5,psysprops={sparam=0.4}}},
 	
 	
+	{0, ATTACH_ENTITY, {"player_exterior_chair", "PlayerShip"},
+		{ duration=1555, offset={0, 0, 0}, up=Y_AXIS,front=NEG_Z_AXIS,
+		  target_part="HpPilot",target_type=HARDPOINT, flags=POSITION + ORIENTATION}},
 	{0, ATTACH_ENTITY, {"rockford_chair", "rockford_front"},
 		{ duration=1555, offset={0, 0, 0}, up=Y_AXIS,front=NEG_Z_AXIS,
 		  target_part="HpPilot",target_type=HARDPOINT, flags=POSITION + ORIENTATION}},

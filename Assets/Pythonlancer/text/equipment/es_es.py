@@ -394,5 +394,5 @@ DEVICES = {
 }
 
 CLOAK_INFO_1 = 'Permite que tu nave permanezca invisible durante mucho tiempo.'
-CLOAK_INFO_2 = 'Solo se instala en la ranura de contramedidas.'
-CLOAK_INFO_3 = 'Para activar o desactivar el camuflaje, usa el atajo secundario de «Rayo tractor (todo) / Camuflaje». La combinación debe incluir la tecla Ctrl.'
+CLOAK_INFO_2 = "Se instala en una ranura de equipo especial."
+CLOAK_INFO_3 = "Pulsa el icono de camuflaje en el menú de equipo especial para activar o desactivar el dispositivo."

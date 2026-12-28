@@ -1,16 +1,18 @@
 from tools.create_id import CreateId
 
 from text.dividers import SINGLE_DIVIDER
+from world.equipment import Icon, IconProps
 
 
 class LockedDockKey(object):
+    DEFAULT_ICON = Icon.get_icon_path('commod_opticalchips.3db', IconProps.NN_ICONS)
 
     GOOD_TEMPLATE = '''[Good]
 nickname = {key_equip}
 equipment = {key_equip}
 category = equipment
 price = 1
-item_icon = Equipment\\models\\commodities\\nn_icons\\COMMOD_credits.3db
+item_icon = {icon}
 combinable = true'''
 
     EQUIP_TEMPLATE = '''
@@ -55,7 +57,7 @@ tractored_explosion = {tractored_explosion}
     
     def __init__(self, system, key_archetype_nickname,
                  locked_bases, unlocks_bases,
-                 key_fx=None, key_name=None, key_description=None):
+                 key_fx=None, key_name=None, key_description=None, key_icon=DEFAULT_ICON):
         self.system = system
         self.key_archetype_nickname = key_archetype_nickname
         if len(locked_bases) == 0:
@@ -75,6 +77,7 @@ tractored_explosion = {tractored_explosion}
 
             self.equip_name = key_archetype_nickname
             self.key_fx = key_fx
+            self.key_icon = key_icon
             self.ids_name = self.system.key_ids.new_name(key_name)
             self.ids_info = self.system.key_ids.new_info(key_description)
 
@@ -114,7 +117,10 @@ tractored_explosion = {tractored_explosion}
         if not self.unlockable:
             return ''  # Do not make key unlock equip, because it isn't required
 
-        return self.GOOD_TEMPLATE.format(key_equip=self.equip_name)
+        return self.GOOD_TEMPLATE.format(
+            key_equip=self.equip_name,
+            icon=self.key_icon,
+        )
 
     def get_initial_world(self):
         items = [f';{self.key_archetype_nickname}']

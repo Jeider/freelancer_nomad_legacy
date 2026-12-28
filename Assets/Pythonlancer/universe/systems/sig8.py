@@ -365,6 +365,8 @@ class Sig8KoenigsbergJumphole(Sigma8Member, main_objects.Jumphole):
 
     LOADOUT = JumpholeEffect.GREEN
 
+    LOCKED_DOCK = True
+
     NEBULA_EXCLUSION_ZONE_SIZE = 2500
     EXCLUSION_PARAMS = BROWN_EXCLUSION_PARAMS
     NEBULA_ZONES = [Sig8BrownNebula2]
@@ -389,6 +391,8 @@ class Sig8ForbesJumphole(Sigma8Member, main_objects.Jumphole):
 
     LOADOUT = JumpholeEffect.GREEN
     VISUAL_STYLE = 'edge'
+
+    LOCKED_DOCK = True
 
     NEBULA_EXCLUSION_ZONE_SIZE = 2500
     EXCLUSION_PARAMS = EDGE_EXCLUSION_PARAMS

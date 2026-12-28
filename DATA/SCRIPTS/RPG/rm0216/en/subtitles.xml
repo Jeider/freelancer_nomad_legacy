@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Subtitles>
-<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0043_l001_vendor.wav" TextArea="Cinematic">Hi, Trent. I've got freight jobs available. Want a run, or should I show you how it works first?</Static>
-<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0048_l001_vendor.wav" TextArea="Cinematic">Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left. Click Select transport.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0049_l001_vendor.wav" TextArea="Cinematic">Hello, Trent. Here for a trade license? Or would you like to hear how the freight business works first?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0050_l001_vendor.wav" TextArea="Cinematic">Your license is ready. Get within eight hundred metres of terminal A. Target it, click Hail, then Select transport. Pick up a contract there too.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0004_l001_vendor.wav" TextArea="Cinematic">Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0005_l001_vendor.wav" TextArea="Cinematic">Choose your transport first. Cargo contracts lists jobs that fit your ship. Check the route and pay, then click Confirm.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0006_l001_vendor.wav" TextArea="Cinematic">Choose Collect cargo in the Hail menu. Wait for the terminal to slide the containers out. You'll move them one at a time.</Static>
@@ -18,10 +18,10 @@
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0017_l001_vendor.wav" TextArea="Cinematic">Finish unloading here first. If you also have a pickup here, target the same facility, click Hail and choose Collect cargo.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0018_l001_vendor.wav" TextArea="Cinematic">If the beam is on but the cargo won't budge, check your clearance through Hail. Keep the tip on the container. A quick touch won't do.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0019_l001_vendor.wav" TextArea="Cinematic">What else would you like to know, Trent?</Static>
-<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0021_l001_vendor.wav" TextArea="Cinematic">You've already got an assignment. I can still explain how to hail a terminal or move containers.</Static>
-<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0046_l001_vendor.wav" TextArea="Cinematic">I can't get you a transport right now. Come back later. Any questions about handling freight?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0051_l001_vendor.wav" TextArea="Cinematic">You already have another assignment. Come back for a license when you’re done. I can still answer your questions.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0052_l001_vendor.wav" TextArea="Cinematic">I couldn’t issue the license. Try again later. In the meantime, I can explain how the runs work.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0023_l001_vendor.wav" TextArea="Cinematic">Safe travels, Trent.</Static>
-<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0047_l001_player.wav" TextArea="Cinematic">I'd like to take on a job.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0071_l001_player.wav" TextArea="Cinematic">I’d like a trade license.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0026_l001_player.wav" TextArea="Cinematic">How do I hail the terminal?</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0027_l001_player.wav" TextArea="Cinematic">Where do I pick a job?</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0028_l001_player.wav" TextArea="Cinematic">How do I collect the cargo?</Static>
@@ -39,4 +39,39 @@
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0040_l001_player.wav" TextArea="Cinematic">Why won't the beam grab the cargo?</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0041_l001_player.wav" TextArea="Cinematic">I have another question.</Static>
 <Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0042_l001_player.wav" TextArea="Cinematic">Thanks. See you around.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0086_l001_vendor.wav" TextArea="Cinematic">I can’t issue you a license yet, Trent. Your rating’s too low. Check the Trade tab in your status panel for fines you can settle.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0054_l001_vendor.wav" TextArea="Cinematic">You already have a license. Fly to the marked terminal. Hail it, choose a transport, then open Cargo contracts.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0055_l001_vendor.wav" TextArea="Cinematic">You’re already on a run. Check the route on the Freight tab beside the diary. Come back for your next license once you’ve been paid.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0056_l001_vendor.wav" TextArea="Cinematic">License issued. You still have a transport out. Check its location under Trade. You can return it at a terminal or take a job with it.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0057_l001_vendor.wav" TextArea="Cinematic">I issue your license for a run. You pick a transport and a job at the terminal. Your trade rating determines eligibility. Your class determines what you can fly.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0058_l001_vendor.wav" TextArea="Cinematic">Open Trade in your status panel to see your rating and the license threshold. Every clean run earns the same increase in your rating.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0059_l001_vendor.wav" TextArea="Cinematic">You earn experience for intact cargo on completed runs. Higher classes unlock bigger transports and more jobs. Fines won’t cost you experience.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0060_l001_vendor.wav" TextArea="Cinematic">Check the route and pay first. The clock starts when you confirm. Watch the deadline, take care of the cargo and remember to return the transport.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0061_l001_vendor.wav" TextArea="Cinematic">We divide half the reward among all containers, including later pickups. You get each share on delivery. The other half is paid when you finish the run.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0062_l001_vendor.wav" TextArea="Cinematic">Violations hurt your trade rating and your standing with the faction that issued the license. We don’t deduct fines from your pay. Settling them is up to you.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0063_l001_vendor.wav" TextArea="Cinematic">With no active job, bring the entire empty transport or train to a trade terminal. Hail it and select Return transport. Leaving the cockpit isn’t enough.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0064_l001_vendor.wav" TextArea="Cinematic">Hail a terminal to call a transport even between runs. If one is still out, check the penalty and cargo losses. Confirming writes off the old one.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0065_l001_vendor.wav" TextArea="Cinematic">After two hours of game time without use, your transport is written off and you get a heavy fine. Time runs from the last use, even after you’ve been paid.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0066_l001_vendor.wav" TextArea="Cinematic">Select a fine under Trade to see how many points you’ll recover before you pay. You can get back up to half the loss. Faction standing won’t change.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0091_l001_vendor.wav" TextArea="Cinematic">Try a freeport bar. Ask for the broker. If your trade rating’s below normal, he’ll put in a good word for a price. Keep my name out of it.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0068_l001_vendor.wav" TextArea="Cinematic">Being late, leaving a job idle for an hour or cancelling it incur a single penalty per run. If you’re late, deliver the cargo anyway. You’ll still get paid.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0069_l001_vendor.wav" TextArea="Cinematic">Damage and loss carry penalties. Lose a damaged container and only the loss counts. You don’t earn an advance for cargo you never deliver.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0070_l001_vendor.wav" TextArea="Cinematic">Open the Freight tab beside the diary. You’ll find the route, cargo batches and pay there. In flight, follow the current objective.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0072_l001_player.wav" TextArea="Cinematic">How does the freight business work?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0073_l001_player.wav" TextArea="Cinematic">How do I raise my trade rating?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0074_l001_player.wav" TextArea="Cinematic">What determines my trade class?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0075_l001_player.wav" TextArea="Cinematic">What should I know before taking a job?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0076_l001_player.wav" TextArea="Cinematic">When do I get paid?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0077_l001_player.wav" TextArea="Cinematic">What can I get fined for?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0078_l001_player.wav" TextArea="Cinematic">How do I return a transport?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0079_l001_player.wav" TextArea="Cinematic">What if I need another transport?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0080_l001_player.wav" TextArea="Cinematic">What if I leave the transport behind?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0081_l001_player.wav" TextArea="Cinematic">What happens if I pay a fine?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0087_l001_player.wav" TextArea="Cinematic">And if that’s not enough?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0083_l001_player.wav" TextArea="Cinematic">What if I miss the deadline?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0084_l001_player.wav" TextArea="Cinematic">What if I damage or lose cargo?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0085_l001_player.wav" TextArea="Cinematic">Where can I see the entire route?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0088_l001_vendor.wav" TextArea="Cinematic">I issue licenses, Trent. I’ve given you all the advice I can.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0089_l001_vendor.wav" TextArea="Cinematic">Well… I suppose I can trust you. But you and I never had this conversation. Understood?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0216\rm0216_frag0090_l001_player.wav" TextArea="Cinematic">Understood. I’m listening.</Static>
 </Subtitles>

@@ -85,11 +85,11 @@ class Misson08(ingame_mission.IngameMission):
     def get_dialogs(self):
         return [
             TextDialog(
-                self, 'launch', MS('Линкор уже на месте', 'Battleship already arrived'),
+                self, 'launch', MS('Линкор уже на месте', 'Battleship in position'),
                 ru_content=MultiText([
                     'Линкор уже прибыл на место задания. Вы можете подготовить свой корабль и вылетать по готовности.',
                 ],[
-                    'The battleship has already arrived at the mission site. You can prepare your ship and leave when ready.',
+                    'The battleship has reached the mission area. Prepare your ship and launch when ready.',
                 ]),
             ),
             TextDialog(
@@ -98,7 +98,7 @@ class Misson08(ingame_mission.IngameMission):
                     'Атакуйте энергетические колонны. Они расположены по экватору логова Кочевников.',
                 ],
                 [
-                    'Attack the energy columns. They are placed on the equator line of The Nomad Lair.',
+                    'Attack the energy columns along the equator of the Nomad Lair.',
                 ]
                 ),
             ),
@@ -108,7 +108,8 @@ class Misson08(ingame_mission.IngameMission):
                     'Артефакт успешно передан на научную станцию. Миссия закончена. Ожидайте сообщений от Хетчер.',
                 ],
                 [
-                    'The artifact has been successfully transferred to the science station. The mission is complete. Expect messages from Hatcher.',
+                    'The artifact has been delivered to the research station. Mission complete. Stand by for word from '
+                    'Hatcher.',
                 ]
                 ),
             ),
@@ -217,7 +218,7 @@ class Misson08(ingame_mission.IngameMission):
                 labels=['bretonia'],
             ),
             Solar(
-                self, S.m8_lair_enter, 'locked_door', archetype='space_door_lock_destroyable',
+                self, S.m8_lair_enter, 'locked_door', archetype='m8_enter_lock',
                 ru_name=MS('Перегородка шлюза', 'Lock of airlock')
             ),
         ]

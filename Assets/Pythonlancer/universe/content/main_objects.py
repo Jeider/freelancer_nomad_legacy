@@ -6,6 +6,7 @@ import fx.neuralnet as nn
 from fx.sound import AutoSoundFX
 
 from world.names import *
+from world.equipment import Icon, IconProps
 from universe import markets
 
 from universe.content import meta
@@ -27,6 +28,7 @@ from story.math import relocate_point
 from text.dividers import SINGLE_DIVIDER, DIVIDER
 from text.infocards import InfocardBuilder
 from text.strings import MultiString as MS
+from templates.solar import hacker_panel
 
 TLR_HUGE_SIZE_RINGS_COUNT = 5
 TLR_SMALL_SIZE_RINGS_COUNT = 4
@@ -561,12 +563,20 @@ class NamedObject(StaticObject):
             en.append("\\n")
             en.append(self.RU_FIRST_DESCRIPTION.get_en())
 
-        if len(ru) > 0:
-            return MS(
-                "\\n"+"\\n".join(ru),
-                "\\n"+"\\n".join(en)
-            )
-        return MS(' ', ' ')  # empty
+        if not ru:
+            return MS(' ', ' ')  # empty
+
+        ru_text = "\\n"+"\\n".join(ru)
+        en_text = "\\n"+"\\n".join(en)
+
+        # A complete RDL document already contains its own heading.
+        if self.RU_FIRST_DESCRIPTION:
+            if self.RU_FIRST_DESCRIPTION.get_ru().startswith('<?xml'):
+                ru_text = self.RU_FIRST_DESCRIPTION.get_ru()
+            if self.RU_FIRST_DESCRIPTION.get_en().startswith('<?xml'):
+                en_text = self.RU_FIRST_DESCRIPTION.get_en()
+
+        return MS(ru_text, en_text)
 
     def get_second_description(self):
         return MS(' ', ' ')  # empty
@@ -583,6 +593,8 @@ class NamedObject(StaticObject):
         return self.system.ids.new_name(space_name)
 
     def get_new_info(self, space_info):
+        if space_info.get_ru().startswith('<?xml') and space_info.get_en().startswith('<?xml'):
+            return self.system.ids.new_info(space_info)
         return self.system.ids.new_name(space_info)
 
     def get_name(self):
@@ -987,6 +999,7 @@ class DangeonTradelane(NamedObject):
             unlocks_bases=unlocks_bases,
             key_archetype_nickname=self.get_key_archetype_name(),
             key_fx=self.KEY_COLLECT_FX,
+            key_icon=Icon.get_icon_path('commod_tradelaneparts.3db', IconProps.NN_ICONS),
             key_name=key_name,
             key_description=key_desc,
         )
@@ -1401,6 +1414,22 @@ class TradePoint:
 
 class DockableObject(NamedObject):
     ARCHETYPE = 'depot'
+    KEY_ICON = None
+    HACKING_ICON_PER_ARCHETYPE = {
+        'suprise_rh_battleship': 'hack_rh_battleship.3db',
+        'suprise_br_battleship': 'hack_br_battleship.3db',
+        'suprise_ku_battleship': 'hack_ku_battleship.3db',
+        'suprise_li_dreadnought': 'hack_li_dreadnought.3db',
+        'suprise_or_osiris': 'hack_or_osiris.3db',
+        'suprise_luxury_liner': 'hack_luxury_liner.3db',
+        'suprise_prison_liner': 'hack_prison_liner.3db',
+        'space_police01': 'hack_space_police01.3db',
+        'freeport7_dock': 'hack_freeport7_dock.3db',
+        'prison': 'hack_prison.3db',
+        'solar_plant_old': 'hack_solar_plant.3db',
+        'space_medium_control_tower': 'hack_xenos_control.3db',
+    }
+
     DOUBLE_INFO = True
     INTERIOR_CLASS = interior.CustomFileInterior  # custom interior
     INTERIOR_EXTRA_ROOMS = []
@@ -1496,6 +1525,17 @@ BGCS_base_run_by = W02bF44'''
 
         self.trade_points = []
 
+    def get_key_icon(self):
+        if self.KEY_ICON:
+            return Icon.get_icon_path(self.KEY_ICON, IconProps.STATIONS)
+
+        archetype = self.get_archetype()
+        if archetype in self.HACKING_ICON_PER_ARCHETYPE:
+            icon = self.HACKING_ICON_PER_ARCHETYPE[archetype]
+            return Icon.get_icon_path(icon, IconProps.HACKING)
+
+        return LockedDockKey.DEFAULT_ICON
+
     def load_key(self):
         key_name = MS(
             f'Ключ «{self.get_space_name().get_ru()}»',
@@ -1524,12 +1564,24 @@ BGCS_base_run_by = W02bF44'''
             unlocks_bases=[self.get_inspace_nickname()],
             key_archetype_nickname=self.get_key_archetype_name(),
             key_fx=self.KEY_COLLECT_FX,
+            key_icon=self.get_key_icon(),
             key_name=key_name,
             key_description=key_desc,
         )
 
     def get_key_archetype_name(self):
         return f'key_{self.get_base_nickname()}_unlock'
+
+    def get_key_help_zone(self, nickname, position, size):
+        return DynamicSphereZone(
+            system=self.system,
+            space_nickname=f'Zone_{nickname}_key',
+            alias=self.ALIAS,
+            index=self.INDEX,
+            position=position,
+            size=size,
+            merged_params=f'help_object = {self.get_inspace_nickname()}',
+        )
 
     def get_key(self):
         if not self.LOCKED_DOCK:
@@ -2206,6 +2258,7 @@ class AbandonedAsteroid(DockableObject):
     BASE_PROPS = meta.LockedAsteroid()
     EQUIP_SET = None
     SELL_AMMO = False
+    KEY_ICON = 'key_asteroid_base.3db'
     KEY_COLLECT_FX = nn.FX_GOT_KEY_ASTEROID
     RU_FIRST_DESCRIPTION = mineable_info.ASTEROID_ROCK
     FORCE_FACTION = faction.Unknown
@@ -2219,6 +2272,7 @@ class AbandonedAsteroidIce(DockableObject):
     BASE_PROPS = meta.LockedAsteroid()
     SELL_AMMO = False
     EQUIP_SET = None
+    KEY_ICON = 'key_ice_base.3db'
     KEY_COLLECT_FX = nn.FX_GOT_KEY_ASTEROID
     RU_FIRST_DESCRIPTION = mineable_info.ASTEROID_ICE
     FORCE_FACTION = faction.Unknown
@@ -2231,6 +2285,7 @@ class GasMinerOld(Station):
     SELL_AMMO = False
     EQUIP_SET = None
     AUDIO_PREFIX = SpaceVoice.GAS_MINER
+    KEY_ICON = 'key_gas_miner.3db'
     KEY_COLLECT_FX = nn.FX_GOT_KEY_GAS_MINER
     RU_FIRST_DESCRIPTION = mineable_info.GAS_MINER_OLD
     DEFENCE_LEVEL = None
@@ -2271,6 +2326,7 @@ class SolarPlant(Station):
     RANDOM_ROBOT = True
     BASE_PROPS = meta.LockedSolarPlant()
     SELL_AMMO = False
+    KEY_ICON = 'key_solar_plant.3db'
     KEY_COLLECT_FX = nn.FX_GOT_KEY_STATION
     RU_FIRST_DESCRIPTION = mineable_info.SOLAR_PLANT
     FORCE_FACTION = faction.Unknown
@@ -2299,6 +2355,16 @@ class SolarPlant(Station):
     GEN_HEIGHT_DRIFT = 100
     GEN_SINGLE_EQUIP = 'solar_satellite_generator'
     GEN_HARDPOINTS = ['HpGen01', 'HpGen02', 'HpGen03']
+
+    def get_dynamic_zones(self):
+        zones = super().get_dynamic_zones()
+        if self.LOCKED_DOCK:
+            zones.append(self.get_key_help_zone(
+                nickname=self.get_inspace_nickname(),
+                position=self.get_position(),
+                size=self.GEN_RADIUS + self.GEN_RADIUS_DRIFT + 1000,
+            ))
+        return zones
 
     def get_ultra_loadout_name(self):
         return f'{self.get_base_nickname()}_gen_open_key'
@@ -2391,6 +2457,7 @@ class RoidMiner(Station):
     BASE_PROPS = meta.LockedRoidMiner()
     SELL_AMMO = False
     EQUIP_SET = None
+    KEY_ICON = 'key_roid_miner.3db'
     KEY_COLLECT_FX = nn.FX_GOT_KEY_ROID_MINER
     RU_FIRST_DESCRIPTION = mineable_info.ROID_MINER
     AUDIO_PREFIX = SpaceVoice.ROID_MINER
@@ -2434,6 +2501,7 @@ class DebrisManufactoring(Station):
     BASE_PROPS = meta.LockedSmelter()
     SELL_AMMO = False
     EQUIP_SET = None
+    KEY_ICON = 'key_smelter.3db'
     KEY_COLLECT_FX = nn.FX_GOT_KEY_FACTORY
     RU_FIRST_DESCRIPTION = mineable_info.DEBRIS_MANUFACTORING
     DEFENCE_LEVEL = None
@@ -2634,6 +2702,16 @@ class Hackable(DockableObject):
     def get_archetype(self):
         return self.HACKABLE_SOLAR_CLASS.ARCHETYPE
 
+    def get_dynamic_zones(self):
+        zones = super().get_dynamic_zones()
+        if self.LOCKED_DOCK:
+            zones.append(self.get_key_help_zone(
+                nickname=self.get_inspace_nickname(),
+                position=self.get_hacker_panel_position(),
+                size=1200,
+            ))
+        return zones
+
     def get_hacker_panel_position(self):
         pos_x, pos_y, pos_z = self.get_position()
         offset_x, offset_y, offset_z = self.HACKABLE_SOLAR_CLASS.OFFSET
@@ -2646,17 +2724,26 @@ class Hackable(DockableObject):
         return f'{self.get_base_nickname()}_hacker_panel'
 
     def get_hacker_panel(self):
-        panel = self.system.get_random_hacker_panel()
         hacker_name = self.get_hacker_name()
-        hacker_position = self.get_hacker_panel_position()
+        hacker_position = '{}, {}, {}'.format(*self.get_hacker_panel_position())
+        rotate_str = '{}, {}, {}'.format(*hacker_panel.ROTATE_PER_REL[self.HACKABLE_SOLAR_CLASS.PANEL_RELATION])
 
-        space_panel = panel.get_space_content(
-            space_name=hacker_name,
-            reputation=self.get_space_faction_code(),
-            position=hacker_position,
-            relation=self.HACKABLE_SOLAR_CLASS.PANEL_RELATION,
-            success_loadout=hacker_name,
-        )
+        space_panel = f'''[Object]
+nickname = {hacker_name}
+pos = {hacker_position}
+rotate = {rotate_str}
+archetype = hacker_plate_interactive
+reputation = {self.get_space_faction_code()}
+loadout = {hacker_name}
+behavior = NOTHING'''
+
+        # space_panel = panel.get_space_content(
+        #     space_name=hacker_name,
+        #     reputation=self.get_space_faction_code(),
+        #     position=hacker_position,
+        #     relation=self.HACKABLE_SOLAR_CLASS.PANEL_RELATION,
+        #     success_loadout=hacker_name,
+        # )
 
 #         space_zone = f'''
 # [Zone]

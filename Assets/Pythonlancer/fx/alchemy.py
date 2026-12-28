@@ -1,7 +1,8 @@
-from tools.crc import crc32_minus_from_str
+from tools.crc import crc32_int_from_str, crc32_minus_from_str
 
-from text.dividers import SINGLE_DIVIDER
+from text.dividers import DIVIDER, SINGLE_DIVIDER
 
+EFT_DAMAGE_SHIELD = 'EFT_DAMAGE_SHIELD'
 EFT_ENGINE_FIRE = 'EFT_ENGINE_FIRE'
 EFT_ENGINE_TRAIL = 'EFT_ENGINE_TRAIL'
 EFT_ENGINE_THRUSTER = 'EFT_ENGINE_THRUSTER'
@@ -348,3 +349,77 @@ class DtrTachyonGunProj(FX):
     TEXTURES = ['planetflare', 'sarma', 'beam', 'hexagon']
     FX_APPEND = '_proj'
     MEMBERS = [f'dtr_tachyon_{idx:02d}' for idx in DTR_GUNS]
+
+
+class ShieldHit(FX):
+    EFFECT_TYPE = EFT_DAMAGE_SHIELD
+    MEMBERS = {
+        'rh_civ': 'rh',
+        'rh_pirate': 'rh',
+        'li_civ': 'li',
+        'li_pirate': 'li',
+        'br_civ': 'br',
+        'br_pirate': 'br',
+        'ku_civ': 'ku',
+        'ku_pirate': 'ku',
+        'or': 'bw',
+        'out': 'bw',
+    }
+    TEXTURES = {
+        'rh': ['smoke', 'sarma'],
+        'li': ['sarma', 'kioncannon'],
+        'br': ['planetflare', 'sarma'],
+        'ku': ['animated', 'sarma'],
+        'bw': ['hexagon', 'sarma'],
+    }
+
+    @classmethod
+    def get_effect(cls, member):
+        faction = cls.MEMBERS[member]
+        effects = []
+        for level in ('01', '02', '03'):
+            # The houses vary the sound. The hexagon ALE varies the visual.
+            if faction == 'bw':
+                visual = f'gf_{member}_shield{level}'
+                sound = 'sh_bw01'
+            else:
+                visual = f'gf_{member}_shield01'
+                sound = f'sh_{faction}{level}'
+
+            items = [
+                '[Effect]',
+                f'nickname = gf_{member}_shield{level}',
+                f'effect_type = {cls.EFFECT_TYPE}',
+                f'vis_effect = {visual}',
+                f'snd_effect = {sound}',
+            ]
+            effects.append(SINGLE_DIVIDER.join(items))
+
+        return DIVIDER.join(effects)
+
+    @classmethod
+    def get_vis_effect(cls, member):
+        faction = cls.MEMBERS[member]
+        levels = ['01']
+        if faction == 'bw':
+            levels = ['01', '02', '03']
+
+        effects = []
+        for level in levels:
+            inside_name = f'gf_{member}_shield{level}'
+            crc = crc32_int_from_str(inside_name)
+            if crc > 0x7FFFFFFF:
+                crc -= 0x100000000
+
+            items = [
+                '[VisEffect]',
+                f'nickname = {inside_name}',
+                f'alchemy = fx\\generated\\gf_{member}_shield01.ale',
+                f'effect_crc = {crc}',
+            ]
+            for texture in cls.TEXTURES[faction]:
+                items.append(f'textures = fx\\{texture}.txm')
+
+            effects.append(SINGLE_DIVIDER.join(items))
+
+        return DIVIDER.join(effects)

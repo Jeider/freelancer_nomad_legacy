@@ -8,54 +8,215 @@ AST_MISSILES = (
 DEBRIS_MISSILES = (
     'Даже самые дешёвые ракеты, мины и торпеды хорошо подходят для разрушения неподвижных блоков мусора.'
 )
+KEY_SCANNER = (
+    'Если у вас хороший сканер, то он может сам показывать астероиды с ключём. Они будут выделены зелёным цветом.'
+)
+WRECK_SCANNER = (
+    'Если у вас хороший сканер, то он может сам показывать астероиды с ключём. Они будут выделены зелёным цветом.'
+)
 
-HOW_TO_HACK = ('\\n\\n'
-               'Чтобы взломать панель, уничтожьте все блоки нужного цвета. Стреляйте по блокам и прислушивайтесь к '
-               'сигналам.'
-               '\\n\\n'
-               'У совпадения семь степеней — минимальное, очень низкое, низкое, среднее, высокое, очень высокое и '
-               'максимальное. Чем ближе цвет к искомому, тем выше степень совпадения.'
-               '\\n\\n'
-               'Сигнал «максимальное» означает, что вы нашли нужный цвет. Уничтожьте все блоки этого цвета, чтобы '
-               'получить ключ.')
+HOW_TO_HACK = (
+    '<PARA/><PARA/>'
+    '<TEXT>Чтобы начать взлом вы должны подлететь прямо к взламываемой панели и выбрать кнопку "взломать" в вашем спецоборудовании.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/hack01.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    '<TEXT>Откроется панель взлома. Нажимайте на кнопки и ищите нужный цвет. Ближний цвет будет назван "максимальным", другие цвета говорят дальность до искомого цвета. '
+    'Используйте полузнок, чтобы определить ближайшие цвета. Выберите режим показа символов в случае, если хотите упростить задачу или у вас проблемы с восприятием цветов.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/hack02.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    '<TEXT>В случае ошибки панель взлома перезапустится. В случае успеха ключ попадёт в ваш трюм автоматически.</TEXT><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+)
 
-ROID_MINER = ('Чтобы попасть на рудокоп, найдите ключ в одном из ближайших астероидов. Атакуйте астероиды по очереди. '
-              'Нужный астероид будет отмечен световым и звуковым сигналами. Разрушьте все его сегменты и заберите ключ.'
-                 '\\n\\n' + AST_MISSILES
-              )
+ROID_MINER = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>Чтобы попасть на рудокоп, найдите ключ в одном из ближайших астероидов. Атакуйте астероиды по очереди.</TEXT><PARA/><PARA/>'
+    '<TEXT>Если астероид взорвался с белым эффектом, то на нём точно нет ключа. Переходите к следующему.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ast01.jpg" width="50%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    '<TEXT>Если астероид взорвался зелёным эффектом, то продлжайте атаковать его до тех пор, пока не вылетит ключ.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ast02.jpg" width="50%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    f'<TEXT>{AST_MISSILES}</TEXT><PARA/><PARA/>'
+    f'<TEXT>{KEY_SCANNER}</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ast_radar.jpg" width="70%"/><PARA/>'
+    '<JUST loc="left"/>'
+    '<POP/></RDL>'
+)
+ASTEROID_ROCK = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>Чтобы попасть на заброшенную исследовательскую базу, найдите ключ в одном из ближайших астероидов. Атакуйте астероиды по очереди.</TEXT><PARA/><PARA/>'
+    '<TEXT>Если астероид взорвался с белым эффектом, то на нём точно нет ключа. Переходите к следующему.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ast01.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    '<TEXT>Если астероид взорвался зелёным эффектом, то продлжайте атаковать его до тех пор, пока не вылетит ключ.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ast02.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    f'<TEXT>{AST_MISSILES}</TEXT><PARA/><PARA/>'
+    f'<TEXT>{KEY_SCANNER}</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ast_radar.jpg" width="70%"/><PARA/>'
+    '<JUST loc="left"/>'
+    '<POP/></RDL>'
+)
 
-ASTEROID_ROCK = ('Чтобы попасть на заброшенную исследовательскую базу, найдите ключ в одном из ближайших астероидов. '
-                 'Надламывайте астероиды по очереди. Нужный астероид будет отмечен зелёным светом и звуковым сигналом. '
-                 'Разрушьте его и заберите ключ, чтобы открыть доступ к базе.'
-                 '\\n\\n' + AST_MISSILES)
+GAS_MINER_OLD = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>Чтобы попасть на газодобывающую станцию, найдите ключ в одном из ближайших ледяных астероидов. Атакуйте астероиды по очереди.</TEXT><PARA/><PARA/>'
+    '<TEXT>Если астероид взорвался с белым эффектом, то на нём точно нет ключа. Переходите к следующему.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ice01.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    '<TEXT>Если астероид взорвался зелёным эффектом, то продлжайте атаковать его до тех пор, пока не вылетит ключ.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ice02.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    f'<TEXT>{AST_MISSILES}</TEXT><PARA/><PARA/>'
+    f'<TEXT>{KEY_SCANNER}</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ice_radar.jpg" width="70%"/><PARA/>'
+    '<JUST loc="left"/>'
+    '<POP/></RDL>'
+)
 
-GAS_MINER_OLD = ROID_MINER
+ASTEROID_ICE = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>Чтобы попасть на заброшенную исследовательскую базу, найдите ключ в одном из ближайших ледяных астероидов. Атакуйте астероиды по очереди.</TEXT><PARA/><PARA/>'
+    '<TEXT>Если астероид взорвался с белым эффектом, то на нём точно нет ключа. Переходите к следующему.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/xice01.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    '<TEXT>Если астероид взорвался зелёным эффектом, то продлжайте атаковать его до тех пор, пока не вылетит ключ.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/xice02.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    f'<TEXT>{AST_MISSILES}</TEXT><PARA/><PARA/>'
+    f'<TEXT>{KEY_SCANNER}</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/ice_radar.jpg" width="70%"/><PARA/>'
+    '<JUST loc="left"/>'
+    '<POP/></RDL>'
+)
 
-ASTEROID_ICE = ASTEROID_ROCK
+DEBRIS_MANUFACTORING = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>Чтобы попасть на плавильную установку, найдите ключ в одном из мусорных брикетов. Атакуйте брикеты по очереди.</TEXT><PARA/><PARA/>'
+    '<TEXT>Если кусок брикета взорвался с белым эффектом, то на нём точно нет ключа. Переходите к следующему.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/deb01.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    '<TEXT>Если кусок бриекта взорвался зелёным эффектом, то продлжайте атаковать его до тех пор, пока не вылетит ключ.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/deb02.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    f'<TEXT>{DEBRIS_MISSILES}</TEXT><PARA/><PARA/>'
+    f'<TEXT>{KEY_SCANNER}</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/debr_radar.jpg" width="70%"/><PARA/>'
+    '<JUST loc="left"/>'
+    '<POP/></RDL>'
+)
 
-DEBRIS_MANUFACTORING = ('Чтобы попасть на плавильную установку, найдите ключ в одном из мусорных брикетов. Атакуйте брикеты по '
-                        'очереди. Нужный брикет будет отмечен цветом и звуковым сигналом. Разрушьте все его блоки, заберите ключ и '
-                        'стыкуйтесь с базой.'
-                        '\\n\\n' + DEBRIS_MISSILES)
+BATTLESHIP_HACKABLE = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>'
+    'Чтобы попасть на линкор, взломайте панель рядом с ним и заберите ключ.'
+    '</TEXT>'
+    f'{HOW_TO_HACK}'
+    '<POP/></RDL>'
+)
 
-BATTLESHIP_HACKABLE = ('Чтобы попасть на линкор, взломайте панель рядом с ним и заберите ключ.' + HOW_TO_HACK)
+BATTLESHIP_LOCKED = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>Ключ от линкора спрятан в обломках одного из ближайших истребителей.</TEXT><PARA/><PARA/>'
+    '<TEXT>Включите показ статус цели и визуально осмотрите обломки. Ключ будет выделен синим цветом на верном обломке истребителя. Выбейте ключ из корабля.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/wreck01.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    f'<TEXT>{WRECK_SCANNER}</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/debr_radar.jpg" width="70%"/><PARA/>'
+    '<JUST loc="left"/>'
+    '<POP/></RDL>'
+)
 
-BATTLESHIP_LOCKED = ('Ключ от линкора спрятан в обломках одного из ближайших истребителей. На схеме истребителя ключ отмечен '
-                     'синим цветом. Атакуйте нужные обломки и заберите ключ, чтобы открыть доступ к линкору.')
+LUXURY_LOCKED = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>Ключ от лайнера спрятан в обломках одного из ближайших истребителей.</TEXT><PARA/><PARA/>'
+    '<TEXT>Включите показ статус цели и визуально осмотрите обломки. Ключ будет выделен синим цветом на верном обломке истребителя. Выбейте ключ из корабля.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/wreck01.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    f'<TEXT>{WRECK_SCANNER}</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/debr_radar.jpg" width="70%"/><PARA/>'
+    '<JUST loc="left"/>'
+    '<POP/></RDL>'
+)
 
-LUXURY_LOCKED = ('Ключ от лайнера спрятан в обломках одного из ближайших истребителей. На схеме истребителя ключ отмечен '
-                 'синим цветом. Атакуйте нужные обломки и заберите ключ, чтобы открыть доступ к лайнеру.')
+HACKABLE_LUXURY = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>'
+    'Чтобы попасть на лайнер, взломайте панель рядом с ним и заберите ключ.'
+    '</TEXT>'
+    f'{HOW_TO_HACK}'
+    '<POP/></RDL>'
+)
 
-HACKABLE_LUXURY = ('Чтобы попасть на лайнер, взломайте панель рядом с ним и заберите ключ.' + HOW_TO_HACK)
+HACKABLE_SOLAR_PLANT = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>'
+    'Чтобы попасть на солнечный генератор, взломайте панель рядом с ним и заберите ключ.'
+    '</TEXT>'
+    f'{HOW_TO_HACK}'
+    '<POP/></RDL>'
+)
 
-HACKABLE_SOLAR_PLANT = ('Чтобы попасть на солнечный генератор, взломайте панель рядом с ним и заберите ключ.' + HOW_TO_HACK)
-
-SOLAR_PLANT = ('Чтобы получить ключ к солнечному генератору вы должны найти верный одиночный генератор, находящийся рядом с базой, и запустить его. Используйте '
-               'магнитный режим вашего луча, который открывается через спецоборудование, чтобы провернуть центральный стержень генератора. '
-               'Если генератор покажет зелёный световой сигнал, значит он верный. С помощью магнита перенести аккумуляторы в верный генератор '
-               'и заполните все 3 ниши аккумуляторов в генераторе. После этого проверните центральный стержень генеатора ещё раз. В случае успеха вы получите желтый световой сигнал, а ключ выпадет рядом.'
-               'Подберите ключ, чтобы открыть доступ к солнечному генератору.')
+SOLAR_PLANT = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>Чтобы попасть на плавильную установку, найдите ключ в одном из мусорных брикетов. Атакуйте брикеты по очереди.</TEXT><PARA/><PARA/>'
+    '<TEXT>Если кусок брикета взорвался с белым эффектом, то на нём точно нет ключа. Переходите к следующему.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/deb01.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    '<TEXT>Если кусок бриекта взорвался зелёным эффектом, то продлжайте атаковать его до тех пор, пока не вылетит ключ.</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/deb02.jpg" width="70%"/><PARA/><PARA/>'
+    '<JUST loc="left"/>'
+    f'<TEXT>{DEBRIS_MISSILES}</TEXT><PARA/><PARA/>'
+    f'<TEXT>{KEY_SCANNER}</TEXT><PARA/><PARA/>'
+    '<JUST loc="center"/>'
+    '<IMAGE src="infocards/debr_radar.jpg" width="70%"/><PARA/>'
+    '<JUST loc="left"/>'
+    '<POP/></RDL>'
+)
 
 STATION_RUINS = ('Рядом с руинами станции есть стыковочные узлы, которые можно взломать.')
 
-HACKABLE_STATION = ('Чтобы открыть доступ к стыковочному узлу, взломайте панель рядом с ним и заберите ключ.' + HOW_TO_HACK)
+HACKABLE_STATION = (
+    '<?xml version="1.0" encoding="UTF-16"?>'
+    '<RDL><PUSH/>'
+    '<TEXT>'
+    'Чтобы открыть доступ к стыковочному узлу, взломайте панель рядом с ним и заберите ключ.'
+    '</TEXT>'
+    f'{HOW_TO_HACK}'
+    '<POP/></RDL>'
+)

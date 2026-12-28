@@ -1,6 +1,7 @@
 import random
 
 from templates.space_object_template import SpaceObjectTemplate
+from universe.content import main_objects
 from universe.content.system_object import SystemObject
 from universe.content.loadout import DynamicAttachedCargoLoadout, DynamicInternalCargoLoadout, SingleInternalCargoLoadout, SingleAttachedItemLoadout
 
@@ -16,6 +17,9 @@ MINING_REWARD_ULTRA_ADDITIONAL = 'ultra_additional'
 
 class Mineable(SystemObject):
     ABSTRACT = True
+
+    def get_dynamic_zones(self):
+        return []
 
 
 class FieldBox(object):
@@ -659,6 +663,23 @@ class RewardField(Mineable):
     def create_nickname(self, index):
         return self.NICKNAME_TEMPLATE.format(dummy_name=self.DUMMY_NAME, solar_alias=self.get_solar_alias(), index=index)
 
+    def get_dynamic_zones(self):
+        if not self.HAS_REWARDS or not self.ULTRA_REWARD or not self.ULTRA_BOXES_COUNT:
+            return []
+
+        base = self.ultra_base_instance
+        if not isinstance(base, main_objects.DockableObject) or not base.LOCKED_DOCK:
+            return []
+
+        # Cover the corners of the square field and the approach to the outer boxes.
+        half_size = self.field.BOX_SIZE * self.field.DENSITY_MULTIPLER
+        zone = base.get_key_help_zone(
+            nickname=f'{self.system.NAME}_field_{self.get_full_alias()}',
+            position=self.get_position(),
+            size=round(half_size * 1.5) + 800,
+        )
+        return [zone]
+
     def get_reward_field_name(self):
         if hasattr(self, 'FIELD_NAME'):
             raise Exception('FIELD_NAME is obsolete for %s' % self.__class__.__name__)
@@ -739,6 +760,7 @@ class AsteroidCrystalRewardField(AsteroidRewardField):
 
 class AsteroidComplexCrystalRewardField(AsteroidRewardField):
     ALIAS = 'bigcryst'
+    ULTRA_BOXES_COUNT = 1
 
 
 class GasCrystalRewardField(RewardField):

@@ -327,6 +327,8 @@ class ForbesSig8Jumphole(ForbesMember, main_objects.Jumphole):
 
     TARGET_SYSTEM_NAME = 'sig8'
 
+    LOCKED_DOCK = True
+
     LOADOUT = JumpholeEffect.GREEN
 
     NEBULA_EXCLUSION_ZONE_SIZE = 2500

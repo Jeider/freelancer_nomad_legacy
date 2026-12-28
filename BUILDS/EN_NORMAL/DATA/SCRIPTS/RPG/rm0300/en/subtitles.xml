@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Subtitles>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0001_l001_vendor.wav" TextArea="Cinematic">Trouble with the traders? I know a few people in the guild. I could put in a good word for you.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0002_l001_vendor.wav" TextArea="Cinematic">I can raise your trade rating. The fines stay on your record. You deal with the people who issued your license.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0003_l001_vendor.wav" TextArea="Cinematic">Here’s my price. Do we have a deal?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0014_l001_vendor.wav" TextArea="Cinematic">Done. I’ve raised your trade rating. See a trader for the license itself.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0005_l001_vendor.wav" TextArea="Cinematic">Your rating is already high enough. What would I charge you for?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0006_l001_vendor.wav" TextArea="Cinematic">You’re short on credits. Come back when you have the full amount.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0007_l001_vendor.wav" TextArea="Cinematic">Hold on. Things have changed. We need to talk this over again.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0008_l001_vendor.wav" TextArea="Cinematic">Suit yourself. You know where to find me.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0009_l001_player.wav" TextArea="Cinematic">Just get me enough for a license.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0010_l001_player.wav" TextArea="Cinematic">I want my trade rating back to normal.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0011_l001_player.wav" TextArea="Cinematic">What happens to my fines?</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0012_l001_player.wav" TextArea="Cinematic">Not right now.</Static>
+<Static AudioFile="MOD_ENG\RPG\rm0300\rm0300_frag0013_l001_player.wav" TextArea="Cinematic">You have a deal.</Static>
+</Subtitles>

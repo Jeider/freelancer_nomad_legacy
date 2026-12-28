@@ -155,6 +155,12 @@ class Nag:
 
 
 class Target:
+    VALIDATE_LOCKED_DOCK = False
+
+    @classmethod
+    def validate_locked_dock(cls):
+        return cls.VALIDATE_LOCKED_DOCK
+
     def get_nn_type(self, string_id):
         raise NotImplementedError
 
@@ -455,12 +461,14 @@ class DockableBattleshipSolar(Solar):
 
 
 class Obj(Target):
+    VALIDATE_LOCKED_DOCK = True
 
     def __init__(self, mission, instance_class):
         self.mission = mission
         self.instance_class = instance_class
         self.system = self.mission.get_system(instance_class.SYSTEM_NAME)
         self.instance = self.system.get_static_by_class(self.instance_class)
+        self.unlocked = False
 
     def get_nn_type(self, string_id):
         position = self.instance.get_position()
@@ -473,6 +481,12 @@ class Obj(Target):
             target_nickname=self.get_name(),
         )
 
+    def is_unlocked(self):
+        return self.unlocked
+
+    def dock_is_locked(self):
+        return self.instance.LOCKED_DOCK
+
     def get_position(self):
         return self.instance.get_position()
 
@@ -484,6 +498,14 @@ class Obj(Target):
 
     def open_access(self):
         return f'Act_PlayerCanDock = false, {self.get_name()}'
+
+    def lock(self):
+        self.unlocked = False
+        return f'Act_LockDock = Player, {self.get_name()}, lock'
+
+    def unlock(self):
+        self.unlocked = True
+        return f'Act_LockDock = Player, {self.get_name()}, unlock'
 
     def turn_nag(self, nag_name, towards=False):
         if towards:
@@ -1206,9 +1228,15 @@ class NNObj:
         actions = [
             f'Act_SetNNObj = {self.get_name()}'
         ]
+
         if self.target:
             open_access = self.target_point.open_access()
             if self.open_access is not False and open_access is not False and not self.towards:
+
+                if self.target_point.validate_locked_dock():
+                    if self.target_point.dock_is_locked() is True and not self.target_point.is_unlocked():
+                        raise Exception(f'NNobj {self.name} trying to dock locked object {self.target_point.instance}, are you sure?')
+
                 actions.append(open_access)
 
             if self.nag:
@@ -1559,7 +1587,7 @@ class Direct:
             '[ObjList]',
             f'nickname = {ol_name}',
         ]
-        if avoidance:
+        if avoidance is not None:
             objlist.append(f'avoidance = {ini_boolean(avoidance)}')
         objlist.append(point.goto_vec(goto, near, power))
         return SINGLE_DIVIDER.join(objlist)
@@ -1861,7 +1889,7 @@ class SaveState:
 
 class MultiText:
 
-    def __init__(self, ru_lines=None, en_lines=None):
+    def __init__(self, ru_lines=None, en_lines=None, is_xml=False):
         self.ru_lines = ru_lines if ru_lines else []
         self.en_lines = en_lines if en_lines else []
 

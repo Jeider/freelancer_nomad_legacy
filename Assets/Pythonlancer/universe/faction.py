@@ -1222,7 +1222,7 @@ class LibertyRogues(UnlawfulFaction, LibertySecondFleet, BaseLiberty, LibertyPir
     GUEST_APPEARANCE = bodyparts.PIRATE
     RU_NAME = MS('Разбойники Л+иберти', "Liberty Rogues")
     RU_NAME_FULL = MS('Разбойники Л+иберти', "Liberty Rogues")
-    RU_INFO = MS(RU.LX, EN.LX)
+    RU_INFO = MS(RU.L_PI, EN.L_PI)
     MC_COSTUME = 'mc_rebel'
     IS_PIRATE = True
     COMM_TEMPLATE = COMM_HISPANIA
@@ -1236,7 +1236,7 @@ class LibertyPirate(UnlawfulFaction, LibertyPirateMainFleet, BaseLiberty, Libert
     GUEST_APPEARANCE = bodyparts.PIRATE
     RU_NAME = MS('Д+икси', "Dixie")
     RU_NAME_FULL = MS('Конфедеративные мятежники', "Confederate rebels")
-    RU_INFO = MS(RU.L_PI, EN.L_PI)
+    RU_INFO = MS(RU.LX, EN.LX)
     MC_COSTUME = 'mc_rebel'
     IS_PIRATE = True
     COMM_TEMPLATE = COMM_HISPANIA

@@ -727,6 +727,235 @@ CARGO_FORMATS = [
 ]
 
 STATIC_NAMES = [
+    Static(239936, MS("Фоторежим", "Photo mode")),  # Photo Title
+    Static(239937, MS("Камера", "Camera")),  # Photo Camera
+    Static(239938, MS("Оптика", "Optics")),  # Photo Optics
+    Static(239939, MS("Сцена", "Scene")),  # Photo Scene
+    Static(239940, MS("Цвет", "Colour")),  # Photo Color
+    Static(239941, MS("Эффекты", "Effects")),  # Photo Effects
+    Static(239942, MS("Кадр", "Frame")),  # Photo Frame
+    Static(239943, MS("Время остановлено", "Time paused")),  # Photo Paused
+    Static(239944, MS("Время идёт", "Time running")),  # Photo Live
+    Static(239945, MS("Снимок • сетевая игра продолжается", "Still • multiplayer continues")),  # Photo Network
+    Static(239946, MS("Снять", "Capture")),  # Photo Shoot
+    Static(239947, MS("Выйти", "Exit")),  # Photo Exit
+    Static(239948, MS("Сбросить", "Reset")),  # Photo Reset
+    Static(239949, MS("Сохранить", "Save")),  # Photo Save
+    Static(239950, MS("Открыть папку", "Open folder")),  # Photo Folder
+    Static(239951, MS("Скрыть", "Hide")),  # Photo Hide
+    Static(239952, MS("Снимок сохранён", "Photo saved")),  # Photo Saved
+    Static(239953, MS("Сохранение…", "Saving…")),  # Photo Saving
+    Static(239954, MS("Не удалось сохранить снимок", "Could not save photo")),  # Photo Error
+    Static(239955, MS("Недостаточно памяти для этого размера", "Insufficient memory for this size")),  # Photo Memory
+    Static(239956, MS("Кадр недоступен", "Frame unavailable")),  # Photo Lost
+    Static(239957, MS("Глубина недоступна", "Depth unavailable")),  # Photo NoDepth
+    Static(239958, MS("Продолжить", "Continue")),  # Photo Accept
+    Static(239959, MS("Отмена", "Cancel")),  # Photo Cancel
+    Static(239960, MS("Время в игре пойдёт вперёд. События нельзя отменить.", "Game time will advance. Events cannot be undone.")),  # Photo Notice
+    Static(239961, MS("Щёлкните по точке фокусировки", "Click a focus point")),  # Photo Pick
+    Static(239962, MS("Фокус", "Focus")),  # Photo FocusHere
+    Static(239963, MS("Исходный вид", "Original view")),  # Photo Stationary
+    Static(239964, MS("Облёт", "Orbit")),  # Photo Orbit
+    Static(239965, MS("Свободная", "Free")),  # Photo Free
+    Static(239966, MS("Кабина", "Cockpit")),  # Photo Pilot
+    Static(239967, MS("Интерьер", "Interior")),  # Photo Interior
+    Static(239968, MS("Выкл.", "Off")),  # Photo Off
+    Static(239969, MS("Вкл.", "On")),  # Photo On
+    Static(239970, MS("По точке", "Point")),  # Photo Point
+    Static(239971, MS("По объекту", "Subject")),  # Photo Object
+    Static(239972, MS("Вручную", "Manual")),  # Photo Manual
+    Static(239973, MS("Бесконечность", "Infinity")),  # Photo Infinity
+    Static(239974, MS("Круг", "Round")),  # Photo Round
+    Static(239975, MS("Шесть граней", "Hexagon")),  # Photo Hexagon
+    Static(239976, MS("Оригинал", "Original")),  # Photo Original
+    Static(239977, MS("Холодный металл", "Cold metal")),  # Photo Metal
+    Static(239978, MS("Золотой час", "Golden hour")),  # Photo Gold
+    Static(239979, MS("Глубокий космос", "Deep space")),  # Photo Deep
+    Static(239980, MS("Плёнка", "Film")),  # Photo Film
+    Static(239981, MS("Монохром", "Monochrome")),  # Photo Mono
+    Static(239982, MS("Исходный", "Native")),  # Photo Native
+    Static(239983, MS("16∶9", "16∶9")),  # Photo Wide
+    Static(239984, MS("21∶9", "21∶9")),  # Photo Ultra
+    Static(239985, MS("2,39∶1", "2.39∶1")),  # Photo Scope
+    Static(239986, MS("3∶2", "3∶2")),  # Photo Classic
+    Static(239987, MS("4∶3", "4∶3")),  # Photo TV
+    Static(239988, MS("1∶1", "1∶1")),  # Photo Square
+    Static(239989, MS("4∶5", "4∶5")),  # Photo Print
+    Static(239990, MS("9∶16", "9∶16")),  # Photo Vertical
+    Static(239991, MS("Нет", "None")),  # Photo None
+    Static(239992, MS("Трети", "Thirds")),  # Photo Thirds
+    Static(239993, MS("Центр", "Centre")),  # Photo Cross
+    Static(239994, MS("Диагонали", "Diagonals")),  # Photo Diagonal
+    Static(239995, MS("Золотое сечение", "Golden ratio")),  # Photo Ratio
+    Static(239996, MS("Горизонт", "Horizon")),  # Photo Horizon
+    Static(239997, MS("Перед носом", "Lead room")),  # Photo Lead
+    Static(239998, MS("0,05×", "0.05×")),  # Photo Slow1
+    Static(239999, MS("0,1×", "0.1×")),  # Photo Slow2
+    Static(240000, MS("0,25×", "0.25×")),  # Photo Slow3
+    Static(240001, MS("1×", "1×")),  # Photo Size1
+    Static(240002, MS("1,5×", "1.5×")),  # Photo Size2
+    Static(240003, MS("2×", "2×")),  # Photo Size3
+    Static(240004, MS("м", "m")),  # Photo Metre
+    Static(240005, MS("°", "°")),  # Photo Degree
+    Static(240006, MS("%", "%")),  # Photo Percent
+    Static(240007, MS("м/с", "m/s")),  # Photo SpeedUnit
+    Static(240008, MS("EV", "EV")),  # Photo Stops
+    Static(240009, MS("Камера", "Camera")),  # Photo Mode
+    Static(240010, MS("Свой корабль", "My ship")),  # Photo Player
+    Static(240011, MS("Игровая цель", "Current target")),  # Photo Target
+    Static(240012, MS("Вписать объект", "Frame subject")),  # Photo Fit
+    Static(240013, MS("Вписать деталь", "Frame detail")),  # Photo Detail
+    Static(240014, MS("Сохранять размер", "Keep size")),  # Photo Keep
+    Static(240015, MS("Скорость", "Speed")),  # Photo Speed
+    Static(240016, MS("Мин. скорость", "Minimum speed")),  # Photo MinSpeed
+    Static(240017, MS("Макс. скорость", "Maximum speed")),  # Photo MaxSpeed
+    Static(240018, MS("Инерция", "Inertia")),  # Photo Damping
+    Static(240019, MS("Сквозь объекты", "Pass through")),  # Photo Through
+    Static(240020, MS("Исходный ракурс", "Original view")),  # Photo Home
+    Static(240021, MS("Угол обзора", "Field of view")),  # Photo Fov
+    Static(240022, MS("Крен", "Roll")),  # Photo Roll
+    Static(240023, MS("Фокусировка", "Focus mode")),  # Photo Focus
+    Static(240024, MS("Дистанция", "Distance")),  # Photo Distance
+    Static(240025, MS("Выбрать точку", "Pick focus")),  # Photo Select
+    Static(240026, MS("Размытие", "Blur")),  # Photo Blur
+    Static(240027, MS("Передний план", "Foreground")),  # Photo Near
+    Static(240028, MS("Задний план", "Background")),  # Photo Far
+    Static(240029, MS("Форма бликов", "Bokeh shape")),  # Photo Shape
+    Static(240030, MS("Резкие грани", "Focus peaking")),  # Photo Peak
+    Static(240031, MS("Лупа", "Magnifier")),  # Photo Loupe
+    Static(240032, MS("Ход времени", "Time scale")),  # Photo Rate
+    Static(240033, MS("Медленно • удерживать", "Slow • hold")),  # Photo Run
+    Static(240034, MS("На один шаг", "Advance one step")),  # Photo Step
+    Static(240035, MS("Мой корабль", "My ship")),  # Photo Hull
+    Static(240036, MS("Приборная панель", "Cockpit")),  # Photo Cabin
+    Static(240037, MS("Следы двигателя", "Engine trails")),  # Photo Engine
+    Static(240038, MS("Эффекты оружия", "Weapon effects")),  # Photo Guns
+    Static(240039, MS("Частицы", "Particles")),  # Photo Dust
+    Static(240040, MS("Мягкий свет", "Fill light")),  # Photo Light
+    Static(240041, MS("Контровой свет", "Rim light")),  # Photo Rim
+    Static(240042, MS("Цвет света", "Light hue")),  # Photo Hue
+    Static(240043, MS("Направление", "Direction")),  # Photo Angle
+    Static(240044, MS("Свет от объекта", "Subject lighting")),  # Photo Lock
+    Static(240045, MS("Профиль", "Profile")),  # Photo Look
+    Static(240046, MS("Сила профиля", "Intensity")),  # Photo Amount
+    Static(240047, MS("Экспозиция", "Exposure")),  # Photo Exposure
+    Static(240048, MS("Контраст", "Contrast")),  # Photo Contrast
+    Static(240049, MS("Насыщенность", "Saturation")),  # Photo Saturation
+    Static(240050, MS("Температура", "Temperature")),  # Photo Warmth
+    Static(240051, MS("Оттенок", "Tint")),  # Photo Tint
+    Static(240052, MS("Тени", "Shadows")),  # Photo Shadows
+    Static(240053, MS("Света", "Highlights")),  # Photo Highlights
+    Static(240054, MS("Чувствительность", "B&W response")),  # Photo Response
+    Static(240055, MS("Сохранить стиль", "Save style")),  # Photo Store
+    Static(240056, MS("Загрузить стиль", "Load style")),  # Photo Load
+    Static(240057, MS("Свечение", "Bloom")),  # Photo Bloom
+    Static(240058, MS("Порог", "Threshold")),  # Photo Threshold
+    Static(240059, MS("Виньетка", "Vignette")),  # Photo Vignette
+    Static(240060, MS("Центр по X", "Centre X")),  # Photo CentreX
+    Static(240061, MS("Центр по Y", "Centre Y")),  # Photo CentreY
+    Static(240062, MS("Зерно", "Grain")),  # Photo Grain
+    Static(240063, MS("Резкость", "Sharpen")),  # Photo Sharp
+    Static(240064, MS("Расхождение RGB", "RGB separation")),  # Photo Fringe
+    Static(240065, MS("Формат", "Aspect ratio")),  # Photo Aspect
+    Static(240066, MS("Сдвиг по X", "Offset X")),  # Photo OffsetX
+    Static(240067, MS("Сдвиг по Y", "Offset Y")),  # Photo OffsetY
+    Static(240068, MS("Чёрные полосы", "Black bars")),  # Photo Bars
+    Static(240069, MS("Вертикальный рендер", "Portrait render")),  # Photo Portrait
+    Static(240070, MS("Направляющие", "Guides")),  # Photo Guide
+    Static(240071, MS("Гистограмма", "Histogram")),  # Photo Histogram
+    Static(240072, MS("Пересвет", "Clipping")),  # Photo Clip
+    Static(240073, MS("Разрешение", "Resolution")),  # Photo Scale
+    Static(240074, MS("Сверхвыборка", "Supersampling")),  # Photo AA
+    Static(240075, MS("Метаданные", "Metadata")),  # Photo Info
+    Static(240076, MS("Название стиля", "Style name")),  # Photo Style
+    Static(240077, MS("Стиль недоступен", "Style unavailable")),  # Photo BadStyle
+    Static(240078, MS("Стиль сохранён", "Style saved")),  # Photo Stored
+    Static(240079, MS("Граница сцены", "Scene boundary")),  # Photo Bound
+    Static(240080, MS("Объект недоступен", "Subject unavailable")),  # Photo NoTarget
+    Static(240081, MS("ПКМ — поворот   СКМ — сдвиг   Колесо — приближение", "RMB rotate   MMB pan   Wheel dolly")),  # Photo CameraTip
+    Static(240082, MS("Исходный цвет", "Original colour")),  # Photo Raw
+    Static(240083, MS("Двойной щелчок — сброс • щелчок по числу — ввод", "Double click to reset • click a number to edit")),  # Photo EditTip
+    Static(240084, MS("Ctrl + щелчок — сохранить ракурс • щелчок — вернуть", "Ctrl + click to store view • click to recall")),  # Photo SlotTip
+    Static(240085, MS("Клавиши", "Keys")),  # Photo Rebind
+    Static(240086, MS("Нажмите свободную клавишу", "Press an unused key")),  # Photo Press
+    Static(240087, MS("Вперёд", "Forward")),  # Photo Forward
+    Static(240088, MS("Назад", "Back")),  # Photo Back
+    Static(240089, MS("Влево", "Left")),  # Photo Left
+    Static(240090, MS("Вправо", "Right")),  # Photo Right
+    Static(240091, MS("Вниз", "Down")),  # Photo Down
+    Static(240092, MS("Вверх", "Up")),  # Photo Up
+    Static(240093, MS("Крен влево", "Roll left")),  # Photo BankLeft
+    Static(240094, MS("Крен вправо", "Roll right")),  # Photo BankRight
+    Static(240095, MS("Выровнять", "Level")),  # Photo Level
+    Static(240096, MS("Отменить", "Undo")),  # Photo Undo
+    Static(240097, MS("Вернуть", "Redo")),  # Photo Redo
+    Static(240098, MS("Нажмите на корпус или выберите звёзды для бесконечности", "Pick a hull or click the stars for infinity")),  # Photo FocusTip
+    Static(240099, MS("При изменении угла обзора камера меняет дистанцию до цели", "Changing field of view also moves the camera")),  # Photo KeepTip
+    Static(240100, MS("Дополнительные пробы сцены требуют остановки времени", "Extra scene samples require paused time")),  # Photo ScaleTip
+    Static(240101, MS("Ракурс", "View")),  # Photo Slot
+    Static(240102, MS("Запись уже идёт", "Write in progress")),  # Photo Busy
+    Static(240103, MS("Настройки", "Settings")),  # Photo Settings
+    Static(240104, MS("Введите имя и нажмите Enter", "Enter a name and press Enter")),  # Photo NameTip
+    Static(240105, MS("Направляющие и подсказки останутся за кадром", "Guides and hints are excluded from photos")),  # Photo GuideTip
+    Static(240106, MS("Пробел — ход времени • точка — один шаг", "Space to advance • period for one step")),  # Photo MotionTip
+    Static(240107, MS("Имя сохранённого стиля • стрелки для выбора", "Saved style name • arrows to browse")),  # Photo StyleTip
+    Static(240108, MS("Недоступно в этом режиме", "Unavailable in this mode")),  # Photo Unavailable
+    Static(240109, MS("Закрыть", "Close")),  # Photo Close
+    Static(240110, MS("Пусто", "Empty")),  # Photo Empty
+    Static(240111, MS("Сравнить", "Compare")),  # Photo Compare
+    Static(240112, MS("Назад", "Previous")),  # Photo Previous
+    Static(240113, MS("Далее", "Next")),  # Photo Next
+    Static(240114, MS("PNG без интерфейса и указателя", "PNG without interface or pointer")),  # Photo CaptureTip
+    Static(240115, MS("Взломать", "Hack")),  # Hacker Hack
+    Static(240116, MS("Взлом панели", "Panel hack")),  # Hacker Title
+    Static(240117, MS("Совпадения", "Matches")),  # Hacker Progress
+    Static(240118, MS("Отклик", "Signal")),  # Hacker Signal
+    Static(240119, MS("Последние проверки", "Recent probes")),  # Hacker History
+    Static(240120, MS("Выберите клетку", "Select a tile")),  # Hacker Waiting
+    Static(240121, MS("Едва заметный", "Very weak")),  # Hacker Weakest
+    Static(240122, MS("Слабый", "Weak")),  # Hacker Weak
+    Static(240123, MS("Средний", "Moderate")),  # Hacker Medium
+    Static(240124, MS("Сильный", "Strong")),  # Hacker Strong
+    Static(240125, MS("Очень сильный", "Very strong")),  # Hacker Near
+    Static(240126, MS("Совпадение", "Match")),  # Hacker Found
+    Static(240127, MS("Чем сильнее сигнал, тем ближе цвет к нужному. Найдите все совпадения.", "The stronger the signal, the closer the color. Find all matches.")),  # Hacker Help
+    Static(240128, MS("Найдите остальные клетки того же цвета.", "Find the remaining tiles of the same color.")),  # Hacker Repeat
+    Static(240129, MS("Ключ сброшен. Подберите его грузовым лучом.", "Key released. Use your tractor beam to collect it.")),  # Hacker Released
+    Static(240130, MS("Ключ уже в трюме. Доступ открыт.", "The key is in your hold. Access granted.")),  # Hacker Unlocked
+    Static(240131, MS("Закрыть", "Close")),  # Hacker Close
+    Static(240132, MS("Взлом завершён", "Hack complete")),  # Hacker Done
+    Static(240133, MS("Доступ открыт", "Access granted")),  # Hacker Access
+    Static(240134, MS("Ошибки", "Mistakes")),  # Hacker Mistakes
+    Static(240135, MS("Символы вкл.", "Symbols on")),  # Hacker SymbolsOn
+    Static(240136, MS("Символы выкл.", "Symbols off")),  # Hacker SymbolsOff
+    Static(240137, MS("Показывать на клетках знак и номер цвета", "Show a symbol and color number on each tile")),  # Hacker SymbolsTip
+    Static(240138, MS("Чем длиннее шкала,", "A longer bar means")),  # Hacker SignalTip
+    Static(240139, MS("тем ближе цвет.", "a closer color.")),  # Hacker ColorTip
+    Static(240140, MS("Пять ошибок", "Five mistakes")),  # Hacker Failed
+    Static(240141, MS("Меняем код…", "Changing code…")),  # Hacker Restart
+    Static(240142, MS("Найдите все клетки", "Find every tile")),  # Hacker SameColor
+    Static(240143, MS("этого цвета.", "of this color.")),  # Hacker SameColorEnd
+    Static(240144, MS("Последний шанс", "Last chance")),  # Hacker LastChance
+    Static(240145, MS("Промах сменит код.", "A miss resets the code.")),  # Hacker NextMiss
+    Static(240146, MS('Нажимайте на клетки.', 'Click the tiles.')),  # Hacker Click
+    Static(240147, MS('Ищите сигнал со звуком', 'Listen for the word')),  # Hacker Listen
+    Static(240148, MS('Каждый сигнал говорит', 'Each signal tells you how')),  # Hacker Distance
+    Static(240149, MS('дальность до "Максимального".', 'close you are to "Maximum".')),  # Hacker DistanceEnd
+    Static(240150, MS("Найдите все четыре клетки", "Find all four tiles")),  # Hacker Objective
+    Static(240151, MS("нужного цвета.", "of the target color.")),  # Hacker ObjectiveEnd
+    Static(240152, MS('"Максимальное".', '"Maximum".')),  # Hacker Maximum
+    Static(240153, MS('Используйте интерфейс,', 'Use the color bar')),  # Hacker UsePanel
+    Static(240154, MS('чтобы добраться до', 'to find the')),  # Hacker Reach
+    Static(240155, MS('"Максимального" сигнала', '"Maximum" signal')),  # Hacker MaxSignal
+    Static(240156, MS('и найти все клетки', 'and click every tile')),  # Hacker FindTiles
+    Static(240157, MS('с этим цветом', 'of that color.')),  # Hacker TargetColor
+    Static(240158, MS('Выкл', 'OFF')),  # Hacker Off
+    Static(240159, MS('Выберите панель взлома', 'Select the hacking panel')),  # Hacker SelectPanel
+    Static(240160, MS('Подлетите со стороны кнопок', 'Move in front of the panel')),  # Hacker Front
+    Static(240161, MS('Направьте нос корабля на панель', 'Point your ship at the panel')),  # Hacker Aim
+    Static(240162, MS('Остановите корабль', 'Stop your ship')),  # Hacker Stop
+    Static(240163, MS('Ключ получен. Доступ открыт.', 'Key received. Access granted.')),  # Hacker Received
+    Static(240164, MS('%s  ·  %u / %u м', '%s  ·  %u / %u m')),  # Hacker Approach
     # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
     Static(238494, MS('Форма торгового кольца', 'Trade lane ring shape')),  # TradeLaneShape
     Static(238495, MS('Горизонтальная', 'Horizontal')),  # TradeLaneHorizontal
@@ -993,6 +1222,9 @@ STATIC_NAMES = [
     Static(238363, MS('Венгерский / Magyar', 'Hungarian / Magyar')),  # SubtitleHungarian
     Static(238364, MS('Példafelirat az átvezető jelenetben', 'Példafelirat az átvezető jelenetben')),  # CutscenePreviewHungarian
     Static(238365, MS('Példafelirat az űrben', 'Példafelirat az űrben')),  # SpacePreviewHungarian
+    Static(238366, MS('Турецкий / Türkçe', 'Turkish / Türkçe')),  # SubtitleTurkish
+    Static(238367, MS('Ara sahne için örnek altyazı', 'Ara sahne için örnek altyazı')),  # CutscenePreviewTurkish
+    Static(238368, MS('Uzayda örnek altyazı', 'Uzayda örnek altyazı')),  # SpacePreviewTurkish
 
     # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
     Static(238413, MS('Выкл всё', 'All off')),  # GraphicsAllOff
@@ -1008,6 +1240,19 @@ STATIC_NAMES = [
 
     # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
     Static(238408, MS('Свет от оружия', 'Weapon lights')),  # GraphicsWeaponLights
+    Static(238389, MS('Объёмные щиты', 'Volumetric shields')),  # GraphicsVolumetricShields
+    Static(238386, MS('Цвет трассеров', 'Contrail color')),  # GraphicsContrailColor
+    Static(238387, MS('Стандартный', 'Standard')),  # ContrailStandard
+    Static(238388, MS('В цвет двигателя', 'Match engine')),  # ContrailEngine
+    Static(238385, MS('HDR (Windows)', 'HDR (Windows)')),  # GraphicsHdr
+    Static(238384, MS('DLSS 5 для интерьеров. Рекомендуется RTX 5070 Ti или выше. Для включения перезапустите игру.', 'DLSS 5 for interiors. RTX 5070 Ti or better recommended. Restart to enable.')),  # DlssRecommendation
+    Static(238383, MS('Для DLSS 5 нужна GeForce RTX 50-й серии.', 'DLSS 5 requires a GeForce RTX 50 series GPU.')),  # DlssGpu
+    Static(238382, MS('Для DLSS 5 нужен драйвер NVIDIA 616.64 или новее.', 'DLSS 5 requires NVIDIA driver 616.64 or later.')),  # DlssDriver
+    Static(238379, MS('Отсутствуют файлы DLSS 5.', 'DLSS 5 files are missing.')),  # DlssFiles
+    Static(238378, MS('Параллакс заднего фона', 'Background parallax')),  # GraphicsBackgroundParallax
+    Static(238395, MS('Астероидные поля', 'Asteroid fields')),  # GraphicsAsteroidFields
+    Static(238396, MS('Минимальное', 'Minimum')),  # GraphicsMinimum
+    Static(238397, MS('Ультра', 'Ultra')),  # GraphicsUltra
     Static(238409, MS('Качество аномалий', 'Anomaly quality')),  # GraphicsAnomalies
 
     # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
@@ -1548,6 +1793,178 @@ STATIC_NAMES = [
     # Port UI: HUD and preferences. MS(Russian, English); keep numeric IDs stable.
     Static(238227, MS('Интерфейс', 'Interface')),  # Interface
     Static(238228, MS('Общее', 'General')),  # GeneralTab
+    Static(238269, MS('Торговля', 'Trade')),  # TradeTab
+    Static(239600, MS('Транспорт принят. Можете продолжать полёт на своём корабле.', 'Transport checked in. You may continue in your own ship.')),  # TradeReturned
+    Static(239601, MS('Для сдачи подведите весь состав к терминалу.', 'Bring the entire train within range of the terminal.')),  # TradeReturnAll
+    Static(239602, MS('Перед возвратом транспорта разгрузите его.', 'Please unload your transport before returning it.')),  # TradeReturnLoaded
+    Static(239603, MS('Замена подтверждена. Новый транспорт прибыл.', 'Replacement confirmed. Your new transport has arrived.')),  # TradeReplacement
+    Static(239604, MS('Вернитесь к транспорту или сдайте его на терминале.', 'Return to your transport or check it in at a terminal.')),  # TradeAbandonWarning
+    Static(239605, MS('Время вышло. Транспорт списан за невозврат.', 'Time is up. Your transport has been written off.')),  # TradeAbandoned
+    Static(239606, MS('Потеря транспорта зарегистрирована.', 'The loss of your transport has been recorded.')),  # TradeDestroyed
+    Static(239607, MS('Срок доставки истёк. Завершите рейс.', 'The delivery is overdue. Please complete your run.')),  # TradeOverdue
+    Static(239608, MS('Заказ простаивает. Зарегистрировано нарушение.', 'The shipment is overdue for service. A violation has been recorded.')),  # TradeIdleVoice
+    Static(239609, MS('Партия принята. Аванс перечислен.', 'Shipment received. Your advance has been transferred.')),  # TradeAdvanceVoice
+    Static(239610, MS('При приёмке обнаружены повреждения груза.', 'The receiving crew found damaged cargo.')),  # TradeDamage
+    Static(239611, MS('Зарегистрирована потеря груза.', 'Cargo loss confirmed.')),  # TradeMissing
+    Static(239612, MS('Возмещение принято. Часть торговой репутации восстановлена.', 'Payment accepted. Some of your trade reputation has been restored.')),  # TradeSettled
+    Static(239613, MS('Ваш торговый класс повышен. Доступен новый транспорт.', 'Your trade class has increased. New transports are available.')),  # TradePromoted
+    Static(239614, MS('Для лицензии нужна более высокая торговая репутация.', 'You need a better trade reputation to get a license.')),  # TradeRejected
+    Static(239615, MS('Сделка состоялась. Ваша торговая репутация улучшена.', 'Deal done. Your trade reputation has improved.')),  # TradeRepaired
+    Static(239616, MS('Рейс завершён с недостачей. Расчёт произведён.', 'Delivery closed with missing cargo. Your payment has been processed.')),  # TradeFinalShort
+    Static(239617, MS('Срок доставки скоро истечёт.', 'The delivery deadline is approaching.')),  # TradeShortTime
+    Static(239618, MS('При замене несданного транспорта будет выписан штраф.', 'Replacing an outstanding transport will incur a penalty.')),  # TradeReplaceAsk
+    Static(239619, MS('Можете сдать пустой транспорт на терминале.', 'You can now return your empty transport at the terminal.')),  # TradeReturnReady
+    Static(239620, MS('Рейс', 'Freight')),  # TradeFlight
+    Static(239621, MS('Сдать транспорт', 'Return transport')),  # TradeReturn
+    Static(239622, MS('Сначала завершите текущую операцию или рейс.', 'Finish the current operation or contract first.')),  # TradeBusy
+    Static(239623, MS('Срок доставки  %ls', 'Delivery time  %ls')),  # TradeDeadline
+    Static(239624, MS('Срок истёк', 'Overdue')),  # TradeExpired
+    Static(239625, MS('%ls · %ls (%u)', '%ls · %ls (%u)')),  # TradeTarget
+    Static(239626, MS('Торговая репутация  %d / %d', 'Trade reputation  %d / %d')),  # TradeRating
+    Static(239627, MS('Для лицензии нужно  %d', 'License requires  %d')),  # TradeRequired
+    Static(239628, MS('Торговый класс  %u  ·  до %u мест', 'Trade class  %u  ·  up to %u slots')),  # TradeLevel
+    Static(239629, MS('Опыт  %d / %d  ·  далее %u мест', 'XP  %d / %d  ·  next %u slots')),  # TradeExperience
+    Static(239630, MS('Высший класс', 'Maximum class')),  # TradeHighest
+    Static(239631, MS('Лицензия · %ls', 'License · %ls')),  # TradeIssuer
+    Static(239632, MS('Простой  %ls', 'Idle  %ls')),  # TradeIdle
+    Static(239633, MS('До списания  %ls', 'Return within  %ls')),  # TradeLeft
+    Static(239634, MS('Транспорт в работе', 'Transport in use')),  # TradeDriving
+    Static(239635, MS('Транспорт сдан', 'Transport returned')),  # TradeParked
+    Static(239636, MS('Транспорт · %ls', 'Transport · %ls')),  # TradeLocation
+    Static(239637, MS('Вызвать транспорт', 'Call transport')),  # TradeCall
+    Static(239638, MS('Возместить', 'Compensate')),  # TradePay
+    Static(239639, MS('Посредник', 'Broker')),  # TradeBroker
+    Static(239640, MS('Назад', 'Back')),  # TradeBack
+    Static(239641, MS('Подтвердить', 'Confirm')),  # TradeConfirm
+    Static(239642, MS('Назад', 'Previous')),  # TradePrevious
+    Static(239643, MS('Далее', 'Next')),  # TradeNext
+    Static(239644, MS('Нарушений нет', 'No violations')),  # TradeNoFines
+    Static(239645, MS('Штраф %u из %u  ·  рейс %u', 'Fine %u of %u  ·  trip %u')),  # TradeRecord
+    Static(239646, MS('Репутация −%d   ·   Фракция −%.3f', 'Reputation −%d   ·   Faction −%.3f')),  # TradeChange
+    Static(239647, MS('%d кредитов  ·  вернуть %d очк.', '%d credits  ·  restore %d pts')),  # TradePrice
+    Static(239648, MS('Оплачено  ·  возвращено %d очк.', 'Paid  ·  restored %d pts')),  # TradeCompensated
+    Static(239649, MS('Недостаточно кредитов', 'Insufficient credits')),  # TradeNoFunds
+    Static(239650, MS('Условия изменились или действие недоступно.', 'Conditions have changed or action unavailable.')),  # TradeInvalid
+    Static(239651, MS('Операция выполнена', 'Operation complete')),  # TradeDone
+    Static(239652, MS('Запрос принят. Дождитесь пересадки.', 'Request accepted. Await transfer.')),  # TradeQueued
+    Static(239653, MS('Нет активного заказа', 'No active contract')),  # TradeNoJob
+    Static(239654, MS('Грузовая накладная', 'Cargo manifest')),  # TradeManifest
+    Static(239655, MS('На борту %u / %u  ·  сдано %u / %u', 'Aboard %u / %u  ·  delivered %u / %u')),  # TradeCargo
+    Static(239656, MS('Авансы  %d / %d', 'Advances  %d / %d')),  # TradeAdvance
+    Static(239657, MS('За последнюю точку  %d', 'Final stop  %d')),  # TradeFinal
+    Static(239658, MS('Получено за рейс  %d', 'Trip earnings  %d')),  # TradeReceived
+    Static(239659, MS('%ls%u. %ls · %ls · %ls', '%ls%u. %ls · %ls · %ls')),  # TradeStop
+    Static(239660, MS('%ls   %u / %u', '%ls   %u / %u')),  # TradeLot
+    Static(239661, MS('Потеряно %u  ·  повреждено %u', 'Lost %u  ·  damaged %u')),  # TradeShort
+    Static(239662, MS('Вознаграждение  %d', 'Contract reward  %d')),  # TradeOffer
+    Static(239663, MS('%ls  ·  %u мест', '%ls  ·  %u slots')),  # TradeShip
+    Static(239664, MS('Старый транспорт будет списан.', 'The old transport will be written off.')),  # TradeReplace
+    Static(239665, MS('Груз под списание  %u', 'Containers to write off  %u')),  # TradeRisk
+    Static(239666, MS('Подтвердить оплату?', 'Confirm payment?')),  # TradeQuestion
+    Static(239667, MS('Восстановить до допуска', 'Restore to license threshold')),  # TradeToLicense
+    Static(239668, MS('Восстановить до обычного уровня', 'Restore to standard rating')),  # TradeToNormal
+    Static(239669, MS('Восстановить рейтинг поможет посредник в баре фрипорта.', 'A broker in a freeport bar can repair your trade rating.')),  # TradeFreeports
+    Static(239670, MS('Срыв срока или отказ', 'Delay or cancellation')),  # TradePenaltyTime
+    Static(239671, MS('Повреждение груза', 'Damaged cargo')),  # TradePenaltyDamage
+    Static(239672, MS('Утрата груза', 'Lost cargo')),  # TradePenaltyLoss
+    Static(239673, MS('Принудительная замена', 'Forced replacement')),  # TradePenaltyReplace
+    Static(239674, MS('Уничтожение транспорта', 'Transport destroyed')),  # TradePenaltyDestroy
+    Static(239675, MS('Невозврат транспорта', 'Transport not returned')),  # TradePenaltyAbandon
+    Static(239676, MS('Утрата и порча груза', 'Lost and damaged cargo')),  # TradePenaltyCargo
+    Static(239677, MS('Просрочка  %ls', 'Overdue  %ls')),  # TradeLate
+    Static(239678, MS('Транспорт оставлен без присмотра', 'Transport left unattended')),  # TradeWarning
+    Static(239679, MS('Выдача без штрафа', 'No replacement penalty')),  # TradeFree
+    Static(239680, MS('Подробности рейса', 'Flight details')),  # TradeMore
+    Static(239681, MS('Для вызова свяжитесь с терминалом', 'Hail a terminal to request transport')),  # TradeNoLease
+    Static(239682, MS('Репутация  %d → %d', 'Reputation  %d → %d')),  # TradeRepair
+    Static(239683, MS('Штрафы рейса  %u  ·  потеря очков  %d', 'Trip fines  %u  ·  reputation loss  %d')),  # TradeFlightFine
+    Static(239684, MS('На карте', 'Map')),  # TradeShowMap
+    Static(239685, MS('Оформите лицензию у торговца.', 'Get a license from a trader.')),  # TradeNeedLicense
+    Static(239686, MS('Лицензия недоступна', 'License unavailable')),  # TradeAccess
+    Static(239687, MS('Доступ к лицензии открыт', 'License available')),  # TradeReady
+    Static(239688, MS('%ls · %ls', '%ls · %ls')),  # TradeShipment
+    Static(239689, MS('Выйти', 'Exit')),  # TradeExit
+    Static(239690, MS('Торговый рейс', 'Trade contract')),  # TradeTitle
+    Static(239691, MS('Выберите транспорт и подтвердите вызов.', 'Choose a transport and confirm dispatch.')),  # TradeCallHint
+    Static(239692, MS('Выбор %u из %u', 'Option %u of %u')),  # TradeSelected
+    Static(239693, MS('Сдайте пустой транспорт через связь с терминалом.', 'Hail the terminal to return your empty transport.')),  # TradeReturnHint
+    Static(239694, MS('Возмещение %d  ·  возврат %d очк.', 'Compensation %d  ·  restore %d pts')),  # TradeShipFine
+    Static(239695, MS('Рейс завершён', 'Trip completed')),  # TradeTripComplete
+    Static(239696, MS('Рейс прерван', 'Trip interrupted')),  # TradeTripFailed
+    Static(239697, MS('Активный заказ', 'Active contract')),  # TradeActive
+    Static(239698, MS('Получить', 'Pick up')),  # TradePickup
+    Static(239699, MS('Сдать', 'Deliver')),  # TradeDeliver
+    Static(239700, MS('Верните транспорт или подтвердите замену.', 'Return the transport or confirm replacement.')),  # TradeHold
+    Static(239701, MS('Возмещение за груз  %d кредитов', 'Cargo compensation  %d credits')),  # TradeCargoCost
+    Static(239702, MS('Последняя партия будет потеряна. Рейс завершится без финальной выплаты.', 'The last shipment will be lost. The run will end without the final payment.')),  # TradeForfeit
+    Static(239703, MS('ТОРГОВАЯ КАРЬЕРА', 'TRADE CAREER')),  # TradeCareer
+    Static(239704, MS('Репутация', 'Reputation')),  # TradeReputation
+    Static(239705, MS('Класс', 'Class')),  # TradeRank
+    Static(239706, MS('Торговый класс', 'Trade class')),  # TradeTradeRank
+    Static(239707, MS('Допуск %d', 'Min. %d')),  # TradeMinRep
+    Static(239708, MS('Опыт', 'XP')),  # TradeXp
+    Static(239709, MS('Мест', 'Slots')),  # TradeSlots
+    Static(239710, MS('За рейс', 'Per run')),  # TradePerTrip
+    Static(239711, MS('Классы', 'Classes')),  # TradeRankTable
+    Static(239712, MS('ЛИЦЕНЗИЯ', 'LICENSE')),  # TradePermit
+    Static(239713, MS('Доступна', 'Available')),  # TradeOpen
+    Static(239714, MS('Отказ', 'Denied')),  # TradeBlocked
+    Static(239715, MS('Выдала', 'Issued by')),  # TradeLicenseBy
+    Static(239716, MS('Не оформлена', 'Not issued')),  # TradeNoIssuer
+    Static(239717, MS('Транспорт', 'Transport')),  # TradeTransport
+    Static(239718, MS('До списания', 'Return in')),  # TradeUntilReturn
+    Static(239719, MS('Система', 'System')),  # TradeSystem
+    Static(239720, MS('РЕЙС', 'CONTRACT')),  # TradeContract
+    Static(239721, MS('Штрафы', 'Fines')),  # TradeFines
+    Static(239722, MS('Очки', 'Points')),  # TradePoints
+    Static(239723, MS('Сумма', 'Amount')),  # TradeAmount
+    Static(239724, MS('Оплачен', 'Paid')),  # TradePaid
+    Static(239725, MS('Получено', 'Received')),  # TradePaidOut
+    Static(239726, MS('Нет', 'None')),  # TradeNone
+    Static(239727, MS('За штурвалом', 'In control')),  # TradeAtWheel
+    Static(239728, MS('Заказ не выбран', 'No active order')),  # TradeNoContracts
+    Static(239729, MS('Награда', 'Reward')),  # TradeFullReward
+    Static(239730, MS('Аванс', 'Advance')),  # TradeAdvancePay
+    Static(239731, MS('Финал', 'Final')),  # TradeFinalPay
+    Static(239732, MS('Расчёт', 'Payment')),  # TradeSummary
+    Static(239733, MS('Маршрут', 'Route')),  # TradeItinerary
+    Static(239734, MS('Сдано', 'Delivered')),  # TradeDelivered
+    Static(239735, MS('На борту', 'On board')),  # TradeOnboard
+    Static(239736, MS('Лимит времени', 'Time limit')),  # TradeDeadlineLabel
+    Static(239737, MS('Опоздание', 'Overdue')),  # TradeDelayLabel
+    Static(239738, MS('Трюм пуст', 'Hold empty')),  # TradeNoCargo
+    Static(239739, MS('НАРУШЕНИЕ', 'VIOLATION')),  # TradePenalty
+    Static(239740, MS('Фракция', 'Faction')),  # TradeFaction
+    Static(239741, MS('Ущерб', 'Loss')),  # TradeRepCost
+    Static(239742, MS('Возврат', 'Recovery')),  # TradeRefund
+    Static(239743, MS('Стоимость', 'Cost')),  # TradeCost
+    Static(239744, MS('ПОСРЕДНИК', 'BROKER')),  # TradeBrokerTitle
+    Static(239745, MS('Ищите посредника в баре фрипорта', 'Visit a broker in a freeport bar')),  # TradePermitLevel
+    Static(239746, MS('До нормы', 'To standard')),  # TradeNormalLevel
+    Static(239747, MS('ТРАНСПОРТ', 'TRANSPORT')),  # TradePickShip
+    Static(239748, MS('Вызвать', 'Dispatch')),  # TradeCallShort
+    Static(239749, MS('ЗАМЕНА ТРАНСПОРТА', 'REPLACEMENT')),  # TradeReplaceTitle
+    Static(239750, MS('Вместимость', 'Capacity')),  # TradeCapacity
+    Static(239751, MS('Выбран', 'Selected')),  # TradeSelectedHull
+    Static(239752, MS('Вагонов', 'Cars')),  # TradeCars
+    Static(239753, MS('Доступ открыт', 'Unlocked')),  # TradeClassAccess
+    Static(239754, MS('Нужно опыта', 'XP required')),  # TradeClassLock
+    Static(239755, MS('Штраф № %u', 'Fine no. %u')),  # TradeFineNumber
+    Static(239756, MS('КЛАСС %ls', 'CLASS %ls')),  # TradeClassTitle
+    Static(239757, MS('НАКЛАДНАЯ', 'MANIFEST')),  # TradeCargoTitle
+    Static(239758, MS('Сектор', 'Sector')),  # TradeSector
+    Static(239759, MS('Утрата', 'Lost')),  # TradeLoss
+    Static(239760, MS('Порча', 'Damaged')),  # TradeBroken
+    Static(239761, MS('К списанию', 'Write-off')),  # TradeWithdraw
+    Static(239762, MS('ШТРАФЫ', 'FINES')),  # TradeOffence
+    Static(239763, MS('Далее', 'Continue')),  # TradeContinue
+    Static(239764, MS('Завершён', 'Complete')),  # TradeComplete
+    Static(239765, MS('Прерван', 'Cancelled')),  # TradeInterrupted
+    Static(239766, MS('Система', 'System')),  # TradeSystemMap
+    Static(239767, MS('Описание', 'Briefing')),  # TradeContractInfo
+    Static(239768, MS('Поезд · %u ваг.', 'Train · %u cars')),  # TradeTrainName
+    Static(239769, MS('Действует', 'Active')),  # TradeActivePermit
+    Static(239770, MS('Как получить ключ?', 'How do I get the key?')),  # KeyHelp
     Static(238229, MS('Навигация', 'Navigation')),  # NavigationTab
     Static(238230, MS('Автопоказ радара', 'Show radar automatically')),  # RadarAuto
     Static(238231, MS('Автоматически открывать статус врага', 'Open enemy status automatically')),  # TargetAutoOpen
@@ -1561,6 +1978,8 @@ STATIC_NAMES = [
     Static(238239, MS('Кнопки в статусе корабля', 'Ship status buttons')),  # ShipStatusButtons
     Static(238240, MS('Автовыбор элементов крупных кораблей', 'Capship subtarget autoselect')),  # CapshipAutoselect
     Static(238241, MS('Анимация крыльев на круизе', 'Wing animation in cruise')),  # CruiseWingAnimation
+    Static(238380, MS('Складывать крылья при стыковке', 'Fold wings when docking')),  # FoldWingsOnDock
+    Static(238381, MS('Раскладывать крылья при взлёте', 'Extend wings on launch')),  # ExtendWingsOnLaunch
     Static(238392, MS('Вид корабля на базе', 'Ship view at base')),  # BaseShipView
     Static(238393, MS('Сложенный', 'Folded')),  # BaseShipFolded
     Static(238394, MS('Разложенный', 'Extended')),  # BaseShipExtended

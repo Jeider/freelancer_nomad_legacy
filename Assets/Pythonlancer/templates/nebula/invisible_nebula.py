@@ -2,12 +2,12 @@ from templates.simple_template import SimpleTemplate
 
 
 class SiriusInvisibleNebula(SimpleTemplate):
+    # The two gate fields select Generic and their fog ramps via NebulaOverride.
     TEMPLATE = '''
 [TexturePanels]
 file = solar\\nebula\\generic_shapes.ini
 
 [Volumetric]
-style = generic
 cloud_colour_a = 31, 143, 44
 cloud_colour_b = 59, 219, 137
 brightness = 1.0

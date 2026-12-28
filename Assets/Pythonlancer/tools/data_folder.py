@@ -184,6 +184,15 @@ class DataFolder:
             self.data_path(name)
         self._sync_rpg_files('courier_owners', files, {}, backup_root)
 
+    def sync_trade_brokers(self, files, backup_root):
+        import re
+        for name in files:
+            if (name not in ('RPG/broker_contacts.ini', 'SCRIPTS/RPG/rm0300/conversation.thn') and
+                    not re.fullmatch(r'RPG/broker/[a-z0-9_]+_base(?:_dialog)?\.ini', name)):
+                raise ValueError('Unexpected trade broker target: ' + name)
+            self.data_path(name)
+        self._sync_rpg_files('trade_brokers', files, {}, backup_root)
+
 
     def sync_parking_ui(self, files, backup_root):
         """Publish the parking button and presentation-only RPG contact icon edits."""

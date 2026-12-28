@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "rm0300",
+  "status": "authored",
+  "scenario": "trade_reputation_broker",
+  "start": "greeting",
+  "binding": {
+    "vendor": "freeport_broker",
+    "player": "Player"
+  },
+  "casting": {
+    "vendor": "RpgFreeportBroker",
+    "player": "Trent"
+  },
+  "rules": {
+    "reputation": {
+      "enabled": false
+    },
+    "first_greeting": "rm0300_frag0001",
+    "rotation": "shuffle_bag_no_immediate_repeat",
+    "escape_during_speech": "skip_current_fragment"
+  },
+  "fragments": [
+    {
+      "id": "rm0300_frag0001",
+      "role": "vendor",
+      "pool": "greeting",
+      "ru": "Дела с торговцами не ладятся? У меня есть знакомые в гильдии. Могу за тебя поручиться.",
+      "en": "Trouble with the traders? I know a few people in the guild. I could put in a good word for you."
+    },
+    {
+      "id": "rm0300_frag0002",
+      "role": "vendor",
+      "pool": "explanation",
+      "ru": "Подниму твой торговый рейтинг. Штрафы останутся, а с теми, кто выдал лицензию, разбирайся сам.",
+      "en": "I can raise your trade rating. The fines stay on your record. You deal with the people who issued your license."
+    },
+    {
+      "id": "rm0300_frag0003",
+      "role": "vendor",
+      "pool": "quote",
+      "ru": "Вот мои условия. По рукам?",
+      "en": "Here’s my price. Do we have a deal?"
+    },
+    {
+      "id": "rm0300_frag0014",
+      "role": "vendor",
+      "pool": "success",
+      "ru": "Готово. Твой торговый рейтинг я поднял. За самой лицензией тебе к торговцу.",
+      "en": "Done. I’ve raised your trade rating. See a trader for the license itself."
+    },
+    {
+      "id": "rm0300_frag0005",
+      "role": "vendor",
+      "pool": "enough",
+      "ru": "У тебя и так хватает очков. За что мне с тебя деньги брать?",
+      "en": "Your rating is already high enough. What would I charge you for?"
+    },
+    {
+      "id": "rm0300_frag0006",
+      "role": "vendor",
+      "pool": "no_money",
+      "ru": "У тебя не хватает денег. Возвращайся, когда соберёшь всю сумму.",
+      "en": "You’re short on credits. Come back when you have the full amount."
+    },
+    {
+      "id": "rm0300_frag0007",
+      "role": "vendor",
+      "pool": "changed",
+      "ru": "Погоди. Условия изменились. Давай обсудим это заново.",
+      "en": "Hold on. Things have changed. We need to talk this over again."
+    },
+    {
+      "id": "rm0300_frag0008",
+      "role": "vendor",
+      "pool": "farewell",
+      "ru": "Ну, как знаешь. Я буду здесь.",
+      "en": "Suit yourself. You know where to find me."
+    },
+    {
+      "id": "rm0300_frag0009",
+      "role": "player",
+      "pool": "ask_license",
+      "ru": "Мне хватит допуска к лицензии.",
+      "en": "Just get me enough for a license."
+    },
+    {
+      "id": "rm0300_frag0010",
+      "role": "player",
+      "pool": "ask_normal",
+      "ru": "Хочу восстановить репутацию до нормы.",
+      "en": "I want my trade rating back to normal."
+    },
+    {
+      "id": "rm0300_frag0011",
+      "role": "player",
+      "pool": "ask_explain",
+      "ru": "А что будет с моими штрафами?",
+      "en": "What happens to my fines?"
+    },
+    {
+      "id": "rm0300_frag0012",
+      "role": "player",
+      "pool": "ask_leave",
+      "ru": "Не сейчас.",
+      "en": "Not right now."
+    },
+    {
+      "id": "rm0300_frag0013",
+      "role": "player",
+      "pool": "ask_pay",
+      "ru": "По рукам.",
+      "en": "You have a deal."
+    }
+  ],
+  "nodes": {
+    "greeting": {
+      "pool": "greeting",
+      "choices": "main"
+    },
+    "explanation": {
+      "pool": "explanation",
+      "choices": "main"
+    },
+    "quote": {
+      "pool": "quote",
+      "choices": "deal"
+    },
+    "success": {
+      "pool": "success",
+      "terminal": true
+    },
+    "enough": {
+      "pool": "enough",
+      "terminal": true
+    },
+    "no_money": {
+      "pool": "no_money",
+      "terminal": true
+    },
+    "changed": {
+      "pool": "changed",
+      "terminal": true
+    },
+    "farewell": {
+      "pool": "farewell",
+      "terminal": true
+    }
+  },
+  "choice_sets": {
+    "main": [
+      "license",
+      "normal",
+      "explain",
+      "leave"
+    ],
+    "deal": [
+      "pay",
+      "leave"
+    ]
+  },
+  "choices": {
+    "license": {
+      "pool": "ask_license",
+      "ru": "Мне хватит допуска к лицензии.",
+      "en": "Just get me enough for a license.",
+      "goto": "quote",
+      "action": "quote_trade_license"
+    },
+    "normal": {
+      "pool": "ask_normal",
+      "ru": "Хочу восстановить репутацию до нормы.",
+      "en": "I want my trade rating back to normal.",
+      "goto": "quote",
+      "action": "quote_trade_normal"
+    },
+    "explain": {
+      "pool": "ask_explain",
+      "ru": "А что будет с моими штрафами?",
+      "en": "What happens to my fines?",
+      "goto": "explanation"
+    },
+    "leave": {
+      "pool": "ask_leave",
+      "ru": "Не сейчас.",
+      "en": "Not right now.",
+      "goto": "farewell"
+    },
+    "pay": {
+      "pool": "ask_pay",
+      "ru": "Заплатить {price} кр.  ·  Рейтинг {rating} → {target}",
+      "en": "Pay {price} credits  ·  Rating {rating} → {target}",
+      "goto": "success",
+      "action": "buy_trade_reputation"
+    }
+  }
+}

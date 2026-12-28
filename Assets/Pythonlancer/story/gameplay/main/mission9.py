@@ -167,35 +167,58 @@ class Misson09(ingame_mission.IngameMission):
             TextDialog(
                 self, 'destroyers', MS('Эсминцы', 'Destroyers'),
                 ru_content=MultiText([
-                    'Эсминцы готовятся к торпедному залпу. Вы должны повредить их перед тем, как они сделают залп.',
-
+                    '<RDL><PUSH/>'
+                    
+                    '<TEXT>'
+                    'Эсминцы готовятся к торпедному залпу. Вы должны повредить их перед тем, как они сделают залп.'
                     'Вы можете уничтожить двигатели первого звена эсминцев. Если они не долетят до места залпа, '
-                    'то они не смогут войти в бой.',
-
-                    'После того, как эсминцы выйдут на боевую позицию, вы уже не сможете атаковать двигатели. Но вы '
-                    'всё еще можете повреждать место крепления торпедной установки, чтобы вывести эсминец из боя, не '
-                    'уничтожая его целиком.',
-
+                    'то они не смогут войти в бой.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<TEXT>'
+                    'После того, как эсминцы выйдут на боевую позицию, вы всё еще можете повреждать место '
+                    ' крепления торпедной установки, чтобы вывести эсминец из боя, не уничтожая его целиком.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<TEXT>'
                     'Рекомендуется повредить пилоны как можно большего числа эсминцев. Эсминцев будет много. Чем '
-                    'меньше эсминцев сможет запускать торпеды, тем меньшее число торпед вам потребуется перехватить.',
+                    'меньше эсминцев сможет запускать торпеды, тем меньшее число торпед вам потребуется перехватить.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/destr01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
 
+                    '<TEXT>'
                     'Дальность вашего радара будет увеличена. Используйте радар, чтобы обнаружить вражеские эсминцы и их торпеды.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/destr02.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>'
+
+
 
                 ],[
-                    'Destroyers is moving to firing position. You must hurt them before they will launch first torpedoes',
-
-                    'You can destroy engines of first destroyers. If destoyers will not reach firing position, they will '
-                    'never launch any torpedoes.',
-
-                    'After first torpedo launch, you can not attack engines. But you still can destroy mount points of '
-                    'torpedo launchers. That can neutralize destroyers without explode of entire ship.',
-
-                    "It's very recommended to destroy torpedo mount points of most possible amount of destroyers. "
-                    "A lot destroyers will arrive to this mission, so you should prevent all possible torpedo launches. "
-                    "Less torpedo launches - less torpedoes you must intercept in space."
-                    
-                    "Your radar range will be increased. Use the radar to detect enemy destroyers and their torpedoes.",
-
+                    '<RDL><PUSH/>'
+                    '<TEXT>The destroyers are preparing a torpedo salvo. Strike before they fire. Take out the engines on the '
+                    'first wave to keep those ships from reaching their firing positions.</TEXT><PARA/><PARA/>'
+                    '<TEXT>Even after a destroyer is in position, you can disable its torpedo launcher by destroying the pylon '
+                    'that supports it. You can leave the rest of the ship intact.</TEXT><PARA/><PARA/>'
+                    '<TEXT>More destroyers are on the way. Take out as many launcher pylons as you can. Every launcher you '
+                    'disable means fewer torpedoes to intercept.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/destr01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Your radar range has been extended. Use it to track the destroyers and their torpedoes.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/destr02.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>',
                 ]),
             ),
         ]
@@ -322,7 +345,7 @@ class Misson09(ingame_mission.IngameMission):
             NNObj(self, O.TLR, target='tgk_tlr_2'),
 
             NNObj(self, O.GOTO_JUMPHOLE, name='goto_sirius', target='to_sirius', towards=True),
-            NNObj(self, O.JUMPHOLE, name='jump_sirius', target='to_sirius'),
+            NNObj(self, O.JUMPHOLE, name='jump_sirius', target='to_sirius', open_access=True),
 
             NNObj(self, O.GOTO, target='to_train'),
 
@@ -333,16 +356,16 @@ class Misson09(ingame_mission.IngameMission):
 
             NNObj(self, MS('Находитесь как можно ближе к датчику', "Stay as close to the sensor as possible"), name='stay_near_check_close'),
 
-            NNObj(self, MS('Перехватите вражеский патруль', 'Catch enemy patrol'), target='ship_patrol'),
-            NNObj(self, MS('Уничтожьте вражеский патруль', 'Destroy enemy patrol'), name='destroy_ship_patrol'),
+            NNObj(self, MS('Перехватите вражеский патруль', 'Intercept the enemy patrol'), target='ship_patrol'),
+            NNObj(self, MS('Уничтожьте вражеский патруль', 'Destroy the enemy patrol'), name='destroy_ship_patrol'),
 
-            NNObj(self, MS('Перехватите канонерки СБА', 'Catch enemy gunboats'), target='gunboat_patrol'),
-            NNObj(self, MS('Уничтожьте корабли СБА', "Destroy ASF ships"), name='destroy_gunboat_patrol'),
+            NNObj(self, MS('Перехватите канонерки СБА', 'Intercept the ASF gunboats'), target='gunboat_patrol'),
+            NNObj(self, MS('Уничтожьте корабли СБА', 'Destroy the ASF ships'), name='destroy_gunboat_patrol'),
 
-            NNObj(self, MS('Перехватите эсминцы СБА', 'Catch Destroyers'), target='destroyer_patrol'),
-            NNObj(self, MS('Повредите вражеские эсминцы', 'Hurt enemy destroyers'), name='hit_bdr'),
-            NNObj(self, MS('Перехватите торпеды', 'Intercept torpedoes'), name='catch_torpedoes'),
-            NNObj(self, MS('Захватите капсулу с Хризантемы', 'Collect capsule from Chrysantemum'), name='collect_chrysatemum'),
+            NNObj(self, MS('Перехватите эсминцы СБА', 'Intercept the ASF destroyers'), target='destroyer_patrol'),
+            NNObj(self, MS('Повредите вражеские эсминцы', 'Damage the enemy destroyers'), name='hit_bdr'),
+            NNObj(self, MS('Перехватите торпеды', 'Intercept the torpedoes'), name='catch_torpedoes'),
+            NNObj(self, MS('Захватите капсулу с Хризантемы', 'Recover the escape pod from the Chrysanthemum'), name='collect_chrysatemum'),
 
             NNObj(self, O.GOTO, target='randevoue'),
             NNObj(self, MS('Сядьте на линкор Мусаси', 'Dock with Musashi'), name='dock_musashi', target='torp_musashi'),

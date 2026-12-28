@@ -1,41 +1,36 @@
 
-PRODUCER_BEST = ('This base is producer of {product}. This is best price in Sirius Sector')
-PRODUCER_ANY = ('This base produce {product}. This is not perfect price, but it\'s definitely a good offer')
-PRODUCER_REQUIRE = ('This base is producer of {product}. But we requires a {component} to keep our production '
-                    'going on. You can sell this requirement by good price on our base.')
-PRODUCER_SHOW_CONSUMER_BEST = ('You can by {product} on this base. I can show bes price where you can sell it')
+PRODUCER_BEST = ("We produce {product} here. You won't find a better price anywhere in Sirius.")
+PRODUCER_ANY = ('We produce {product} here. You might find it cheaper elsewhere, but our price is hard to beat.')
+PRODUCER_REQUIRE = ("We produce {product}, but we need {component} to keep the line running. Bring us some and we'll pay "
+                    'you well.')
+PRODUCER_SHOW_CONSUMER_BEST = ('You can buy {product} here. I can show you where to sell it for the best price.')
 
-ROID_MINER = ('You can find roid miners in this system. Those roide miners contains extra equipment, but you must '
-              'mine special roid in order to get access to this roid miner. I can show you location of one of this '
-              'roid miners')
-GAS_MINER = ('There are gas miners in this system. They can produce extra equipment, but it require you to collect '
-             'special gas in asteroids near gas miner. I can show you such gas miner')
-ABANDONED_ICE_BASE = ('I know about some old abandoned ice mining base. It still have production equipment inside. '
-                      'This ban can product you some interesting equipment. But only when you collect special '
-                      'gas from asteroids near this base. I can show you')
+ROID_MINER = ("I know an asteroid miner in this system that stocks some unusual equipment. You'll have to dig a chunk "
+              "of rare ore out of a nearby asteroid before they'll let you dock. Want me to mark it on your map?")
+GAS_MINER = ("There's a gas mining station in this system that can make you some special gear. First you'll need to "
+             'extract a rare gas from the ice asteroids nearby. Want directions?')
+ABANDONED_ICE_BASE = ("There's an old mining base buried in the ice out here. The machinery still works. Bring in the right "
+                      'gas from the nearby ice asteroids and you can get some unusual equipment there. I can show you the '
+                      'way.')
 
-ABANDONED_ASTEROID_BASE = ('You can find abandoned mining base in this system. This base is operational and can '
-                           'produce unique equipment for you. But only if you can collect special roid inside asteroids '
-                           'near this base. I can show you this place')
-SMELTER = ('Our system have too much debris. Most radiactive and toxic waster are recycling on smelters. '
-           'This stations can produce best energy devices. Like power plants. But you must collect special scrap metal '
-           'from boxes near this smelter. Can you handle this? I can show such smelter')
-SOLAR_PLANT = ('You can find solar plant near sun of this system. It can produce extra equipment for you, but only '
-               'when you\'l find a key to this base. It should be places inside on of ship wreks near solar plant. '
-               'I can show you solar plant')
-HACKABLE_SOLAR_PLANT = ('There a multiple solar plants in this system. You can find it near our sun. Those solar plants'
-                        ' can produce extra equipment, but you need to find a way to get access to this solar plant,'
-                        ' because it\'s doors is locked. I can show you this solar plant')
+ABANDONED_ASTEROID_BASE = ('Part of an abandoned mining station out here is still running. You can get some rare equipment there '
+                           'if you mine the right ore from the nearby asteroids. Want to give it a shot? I can mark the station on '
+                           'your map.')
+SMELTER = ('The smelters here recycle the most toxic and radioactive scrap in the system. They also build some '
+           "unusual power plants. You'll need to dig radioactive components out of the scrap blocks nearby. Want "
+           'to try? I can show you a smelter.')
+SOLAR_PLANT = ("There's a solar plant near the sun with some interesting equipment inside. The trick is getting in. "
+               "I'd take a close look at the generators orbiting the station. Want me to mark it on your map?")
+HACKABLE_SOLAR_PLANT = ("There's a solar plant near the sun with some interesting equipment inside. The doors are locked, but I "
+                        'bet you could hack the security panel. Want directions?')
 
-RUINS = ("I know where placed ruins of interestings station. You can find something old unique equipment inside, but "
-         "you still need find a way to get inside the base. I can show you")
-LOCKED_BATTLESHIP = ("I can show you where is placed ruins of battleship with armory inside. But you need to find a "
-                     "key to get inside this battleship. Maybe you'll find a key from some ship wrecks near this "
-                     "battleship. I can show you this battleship")
-HACKABLE_BATTLESHIP = ("I can show you where is placed ruins of battleship with armory inside. But its doors is pretty "
-                       "good locked. I think you can find a way to unlock it. I can show you this battleship")
-LOCKED_LUXURY =  ("I can show you where is placed ruins of liner with equipment inside. But you need to find a "
-                     "key to get inside this liner. Maybe you'll find a key from some ship wrecks near this "
-                     "liner. I can show you this liner")
-HACKABLE_LUXURY = ("I can show you where is placed ruins of liner with armory inside. But its doors is pretty "
-                       "good locked. I think you can find a way to unlock it. I can show you this liner")
+RUINS = ('I know where to find the ruins of an old station. There should still be some interesting gear inside '
+         'if you can figure out how to get in. Want me to mark it on your map?')
+LOCKED_BATTLESHIP = ("There's a wrecked battleship out here with its armory still intact. If you're looking for a way in, "
+                     "I'd check the fighter wrecks nearby. Want the coordinates?")
+HACKABLE_BATTLESHIP = ('I know where a battleship went down. Its armory is still there, but the doors are sealed tight. Maybe '
+                       'you can get past the security system. Want the coordinates?')
+LOCKED_LUXURY =  ("I know where a luxury liner went down. There's bound to be something left on board. I'd search the "
+                  'fighter wrecks nearby for a way in. Want me to show you where it is?')
+HACKABLE_LUXURY = ('A luxury liner went down out here. It was a tragedy, though most of the passengers got out in time. '
+                   "There's bound to be something worth salvaging if you can hack the door controls. Want the coordinates?")

@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Subtitles>
-<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0043_l001_vendor.wav" TextArea="Cinematic">Привет, Трент. Есть работа по перевозке грузов. Хочешь взять рейс или сначала рассказать, как всё устроено?</Static>
-<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0048_l001_vendor.wav" TextArea="Cinematic">Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны. Нажми «Выбор транспорта».</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0049_l001_vendor.wav" TextArea="Cinematic">Привет, Трент. Оформим торговую лицензию? Или хочешь сперва узнать, как у нас работают перевозчики?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0050_l001_vendor.wav" TextArea="Cinematic">Лицензия твоя. Подлети к терминалу А на восемьсот метров или ближе. Выбери его, нажми «Связь», потом «Выбор транспорта». Заказ возьмёшь там же.</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0004_l001_vendor.wav" TextArea="Cinematic">Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны.</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0005_l001_vendor.wav" TextArea="Cinematic">Сначала выбери транспорт. В разделе «Грузовые контракты» увидишь рейсы по его вместимости. Проверь маршрут и оплату, затем нажми «Подтвердить».</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0006_l001_vendor.wav" TextArea="Cinematic">В меню связи выбери «Получить груз». Дождись, пока терминал выдвинет контейнеры. Переносить их будешь сам, по одному.</Static>
@@ -18,10 +18,10 @@
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0017_l001_vendor.wav" TextArea="Cinematic">Сначала сдай всё, что здесь ждут. Если отсюда везёшь ещё груз, снова выбери эту базу и запроси по связи «Получить груз».</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0018_l001_vendor.wav" TextArea="Cinematic">Если луч горит, а груз стоит, проверь разрешение по связи. Держи у контейнера именно конец луча. Одного касания мало.</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0019_l001_vendor.wav" TextArea="Cinematic">Что ещё хочешь узнать, Трент?</Static>
-<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0021_l001_vendor.wav" TextArea="Cinematic">У тебя уже есть задание. Могу подсказать, как вызвать терминал или перегрузить контейнеры.</Static>
-<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0046_l001_vendor.wav" TextArea="Cinematic">Сейчас выдать транспорт не получится. Загляни позже. Остались вопросы по работе с грузом?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0051_l001_vendor.wav" TextArea="Cinematic">Ты уже занят другим заданием. Закончишь с ним, заходи за лицензией. Пока могу ответить на вопросы.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0052_l001_vendor.wav" TextArea="Cinematic">Не удалось оформить лицензию. Попробуй позже. Если хочешь, пока расскажу про рейсы.</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0023_l001_vendor.wav" TextArea="Cinematic">Удачного рейса, Трент.</Static>
-<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0047_l001_player.wav" TextArea="Cinematic">Хочу получить миссии</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0071_l001_player.wav" TextArea="Cinematic">Мне нужна торговая лицензия.</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0026_l001_player.wav" TextArea="Cinematic">Как вызвать терминал по связи?</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0027_l001_player.wav" TextArea="Cinematic">Где выбрать рейс?</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0028_l001_player.wav" TextArea="Cinematic">Как получить груз?</Static>
@@ -39,4 +39,39 @@
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0040_l001_player.wav" TextArea="Cinematic">Почему луч не цепляет груз?</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0041_l001_player.wav" TextArea="Cinematic">У меня другой вопрос.</Static>
 <Static AudioFile="MOD\RPG\rm0216\rm0216_frag0042_l001_player.wav" TextArea="Cinematic">Спасибо, до встречи.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0086_l001_vendor.wav" TextArea="Cinematic">Пока не могу выдать тебе лицензию, Трент. Рейтинг низковат. Открой «Торговлю» в статусе и посмотри, какие штрафы можно возместить.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0054_l001_vendor.wav" TextArea="Cinematic">У тебя уже есть лицензия. Лети к отмеченному терминалу. По связи выбери транспорт, затем открой «Грузовые контракты».</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0055_l001_vendor.wav" TextArea="Cinematic">Ты уже в рейсе. Открой вкладку «Рейс» рядом с дневником и сверь маршрут. За следующей лицензией приходи после расчёта.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0056_l001_vendor.wav" TextArea="Cinematic">Лицензия оформлена. За тобой ещё числится транспорт. Посмотри, где он, во вкладке «Торговля». Можешь сдать его у терминала или взять на нём рейс.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0057_l001_vendor.wav" TextArea="Cinematic">Я выдаю лицензию на рейс. Транспорт и заказ выбираешь у терминала. Для лицензии важен торговый рейтинг, а выбор машин зависит от класса.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0058_l001_vendor.wav" TextArea="Cinematic">В статусе открой «Торговлю». Там увидишь свой рейтинг и порог для лицензии. За каждый рейс без нарушений получаешь одинаковую прибавку к рейтингу.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0059_l001_vendor.wav" TextArea="Cinematic">За целый груз в завершённом рейсе получаешь опыт. Чем выше класс, тем вместительнее транспорт и больше выбор рейсов. Штрафы опыт не отнимают.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0060_l001_vendor.wav" TextArea="Cinematic">До старта сверь маршрут и награду. После подтверждения пойдёт время. Следи за сроком и береги груз. В конце не забудь сдать транспорт.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0061_l001_vendor.wav" TextArea="Cinematic">Половину награды делим на все контейнеры, включая догрузки. За каждый принятый контейнер сразу получаешь его долю. Вторую половину платим за финиш.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0062_l001_vendor.wav" TextArea="Cinematic">Нарушения портят торговый рейтинг и отношения с выдавшей лицензию фракцией. Штрафы из оплаты за рейс не вычитаем. Возмещать их или нет, решаешь сам.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0063_l001_vendor.wav" TextArea="Cinematic">Когда нет активного заказа, подведи весь пустой состав к торговому терминалу. Нажми «Связь», потом «Сдать транспорт». Просто выйти из кабины мало.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0064_l001_vendor.wav" TextArea="Cinematic">По связи с терминалом можно вызвать транспорт даже без рейса. Если старый не сдан, увидишь штраф и потери груза. Подтвердишь замену, старый спишут.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0065_l001_vendor.wav" TextArea="Cinematic">Через два игровых часа без работы с транспортом его спишут и выпишут крупный штраф. Считают от последнего использования, даже если рейс уже оплачен.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0066_l001_vendor.wav" TextArea="Cinematic">В разделе «Торговля» выбери штраф. Перед оплатой увидишь, сколько очков вернётся. Возместить можно до половины потери. Отношения с фракцией это не исправит.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0091_l001_vendor.wav" TextArea="Cinematic">Загляни в бар на фрипорте. Спроси там посредника. Если рейтинг ниже нормы, за деньги он за тебя поручится. Только моего имени не называй.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0068_l001_vendor.wav" TextArea="Cinematic">За опоздание, час простоя или отказ от заказа штрафуют один раз за рейс. Если опоздал, всё равно довези груз. За него заплатят.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0069_l001_vendor.wav" TextArea="Cinematic">За порчу и потерю груза штрафуют. Если потерял повреждённый контейнер, засчитают только потерю. За несданный груз аванса не будет.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0070_l001_vendor.wav" TextArea="Cinematic">Открой вкладку «Рейс» рядом с дневником. Там маршрут, партии груза и расчёт. В полёте ориентируйся на ближайшую цель.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0072_l001_player.wav" TextArea="Cinematic">Как у вас всё устроено?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0073_l001_player.wav" TextArea="Cinematic">Как поднять торговый рейтинг?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0074_l001_player.wav" TextArea="Cinematic">От чего зависит мой торговый класс?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0075_l001_player.wav" TextArea="Cinematic">Что нужно знать перед рейсом?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0076_l001_player.wav" TextArea="Cinematic">Когда мне заплатят?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0077_l001_player.wav" TextArea="Cinematic">За что меня могут оштрафовать?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0078_l001_player.wav" TextArea="Cinematic">Как вернуть транспорт?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0079_l001_player.wav" TextArea="Cinematic">А если мне нужен другой транспорт?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0080_l001_player.wav" TextArea="Cinematic">А если я оставлю транспорт и улечу?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0081_l001_player.wav" TextArea="Cinematic">Что даст оплата штрафа?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0087_l001_player.wav" TextArea="Cinematic">А если этого мало?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0083_l001_player.wav" TextArea="Cinematic">А если я не уложусь в срок?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0084_l001_player.wav" TextArea="Cinematic">А если я поврежу или потеряю груз?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0085_l001_player.wav" TextArea="Cinematic">Где посмотреть весь маршрут?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0088_l001_vendor.wav" TextArea="Cinematic">Я выдаю лицензии, Трент. Всё, что я мог тебе посоветовать, я уже сказал.</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0089_l001_vendor.wav" TextArea="Cinematic">Ладно, Трент, тебе я скажу. Только мы с тобой этого разговора не вели. Договорились?</Static>
+<Static AudioFile="MOD\RPG\rm0216\rm0216_frag0090_l001_player.wav" TextArea="Cinematic">Договорились. Я слушаю.</Static>
 </Subtitles>

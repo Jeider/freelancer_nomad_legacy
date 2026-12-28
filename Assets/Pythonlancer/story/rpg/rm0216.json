@@ -19,24 +19,24 @@
       "minimum": 0,
       "strict": true
     },
-    "first_greeting": "rm0216_frag0043",
+    "first_greeting": "rm0216_frag0049",
     "rotation": "shuffle_bag_no_immediate_repeat",
     "escape_during_speech": "skip_current_fragment"
   },
   "fragments": [
     {
-      "id": "rm0216_frag0043",
+      "id": "rm0216_frag0049",
       "role": "vendor",
       "pool": "greeting",
-      "ru": "Привет, Трент. Есть работа по перевозке грузов. Хочешь взять рейс или сначала рассказать, как всё устроено?",
-      "en": "Hi, Trent. I've got freight jobs available. Want a run, or should I show you how it works first?"
+      "ru": "Привет, Трент. Оформим торговую лицензию? Или хочешь сперва узнать, как у нас работают перевозчики?",
+      "en": "Hello, Trent. Here for a trade license? Or would you like to hear how the freight business works first?"
     },
     {
-      "id": "rm0216_frag0048",
+      "id": "rm0216_frag0050",
       "role": "vendor",
       "pool": "issued",
-      "ru": "Подлети к терминалу А на 800 метров или ближе. Выбери сам терминал. Внизу слева нажми «Связь» — это значок антенны. Нажми «Выбор транспорта».",
-      "en": "Get within 800 metres of terminal A and target the terminal itself. Click Hail, the antenna icon at the bottom left. Click Select transport."
+      "ru": "Лицензия твоя. Подлети к терминалу А на восемьсот метров или ближе. Выбери его, нажми «Связь», потом «Выбор транспорта». Заказ возьмёшь там же.",
+      "en": "Your license is ready. Get within eight hundred metres of terminal A. Target it, click Hail, then Select transport. Pick up a contract there too."
     },
     {
       "id": "rm0216_frag0004",
@@ -151,18 +151,18 @@
       "en": "What else would you like to know, Trent?"
     },
     {
-      "id": "rm0216_frag0021",
+      "id": "rm0216_frag0051",
       "role": "vendor",
       "pool": "busy",
-      "ru": "У тебя уже есть задание. Могу подсказать, как вызвать терминал или перегрузить контейнеры.",
-      "en": "You've already got an assignment. I can still explain how to hail a terminal or move containers."
+      "ru": "Ты уже занят другим заданием. Закончишь с ним, заходи за лицензией. Пока могу ответить на вопросы.",
+      "en": "You already have another assignment. Come back for a license when you’re done. I can still answer your questions."
     },
     {
-      "id": "rm0216_frag0046",
+      "id": "rm0216_frag0052",
       "role": "vendor",
       "pool": "failed",
-      "ru": "Сейчас выдать транспорт не получится. Загляни позже. Остались вопросы по работе с грузом?",
-      "en": "I can't get you a transport right now. Come back later. Any questions about handling freight?"
+      "ru": "Не удалось оформить лицензию. Попробуй позже. Если хочешь, пока расскажу про рейсы.",
+      "en": "I couldn’t issue the license. Try again later. In the meantime, I can explain how the runs work."
     },
     {
       "id": "rm0216_frag0023",
@@ -172,11 +172,11 @@
       "en": "Safe travels, Trent."
     },
     {
-      "id": "rm0216_frag0047",
+      "id": "rm0216_frag0071",
       "role": "player",
       "pool": "ask_missions",
-      "ru": "Хочу получить миссии",
-      "en": "I'd like to take on a job."
+      "ru": "Мне нужна торговая лицензия.",
+      "en": "I’d like a trade license."
     },
     {
       "id": "rm0216_frag0026",
@@ -296,6 +296,251 @@
       "pool": "ask_leave",
       "ru": "Спасибо, до встречи.",
       "en": "Thanks. See you around."
+    },
+    {
+      "id": "rm0216_frag0086",
+      "role": "vendor",
+      "pool": "poor_rating",
+      "ru": "Пока не могу выдать тебе лицензию, Трент. Рейтинг низковат. Открой «Торговлю» в статусе и посмотри, какие штрафы можно возместить.",
+      "en": "I can’t issue you a license yet, Trent. Your rating’s too low. Check the Trade tab in your status panel for fines you can settle."
+    },
+    {
+      "id": "rm0216_frag0054",
+      "role": "vendor",
+      "pool": "licensed",
+      "ru": "У тебя уже есть лицензия. Лети к отмеченному терминалу. По связи выбери транспорт, затем открой «Грузовые контракты».",
+      "en": "You already have a license. Fly to the marked terminal. Hail it, choose a transport, then open Cargo contracts."
+    },
+    {
+      "id": "rm0216_frag0055",
+      "role": "vendor",
+      "pool": "running",
+      "ru": "Ты уже в рейсе. Открой вкладку «Рейс» рядом с дневником и сверь маршрут. За следующей лицензией приходи после расчёта.",
+      "en": "You’re already on a run. Check the route on the Freight tab beside the diary. Come back for your next license once you’ve been paid."
+    },
+    {
+      "id": "rm0216_frag0056",
+      "role": "vendor",
+      "pool": "outstanding",
+      "ru": "Лицензия оформлена. За тобой ещё числится транспорт. Посмотри, где он, во вкладке «Торговля». Можешь сдать его у терминала или взять на нём рейс.",
+      "en": "License issued. You still have a transport out. Check its location under Trade. You can return it at a terminal or take a job with it."
+    },
+    {
+      "id": "rm0216_frag0057",
+      "role": "vendor",
+      "pool": "career",
+      "ru": "Я выдаю лицензию на рейс. Транспорт и заказ выбираешь у терминала. Для лицензии важен торговый рейтинг, а выбор машин зависит от класса.",
+      "en": "I issue your license for a run. You pick a transport and a job at the terminal. Your trade rating determines eligibility. Your class determines what you can fly."
+    },
+    {
+      "id": "rm0216_frag0058",
+      "role": "vendor",
+      "pool": "rating",
+      "ru": "В статусе открой «Торговлю». Там увидишь свой рейтинг и порог для лицензии. За каждый рейс без нарушений получаешь одинаковую прибавку к рейтингу.",
+      "en": "Open Trade in your status panel to see your rating and the license threshold. Every clean run earns the same increase in your rating."
+    },
+    {
+      "id": "rm0216_frag0059",
+      "role": "vendor",
+      "pool": "grade",
+      "ru": "За целый груз в завершённом рейсе получаешь опыт. Чем выше класс, тем вместительнее транспорт и больше выбор рейсов. Штрафы опыт не отнимают.",
+      "en": "You earn experience for intact cargo on completed runs. Higher classes unlock bigger transports and more jobs. Fines won’t cost you experience."
+    },
+    {
+      "id": "rm0216_frag0060",
+      "role": "vendor",
+      "pool": "terms",
+      "ru": "До старта сверь маршрут и награду. После подтверждения пойдёт время. Следи за сроком и береги груз. В конце не забудь сдать транспорт.",
+      "en": "Check the route and pay first. The clock starts when you confirm. Watch the deadline, take care of the cargo and remember to return the transport."
+    },
+    {
+      "id": "rm0216_frag0061",
+      "role": "vendor",
+      "pool": "payment",
+      "ru": "Половину награды делим на все контейнеры, включая догрузки. За каждый принятый контейнер сразу получаешь его долю. Вторую половину платим за финиш.",
+      "en": "We divide half the reward among all containers, including later pickups. You get each share on delivery. The other half is paid when you finish the run."
+    },
+    {
+      "id": "rm0216_frag0062",
+      "role": "vendor",
+      "pool": "penalties",
+      "ru": "Нарушения портят торговый рейтинг и отношения с выдавшей лицензию фракцией. Штрафы из оплаты за рейс не вычитаем. Возмещать их или нет, решаешь сам.",
+      "en": "Violations hurt your trade rating and your standing with the faction that issued the license. We don’t deduct fines from your pay. Settling them is up to you."
+    },
+    {
+      "id": "rm0216_frag0063",
+      "role": "vendor",
+      "pool": "return",
+      "ru": "Когда нет активного заказа, подведи весь пустой состав к торговому терминалу. Нажми «Связь», потом «Сдать транспорт». Просто выйти из кабины мало.",
+      "en": "With no active job, bring the entire empty transport or train to a trade terminal. Hail it and select Return transport. Leaving the cockpit isn’t enough."
+    },
+    {
+      "id": "rm0216_frag0064",
+      "role": "vendor",
+      "pool": "replace",
+      "ru": "По связи с терминалом можно вызвать транспорт даже без рейса. Если старый не сдан, увидишь штраф и потери груза. Подтвердишь замену, старый спишут.",
+      "en": "Hail a terminal to call a transport even between runs. If one is still out, check the penalty and cargo losses. Confirming writes off the old one."
+    },
+    {
+      "id": "rm0216_frag0065",
+      "role": "vendor",
+      "pool": "abandon",
+      "ru": "Через два игровых часа без работы с транспортом его спишут и выпишут крупный штраф. Считают от последнего использования, даже если рейс уже оплачен.",
+      "en": "After two hours of game time without use, your transport is written off and you get a heavy fine. Time runs from the last use, even after you’ve been paid."
+    },
+    {
+      "id": "rm0216_frag0066",
+      "role": "vendor",
+      "pool": "fines",
+      "ru": "В разделе «Торговля» выбери штраф. Перед оплатой увидишь, сколько очков вернётся. Возместить можно до половины потери. Отношения с фракцией это не исправит.",
+      "en": "Select a fine under Trade to see how many points you’ll recover before you pay. You can get back up to half the loss. Faction standing won’t change."
+    },
+    {
+      "id": "rm0216_frag0091",
+      "role": "vendor",
+      "pool": "broker",
+      "ru": "Загляни в бар на фрипорте. Спроси там посредника. Если рейтинг ниже нормы, за деньги он за тебя поручится. Только моего имени не называй.",
+      "en": "Try a freeport bar. Ask for the broker. If your trade rating’s below normal, he’ll put in a good word for a price. Keep my name out of it."
+    },
+    {
+      "id": "rm0216_frag0068",
+      "role": "vendor",
+      "pool": "deadline",
+      "ru": "За опоздание, час простоя или отказ от заказа штрафуют один раз за рейс. Если опоздал, всё равно довези груз. За него заплатят.",
+      "en": "Being late, leaving a job idle for an hour or cancelling it incur a single penalty per run. If you’re late, deliver the cargo anyway. You’ll still get paid."
+    },
+    {
+      "id": "rm0216_frag0069",
+      "role": "vendor",
+      "pool": "damage",
+      "ru": "За порчу и потерю груза штрафуют. Если потерял повреждённый контейнер, засчитают только потерю. За несданный груз аванса не будет.",
+      "en": "Damage and loss carry penalties. Lose a damaged container and only the loss counts. You don’t earn an advance for cargo you never deliver."
+    },
+    {
+      "id": "rm0216_frag0070",
+      "role": "vendor",
+      "pool": "route",
+      "ru": "Открой вкладку «Рейс» рядом с дневником. Там маршрут, партии груза и расчёт. В полёте ориентируйся на ближайшую цель.",
+      "en": "Open the Freight tab beside the diary. You’ll find the route, cargo batches and pay there. In flight, follow the current objective."
+    },
+    {
+      "id": "rm0216_frag0072",
+      "role": "player",
+      "pool": "ask_career",
+      "ru": "Как у вас всё устроено?",
+      "en": "How does the freight business work?"
+    },
+    {
+      "id": "rm0216_frag0073",
+      "role": "player",
+      "pool": "ask_rating",
+      "ru": "Как поднять торговый рейтинг?",
+      "en": "How do I raise my trade rating?"
+    },
+    {
+      "id": "rm0216_frag0074",
+      "role": "player",
+      "pool": "ask_grade",
+      "ru": "От чего зависит мой торговый класс?",
+      "en": "What determines my trade class?"
+    },
+    {
+      "id": "rm0216_frag0075",
+      "role": "player",
+      "pool": "ask_terms",
+      "ru": "Что нужно знать перед рейсом?",
+      "en": "What should I know before taking a job?"
+    },
+    {
+      "id": "rm0216_frag0076",
+      "role": "player",
+      "pool": "ask_payment",
+      "ru": "Когда мне заплатят?",
+      "en": "When do I get paid?"
+    },
+    {
+      "id": "rm0216_frag0077",
+      "role": "player",
+      "pool": "ask_penalties",
+      "ru": "За что меня могут оштрафовать?",
+      "en": "What can I get fined for?"
+    },
+    {
+      "id": "rm0216_frag0078",
+      "role": "player",
+      "pool": "ask_return",
+      "ru": "Как вернуть транспорт?",
+      "en": "How do I return a transport?"
+    },
+    {
+      "id": "rm0216_frag0079",
+      "role": "player",
+      "pool": "ask_replace",
+      "ru": "А если мне нужен другой транспорт?",
+      "en": "What if I need another transport?"
+    },
+    {
+      "id": "rm0216_frag0080",
+      "role": "player",
+      "pool": "ask_abandon",
+      "ru": "А если я оставлю транспорт и улечу?",
+      "en": "What if I leave the transport behind?"
+    },
+    {
+      "id": "rm0216_frag0081",
+      "role": "player",
+      "pool": "ask_fines",
+      "ru": "Что даст оплата штрафа?",
+      "en": "What happens if I pay a fine?"
+    },
+    {
+      "id": "rm0216_frag0087",
+      "role": "player",
+      "pool": "ask_broker",
+      "ru": "А если этого мало?",
+      "en": "And if that’s not enough?"
+    },
+    {
+      "id": "rm0216_frag0083",
+      "role": "player",
+      "pool": "ask_deadline",
+      "ru": "А если я не уложусь в срок?",
+      "en": "What if I miss the deadline?"
+    },
+    {
+      "id": "rm0216_frag0084",
+      "role": "player",
+      "pool": "ask_damage",
+      "ru": "А если я поврежу или потеряю груз?",
+      "en": "What if I damage or lose cargo?"
+    },
+    {
+      "id": "rm0216_frag0085",
+      "role": "player",
+      "pool": "ask_route",
+      "ru": "Где посмотреть весь маршрут?",
+      "en": "Where can I see the entire route?"
+    },
+    {
+      "id": "rm0216_frag0088",
+      "role": "vendor",
+      "pool": "no_advice",
+      "ru": "Я выдаю лицензии, Трент. Всё, что я мог тебе посоветовать, я уже сказал.",
+      "en": "I issue licenses, Trent. I’ve given you all the advice I can."
+    },
+    {
+      "id": "rm0216_frag0089",
+      "role": "vendor",
+      "pool": "discretion",
+      "ru": "Ладно, Трент, тебе я скажу. Только мы с тобой этого разговора не вели. Договорились?",
+      "en": "Well… I suppose I can trust you. But you and I never had this conversation. Understood?"
+    },
+    {
+      "id": "rm0216_frag0090",
+      "role": "player",
+      "pool": "ask_discreetly",
+      "ru": "Договорились. Я слушаю.",
+      "en": "Understood. I’m listening."
     }
   ],
   "nodes": {
@@ -397,32 +642,134 @@
     "farewell": {
       "pool": "farewell",
       "terminal": true
+    },
+    "career": {
+      "pool": "career",
+      "choices": "career",
+      "escape": "resume"
+    },
+    "rating": {
+      "pool": "rating",
+      "choices": "rating",
+      "escape": "resume"
+    },
+    "grade": {
+      "pool": "grade",
+      "choices": "grade",
+      "escape": "resume"
+    },
+    "terms": {
+      "pool": "terms",
+      "choices": "terms",
+      "escape": "resume"
+    },
+    "payment": {
+      "pool": "payment",
+      "choices": "payment",
+      "escape": "resume"
+    },
+    "penalties": {
+      "pool": "penalties",
+      "choices": "penalties",
+      "escape": "resume"
+    },
+    "return": {
+      "pool": "return",
+      "choices": "return",
+      "escape": "resume"
+    },
+    "replace": {
+      "pool": "replace",
+      "choices": "replace",
+      "escape": "resume"
+    },
+    "abandon": {
+      "pool": "abandon",
+      "choices": "abandon",
+      "escape": "resume"
+    },
+    "fines": {
+      "pool": "fines",
+      "choices": "fines",
+      "escape": "resume"
+    },
+    "broker": {
+      "pool": "broker",
+      "choices": "broker",
+      "escape": "resume"
+    },
+    "deadline": {
+      "pool": "deadline",
+      "choices": "deadline",
+      "escape": "resume"
+    },
+    "damage": {
+      "pool": "damage",
+      "choices": "damage",
+      "escape": "resume"
+    },
+    "route": {
+      "pool": "route",
+      "choices": "route",
+      "escape": "resume"
+    },
+    "poor_rating": {
+      "pool": "poor_rating",
+      "text_ru": "Торговый рейтинг {rating}. Для лицензии нужно {required}. Открой «Торговлю» в статусе и посмотри, какие штрафы можно возместить.",
+      "text_en": "Your trade rating is {rating}. You need {required} for a license. Check the Trade tab in your status panel for fines you can settle.",
+      "choices": "poor_rating",
+      "escape": "resume"
+    },
+    "licensed": {
+      "pool": "licensed",
+      "choices": "licensed",
+      "escape": "resume"
+    },
+    "running": {
+      "pool": "running",
+      "choices": "running",
+      "escape": "resume"
+    },
+    "outstanding": {
+      "pool": "outstanding",
+      "choices": "outstanding",
+      "escape": "resume"
+    },
+    "no_advice": {
+      "pool": "no_advice",
+      "choices": "no_advice",
+      "escape": "resume"
+    },
+    "discretion": {
+      "pool": "discretion",
+      "choices": "discretion",
+      "escape": "resume"
     }
   },
   "choice_sets": {
     "main": [
       "missions",
+      "career",
       "hail",
-      "magnet",
       "leave"
     ],
     "help": [
+      "career",
       "hail",
       "magnet",
-      "delivery",
       "leave"
     ],
     "terminal": [
       "contracts",
       "pickup",
-      "delivery",
+      "return",
       "back"
     ],
     "orders": [
       "pickup",
-      "hail",
-      "back",
-      "leave"
+      "route",
+      "terms",
+      "back"
     ],
     "collection": [
       "magnet",
@@ -480,9 +827,9 @@
     ],
     "handoff": [
       "backhaul",
-      "hail",
-      "back",
-      "leave"
+      "return",
+      "route",
+      "back"
     ],
     "problems": [
       "hail",
@@ -493,21 +840,141 @@
     "issued": [
       "contracts",
       "magnet",
+      "return",
+      "leave"
+    ],
+    "poor_rating": [
+      "fines",
+      "rating",
+      "leave"
+    ],
+    "licensed": [
+      "contracts",
+      "hail",
+      "replace",
+      "leave"
+    ],
+    "running": [
+      "route",
       "delivery",
+      "replace",
+      "leave"
+    ],
+    "outstanding": [
+      "contracts",
+      "return",
+      "replace",
+      "leave"
+    ],
+    "career": [
+      "rating",
+      "grade",
+      "terms",
+      "back"
+    ],
+    "rating": [
+      "fines",
+      "grade",
+      "back"
+    ],
+    "grade": [
+      "contracts",
+      "rating",
+      "terms",
+      "back"
+    ],
+    "terms": [
+      "payment",
+      "penalties",
+      "return",
+      "back"
+    ],
+    "payment": [
+      "route",
+      "penalties",
+      "damage",
+      "back"
+    ],
+    "penalties": [
+      "deadline",
+      "damage",
+      "fines",
+      "back"
+    ],
+    "return": [
+      "replace",
+      "abandon",
+      "disembark",
+      "back"
+    ],
+    "replace": [
+      "return",
+      "abandon",
+      "penalties",
+      "back"
+    ],
+    "abandon": [
+      "return",
+      "deadline",
+      "fines",
+      "back"
+    ],
+    "fines": [
+      "rating",
+      "penalties",
+      "broker",
+      "back"
+    ],
+    "broker": [
+      "fines",
+      "rating",
+      "back",
+      "leave"
+    ],
+    "deadline": [
+      "route",
+      "abandon",
+      "penalties",
+      "back"
+    ],
+    "damage": [
+      "payment",
+      "fines",
+      "penalties",
+      "back"
+    ],
+    "route": [
+      "delivery",
+      "payment",
+      "terms",
+      "back"
+    ],
+    "no_advice": [
+      "rating",
+      "back",
+      "leave"
+    ],
+    "discretion": [
+      "discreetly",
+      "back",
       "leave"
     ]
   },
   "choices": {
     "missions": {
       "pool": "ask_missions",
-      "ru": "Хочу получить миссии",
-      "en": "I'd like to take on a job.",
+      "ru": "Мне нужна торговая лицензия.",
+      "en": "I’d like a trade license.",
       "action": "start_train_courier",
       "first_wagons": 0,
       "outcomes": {
         "started": "issued",
         "busy": "busy",
-        "failed": "failed"
+        "failed": "failed",
+        "poor_rating": "poor_rating",
+        "licensed": "licensed",
+        "running": "running",
+        "outstanding": "outstanding"
       }
     },
     "hail": {
@@ -611,6 +1078,104 @@
       "ru": "Спасибо, до встречи.",
       "en": "Thanks. See you around.",
       "goto": "farewell"
+    },
+    "career": {
+      "pool": "ask_career",
+      "ru": "Как у вас всё устроено?",
+      "en": "How does the freight business work?",
+      "goto": "career"
+    },
+    "rating": {
+      "pool": "ask_rating",
+      "ru": "Как поднять торговый рейтинг?",
+      "en": "How do I raise my trade rating?",
+      "goto": "rating"
+    },
+    "grade": {
+      "pool": "ask_grade",
+      "ru": "От чего зависит мой торговый класс?",
+      "en": "What determines my trade class?",
+      "goto": "grade"
+    },
+    "terms": {
+      "pool": "ask_terms",
+      "ru": "Что нужно знать перед рейсом?",
+      "en": "What should I know before taking a job?",
+      "goto": "terms"
+    },
+    "payment": {
+      "pool": "ask_payment",
+      "ru": "Когда мне заплатят?",
+      "en": "When do I get paid?",
+      "goto": "payment"
+    },
+    "penalties": {
+      "pool": "ask_penalties",
+      "ru": "За что меня могут оштрафовать?",
+      "en": "What can I get fined for?",
+      "goto": "penalties"
+    },
+    "return": {
+      "pool": "ask_return",
+      "ru": "Как вернуть транспорт?",
+      "en": "How do I return a transport?",
+      "goto": "return"
+    },
+    "replace": {
+      "pool": "ask_replace",
+      "ru": "А если мне нужен другой транспорт?",
+      "en": "What if I need another transport?",
+      "goto": "replace"
+    },
+    "abandon": {
+      "pool": "ask_abandon",
+      "ru": "А если я оставлю транспорт и улечу?",
+      "en": "What if I leave the transport behind?",
+      "goto": "abandon"
+    },
+    "fines": {
+      "pool": "ask_fines",
+      "ru": "Что даст оплата штрафа?",
+      "en": "What happens if I pay a fine?",
+      "goto": "fines"
+    },
+    "broker": {
+      "pool": "ask_broker",
+      "ru": "А если этого мало?",
+      "en": "And if that’s not enough?",
+      "action": "ask_trade_advice",
+      "goto": "discretion",
+      "outcomes": {
+        "failed": "no_advice"
+      }
+    },
+    "deadline": {
+      "pool": "ask_deadline",
+      "ru": "А если я не уложусь в срок?",
+      "en": "What if I miss the deadline?",
+      "goto": "deadline"
+    },
+    "damage": {
+      "pool": "ask_damage",
+      "ru": "А если я поврежу или потеряю груз?",
+      "en": "What if I damage or lose cargo?",
+      "goto": "damage"
+    },
+    "route": {
+      "pool": "ask_route",
+      "ru": "Где посмотреть весь маршрут?",
+      "en": "Where can I see the entire route?",
+      "goto": "route"
+    },
+    "discreetly": {
+      "pool": "ask_discreetly",
+      "ru": "Договорились. Я слушаю.",
+      "en": "Understood. I’m listening.",
+      "action": "ask_trade_advice",
+      "goto": "broker",
+      "outcomes": {
+        "failed": "no_advice"
+      }
     }
   }
 }

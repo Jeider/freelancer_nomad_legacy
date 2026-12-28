@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Subtitles>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0001_l001_vendor.wav" TextArea="Cinematic">Дела с торговцами не ладятся? У меня есть знакомые в гильдии. Могу за тебя поручиться.</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0002_l001_vendor.wav" TextArea="Cinematic">Подниму твой торговый рейтинг. Штрафы останутся, а с теми, кто выдал лицензию, разбирайся сам.</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0003_l001_vendor.wav" TextArea="Cinematic">Вот мои условия. По рукам?</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0014_l001_vendor.wav" TextArea="Cinematic">Готово. Твой торговый рейтинг я поднял. За самой лицензией тебе к торговцу.</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0005_l001_vendor.wav" TextArea="Cinematic">У тебя и так хватает очков. За что мне с тебя деньги брать?</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0006_l001_vendor.wav" TextArea="Cinematic">У тебя не хватает денег. Возвращайся, когда соберёшь всю сумму.</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0007_l001_vendor.wav" TextArea="Cinematic">Погоди. Условия изменились. Давай обсудим это заново.</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0008_l001_vendor.wav" TextArea="Cinematic">Ну, как знаешь. Я буду здесь.</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0009_l001_player.wav" TextArea="Cinematic">Мне хватит допуска к лицензии.</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0010_l001_player.wav" TextArea="Cinematic">Хочу восстановить репутацию до нормы.</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0011_l001_player.wav" TextArea="Cinematic">А что будет с моими штрафами?</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0012_l001_player.wav" TextArea="Cinematic">Не сейчас.</Static>
+<Static AudioFile="MOD\RPG\rm0300\rm0300_frag0013_l001_player.wav" TextArea="Cinematic">По рукам.</Static>
+</Subtitles>

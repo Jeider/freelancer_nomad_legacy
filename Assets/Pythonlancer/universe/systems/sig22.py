@@ -411,7 +411,7 @@ class Sig22Dockring(Sig22Bretonia, Sig22Member, main_objects.WaterPlanetDockring
     REL = BOTTOM
     INTERIOR_CLASS = interior.CustomFullSingleRoomInterior
     DEALERS = dealers.BretoniaCivilianDealers
-    SHIP_SET = markets.ShipSet('bh_elite')
+    SHIP_SET = markets.ShipSet('bh_elite2_pir')
     RU_NAME = MS('Планета Гонолулу', 'Planet Honolulu')
 
 

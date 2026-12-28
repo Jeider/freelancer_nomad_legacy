@@ -216,8 +216,8 @@ events={
 			duration=60,
 			offset={
 			-- HERE IS CAMERA POSITION
-				350,
-				100,
+				300,
+				90,
 				0
 			},
 			up=Y_AXIS,

@@ -414,7 +414,7 @@ class Misson05(ingame_mission.IngameMission):
     def get_dialogs(self):
         return [
             TextDialog(
-                self, 'smuggler', MS('База с уязвимыми точками', 'Base with vulnerable points'),
+                self, 'smuggler', MS('База с уязвимыми точками', 'Base weak points'),
                 ru_content=MultiText([
                     'Чтобы уничтожить базу, вы должны проникнуть внутрь и уничтожить её ядро.',
 
@@ -425,13 +425,13 @@ class Misson05(ingame_mission.IngameMission):
                     'В будущем вы сможете встретить подобные базы в случайных миссиях, которые можно взять в баре',
                 ],
                     [
-                    'In order to destoy base, you should enter inside this base and destroy the core.',
+                    'To destroy the base, you need to get inside and take out its core.',
 
-                    'Attack the storages, marked by blue color in your interface. Doors will be opened after explode of all storages.',
+                    'Destroy the storage units marked in blue on your HUD to open the doors.',
 
-                    'After you enter the tunnel and destroy the core.',
+                    'Fly through the tunnel and attack the core.',
 
-                    'You can find such bases in bar missions against installations in freeflight mode.',
+                    'You may encounter similar bases on missions offered at bars.',
                 ]),
             ),
             TextDialog(
@@ -444,11 +444,11 @@ class Misson05(ingame_mission.IngameMission):
                     'Скорее! Системы обеспечения скоро откажут!',
                 ],
                 [
-                    'The escape pods did not activate in time!',
+                    'The escape pods failed to launch in time!',
 
-                    'You must destroy station chunks and loot extracted escape pods.',
+                    'Break up the station wreckage to free the pods, then tractor them in to rescue the scientists.',
 
-                    'Hurry! Support systems will soon fail!',
+                    'Hurry! Life support is failing!',
                 ]
                 ),
             ),

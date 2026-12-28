@@ -29,7 +29,7 @@ class UniverseManager:
         self.ids = self.core.ids.universe
         self.key_ids = self.core.ids.key
 
-        self.hacker_panels_manager = HackerPanelManager()
+        # self.hacker_panels_manager = HackerPanelManager()
         self.universe_root = UniverseRoot()
 
         self.misc_equip = self.core.misc_equip
@@ -363,4 +363,7 @@ class UniverseManager:
 
         from managers.courier_owners import sync_from_universe as sync_courier_owners
         sync_courier_owners(self, data_folder)
+
+        from managers.trade_brokers import sync_from_universe as sync_trade_brokers
+        sync_trade_brokers(self, data_folder)
 

@@ -8,7 +8,7 @@ from world.hardware import CloakingDevice
 from world.launcher import CM
 from world.weapon import Weapon
 
-from text.equipment import ar, bg, cs, de, es_es, fa, fr, hu, ja, ko, pl, pt_br, zh_hans
+from text.equipment import ar, bg, cs, de, es_es, fa, fr, hu, ja, ko, pl, pt_br, tr, zh_hans
 
 
 LANGUAGES = {
@@ -25,6 +25,7 @@ LANGUAGES = {
     'fa': fa,
     'ar': ar,
     'hu': hu,
+    'tr': tr,
 }
 
 

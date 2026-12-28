@@ -203,12 +203,13 @@ class Misson02(ingame_mission.IngameMission):
                     'на линкоре Шарнхорст в системе Бисмарк',
                 ],
                 [
-                    'Greetings, herr Trent, My name is Wilhelm and I am an officer of Rheinland military force. '
-                    'We are impressed by your achievements in the Rhineland in such a short period of time and '
-                    'would like to offer you a position in your field.',
-                    'I would like to warn you right away that this work involves a certain degree of secrecy. ',
-                    'If you are interested in the proposal, we could meet in person on the battleship '
-                    'Scharnhorst in the Bismarck system.',
+                    'Good day, Herr Trent. My name is Wilhelm, and I represent the Rheinland military.',
+
+                    'We are impressed by how much you have accomplished in Rheinland in such a short time. We would like to '
+                    'offer you work that suits your talents. I should warn you that the assignment calls for discretion.',
+
+                    'If you are interested, we can discuss the details in person aboard the battleship Scharnhorst in the '
+                    'Bismarck system.',
                 ])
             ),
             TextDialog(
@@ -224,13 +225,12 @@ class Misson02(ingame_mission.IngameMission):
                         'Хотите запустить обучение?',
                     ],
                     [
-                        'In order to get access to roid miner you must extract key from on of near asteroids.',
+                        'To dock with the asteroid miner, you need to recover a key from one of the nearby asteroids.',
 
-                        'This is not just mission objective, this is kind of game activity. You should open such '
-                        'objects by this "mini-game". Also, you always can get help by infocard of locked object. '
-                        'Ih this case - infocard of Roid Miner.'
+                        'You will find other locked sites throughout Sirius. Each has its own way in. Open the info card for '
+                        'the site to see how to get the key. Start with the asteroid miner.',
 
-                        'Do you want to run tutorial?',
+                        'Would you like to start the tutorial?',
                     ]
                 ),
                 dialog_type=DIALOG_YES_NO,

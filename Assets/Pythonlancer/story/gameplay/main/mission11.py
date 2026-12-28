@@ -235,17 +235,20 @@ class Misson11(ingame_mission.IngameMission):
             'npc_ship_arch': 'ms11_rh_battleship',
             'faction': 'rh_grp',
             'labels': ['enemy', 'rh_battleship', 'rheinland', 'vienna_defend'],
+            'radius': 0,
         }
 
         rockford = {
             'npc_ship_arch': 'ms11_rockford',
             'faction': 'fc_uk_grp',
             'labels': ['rtc'],
+            'radius': 0,
         }
         wilham = {
             'npc_ship_arch': 'm11_wilham',
             'faction': 'fc_uk_grp',
             'labels': ['rtc'],
+            'radius': 0,
         }
 
         caps = []

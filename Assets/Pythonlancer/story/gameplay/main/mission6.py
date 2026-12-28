@@ -125,16 +125,16 @@ class Misson06(ingame_mission.IngameMission):
     def get_dialogs(self):
         return [
             TextDialog(
-                self, 'mount', MS('Установка устройства невидимости', 'Mount cloaking device'),
+                self, 'mount', MS('Установка устройства невидимости', 'Installing the cloaking device'),
                 ru_content=MultiText([
-                    'Хетчер выдала вам устройство невидимости. Вы должны установить его на место вашей контрмеры.',
+                    'Хетчер выдала вам устройство невидимости. Вы должны установить его в зону установки спецоборудования.',
 
-                    'Если вы вылетите без установленного устройства невидимости, то миссия будет проиграна.',
+                    'Невозможно взлететь без установленного устройства невидимости.',
                 ],
                 [
-                    'You got a cloaking device from Hatcher. You must mount it on your ship\'s Countermeasure mount point.'
-                    
-                    'Mission will fail if you try to launch without the cloaking device mounted',
+                    'Hatcher has given you a cloaking device. Install it in a special equipment slot on your ship.',
+
+                    'You cannot launch until the cloaking device is installed.',
                 ]
 
                 ),
@@ -146,35 +146,70 @@ class Misson06(ingame_mission.IngameMission):
                     'иначе миссия будет проиграна.',
                 ],
                 [
-                    'The cloaking device is active. Do not turn it off until the mission tells you to. Otherwise the mission will fail.',
+                    'Your cloaking device is active. Keep it on until you are told to switch it off. Disabling it too soon '
+                    'will cause the mission to fail.',
                 ]),
             ),
             TextDialog(
                 self, 'patrols', MS('Патрули', 'Patrols'),
                 ru_content=MultiText([
-                    'Вы входите в зону патрулей, которые могут вас обнаружить. Внимательно следите за передвижением вражеских грузовиков. '
-                    'Это единственные корабли, которые могут вас обнаружить. В случае приближения грузовика будет активирована сигнальная система.',
-
-                    'Ваш радар поможет вам определить местоположение вражеских грузовиков. Дальность вашего радара будет увеличена. Используйте его, чтобы построить свой маршрут движения.',
-
-                    'Доклад аналитиков про зону с патрулями:',
-
-                    'По периметру базы размещены телескопы. Находясь в подпространстве вы все еще можете наносить физические повреждения. Если ударить телескоп, можно '
-                    'отвлечь вражеский патруль и тем самым спокойно влететь в Сферу.',
-
-                    'Загрузить стратегию в нейросеть?'
-                ],[
-                    'You are entering a patrol zone. The patrols can detect you even cloaked. You must carefully look at enemy freighters. '
-                    "They are the only ships that can detect you. Special alert will be activated when enemy freighter is too close."
+                    '<RDL><PUSH/>'
                     
-                    "Your radar will help you determine the location of enemy freighters. Your radar’s range will be increased. Use it to plot your route.",
+                    '<TEXT>'
+                    'Вы входите в зону патрулей, которые могут вас обнаружить. Внимательно следите за передвижением вражеских грузовиков. '
+                    'Это единственные корабли, которые могут вас обнаружить. В случае приближения грузовика будет активирована сигнальная система.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<TEXT>'
+                    'Ваш радар поможет вам определить местоположение вражеских грузовиков. Дальность вашего радара будет увеличена. Используйте его, чтобы построить свой маршрут движения.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/stealth01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    
+                    '<TEXT>'
+                    'Используйте разные проекции радара, чтобы удобней видеть движения патрулей.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/stealth02.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    
+                    '<TEXT>'
+                    'Доклад аналитиков про зону с патрулями:'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<TEXT>'
+                    'По периметру базы размещены телескопы. Находясь в подпространстве вы все еще можете наносить физические повреждения. Если ударить телескоп, можно '
+                    'отвлечь вражеский патруль и тем самым спокойно влететь в Сферу.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<TEXT>'
+                    'Загрузить стратегию в нейросеть?'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>'
 
-                    "Analytics' report about patrol zone: ",
-
-                    "There are some telescope deployed. You can ram them with your ship (your ship still is physicaly here). "
-                    "This action can distract enemy patrols and allow you to enter The Sphere without problems",
-
-                    "Load this strategy in your NeuralNet?"
+                ],[
+                    '<RDL><PUSH/>'
+                    '<TEXT>You are entering a patrol zone. Watch the enemy freighters closely. They are the only ships that can '
+                    'detect you. A warning will sound if one gets too close.</TEXT><PARA/><PARA/>'
+                    '<TEXT>Your radar range has been extended. Track the freighters on radar and plan a route around them.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/stealth01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Switch between radar views to see which way the patrols are moving.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/stealth02.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Intelligence report on the patrol zone</TEXT><PARA/><PARA/>'
+                    '<TEXT>Telescopes line the perimeter of the base. Even in subspace, you can still damage objects by ramming '
+                    'them. Ram a telescope to draw the patrol away, then slip into the Sphere.</TEXT><PARA/><PARA/>'
+                    '<TEXT>Load this strategy into your Neural Net?</TEXT><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>',
                 ]),
                 dialog_type=DIALOG_YES_NO,
             ),
@@ -192,15 +227,16 @@ class Misson06(ingame_mission.IngameMission):
 
                     'Загрузить стратегию в нейросеть?'
                 ],[
-                    "You’ll need to disable cloaking to engage in combat. Open the special equipment panel and click the cloaking icon. This will turn off the cloaking device.",
+                    'To engage the enemy, drop your cloak. Open the Special equipment panel and click the cloaking device '
+                    'icon.',
 
-                    "Analytics' report about Nomad Zone:",
+                    'Intelligence report on the Nomad zone',
 
-                    "This zone has a passages, at the bottom, to an energy room. You can destroy the power generator "
-                    "to generate a dangerous energy beam. This beam can damage the nomad kernel and nomad fighters. But be warned - this energy beam "
-                    "can destroy your ship, you must leave the energy room as soon as possible.",
+                    'An opening at the bottom leads to the generator room. Destroying the generator will release a burst of '
+                    'energy that can damage or even destroy the Nomad Kernel. The beam can also hit your ship. Leave the '
+                    'room immediately and steer clear of the beam.',
 
-                    "Load this strategy in your NeuralNet?"
+                    'Load this strategy into your Neural Net?',
                 ]),
                 dialog_type=DIALOG_YES_NO,
             ),
@@ -222,51 +258,92 @@ class Misson06(ingame_mission.IngameMission):
 
                     'Загрузить стратегию в нейросеть?',
                 ],[
-                    'You are approaching the core. There is no data on how many Rheinland scientists are inside. '
-                    'Do not let anyone leave the core, or the mission will fail.',
+                    'You are approaching the core. We do not know how many Rheinland scientists are inside. If anyone '
+                    'escapes, the mission will fail.',
 
-                    "If you can't handle this mission: you always can switch difficulty to easy by launcher. Then your targets will be less likely to flee the Sphere rapidly when you are discovered.",
+                    'If you need more time, set the difficulty to Easy in the launcher. Once you are detected, your targets '
+                    'will take longer to leave the Sphere.',
 
-                    "Analytics's report about the core:",
+                    'Intelligence report on the core of the Sphere',
 
-                    "Near the core there are small laboratories where Rotterman may hide. "
-                    "Hack and lock their doors first. The scientists' ship sensors are weak, so you can fly "
-                    "well clear of them and stay undetected. The near outpost has tracking sensors, so hack it last, "
-                    "or you will be spotted at once. Then attack Rotterman immediately.",
-                    
-                    "Load this strategy in your NeuralNet?"
+                    'Rotterman may take shelter in the small labs around the core. Hack their door controls first to lock '
+                    "him out. The scientists' ships have weak sensors, so keep your distance to avoid detection. Hack the "
+                    'nearest outpost last. Its tracking sensors will give you away immediately. Then attack Rotterman at '
+                    'once.',
+
+                    'Load this strategy into your Neural Net?',
                 ]),
                 dialog_type=DIALOG_YES_NO,
             ),
             TextDialog(
                 self, 'hacking', MS('Взлом', 'Hacking'),
                 ru_content=MultiText([
-                    'Чтобы взломать панель, вы должны уничтожить все блоки нужного цвета.',
-                    'Стреляйте по разным блокам в поисках искомого цвета. Разные блоки выдают разные звуки '
-                    'в зависимости от дальности до искомого цвета: '
-                    'Максимальное, Очень высокое, Высокое, Средне, Низкое, Очень низкое, Минимальное.',
-                    'Найдите цвет, который будет обозначен как "максимальное" и уничтожьте все блоки с этим цветом.',
+                    '<RDL><PUSH/>'
+                    '<TEXT>Чтобы начать взлом вы должны подлететь прямо к взламываемой панели и выбрать кнопку "взломать" в вашем спецоборудовании.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/hack01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Откроется панель взлома. Нажимайте на кнопки и ищите нужный цвет. Ближний цвет будет назван "максимальным", другие цвета говорят дальность до искомого цвета. '
+                    'Используйте полузнок, чтобы определить ближайшие цвета. Выберите режим показа символов в случае, если хотите упростить задачу или у вас проблемы с восприятием цветов.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/hack02.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>В случае ошибки панель взлома перезапустится. В случае успеха ключ попадёт в ваш трюм автоматически.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>'
+
                 ],[
-                    'To hack this panel you must fire on blocks with correct colors. ',
-                    'Fire different blocks with your guns. Those blocks will activate and sounds with the corresponding color. '
-                    'Different blocks produce different sounds depending on the distance to the desired color:'
-                    "Maximal, Very high, High, Medium. Low, Very low, Minimal.",
-                    'Find the color corresponding to "Maximal" and destroy the blocks with that color',
+                    '<RDL><PUSH/>'
+                    '<TEXT>Approach the panel from the front. Stop within 100 m, point your ship at the panel and select "Hack" '
+                    'under Special equipment.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/hack01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Click a tile and listen for "Maximum". That is the color you need. Other signals tell you how close '
+                    'the color is. The longer the bar under a tile, the closer the match. Use the arrows to scroll through '
+                    'the colors. Turn on symbols to tell similar colors apart by shape and number.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/hack02.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Click all four tiles of the matching color. Five mistakes reset the panel and change the code. The '
+                    'panel closes automatically when the hack is complete.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>',
                 ]),
             ),
             TextDialog(
                 self, 'torpedo', MS('Торпеды', 'Torpedoes'),
                 ru_content=MultiText([
-                    'Вражеские корабли атакуют Миссури тяжёлыми торпедами.',
+
+                    '<RDL><PUSH/>'
+                    
+                    '<TEXT>'
+                    'Вражеские корабли атакуют Миссури тяжёлыми торпедами.'
                     'Вы должны уничтожить эти торпеды своими пушками. Можно также использовать любые ракеты, '
-                    'в том числе сбивающие круиз. Торпеды могут сдетонировать о них.',
-                    'Не пытайтесь сбить торпеды своим щитом. Вы будете мгновенно уничтожены!'
+                    'в том числе сбивающие круиз. Торпеды могут сдетонировать о них.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    '<TEXT>'
+                    'Используйте свой радар, чтобы детектировать торпеды. Они также будут считаться важными целями и выделяться автоматически по кнопке R.'
+                    '</TEXT><PARA/><PARA/>'
+                    
+                    
+                    '<JUST loc="center"/>'
+                
+                    '<IMAGE src="infocards/torp01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>'
+
                 ],[
-                    'Enemy ships attack Missouri with heavy torpedoes, you must destroy them',
-                    'You can attack torpedoes with your guns. You also can use any missiles. '
-                    'Also you can use CD missiles. '
-                    'Torpedoes can be detonated by any missile.',
-                    'Do not try to detonate torpedoes with your shield. You will be immediately destroyed!'
+                    '<RDL><PUSH/>'
+                    '<TEXT>Enemy ships are firing heavy torpedoes at the Missouri. Shoot them down with your guns or intercept '
+                    'them with missiles. Even cruise disruptors can detonate a torpedo on impact.</TEXT><PARA/><PARA/>'
+                    '<TEXT>Track incoming torpedoes on radar. They count as priority targets, so press R to target them '
+                    'automatically.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/torp01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>',
                 ]),
             ),
         ]
@@ -281,8 +358,8 @@ class Misson06(ingame_mission.IngameMission):
             NNObj(self, MS('Встретьтесь с Хетчер в баре планеты Питтсбург', 'Meet Hatcher in the bar on Pittsburgh'), name='00_meet_vendor', target='vendor_planet'),
             NNObj(self, O.LAUNCH, name='00_launch_to_space'),
             NNObj(self, MS('Направляйтесь к Миссури', 'Go to Missouri'), name='01_goto_dread', target='dread_mnh1', towards=True),
-            NNObj(self, MS('Подберите указанное устройство', 'Collect cloaking device'), name='02_pick_up_cloaking_device'),
-            NNObj(self, MS('Установите устройство невидимости и взлетите', 'Mount cloaking device and launch'), name='03_mount_cloaking_device_and_launch'),
+            NNObj(self, MS('Подберите указанное устройство', 'Pick up the cloaking device'), name='02_pick_up_cloaking_device'),
+            NNObj(self, MS('Установите устройство невидимости и взлетите', 'Install the cloaking device and launch'), name='03_mount_cloaking_device_and_launch'),
             NNObj(self, O.GOTO, name='04_road_to_station', target='04_road_to_station', nag=False),
             NNObj(self, O.GOTO, name='04_road_to_station02', target='04_road_to_station02', nag=False),
 
@@ -344,13 +421,13 @@ class Misson06(ingame_mission.IngameMission):
             NNObj(self, O.GOTO, name='TC_alt_way_wp01', target='tc_alt_way_wp01', nag=False),
             NNObj(self, O.GOTO, name='TC_alt_way_wp02', target='tc_alt_way_wp02', nag=False),
             NNObj(self, O.GOTO, name='TC_alt_way_wp03', target='tc_alt_way_wp03', nag=False),
-            NNObj(self, MS('Взломайте двери базы', 'Hack station doors'), name='TC_alt_way_destroy_scienthome_control_panel',
+            NNObj(self, MS('Взломайте двери базы', 'Hack the door controls'), name='TC_alt_way_destroy_scienthome_control_panel',
                   target='tc_alt_way_destroy_scienthome_control_panel', nag=False),
 
             NNObj(self, O.GOTO, name='TC_alt_way_wp04', target='tc_alt_way_wp04', nag=False),
             NNObj(self, O.GOTO, name='TC_alt_way_wp05', target='tc_alt_way_wp05', nag=False),
             NNObj(self, O.GOTO, name='TC_alt_way_wp06', target='tc_alt_way_wp06', nag=False),
-            NNObj(self, MS('Взломайте двери базы', 'Hack station doors'), name='TC_alt_way_destroy_outpost_control_panel',
+            NNObj(self, MS('Взломайте двери базы', 'Hack the door controls'), name='TC_alt_way_destroy_outpost_control_panel',
                   target='tc_alt_way_destroy_outpost_control_panel', nag=False),
             NNObj(self, O.GOTO, name='TC_alt_way_wp07', target='tc_alt_way_wp07', nag=False),
             NNObj(self, O.GOTO, name='TC_alt_way_wp08', target='tc_alt_way_wp08', nag=False),
@@ -379,9 +456,9 @@ class Misson06(ingame_mission.IngameMission):
 
             NNObj(self, MS('Сядьте на Миссури', "Dock with Missouri"), name='21_dock_on_dread',
                   target='dread_escape'),
-            NNObj(self, MS('Направляйтесь к месту сражения', 'Go to battle zone'), name='22_destroy_torpedoes_look_at',
+            NNObj(self, MS('Направляйтесь к месту сражения', 'Fly to the battle zone'), name='22_destroy_torpedoes_look_at',
                   target='22_destroy_torpedoes_look_at'),
-            NNObj(self, MS('Уничтожьте торпеды', "Destroy torpedoes"), name='22_destroy_torpedoes'),
+            NNObj(self, MS('Уничтожьте торпеды', 'Destroy the incoming torpedoes'), name='22_destroy_torpedoes'),
             NNObj(self, MS('Направляйтесь к гипердыре в Большой Омикрон', 'Go to jumphole to Omicron Major'), name='23_goto_omicron_major_jumphole',
                   target='sphere_to_omicron1B', towards=True),
             NNObj(self, MS('Используйте гипердыру в Большой Омикрон', 'Use jumphole to Omicron Major'), name='24_jump_to_omicron_major',
@@ -501,16 +578,6 @@ class Misson06(ingame_mission.IngameMission):
                   ru_name=MS('Блокпост', 'Outpost'), archetype='space_police01_front_dock', base='sphere_91_base'),
             Solar(self, S.sphere, 'sphere_depot_02', faction='rh_grp',
                   ru_name=MS('Склад', "Storage"), archetype='space_police01', base='sphere_92_base'),
-
-            Solar(self, S.sphere, 'sphere_depot_01_hacker_layer_1', ru_name=hack, archetype='m06_hacker_02_layer_01'),
-            Solar(self, S.sphere, 'sphere_depot_01_hacker_layer_2', ru_name=hack, archetype='m06_hacker_02_layer_02'),
-            Solar(self, S.sphere, 'sphere_depot_01_hacker_layer_3', ru_name=hack, archetype='m06_hacker_02_layer_03'),
-            Solar(self, S.sphere, 'sphere_depot_01_hacker_layer_valid', ru_name=hack, archetype='m06_hacker_02_valid'),
-
-            Solar(self, S.sphere, 'sphere_depot_02_hacker_layer_1', ru_name=hack, archetype='m06_hacker_01_layer_01'),
-            Solar(self, S.sphere, 'sphere_depot_02_hacker_layer_2', ru_name=hack, archetype='m06_hacker_01_layer_02'),
-            Solar(self, S.sphere, 'sphere_depot_02_hacker_layer_3', ru_name=hack, archetype='m06_hacker_01_layer_03'),
-            Solar(self, S.sphere, 'sphere_depot_02_hacker_layer_valid', ru_name=hack, archetype='m06_hacker_01_valid'),
         ]
         defined_points.extend(core_solars)
         self.add_solar_group('THE_CORE', core_solars)

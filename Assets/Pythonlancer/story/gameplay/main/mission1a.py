@@ -98,7 +98,7 @@ class Misson01A(ingame_mission.IngameMission):
     def get_dialogs(self):
         return [
             TextDialog(
-                self, 'intro_select', MS('От автора', 'From author'),
+                self, 'intro_select', MS('От автора', 'A note from the author'),
                 dialog_type=DIALOG_YES_NO,
                 ru_content=MultiText([
                     'Добро пожаловать в Наследие Номадов!',
@@ -107,15 +107,15 @@ class Misson01A(ingame_mission.IngameMission):
 
                     'Нажмите Нет, чтобы начать кампанию и пропустить титры.',
                 ],[
-                    'Greetings! Welcome to mod The Nomad Legacy!',
+                    'Welcome to The Nomad Legacy!',
 
-                    'Press Yes to start the campaign.',
+                    'Choose Yes to start the campaign.',
 
-                    'Press No to start the campaign and skip intro titles.',
+                    'Choose No to start the campaign and skip the opening credits.',
                 ]),
             ),
             TextDialog(
-                self, 'engine_controls', MS('От автора', 'From author'),
+                self, 'engine_controls', MS('От автора', 'A note from the author'),
                 ru_content=MultiText([
                     'Добро пожаловать в мод Наследие Номадов!',
 
@@ -128,16 +128,16 @@ class Misson01A(ingame_mission.IngameMission):
 
                     'Удачных полётов!',
                 ],[
-                    'Greetings! Welcome to mod The Nomad Legacy!',
+                    'Welcome to The Nomad Legacy!',
 
-                    "If you have not played Freelancer before, it is not hard to learn. The game is mostly controlled with the mouse. "
-                    "W increases speed, X is reverse, Tab is afterburner. A and D strafe. Q and E roll. Z cuts the engine and lets you drift. "
-                    "Shift+W is cruise.",
+                    'New to Freelancer? You can fly mostly with the mouse. Press W to accelerate, X to reverse and Tab to '
+                    'use your thruster. Use A and D to strafe and Q and E to roll. Press Z to cut your engines and drift, '
+                    'or Shift+W to engage cruise.',
 
-                    "Autopilot actions are the buttons on the top bar, or these keys: F2 flies to the selected target, "
-                    "F3 docks with the target, F4 joins formation with the target.",
+                    'Use the buttons at the top of the screen to control the autopilot. With a target selected, press F2 to '
+                    'fly to it, F3 to dock or F4 to join its formation.',
 
-                    "Good flights!"
+                    'Safe flying!',
                 ]),
             ),
         ]

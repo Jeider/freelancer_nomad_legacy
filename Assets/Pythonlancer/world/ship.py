@@ -1,4 +1,4 @@
-from world.equipment import Equipment, MainMiscEquip
+from world.equipment import Equipment, MainMiscEquip, Icon, IconProps
 from world.npc import NPC
 import math
 from universe.markets import MarketShip
@@ -242,17 +242,19 @@ cargo = {nickname}, {amount}'''
     ]
 
     ICON = None
+    ICON_FOLDER = IconProps.NN_ICONS
     GEN_ARMOR_TEMPLATE = 'equip = {armor}'
 
     HAS_ANIMATION = True
-    LOADOUT_LAUNCH_ANIMATION = 'equip = launch_extend'
+    WING_ANIM = 'Sc_extend wing'
+    LAUNCH_ANIM = 'Sc_launch extend'
+
     LOADOUT_LIGHT_TEMPLATE = 'equip = {{small_light}}, HpRunningLight{light_id}'
     LOADOUT_CONTRAIL_TEMPLATE = 'equip = {{contrail}}, HpContrail{contrail_id}'
     LOADOUT_THRUSTER_TEMPLATE = 'equip = {{afterburn{thruster_index}}}, {hp_thruster}'
     LOADOUT_WEAPON_TEMPLATE = 'equip = {{weapon{weapon_index}}}, {hp_weapon}'
 
     HP_HEADLIGHT = 'HpHeadlight'
-    PACKAGE_LAUNCH_ANIMATION = 'addon = launch_extend, internal, 1'
     PACKAGE_LIGHT_TEMPLATE = 'addon = {{small_light}}, HpRunningLight{light_id}, 1'
     PACKAGE_CONTRAIL_TEMPLATE = 'addon = player_contrail, HpContrail{contrail_id}, 1'
 
@@ -279,8 +281,8 @@ addon = {power}, HpPower01, 1'''
         if have_gen_armor:
             components.append(self.GEN_ARMOR_TEMPLATE)
 
-        if self.HAS_ANIMATION and animated_wings:
-            components.append(self.LOADOUT_LAUNCH_ANIMATION)
+        if not animated_wings:
+            components.append('animated_wings = false')
 
         i = 1
         for hp_weapon in self.MAIN_WEAPONS:
@@ -347,9 +349,6 @@ addon = {power}, HpPower01, 1'''
     def get_package_extra_template(self):
         components = []
 
-        if self.HAS_ANIMATION:
-            components.append(self.PACKAGE_LAUNCH_ANIMATION)
-
         for item in self.EXTRA_PACKAGE_ITEMS:
             components.append(item)
 
@@ -386,7 +385,7 @@ nickname = {hull_nickname}
 category = shiphull
 ship = {ship_archetype}
 price = {price}
-item_icon = Equipment\\models\\commodities\\nn_icons\\{icon}'''
+item_icon = {icon}'''
 
     MAX_PRICE = None  # must redefine
 
@@ -412,7 +411,7 @@ item_icon = Equipment\\models\\commodities\\nn_icons\\{icon}'''
             hull_nickname=self.get_hull_nickname(),
             ship_archetype=self.get_archetype(),
             price=self.get_ship_price(),
-            icon=self.ICON,
+            icon=Icon.get_icon_path(self.ICON, self.ICON_FOLDER),
         )
 
     def get_equipment_level(self):
@@ -631,6 +630,15 @@ item_icon = Equipment\\models\\commodities\\nn_icons\\{icon}'''
 
         return extra
 
+    def get_wing_animation(self):
+        if not self.HAS_ANIMATION:
+            return 'wing_anim = none'
+
+        return SINGLE_DIVIDER.join([
+            f'wing_anim = {self.WING_ANIM}',
+            f'launch_anim = {self.LAUNCH_ANIM or "none"}',
+        ])
+
     @property
     def root(self):
         if self.is_used():
@@ -639,6 +647,7 @@ item_icon = Equipment\\models\\commodities\\nn_icons\\{icon}'''
         params = [
             f'nickname = {self.get_archetype()}',
             f'ship_class = {self.SHIP_KIND_CODE}',
+            self.get_wing_animation(),
             f'ids_name = {self.get_ids_name()}',
             f'ids_info = {self.get_ids_info()}',
             f'ids_info1 = {self.get_ids_info1()}',
@@ -1132,6 +1141,7 @@ class Valkyrie(RheinlandShip, ShipElite, Ship3, Ship):
     SHIELD_LINK = 'r_elite_shield01'
     ENGINE_TYPE = ENGINE_DOUBLE_SAME
     LIGHTS = 6
+    HAS_ANIMATION = False
 
     ARCHETYPE = 'rh_elite'
     RU_NAME = MS('Валькирия', 'Valkyrie')
@@ -1600,7 +1610,7 @@ class Anubis(CorsairShip, ShipElite, Ship3, Ship):
     RU_NAME_FULL = MS('Тяжёлый истребитель Ордена', 'Order heavy fighter')
     RU_INFO = MS(RU.OR_E, EN.OR_E)
     TEMPLATE_CODE = 'oe'
-    ICON = 'or_elite.3db'
+    ICON = 'or_fighter.3db'
     HP_TORPEDO = 'HpTorpedo01'
     MAIN_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpWeapon04', 'HpWeapon05', 'HpWeapon06']
     MAX_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpWeapon04']
@@ -1658,7 +1668,8 @@ class CSV(GenericShip, ShipFreighter, Ship):
     RU_NAME_FULL = MS('Гражданский грузовик', 'Civilian freighter')
     RU_INFO = MS(RU.CSV, EN.CSV)
     TEMPLATE_CODE = 'csv1'
-    ICON = 'co_freighter.3db'
+    ICON = 'csv.3db'
+    ICON_FOLDER = IconProps.SHIPS
     SHIELD_LINK = 'csv_shield01'
     ENGINE_TYPE = ENGINE_SINGLE
     ENG_FORCE_FEATURE = False
@@ -2200,6 +2211,8 @@ class NomadStarblazer(Starblazer):
 
 class PirateValkyrie(Valkyrie):
     SHIPARCH_TEMPLATE = 'rh_pir_elite'
+    ICON = 'rh_pir_elite.3db'
+    ICON_FOLDER = IconProps.SHIPS
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 8
 
@@ -2214,6 +2227,8 @@ class PirateValkyrie(Valkyrie):
 
 class PirateDagger(Dagger):
     SHIPARCH_TEMPLATE = 'bw_pir_fighter'
+    ICON = 'bw_pir_fighter.3db'
+    ICON_FOLDER = IconProps.SHIPS
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 4
 
@@ -2228,6 +2243,8 @@ class PirateDagger(Dagger):
 
 class PirateBanshee(Banshee):
     SHIPARCH_TEMPLATE = 'rh_pir_fighter'
+    ICON = 'rh_pir_fighter.3db'
+    ICON_FOLDER = IconProps.SHIPS
     ENGINE_TYPE = ENGINE_DOUBLE_SAME
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 8
@@ -2243,6 +2260,8 @@ class PirateBanshee(Banshee):
 
 class PirateStiletto(Stiletto):
     SHIPARCH_TEMPLATE = 'bw_pir_elite'
+    ICON = 'bw_pir_elite.3db'
+    ICON_FOLDER = IconProps.SHIPS
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 5
 
@@ -2257,6 +2276,8 @@ class PirateStiletto(Stiletto):
 
 class PirateSabre(Sabre):
     SHIPARCH_TEMPLATE = 'bw_pir_vheavy_fighter'
+    ICON = 'bw_pir_vheavy_fighter.3db'
+    ICON_FOLDER = IconProps.SHIPS
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 9
 
@@ -2271,6 +2292,8 @@ class PirateSabre(Sabre):
 
 class PirateHumpback(Humpback):
     SHIPARCH_TEMPLATE = 'rh_pir_freighter'
+    ICON = 'rh_pir_freighter.3db'
+    ICON_FOLDER = IconProps.SHIPS
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 8
 
@@ -2285,6 +2308,7 @@ class PirateHumpback(Humpback):
 # ========== LIBERTY ==========
 
 class PiratePiranha(Piranha):
+    SHIPARCH_TEMPLATE = 'bh_pir_fighter'
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 5
 
@@ -2298,6 +2322,9 @@ class PiratePiranha(Piranha):
 
 
 class PiratePatriot(Patriot):
+    SHIPARCH_TEMPLATE = 'li_pir_fighter'
+    ICON = 'li_pir_fighter.3db'
+    ICON_FOLDER = IconProps.SHIPS
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 6
 
@@ -2305,12 +2332,13 @@ class PiratePatriot(Patriot):
     RU_NAME_FULL = MS('Лёгкий истребитель Либерти', 'Liberty light fighter')
     RU_INFO = MS(RU.LI_F, EN.LI_F)
 
-    HP_TORPEDO = 'HpTorpedo02'
-    MAIN_WEAPONS = ['HpTorpedo01', 'HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpWeapon04']
+    HP_TORPEDO = 'HpTorpedo01'
+    MAIN_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpWeapon04', 'HpWeapon05', 'HpWeapon06']
     MAX_WEAPONS = ['HpWeapon03', 'HpWeapon04']
 
 
 class PirateBarracuda(Barracuda):
+    SHIPARCH_TEMPLATE = 'bh_pir_elite'
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 5
 
@@ -2319,11 +2347,12 @@ class PirateBarracuda(Barracuda):
     RU_INFO = MS(RU.BH_E, EN.BH_E)
 
     HP_TORPEDO = 'HpTorpedo01'
-    MAIN_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpWeapon04', 'HpWeapon05']
+    MAIN_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpWeapon04', 'HpWeapon05', 'HpWeapon06', 'HpWeapon07']
     MAX_WEAPONS = ['HpWeapon03', 'HpWeapon04', 'HpWeapon05']
 
 
 class PirateHammerhead(Hammerhead):
+    SHIPARCH_TEMPLATE = 'bh_pir_elite2'
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 8
 
@@ -2338,6 +2367,8 @@ class PirateHammerhead(Hammerhead):
 
 class PirateDefender(Defender):
     SHIPARCH_TEMPLATE = 'li_pir_elite'
+    ICON = 'li_pir_elite.3db'
+    ICON_FOLDER = IconProps.SHIPS
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 6
 
@@ -2365,6 +2396,8 @@ class PirateDefenderJuni(DefenderJuni):
 
 class PirateRhino(Rhino):
     SHIPARCH_TEMPLATE = 'li_pir_freighter'
+    ICON = 'li_pir_freighter.3db'
+    ICON_FOLDER = IconProps.SHIPS
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 5
 
@@ -2600,6 +2633,8 @@ class PirateMule(Mule):
 
 class PirateDromader(Dromader):
     SHIPARCH_TEMPLATE = 'bw_pir_freighter'
+    ICON = 'bw_pir_freighter.3db'
+    ICON_FOLDER = IconProps.SHIPS
     VISUAL = VIS_PIRATE
     # SHIP_CLASS = 4
 
@@ -2677,7 +2712,8 @@ class PirateBountyFreighter(LibertyShip, ShipFreighter, Ship):
     LIGHTS = 7
     CONTRAILS_COUNT = 6
 
-    ICON = 'li_freighter.3db'
+    ICON = 'bh_pir_freighter.3db'
+    ICON_FOLDER = IconProps.SHIPS
     MAIN_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpTurret01', 'HpTurret02', 'HpTurret03']
     MAX_WEAPONS = ['HpWeapon02', 'HpWeapon03', 'HpTurret01', 'HpTurret02']
 
@@ -2695,6 +2731,7 @@ class BountyFreighter(LibertyShip, ShipFreighter, Ship):
     CONTRAILS_COUNT = 6
 
     TEMPLATE_CODE = 'bhfr_base'
-    ICON = 'li_freighter.3db'
+    ICON = 'bh_freighter.3db'
+    ICON_FOLDER = IconProps.SHIPS
     MAIN_WEAPONS = ['HpWeapon01', 'HpWeapon02', 'HpWeapon03', 'HpTurret01', 'HpTurret02', 'HpTurret03']
     MAX_WEAPONS = ['HpWeapon02', 'HpWeapon03', 'HpTurret01', 'HpTurret02']

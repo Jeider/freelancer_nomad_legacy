@@ -12,8 +12,13 @@ class IconProps:
     LVL3 = 'LVL3'
     LVL4 = 'LVL4'
     LVL5 = 'LVL5'
+    NN_ICONS = 'NN_ICONS'
+    SHIPS = 'SHIPS'
+    STATIONS = 'STATIONS'
+    HACKING = 'HACKING'
     ALLOWED_FOLDERS = [
         MAIN, LVL1, LVL2, LVL3, LVL4, LVL5,
+        NN_ICONS, SHIPS, STATIONS, HACKING,
     ]
 
 
@@ -773,6 +778,8 @@ class Icon:
     def get_icon_path(cls, icon, middle='MAIN'):
         if middle not in IconProps.ALLOWED_FOLDERS:
             raise Exception(f'Unknown middle folder {middle}')
+        if middle == IconProps.NN_ICONS:
+            return f'Equipment\\models\\commodities\\nn_icons\\{icon}'
         return f'{Icon.ICONS_FOLDER}\\{middle}\\{icon}'
 
 

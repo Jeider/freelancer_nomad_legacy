@@ -60,6 +60,10 @@ def dispatch_lines(english):
         lines.append(CargoDispatchLine(f'cr_intake_{line.ids}-', text, RuleDefaultNoProcess))
 
     for line in STATIC_NAMES:
+        if 239600 <= line.ids <= 239619:
+            text = line.ru_name.get_en() if english else line.ru_name.get_ru()
+            lines.append(CargoDispatchLine(f'cr_career_{line.ids}-', text, RuleDefaultNoProcess))
+
         if line.ids in FACILITIES:
             text = line.ru_name.get_en() if english else line.ru_name.get_ru()
             lines.append(CargoDispatchLine(f'cr_site_{line.ids}-', text, RuleDefaultNoProcess))

@@ -18,20 +18,20 @@ Easy.
 
 REWARD:
 5 000 credits.</String>
-  <String id="33512">From author</String>
-  <String id="33513">Greetings! Welcome to mod The Nomad Legacy!
+  <String id="33512">A note from the author</String>
+  <String id="33513">Welcome to The Nomad Legacy!
 
-Press Yes to start the campaign.
+Choose Yes to start the campaign.
 
-Press No to start the campaign and skip intro titles.</String>
-  <String id="33514">From author</String>
-  <String id="33515">Greetings! Welcome to mod The Nomad Legacy!
+Choose No to start the campaign and skip the opening credits.</String>
+  <String id="33514">A note from the author</String>
+  <String id="33515">Welcome to The Nomad Legacy!
 
-If you have not played Freelancer before, it is not hard to learn. The game is mostly controlled with the mouse. W increases speed, X is reverse, Tab is afterburner. A and D strafe. Q and E roll. Z cuts the engine and lets you drift. Shift+W is cruise.
+New to Freelancer? You can fly mostly with the mouse. Press W to accelerate, X to reverse and Tab to use your thruster. Use A and D to strafe and Q and E to roll. Press Z to cut your engines and drift, or Shift+W to engage cruise.
 
-Autopilot actions are the buttons on the top bar, or these keys: F2 flies to the selected target, F3 docks with the target, F4 joins formation with the target.
+Use the buttons at the top of the screen to control the autopilot. With a target selected, press F2 to fly to it, F3 to dock or F4 to join its formation.
 
-Good flights!</String>
+Safe flying!</String>
   <String id="33516">Alaric</String>
   <String id="33517">Adelmar</String>
   <String id="33518">Launch to space</String>
@@ -84,15 +84,17 @@ Easy.
 REWARD:
 5 000 credits.</String>
   <String id="33553">Wilhelm</String>
-  <String id="33554">Greetings, herr Trent, My name is Wilhelm and I am an officer of Rheinland military force. We are impressed by your achievements in the Rhineland in such a short period of time and would like to offer you a position in your field.
+  <String id="33554">Good day, Herr Trent. My name is Wilhelm, and I represent the Rheinland military.
 
-I would like to warn you right away that this work involves a certain degree of secrecy. 
+We are impressed by how much you have accomplished in Rheinland in such a short time. We would like to offer you work that suits your talents. I should warn you that the assignment calls for discretion.
 
-If you are interested in the proposal, we could meet in person on the battleship Scharnhorst in the Bismarck system.</String>
+If you are interested, we can discuss the details in person aboard the battleship Scharnhorst in the Bismarck system.</String>
   <String id="33555">Asteroid Mining</String>
-  <String id="33556">In order to get access to roid miner you must extract key from on of near asteroids.
+  <String id="33556">To dock with the asteroid miner, you need to recover a key from one of the nearby asteroids.
 
-This is not just mission objective, this is kind of game activity. You should open such objects by this "mini-game". Also, you always can get help by infocard of locked object. Ih this case - infocard of Roid Miner.Do you want to run tutorial?</String>
+You will find other locked sites throughout Sirius. Each has its own way in. Open the info card for the site to see how to get the key. Start with the asteroid miner.
+
+Would you like to start the tutorial?</String>
   <String id="33557">Jacobo</String>
   <String id="33558">Wilhelm</String>
   <String id="33559">Punisher 1</String>
@@ -196,12 +198,10 @@ Unknown.
 
 REWARD:
 Unknown (theoretically high).</String>
-  <String id="33646">Vulnerable points</String>
-  <String id="33647">It's very difficulty to destroy cruiser by direct attacks. But you can attact vulnerable points!
+  <String id="33646">Weak points</String>
+  <String id="33647">&lt;RDL&gt;&lt;PUSH/&gt;&lt;TEXT&gt;The enemy cruiser can withstand a frontal assault. Target its weak points instead.&lt;/TEXT&gt;
 
-Vulnerable points have special colors: by default it's orange. Cruiser will get extra damage after loosing of vulnerable point.
-
-You can also select vulnerable point by clicking on interface. If will set your crosshair on this point. Your missiles also will be targeted on this point.</String>
+&lt;PARA/&gt;&lt;PARA/&gt;&lt;TEXT&gt;Weak points are highlighted in a different color. Destroying one deals extra damage to the cruiser.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/weak_points.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;TEXT&gt;Select a component in the Target Status window or click the weak point directly on the cruiser.&lt;/TEXT&gt; &lt;PARA/&gt;&lt;PARA/&gt;&lt;TEXT&gt;Your reticle will move to the selected component. Missiles and torpedoes will home in on it. Missiles, mines and torpedoes all deal extra damage to weak points.&lt;/TEXT&gt; &lt;POP/&gt;&lt;/RDL&gt;</String>
   <String id="33648">Jacobo</String>
   <String id="33649">Hassler</String>
   <String id="33650">Alaric</String>
@@ -254,20 +254,20 @@ Medium.
 
 REWARD:
 12 500 credits.</String>
-  <String id="33693">Base with vulnerable points</String>
-  <String id="33694">In order to destoy base, you should enter inside this base and destroy the core.
+  <String id="33693">Base weak points</String>
+  <String id="33694">To destroy the base, you need to get inside and take out its core.
 
-Attack the storages, marked by blue color in your interface. Doors will be opened after explode of all storages.
+Destroy the storage units marked in blue on your HUD to open the doors.
 
-After you enter the tunnel and destroy the core.
+Fly through the tunnel and attack the core.
 
-You can find such bases in bar missions against installations in freeflight mode.</String>
+You may encounter similar bases on missions offered at bars.</String>
   <String id="33695">Rescuing the scientists</String>
-  <String id="33696">The escape pods did not activate in time!
+  <String id="33696">The escape pods failed to launch in time!
 
-You must destroy station chunks and loot extracted escape pods.
+Break up the station wreckage to free the pods, then tractor them in to rescue the scientists.
 
-Hurry! Support systems will soon fail!</String>
+Hurry! Life support is failing!</String>
   <String id="33697">Reward</String>
   <String id="33698">Capsule with Mandrake</String>
   <String id="33699">Capsule with scientist</String>
@@ -305,99 +305,91 @@ Hurry! Support systems will soon fail!</String>
   <String id="33731">Shield generator</String>
   <String id="33732">Outpost</String>
   <String id="33733">Storage</String>
-  <String id="33734">hack</String>
-  <String id="33735">hack</String>
-  <String id="33736">hack</String>
-  <String id="33737">hack</String>
-  <String id="33738">hack</String>
-  <String id="33739">hack</String>
-  <String id="33740">hack</String>
-  <String id="33741">hack</String>
-  <String id="33742">Rheinland Cruiser</String>
-  <String id="33743">Rheinland Cruiser</String>
-  <String id="33744">Rheinland Gunboat</String>
-  <String id="33745">Rheinland Gunboat</String>
-  <String id="33746">Rheinland Gunboat</String>
-  <String id="33747">Meet Hatcher in the bar on Pittsburgh</String>
-  <String id="33748">Launch to space</String>
-  <String id="33749">Go to Missouri</String>
-  <String id="33750">Collect cloaking device</String>
-  <String id="33751">Mount cloaking device and launch</String>
-  <String id="33752">Go to waypoint</String>
-  <String id="33753">Go to waypoint</String>
-  <String id="33754">Go to waypoint</String>
-  <String id="33755">Ram the telescope without deactivating the cloak</String>
+  <String id="33734">Rheinland Cruiser</String>
+  <String id="33735">Rheinland Cruiser</String>
+  <String id="33736">Rheinland Gunboat</String>
+  <String id="33737">Rheinland Gunboat</String>
+  <String id="33738">Rheinland Gunboat</String>
+  <String id="33739">Meet Hatcher in the bar on Pittsburgh</String>
+  <String id="33740">Launch to space</String>
+  <String id="33741">Go to Missouri</String>
+  <String id="33742">Pick up the cloaking device</String>
+  <String id="33743">Install the cloaking device and launch</String>
+  <String id="33744">Go to waypoint</String>
+  <String id="33745">Go to waypoint</String>
+  <String id="33746">Go to waypoint</String>
+  <String id="33747">Ram the telescope without deactivating the cloak</String>
+  <String id="33748">Go to waypoint</String>
+  <String id="33749">Go to waypoint</String>
+  <String id="33750">Reach rheinland station</String>
+  <String id="33751">Enter into The Sphere</String>
+  <String id="33752">Reach airlock</String>
+  <String id="33753">Fly through airlock</String>
+  <String id="33754">Go to next airlock</String>
+  <String id="33755">Go to waypoint</String>
   <String id="33756">Go to waypoint</String>
   <String id="33757">Go to waypoint</String>
-  <String id="33758">Reach rheinland station</String>
-  <String id="33759">Enter into The Sphere</String>
-  <String id="33760">Reach airlock</String>
-  <String id="33761">Fly through airlock</String>
-  <String id="33762">Go to next airlock</String>
-  <String id="33763">Go to waypoint</String>
+  <String id="33758">Go to waypoint</String>
+  <String id="33759">Go to waypoint</String>
+  <String id="33760">Fly through second airlock</String>
+  <String id="33761">Go to airlock</String>
+  <String id="33762">Fly through airlock</String>
+  <String id="33763">Go to next airlock</String>
   <String id="33764">Go to waypoint</String>
   <String id="33765">Go to waypoint</String>
   <String id="33766">Go to waypoint</String>
   <String id="33767">Go to waypoint</String>
-  <String id="33768">Fly through second airlock</String>
-  <String id="33769">Go to airlock</String>
-  <String id="33770">Fly through airlock</String>
-  <String id="33771">Go to next airlock</String>
-  <String id="33772">Go to waypoint</String>
-  <String id="33773">Go to waypoint</String>
-  <String id="33774">Go to waypoint</String>
-  <String id="33775">Go to waypoint</String>
-  <String id="33776">Go to waypoint</String>
-  <String id="33777">Go to waypoint</String>
-  <String id="33778">Destroy marked object</String>
-  <String id="33779">Leave this area!</String>
-  <String id="33780">Leave laser damage zone!</String>
-  <String id="33781">Destroy nomad kernel</String>
-  <String id="33782">Destroy nomad fighters</String>
-  <String id="33783">Enter the core</String>
-  <String id="33784">Go to airlock</String>
-  <String id="33785">Fly through airlock</String>
-  <String id="33786">Go to the Sphere's core</String>
-  <String id="33787">Go to airlock</String>
-  <String id="33788">Ehter the core</String>
-  <String id="33789">Go to waypoint</String>
+  <String id="33768">Go to waypoint</String>
+  <String id="33769">Go to waypoint</String>
+  <String id="33770">Destroy marked object</String>
+  <String id="33771">Leave this area!</String>
+  <String id="33772">Leave laser damage zone!</String>
+  <String id="33773">Destroy nomad kernel</String>
+  <String id="33774">Destroy nomad fighters</String>
+  <String id="33775">Enter the core</String>
+  <String id="33776">Go to airlock</String>
+  <String id="33777">Fly through airlock</String>
+  <String id="33778">Go to the Sphere's core</String>
+  <String id="33779">Go to airlock</String>
+  <String id="33780">Ehter the core</String>
+  <String id="33781">Go to waypoint</String>
+  <String id="33782">Go to waypoint</String>
+  <String id="33783">Go to waypoint</String>
+  <String id="33784">Go to waypoint</String>
+  <String id="33785">Hack the door controls</String>
+  <String id="33786">Go to waypoint</String>
+  <String id="33787">Go to waypoint</String>
+  <String id="33788">Go to waypoint</String>
+  <String id="33789">Hack the door controls</String>
   <String id="33790">Go to waypoint</String>
   <String id="33791">Go to waypoint</String>
-  <String id="33792">Go to waypoint</String>
-  <String id="33793">Hack station doors</String>
-  <String id="33794">Go to waypoint</String>
-  <String id="33795">Go to waypoint</String>
+  <String id="33792">Go to Reithreman</String>
+  <String id="33793">Kill Reitherman</String>
+  <String id="33794">Catch and kill Assistant</String>
+  <String id="33795">Go to airlock</String>
   <String id="33796">Go to waypoint</String>
-  <String id="33797">Hack station doors</String>
+  <String id="33797">Go to waypoint</String>
   <String id="33798">Go to waypoint</String>
   <String id="33799">Go to waypoint</String>
-  <String id="33800">Go to Reithreman</String>
-  <String id="33801">Kill Reitherman</String>
-  <String id="33802">Catch and kill Assistant</String>
-  <String id="33803">Go to airlock</String>
-  <String id="33804">Go to waypoint</String>
-  <String id="33805">Go to waypoint</String>
+  <String id="33800">Go to airlock</String>
+  <String id="33801">Fly through airlock</String>
+  <String id="33802">Go to laboratory</String>
+  <String id="33803">Destroy laboratory shield generators</String>
+  <String id="33804">Dock with laboratory</String>
+  <String id="33805">Leave The Sphere</String>
   <String id="33806">Go to waypoint</String>
-  <String id="33807">Go to waypoint</String>
-  <String id="33808">Go to airlock</String>
-  <String id="33809">Fly through airlock</String>
-  <String id="33810">Go to laboratory</String>
-  <String id="33811">Destroy laboratory shield generators</String>
-  <String id="33812">Dock with laboratory</String>
-  <String id="33813">Leave The Sphere</String>
-  <String id="33814">Go to waypoint</String>
-  <String id="33815">Go to airlock</String>
-  <String id="33816">Fly through airlock</String>
-  <String id="33817">Go to waypoint</String>
-  <String id="33818">Dock with Missouri</String>
-  <String id="33819">Go to battle zone</String>
-  <String id="33820">Destroy torpedoes</String>
-  <String id="33821">Go to jumphole to Omicron Major</String>
-  <String id="33822">Use jumphole to Omicron Major</String>
-  <String id="33823">Go to freeport Trinidad</String>
-  <String id="33824">Dock with freeport Trinidad</String>
-  <String id="33825">Mission 6</String>
-  <String id="33826">OBJECTIVE:
+  <String id="33807">Go to airlock</String>
+  <String id="33808">Fly through airlock</String>
+  <String id="33809">Go to waypoint</String>
+  <String id="33810">Dock with Missouri</String>
+  <String id="33811">Fly to the battle zone</String>
+  <String id="33812">Destroy the incoming torpedoes</String>
+  <String id="33813">Go to jumphole to Omicron Major</String>
+  <String id="33814">Use jumphole to Omicron Major</String>
+  <String id="33815">Go to freeport Trinidad</String>
+  <String id="33816">Dock with freeport Trinidad</String>
+  <String id="33817">Mission 6</String>
+  <String id="33818">OBJECTIVE:
 Stop Rheinland research at a sensitive site.
 
 DIFFICULTY:
@@ -405,106 +397,94 @@ Risky.
 
 REWARD:
 250 000 credits.</String>
-  <String id="33827">Mount cloaking device</String>
-  <String id="33828">You got a cloaking device from Hatcher. You must mount it on your ship's Countermeasure mount point.Mission will fail if you try to launch without the cloaking device mounted</String>
-  <String id="33829">Cloaking device</String>
-  <String id="33830">The cloaking device is active. Do not turn it off until the mission tells you to. Otherwise the mission will fail.</String>
-  <String id="33831">Patrols</String>
-  <String id="33832">You are entering a patrol zone. The patrols can detect you even cloaked. You must carefully look at enemy freighters. They are the only ships that can detect you. Special alert will be activated when enemy freighter is too close.Your radar will help you determine the location of enemy freighters. Your radar’s range will be increased. Use it to plot your route.
+  <String id="33819">Installing the cloaking device</String>
+  <String id="33820">Hatcher has given you a cloaking device. Install it in a special equipment slot on your ship.
 
-Analytics' report about patrol zone: 
+You cannot launch until the cloaking device is installed.</String>
+  <String id="33821">Cloaking device</String>
+  <String id="33822">Your cloaking device is active. Keep it on until you are told to switch it off. Disabling it too soon will cause the mission to fail.</String>
+  <String id="33823">Patrols</String>
+  <String id="33824">&lt;RDL&gt;&lt;PUSH/&gt;&lt;TEXT&gt;You are entering a patrol zone. Watch the enemy freighters closely. They are the only ships that can detect you. A warning will sound if one gets too close.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;TEXT&gt;Your radar range has been extended. Track the freighters on radar and plan a route around them.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/stealth01.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;TEXT&gt;Switch between radar views to see which way the patrols are moving.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/stealth02.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;TEXT&gt;Intelligence report on the patrol zone&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;TEXT&gt;Telescopes line the perimeter of the base. Even in subspace, you can still damage objects by ramming them. Ram a telescope to draw the patrol away, then slip into the Sphere.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;TEXT&gt;Load this strategy into your Neural Net?&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;POP/&gt;&lt;/RDL&gt;</String>
+  <String id="33825">Nomad Zone</String>
+  <String id="33826">To engage the enemy, drop your cloak. Open the Special equipment panel and click the cloaking device icon.
 
-There are some telescope deployed. You can ram them with your ship (your ship still is physicaly here). This action can distract enemy patrols and allow you to enter The Sphere without problems
+Intelligence report on the Nomad zone
 
-Load this strategy in your NeuralNet?</String>
-  <String id="33833">Nomad Zone</String>
-  <String id="33834">You’ll need to disable cloaking to engage in combat. Open the special equipment panel and click the cloaking icon. This will turn off the cloaking device.
+An opening at the bottom leads to the generator room. Destroying the generator will release a burst of energy that can damage or even destroy the Nomad Kernel. The beam can also hit your ship. Leave the room immediately and steer clear of the beam.
 
-Analytics' report about Nomad Zone:
+Load this strategy into your Neural Net?</String>
+  <String id="33827">The Sphere's core</String>
+  <String id="33828">You are approaching the core. We do not know how many Rheinland scientists are inside. If anyone escapes, the mission will fail.
 
-This zone has a passages, at the bottom, to an energy room. You can destroy the power generator to generate a dangerous energy beam. This beam can damage the nomad kernel and nomad fighters. But be warned - this energy beam can destroy your ship, you must leave the energy room as soon as possible.
+If you need more time, set the difficulty to Easy in the launcher. Once you are detected, your targets will take longer to leave the Sphere.
 
-Load this strategy in your NeuralNet?</String>
-  <String id="33835">The Sphere's core</String>
-  <String id="33836">You are approaching the core. There is no data on how many Rheinland scientists are inside. Do not let anyone leave the core, or the mission will fail.
+Intelligence report on the core of the Sphere
 
-If you can't handle this mission: you always can switch difficulty to easy by launcher. Then your targets will be less likely to flee the Sphere rapidly when you are discovered.
+Rotterman may take shelter in the small labs around the core. Hack their door controls first to lock him out. The scientists' ships have weak sensors, so keep your distance to avoid detection. Hack the nearest outpost last. Its tracking sensors will give you away immediately. Then attack Rotterman at once.
 
-Analytics's report about the core:
-
-Near the core there are small laboratories where Rotterman may hide. Hack and lock their doors first. The scientists' ship sensors are weak, so you can fly well clear of them and stay undetected. The near outpost has tracking sensors, so hack it last, or you will be spotted at once. Then attack Rotterman immediately.
-
-Load this strategy in your NeuralNet?</String>
-  <String id="33837">Hacking</String>
-  <String id="33838">To hack this panel you must fire on blocks with correct colors. 
-
-Fire different blocks with your guns. Those blocks will activate and sounds with the corresponding color. Different blocks produce different sounds depending on the distance to the desired color:Maximal, Very high, High, Medium. Low, Very low, Minimal.
-
-Find the color corresponding to "Maximal" and destroy the blocks with that color</String>
-  <String id="33839">Torpedoes</String>
-  <String id="33840">Enemy ships attack Missouri with heavy torpedoes, you must destroy them
-
-You can attack torpedoes with your guns. You also can use any missiles. Also you can use CD missiles. Torpedoes can be detonated by any missile.
-
-Do not try to detonate torpedoes with your shield. You will be immediately destroyed!</String>
-  <String id="33841">Hatcher</String>
-  <String id="33842">Alaric</String>
-  <String id="33843">Alaric</String>
-  <String id="33844">Reitherman</String>
-  <String id="33845">Finn</String>
-  <String id="33846">Delta 1</String>
-  <String id="33847">Rheinland Cruiser</String>
-  <String id="33848">Rheinland Cruiser</String>
-  <String id="33849">Rheinland Gunboat</String>
-  <String id="33850">Rheinland Gunboat</String>
-  <String id="33851">Rheinland Gunboat</String>
-  <String id="33852">_</String>
-  <String id="33853">_</String>
-  <String id="33854">_</String>
+Load this strategy into your Neural Net?</String>
+  <String id="33829">Hacking</String>
+  <String id="33830">&lt;RDL&gt;&lt;PUSH/&gt;&lt;TEXT&gt;Approach the panel from the front. Stop within 100 m, point your ship at the panel and select "Hack" under Special equipment.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/hack01.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;TEXT&gt;Click a tile and listen for "Maximum". That is the color you need. Other signals tell you how close the color is. The longer the bar under a tile, the closer the match. Use the arrows to scroll through the colors. Turn on symbols to tell similar colors apart by shape and number.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/hack02.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;TEXT&gt;Click all four tiles of the matching color. Five mistakes reset the panel and change the code. The panel closes automatically when the hack is complete.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;POP/&gt;&lt;/RDL&gt;</String>
+  <String id="33831">Torpedoes</String>
+  <String id="33832">&lt;RDL&gt;&lt;PUSH/&gt;&lt;TEXT&gt;Enemy ships are firing heavy torpedoes at the Missouri. Shoot them down with your guns or intercept them with missiles. Even cruise disruptors can detonate a torpedo on impact.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;TEXT&gt;Track incoming torpedoes on radar. They count as priority targets, so press R to target them automatically.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/torp01.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;POP/&gt;&lt;/RDL&gt;</String>
+  <String id="33833">Hatcher</String>
+  <String id="33834">Alaric</String>
+  <String id="33835">Alaric</String>
+  <String id="33836">Reitherman</String>
+  <String id="33837">Finn</String>
+  <String id="33838">Delta 1</String>
+  <String id="33839">Rheinland Cruiser</String>
+  <String id="33840">Rheinland Cruiser</String>
+  <String id="33841">Rheinland Gunboat</String>
+  <String id="33842">Rheinland Gunboat</String>
+  <String id="33843">Rheinland Gunboat</String>
+  <String id="33844">_</String>
+  <String id="33845">_</String>
+  <String id="33846">_</String>
+  <String id="33847">_</String>
+  <String id="33848">_</String>
+  <String id="33849">_</String>
+  <String id="33850">Communicator</String>
+  <String id="33851">Repair Ship</String>
+  <String id="33852">Repair Ship</String>
+  <String id="33853">Transport</String>
+  <String id="33854">Transport</String>
   <String id="33855">_</String>
-  <String id="33856">_</String>
-  <String id="33857">_</String>
-  <String id="33858">Communicator</String>
-  <String id="33859">Repair Ship</String>
-  <String id="33860">Repair Ship</String>
-  <String id="33861">Transport</String>
-  <String id="33862">Transport</String>
-  <String id="33863">_</String>
-  <String id="33864">Battleship Prince of Wales</String>
-  <String id="33865">Armored Transport</String>
-  <String id="33866">Launch to space</String>
-  <String id="33867">Go to waypoint</String>
-  <String id="33868">Go to waypoint</String>
-  <String id="33869">Destroy Starline band ships</String>
-  <String id="33870">Kill Bill Ironside</String>
-  <String id="33871">Go to waypoint</String>
-  <String id="33872">Use marked tradelane</String>
-  <String id="33873">Use marked tradelane</String>
-  <String id="33874">Destroy Order ships</String>
-  <String id="33875">Use marked tradelane</String>
-  <String id="33876">Use marked tradelane</String>
-  <String id="33877">Use marked jumpgate</String>
-  <String id="33878">Go to waypoint</String>
-  <String id="33879">Collect bombs</String>
-  <String id="33880">Reach the communicator</String>
-  <String id="33881">Destroy core of communicator, dropped bomb near core and detonated it by your guns (be careful and keep far distance)</String>
-  <String id="33882">Left Tortuga area</String>
-  <String id="33883">Reach ambush place</String>
-  <String id="33884">Go to catched transport</String>
-  <String id="33885">Attack armored transport</String>
-  <String id="33886">Stay near transport to overload it's generator</String>
-  <String id="33887">Destroy armored transport</String>
-  <String id="33888">Collect artifacts</String>
-  <String id="33889">Go to jumphole</String>
-  <String id="33890">Use marked jumphole</String>
-  <String id="33891">Go to waypoint</String>
-  <String id="33892">Dock with battleship</String>
-  <String id="33893">Upgrade your ship and launch to space</String>
-  <String id="33894">Use marked tradelane</String>
-  <String id="33895">Dock with planet by marked dockring</String>
-  <String id="33896">Destroy bandits</String>
-  <String id="33897">Mission 7</String>
-  <String id="33898">OBJECTIVE:
+  <String id="33856">Battleship Prince of Wales</String>
+  <String id="33857">Armored Transport</String>
+  <String id="33858">Launch to space</String>
+  <String id="33859">Go to waypoint</String>
+  <String id="33860">Go to waypoint</String>
+  <String id="33861">Destroy Starline band ships</String>
+  <String id="33862">Kill Bill Ironside</String>
+  <String id="33863">Go to waypoint</String>
+  <String id="33864">Use marked tradelane</String>
+  <String id="33865">Use marked tradelane</String>
+  <String id="33866">Destroy Order ships</String>
+  <String id="33867">Use marked tradelane</String>
+  <String id="33868">Use marked tradelane</String>
+  <String id="33869">Use marked jumpgate</String>
+  <String id="33870">Go to waypoint</String>
+  <String id="33871">Collect bombs</String>
+  <String id="33872">Reach the communicator</String>
+  <String id="33873">Destroy core of communicator, dropped bomb near core and detonated it by your guns (be careful and keep far distance)</String>
+  <String id="33874">Left Tortuga area</String>
+  <String id="33875">Reach ambush place</String>
+  <String id="33876">Go to catched transport</String>
+  <String id="33877">Attack armored transport</String>
+  <String id="33878">Stay near transport to overload it's generator</String>
+  <String id="33879">Destroy armored transport</String>
+  <String id="33880">Collect artifacts</String>
+  <String id="33881">Go to jumphole</String>
+  <String id="33882">Use marked jumphole</String>
+  <String id="33883">Go to waypoint</String>
+  <String id="33884">Dock with battleship</String>
+  <String id="33885">Upgrade your ship and launch to space</String>
+  <String id="33886">Use marked tradelane</String>
+  <String id="33887">Dock with planet by marked dockring</String>
+  <String id="33888">Destroy bandits</String>
+  <String id="33889">Mission 7</String>
+  <String id="33890">OBJECTIVE:
 Find way to get contact with ASF and get artifacts back.
 
 DIFFICULTY:
@@ -512,81 +492,91 @@ Risky.
 
 REWARD:
 Promised 250 000 credits</String>
-  <String id="33899">Ultra heavy bombs</String>
-  <String id="33900">Collect the bombs and pick up them into your cargo hold.
+  <String id="33891">Ultra-heavy bombs</String>
+  <String id="33892">Tractor the bombs into your cargo hold.
 
-Bombs will be appeared in Ammo section of your equipment.
+You will find them under Ammo in your inventory.
 
-Fly to communicator and jettison the bombs near communicator. Be careful: bombs can be detonated by hits with other objects.
+Fly up to the communicator and jettison the bombs beside it. Leave enough room for them to drift clear of other objects.
 
-To detonate the bombs you must fly to safe distance and detonate the bombs by your guns. Bombs have extremely large explosion range. It's recommend to stay on far possible zone from bombs. You can do by guns and by missiles.</String>
-  <String id="33901">From author</String>
-  <String id="33902">Armored transport has too powerful shield. You can not broke it by your guns.
+Back away before firing. The blast radius is enormous. Detonate the bombs from the limit of your gun range or use a missile.
 
-You can broke this shield only when armored transport will use it EMI-cannon too much time and its generator will be overheated (EMI - electro-magnetic impulse).
+Be careful when jettisoning the bombs. Any collision can set them off.</String>
+  <String id="33893">A note from the author</String>
+  <String id="33894">The armored transport has a shield too strong for your guns to penetrate.
 
-You should stay near armored transport to be attacked by its EMI-cannon.
+Repeated fire from its electromagnetic pulse (EMP) cannon will overheat the generator and bring down the shield.
 
-You must stay in EMI-cannon damage zone longer as possible. Armored tranport will restore generator when you leave EMI-cannon damage zone.</String>
-  <String id="33903">Rockford</String>
-  <String id="33904">Bill Ironside</String>
-  <String id="33905">Darcy</String>
-  <String id="33906">Bandit 1</String>
-  <String id="33907">Armored Transport</String>
-  <String id="33908">Battleship Prince of Wales</String>
-  <String id="33909">Battleship Prince of Wales</String>
-  <String id="33910">Battleship Prince of Wales</String>
-  <String id="33911">Lock of airlock</String>
+Stay close to the transport to draw fire from its EMP cannon.
+
+Keep within range. If you move out of reach, the generator will cool down.</String>
+  <String id="33895">Rockford</String>
+  <String id="33896">Bill Ironside</String>
+  <String id="33897">Darcy</String>
+  <String id="33898">Bandit 1</String>
+  <String id="33899">Armored Transport</String>
+  <String id="33900">Battleship Prince of Wales</String>
+  <String id="33901">Battleship Prince of Wales</String>
+  <String id="33902">Battleship Prince of Wales</String>
+  <String id="33903">Lock of airlock</String>
+  <String id="33904">Detonator</String>
+  <String id="33905">Detonator</String>
+  <String id="33906">Detonator</String>
+  <String id="33907">Detonator</String>
+  <String id="33908">Detonator</String>
+  <String id="33909">Detonator</String>
+  <String id="33910">Detonator</String>
+  <String id="33911">Detonator</String>
   <String id="33912">Detonator</String>
   <String id="33913">Detonator</String>
   <String id="33914">Detonator</String>
   <String id="33915">Detonator</String>
-  <String id="33916">Detonator</String>
-  <String id="33917">Detonator</String>
-  <String id="33918">Detonator</String>
-  <String id="33919">Detonator</String>
-  <String id="33920">Detonator</String>
-  <String id="33921">Detonator</String>
-  <String id="33922">Detonator</String>
-  <String id="33923">Detonator</String>
-  <String id="33924">Energy beam</String>
-  <String id="33925">Energy beam</String>
-  <String id="33926">Energy beam</String>
-  <String id="33927">Energy beam</String>
-  <String id="33928">Energy beam</String>
-  <String id="33929">Energy beam</String>
-  <String id="33930">Energy beam</String>
-  <String id="33931">Energy beam</String>
-  <String id="33932">Fort Bush</String>
-  <String id="33933">Fort Jefferson</String>
-  <String id="33934">Fort Alamo</String>
-  <String id="33935">Fort Starmer</String>
-  <String id="33936">Fort Ross</String>
-  <String id="33937">Fort Nox</String>
-  <String id="33938">Battleship Osiris</String>
-  <String id="33939">Battleship Mississippi</String>
-  <String id="33940">Battleship Osiris</String>
-  <String id="33941">Liberty Cruiser</String>
-  <String id="33942">Liberty Cruiser</String>
-  <String id="33943">Liberty Cruiser</String>
-  <String id="33944">Liberty Cruiser</String>
-  <String id="33945">Liberty Cruiser</String>
-  <String id="33946">Meet Darcy in bar of Planet Avalon</String>
-  <String id="33947">Launch to space</String>
-  <String id="33948">Dock with Prince of Wales</String>
-  <String id="33949">Prepare your ship and launch</String>
-  <String id="33950">Explore area</String>
+  <String id="33916">Energy beam</String>
+  <String id="33917">Energy beam</String>
+  <String id="33918">Energy beam</String>
+  <String id="33919">Energy beam</String>
+  <String id="33920">Energy beam</String>
+  <String id="33921">Energy beam</String>
+  <String id="33922">Energy beam</String>
+  <String id="33923">Energy beam</String>
+  <String id="33924">Fort Bush</String>
+  <String id="33925">Fort Jefferson</String>
+  <String id="33926">Fort Alamo</String>
+  <String id="33927">Fort Starmer</String>
+  <String id="33928">Fort Ross</String>
+  <String id="33929">Fort Nox</String>
+  <String id="33930">Battleship Osiris</String>
+  <String id="33931">Battleship Mississippi</String>
+  <String id="33932">Battleship Osiris</String>
+  <String id="33933">Liberty Cruiser</String>
+  <String id="33934">Liberty Cruiser</String>
+  <String id="33935">Liberty Cruiser</String>
+  <String id="33936">Liberty Cruiser</String>
+  <String id="33937">Liberty Cruiser</String>
+  <String id="33938">Meet Darcy in bar of Planet Avalon</String>
+  <String id="33939">Launch to space</String>
+  <String id="33940">Dock with Prince of Wales</String>
+  <String id="33941">Prepare your ship and launch</String>
+  <String id="33942">Explore area</String>
+  <String id="33943">Go to waypoint</String>
+  <String id="33944">Go to waypoint</String>
+  <String id="33945">Go to waypoint</String>
+  <String id="33946">Go to waypoint</String>
+  <String id="33947">Go to waypoint</String>
+  <String id="33948">Go to waypoint</String>
+  <String id="33949">Destroy enemy fighters</String>
+  <String id="33950">Go to waypoint</String>
   <String id="33951">Go to waypoint</String>
   <String id="33952">Go to waypoint</String>
   <String id="33953">Go to waypoint</String>
   <String id="33954">Go to waypoint</String>
   <String id="33955">Go to waypoint</String>
   <String id="33956">Go to waypoint</String>
-  <String id="33957">Destroy enemy fighters</String>
+  <String id="33957">Go to waypoint</String>
   <String id="33958">Go to waypoint</String>
   <String id="33959">Go to waypoint</String>
   <String id="33960">Go to waypoint</String>
-  <String id="33961">Go to waypoint</String>
+  <String id="33961">Destroy airlock lock</String>
   <String id="33962">Go to waypoint</String>
   <String id="33963">Go to waypoint</String>
   <String id="33964">Go to waypoint</String>
@@ -594,14 +584,14 @@ You must stay in EMI-cannon damage zone longer as possible. Armored tranport wil
   <String id="33966">Go to waypoint</String>
   <String id="33967">Go to waypoint</String>
   <String id="33968">Go to waypoint</String>
-  <String id="33969">Destroy airlock lock</String>
+  <String id="33969">Go to waypoint</String>
   <String id="33970">Go to waypoint</String>
   <String id="33971">Go to waypoint</String>
   <String id="33972">Go to waypoint</String>
   <String id="33973">Go to waypoint</String>
   <String id="33974">Go to waypoint</String>
   <String id="33975">Go to waypoint</String>
-  <String id="33976">Go to waypoint</String>
+  <String id="33976">Fly through tunnel</String>
   <String id="33977">Go to waypoint</String>
   <String id="33978">Go to waypoint</String>
   <String id="33979">Go to waypoint</String>
@@ -609,27 +599,19 @@ You must stay in EMI-cannon damage zone longer as possible. Armored tranport wil
   <String id="33981">Go to waypoint</String>
   <String id="33982">Go to waypoint</String>
   <String id="33983">Go to waypoint</String>
-  <String id="33984">Fly through tunnel</String>
+  <String id="33984">Go to waypoint</String>
   <String id="33985">Go to waypoint</String>
   <String id="33986">Go to waypoint</String>
   <String id="33987">Go to waypoint</String>
   <String id="33988">Go to waypoint</String>
-  <String id="33989">Go to waypoint</String>
-  <String id="33990">Go to waypoint</String>
+  <String id="33989">Enter the battle</String>
+  <String id="33990">Destroy energy columns</String>
   <String id="33991">Go to waypoint</String>
-  <String id="33992">Go to waypoint</String>
+  <String id="33992">Follow Hatcher</String>
   <String id="33993">Go to waypoint</String>
-  <String id="33994">Go to waypoint</String>
-  <String id="33995">Go to waypoint</String>
-  <String id="33996">Go to waypoint</String>
-  <String id="33997">Enter the battle</String>
-  <String id="33998">Destroy energy columns</String>
-  <String id="33999">Go to waypoint</String>
-  <String id="34000">Follow Hatcher</String>
-  <String id="34001">Go to waypoint</String>
-  <String id="34002">Dock with Sprague</String>
-  <String id="34003">Mission 8</String>
-  <String id="34004">OBJECTIVE:
+  <String id="33994">Dock with Sprague</String>
+  <String id="33995">Mission 8</String>
+  <String id="33996">OBJECTIVE:
 Examine the situation in the IRA outpost inside zone, controlled by ASF.
 
 DIFFICULTY:
@@ -637,72 +619,72 @@ Medium.
 
 REWARD:
 50 000 credits</String>
-  <String id="34005">Battleship already arrived</String>
-  <String id="34006">The battleship has already arrived at the mission site. You can prepare your ship and leave when ready.</String>
-  <String id="34007">Energy columns</String>
-  <String id="34008">Attack the energy columns. They are placed on the equator line of The Nomad Lair.</String>
-  <String id="34009">Mission accomplished</String>
-  <String id="34010">The artifact has been successfully transferred to the science station. The mission is complete. Expect messages from Hatcher.</String>
-  <String id="34011">Darcy</String>
-  <String id="34012">Hatcher</String>
-  <String id="34013">Liberty Cruiser</String>
-  <String id="34014">Liberty Cruiser</String>
-  <String id="34015">Liberty Cruiser</String>
-  <String id="34016">Liberty Cruiser</String>
-  <String id="34017">Liberty Cruiser</String>
-  <String id="34018">Chrysanthemum</String>
-  <String id="34019">Sensor</String>
-  <String id="34020">Battleship Musashi</String>
-  <String id="34021">Saracen Destroyer</String>
-  <String id="34022">Mohawk Destroyer</String>
-  <String id="34023">Kipling Destroyer</String>
-  <String id="34024">Maori Destroyer</String>
-  <String id="34025">Nubian Destroyer</String>
-  <String id="34026">Kimberley Destroyer</String>
-  <String id="34027">Viking Destroyer</String>
-  <String id="34028">Jupiter Destroyer</String>
-  <String id="34029">Neptune Destroyer</String>
-  <String id="34030">Uranus Destroyer</String>
-  <String id="34031">Mars Destroyer</String>
-  <String id="34032">Venus Destroyer</String>
-  <String id="34033">Pluto Destroyer</String>
-  <String id="34034">Mercury Destroyer</String>
-  <String id="34035">Saturn Destroyer</String>
-  <String id="34036">Montrose Destroyer</String>
-  <String id="34037">Makkey Destroyer</String>
-  <String id="34038">Havock Destroyer</String>
+  <String id="33997">Battleship in position</String>
+  <String id="33998">The battleship has reached the mission area. Prepare your ship and launch when ready.</String>
+  <String id="33999">Energy columns</String>
+  <String id="34000">Attack the energy columns along the equator of the Nomad Lair.</String>
+  <String id="34001">Mission accomplished</String>
+  <String id="34002">The artifact has been delivered to the research station. Mission complete. Stand by for word from Hatcher.</String>
+  <String id="34003">Darcy</String>
+  <String id="34004">Hatcher</String>
+  <String id="34005">Liberty Cruiser</String>
+  <String id="34006">Liberty Cruiser</String>
+  <String id="34007">Liberty Cruiser</String>
+  <String id="34008">Liberty Cruiser</String>
+  <String id="34009">Liberty Cruiser</String>
+  <String id="34010">Chrysanthemum</String>
+  <String id="34011">Sensor</String>
+  <String id="34012">Battleship Musashi</String>
+  <String id="34013">Saracen Destroyer</String>
+  <String id="34014">Mohawk Destroyer</String>
+  <String id="34015">Kipling Destroyer</String>
+  <String id="34016">Maori Destroyer</String>
+  <String id="34017">Nubian Destroyer</String>
+  <String id="34018">Kimberley Destroyer</String>
+  <String id="34019">Viking Destroyer</String>
+  <String id="34020">Jupiter Destroyer</String>
+  <String id="34021">Neptune Destroyer</String>
+  <String id="34022">Uranus Destroyer</String>
+  <String id="34023">Mars Destroyer</String>
+  <String id="34024">Venus Destroyer</String>
+  <String id="34025">Pluto Destroyer</String>
+  <String id="34026">Mercury Destroyer</String>
+  <String id="34027">Saturn Destroyer</String>
+  <String id="34028">Montrose Destroyer</String>
+  <String id="34029">Makkey Destroyer</String>
+  <String id="34030">Havock Destroyer</String>
+  <String id="34031">Bretonia Gunboat</String>
+  <String id="34032">Bretonia Gunboat</String>
+  <String id="34033">Bretonia Gunboat</String>
+  <String id="34034">Bretonia Gunboat</String>
+  <String id="34035">Bretonia Gunboat</String>
+  <String id="34036">Bretonia Gunboat</String>
+  <String id="34037">Bretonia Gunboat</String>
+  <String id="34038">Bretonia Gunboat</String>
   <String id="34039">Bretonia Gunboat</String>
-  <String id="34040">Bretonia Gunboat</String>
-  <String id="34041">Bretonia Gunboat</String>
-  <String id="34042">Bretonia Gunboat</String>
-  <String id="34043">Bretonia Gunboat</String>
-  <String id="34044">Bretonia Gunboat</String>
-  <String id="34045">Bretonia Gunboat</String>
-  <String id="34046">Bretonia Gunboat</String>
-  <String id="34047">Bretonia Gunboat</String>
-  <String id="34048">Meet informer in Yokohama Station in Omega-3 system</String>
-  <String id="34049">Launch to space</String>
-  <String id="34050">Use marked tradelane</String>
-  <String id="34051">Use marked tradelane</String>
-  <String id="34052">Go to jumphole</String>
-  <String id="34053">Use marked jumphole</String>
-  <String id="34054">Go to waypoint</String>
-  <String id="34055">Join train's formation</String>
-  <String id="34056">Follow train</String>
-  <String id="34057">Reach sensor</String>
-  <String id="34058">Stay as close to the sensor as possible</String>
-  <String id="34059">Catch enemy patrol</String>
-  <String id="34060">Destroy enemy patrol</String>
-  <String id="34061">Catch enemy gunboats</String>
-  <String id="34062">Destroy ASF ships</String>
-  <String id="34063">Catch Destroyers</String>
-  <String id="34064">Hurt enemy destroyers</String>
-  <String id="34065">Intercept torpedoes</String>
-  <String id="34066">Collect capsule from Chrysantemum</String>
-  <String id="34067">Go to waypoint</String>
-  <String id="34068">Dock with Musashi</String>
-  <String id="34069">Mission 9</String>
-  <String id="34070">OBJECTIVE:
+  <String id="34040">Meet informer in Yokohama Station in Omega-3 system</String>
+  <String id="34041">Launch to space</String>
+  <String id="34042">Use marked tradelane</String>
+  <String id="34043">Use marked tradelane</String>
+  <String id="34044">Go to jumphole</String>
+  <String id="34045">Use marked jumphole</String>
+  <String id="34046">Go to waypoint</String>
+  <String id="34047">Join train's formation</String>
+  <String id="34048">Follow train</String>
+  <String id="34049">Reach sensor</String>
+  <String id="34050">Stay as close to the sensor as possible</String>
+  <String id="34051">Intercept the enemy patrol</String>
+  <String id="34052">Destroy the enemy patrol</String>
+  <String id="34053">Intercept the ASF gunboats</String>
+  <String id="34054">Destroy the ASF ships</String>
+  <String id="34055">Intercept the ASF destroyers</String>
+  <String id="34056">Damage the enemy destroyers</String>
+  <String id="34057">Intercept the torpedoes</String>
+  <String id="34058">Recover the escape pod from the Chrysanthemum</String>
+  <String id="34059">Go to waypoint</String>
+  <String id="34060">Dock with Musashi</String>
+  <String id="34061">Mission 9</String>
+  <String id="34062">OBJECTIVE:
 Help the Order to get important data about ASF.
 
 DIFFICULTY:
@@ -710,104 +692,94 @@ High.
 
 REWARD:
 Implementation of the treaty from The Order's side</String>
-  <String id="34071">Destroyers</String>
-  <String id="34072">Destroyers is moving to firing position. You must hurt them before they will launch first torpedoes
-
-You can destroy engines of first destroyers. If destoyers will not reach firing position, they will never launch any torpedoes.
-
-After first torpedo launch, you can not attack engines. But you still can destroy mount points of torpedo launchers. That can neutralize destroyers without explode of entire ship.
-
-It's very recommended to destroy torpedo mount points of most possible amount of destroyers. A lot destroyers will arrive to this mission, so you should prevent all possible torpedo launches. Less torpedo launches - less torpedoes you must intercept in space.Your radar range will be increased. Use the radar to detect enemy destroyers and their torpedoes.</String>
-  <String id="34073">Kym</String>
-  <String id="34074">Matome</String>
-  <String id="34075">Darcy</String>
-  <String id="34076">Chrysanthemum</String>
-  <String id="34077">Chrysanthemum's Lifter</String>
-  <String id="34078">Chrysanthemum's Repair Ship</String>
-  <String id="34079">Sakura 1</String>
-  <String id="34080">Sakura 2</String>
-  <String id="34081">Sakura 3</String>
-  <String id="34082">Sakura 4</String>
-  <String id="34083">Sakura 5</String>
-  <String id="34084">Suzuki 1</String>
-  <String id="34085">Suzuki 2</String>
-  <String id="34086">Suzuki 3</String>
-  <String id="34087">Suzuki 4</String>
-  <String id="34088">Suzuki 5</String>
-  <String id="34089">Suzuki 1</String>
-  <String id="34090">Suzuki 2</String>
-  <String id="34091">Suzuki 3</String>
-  <String id="34092">Suzuki 4</String>
-  <String id="34093">Suzuki 5</String>
-  <String id="34094">Yanagi 1</String>
-  <String id="34095">Yanagi 2</String>
-  <String id="34096">Yanagi 3</String>
-  <String id="34097">Yanagi 4</String>
-  <String id="34098">Yanagi 5</String>
-  <String id="34099">Yanagi 1</String>
-  <String id="34100">Yanagi 2</String>
-  <String id="34101">Yanagi 3</String>
-  <String id="34102">Yanagi 4</String>
-  <String id="34103">Yanagi 5</String>
-  <String id="34104">Saracen Destroyer</String>
-  <String id="34105">Mohawk Destroyer</String>
-  <String id="34106">Kipling Destroyer</String>
-  <String id="34107">Maori Destroyer</String>
-  <String id="34108">Nubian Destroyer</String>
-  <String id="34109">Kimberley Destroyer</String>
-  <String id="34110">Viking Destroyer</String>
-  <String id="34111">Jupiter Destroyer</String>
-  <String id="34112">Neptune Destroyer</String>
-  <String id="34113">Uranus Destroyer</String>
-  <String id="34114">Mars Destroyer</String>
-  <String id="34115">Venus Destroyer</String>
-  <String id="34116">Pluto Destroyer</String>
-  <String id="34117">Mercury Destroyer</String>
-  <String id="34118">Saturn Destroyer</String>
-  <String id="34119">Montrose Destroyer</String>
-  <String id="34120">Makkey Destroyer</String>
-  <String id="34121">Havock Destroyer</String>
+  <String id="34063">Destroyers</String>
+  <String id="34064">&lt;RDL&gt;&lt;PUSH/&gt;&lt;TEXT&gt;The destroyers are preparing a torpedo salvo. Strike before they fire. Take out the engines on the first wave to keep those ships from reaching their firing positions.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;TEXT&gt;Even after a destroyer is in position, you can disable its torpedo launcher by destroying the pylon that supports it. You can leave the rest of the ship intact.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;TEXT&gt;More destroyers are on the way. Take out as many launcher pylons as you can. Every launcher you disable means fewer torpedoes to intercept.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/destr01.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;TEXT&gt;Your radar range has been extended. Use it to track the destroyers and their torpedoes.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/destr02.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;JUST loc="left"/&gt;&lt;POP/&gt;&lt;/RDL&gt;</String>
+  <String id="34065">Kym</String>
+  <String id="34066">Matome</String>
+  <String id="34067">Darcy</String>
+  <String id="34068">Chrysanthemum</String>
+  <String id="34069">Chrysanthemum's Lifter</String>
+  <String id="34070">Chrysanthemum's Repair Ship</String>
+  <String id="34071">Sakura 1</String>
+  <String id="34072">Sakura 2</String>
+  <String id="34073">Sakura 3</String>
+  <String id="34074">Sakura 4</String>
+  <String id="34075">Sakura 5</String>
+  <String id="34076">Suzuki 1</String>
+  <String id="34077">Suzuki 2</String>
+  <String id="34078">Suzuki 3</String>
+  <String id="34079">Suzuki 4</String>
+  <String id="34080">Suzuki 5</String>
+  <String id="34081">Suzuki 1</String>
+  <String id="34082">Suzuki 2</String>
+  <String id="34083">Suzuki 3</String>
+  <String id="34084">Suzuki 4</String>
+  <String id="34085">Suzuki 5</String>
+  <String id="34086">Yanagi 1</String>
+  <String id="34087">Yanagi 2</String>
+  <String id="34088">Yanagi 3</String>
+  <String id="34089">Yanagi 4</String>
+  <String id="34090">Yanagi 5</String>
+  <String id="34091">Yanagi 1</String>
+  <String id="34092">Yanagi 2</String>
+  <String id="34093">Yanagi 3</String>
+  <String id="34094">Yanagi 4</String>
+  <String id="34095">Yanagi 5</String>
+  <String id="34096">Saracen Destroyer</String>
+  <String id="34097">Mohawk Destroyer</String>
+  <String id="34098">Kipling Destroyer</String>
+  <String id="34099">Maori Destroyer</String>
+  <String id="34100">Nubian Destroyer</String>
+  <String id="34101">Kimberley Destroyer</String>
+  <String id="34102">Viking Destroyer</String>
+  <String id="34103">Jupiter Destroyer</String>
+  <String id="34104">Neptune Destroyer</String>
+  <String id="34105">Uranus Destroyer</String>
+  <String id="34106">Mars Destroyer</String>
+  <String id="34107">Venus Destroyer</String>
+  <String id="34108">Pluto Destroyer</String>
+  <String id="34109">Mercury Destroyer</String>
+  <String id="34110">Saturn Destroyer</String>
+  <String id="34111">Montrose Destroyer</String>
+  <String id="34112">Makkey Destroyer</String>
+  <String id="34113">Havock Destroyer</String>
+  <String id="34114">Bretonia Gunboat</String>
+  <String id="34115">Bretonia Gunboat</String>
+  <String id="34116">Bretonia Gunboat</String>
+  <String id="34117">Bretonia Gunboat</String>
+  <String id="34118">Bretonia Gunboat</String>
+  <String id="34119">Bretonia Gunboat</String>
+  <String id="34120">Bretonia Gunboat</String>
+  <String id="34121">Bretonia Gunboat</String>
   <String id="34122">Bretonia Gunboat</String>
-  <String id="34123">Bretonia Gunboat</String>
-  <String id="34124">Bretonia Gunboat</String>
-  <String id="34125">Bretonia Gunboat</String>
-  <String id="34126">Bretonia Gunboat</String>
-  <String id="34127">Bretonia Gunboat</String>
-  <String id="34128">Bretonia Gunboat</String>
-  <String id="34129">Bretonia Gunboat</String>
-  <String id="34130">Bretonia Gunboat</String>
-  <String id="34131">Door</String>
-  <String id="34132">Hack</String>
-  <String id="34133">Hack</String>
-  <String id="34134">Hack</String>
-  <String id="34135">Hack</String>
-  <String id="34136">Battleship Musashi</String>
-  <String id="34137">Battleship Musashi</String>
-  <String id="34138">Weapons platform</String>
-  <String id="34139">Weapons platform</String>
-  <String id="34140">Weapons platform</String>
-  <String id="34141">Weapons platform</String>
-  <String id="34142">Weapons platform</String>
-  <String id="34143">Weapons platform</String>
-  <String id="34144">Armored Transport</String>
-  <String id="34145">Armored Transport</String>
-  <String id="34146">Launch to space</String>
+  <String id="34123">Door</String>
+  <String id="34124">Battleship Musashi</String>
+  <String id="34125">Battleship Musashi</String>
+  <String id="34126">Weapons platform</String>
+  <String id="34127">Weapons platform</String>
+  <String id="34128">Weapons platform</String>
+  <String id="34129">Weapons platform</String>
+  <String id="34130">Weapons platform</String>
+  <String id="34131">Weapons platform</String>
+  <String id="34132">Armored Transport</String>
+  <String id="34133">Armored Transport</String>
+  <String id="34134">Launch to space</String>
+  <String id="34135">Go to waypoint</String>
+  <String id="34136">Reach the main cloud without being spotted by patrols</String>
+  <String id="34137">Go to waypoint</String>
+  <String id="34138">Destroy the door</String>
+  <String id="34139">Hack the control panel</String>
+  <String id="34140">Go to rendezvous point with Darcy and Loki wing</String>
+  <String id="34141">Go to Xenos base</String>
+  <String id="34142">Destroy weapons platforms</String>
+  <String id="34143">Defend the transport while it docks with the base</String>
+  <String id="34144">Wait for transport</String>
+  <String id="34145">Defend transport while it leaves the battle zone</String>
+  <String id="34146">Go to waypoint</String>
   <String id="34147">Go to waypoint</String>
-  <String id="34148">Reach the main cloud without being spotted by patrols</String>
-  <String id="34149">Go to waypoint</String>
-  <String id="34150">Destroy the door</String>
-  <String id="34151">Hack control panel</String>
-  <String id="34152">Go to rendezvous point with Darcy and Loki wing</String>
-  <String id="34153">Go to Xenos base</String>
-  <String id="34154">Destroy weapons platforms</String>
-  <String id="34155">Defend the transport while it docks with the base</String>
-  <String id="34156">Wait for transport</String>
-  <String id="34157">Defend transport while it leaves the battle zone</String>
-  <String id="34158">Go to waypoint</String>
-  <String id="34159">Go to waypoint</String>
-  <String id="34160">Dock with Musashi</String>
-  <String id="34161">Mission 10</String>
-  <String id="34162">OBJECTIVE:
+  <String id="34148">Dock with Musashi</String>
+  <String id="34149">Mission 10</String>
+  <String id="34150">OBJECTIVE:
 Rescue prisoners from prison on a Xenos' base
 
 DIFFICULTY:
@@ -815,86 +787,88 @@ High.
 
 REWARD:
 Get freedom for Alaric, implementation of the treaty</String>
-  <String id="34163">Darcy</String>
-  <String id="34164">Loki 1</String>
-  <String id="34165">Loki 2</String>
-  <String id="34166">Loki 3</String>
-  <String id="34167">Loki 4</String>
-  <String id="34168">Odin 1</String>
-  <String id="34169">Odin 2</String>
-  <String id="34170">Odin 3</String>
-  <String id="34171">Odin 4</String>
-  <String id="34172">Odin 5</String>
-  <String id="34173">Odin 6</String>
-  <String id="34174">Armored Transport</String>
-  <String id="34175">Armored Transport</String>
-  <String id="34176">Battleship Musashi</String>
-  <String id="34177">Battleship Gneisenau</String>
-  <String id="34178">Battleship Musashi</String>
-  <String id="34179">Jumpgate to Vienna</String>
-  <String id="34180">Jumpgate to Sirius</String>
-  <String id="34181">Battleship Musashi</String>
+  <String id="34151">Hacking</String>
+  <String id="34152">&lt;RDL&gt;&lt;PUSH/&gt;&lt;TEXT&gt;Approach the panel from the front. Stop within 100 m, point your ship at the panel and select "Hack" under Special equipment.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/hack01.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;TEXT&gt;Click a tile and listen for "Maximum". That is the color you need. Other signals tell you how close the color is. The longer the bar under a tile, the closer the match. Use the arrows to scroll through the colors. Turn on symbols to tell similar colors apart by shape and number.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="center"/&gt;&lt;IMAGE src="infocards/hack02.jpg" width="70&amp;#37;"/&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;TEXT&gt;Click all four tiles of the matching color. Five mistakes reset the panel and change the code. The panel closes automatically when the hack is complete.&lt;/TEXT&gt;&lt;PARA/&gt;&lt;PARA/&gt;&lt;JUST loc="left"/&gt;&lt;POP/&gt;&lt;/RDL&gt;</String>
+  <String id="34153">Darcy</String>
+  <String id="34154">Loki 1</String>
+  <String id="34155">Loki 2</String>
+  <String id="34156">Loki 3</String>
+  <String id="34157">Loki 4</String>
+  <String id="34158">Odin 1</String>
+  <String id="34159">Odin 2</String>
+  <String id="34160">Odin 3</String>
+  <String id="34161">Odin 4</String>
+  <String id="34162">Odin 5</String>
+  <String id="34163">Odin 6</String>
+  <String id="34164">Armored Transport</String>
+  <String id="34165">Armored Transport</String>
+  <String id="34166">Battleship Musashi</String>
+  <String id="34167">Battleship Gneisenau</String>
+  <String id="34168">Battleship Musashi</String>
+  <String id="34169">Jumpgate to Vienna</String>
+  <String id="34170">Jumpgate to Sirius</String>
+  <String id="34171">Battleship Musashi</String>
+  <String id="34172">Research container</String>
+  <String id="34173">Research container</String>
+  <String id="34174">Research container</String>
+  <String id="34175">Research container</String>
+  <String id="34176">Research container</String>
+  <String id="34177">Research container</String>
+  <String id="34178">Research container</String>
+  <String id="34179">Research container</String>
+  <String id="34180">Research container</String>
+  <String id="34181">Research container</String>
   <String id="34182">Research container</String>
   <String id="34183">Research container</String>
   <String id="34184">Research container</String>
   <String id="34185">Research container</String>
   <String id="34186">Research container</String>
   <String id="34187">Research container</String>
-  <String id="34188">Research container</String>
-  <String id="34189">Research container</String>
-  <String id="34190">Research container</String>
-  <String id="34191">Research container</String>
-  <String id="34192">Research container</String>
-  <String id="34193">Research container</String>
-  <String id="34194">Research container</String>
-  <String id="34195">Research container</String>
-  <String id="34196">Research container</String>
-  <String id="34197">Research container</String>
-  <String id="34198">Nomad Powercell</String>
+  <String id="34188">Nomad Powercell</String>
+  <String id="34189">Rheinland Cruiser</String>
+  <String id="34190">Rheinland Cruiser</String>
+  <String id="34191">Rheinland Cruiser</String>
+  <String id="34192">Rheinland Cruiser</String>
+  <String id="34193">Kusari Destroyer</String>
+  <String id="34194">Kusari Destroyer</String>
+  <String id="34195">Kusari Destroyer</String>
+  <String id="34196">Kusari Destroyer</String>
+  <String id="34197">Rheinland Cruiser</String>
+  <String id="34198">Rheinland Cruiser</String>
   <String id="34199">Rheinland Cruiser</String>
-  <String id="34200">Rheinland Cruiser</String>
-  <String id="34201">Rheinland Cruiser</String>
-  <String id="34202">Rheinland Cruiser</String>
-  <String id="34203">Kusari Destroyer</String>
-  <String id="34204">Kusari Destroyer</String>
-  <String id="34205">Kusari Destroyer</String>
-  <String id="34206">Kusari Destroyer</String>
-  <String id="34207">Rheinland Cruiser</String>
-  <String id="34208">Rheinland Cruiser</String>
-  <String id="34209">Rheinland Cruiser</String>
-  <String id="34210">Kusari Destroyer</String>
-  <String id="34211">Kusari Destroyer</String>
-  <String id="34212">Rockford</String>
-  <String id="34213">Wilhelm</String>
-  <String id="34214">Battleship Gneisenau</String>
-  <String id="34215">Launch to space</String>
-  <String id="34216">Use marked tradelane</String>
-  <String id="34217">Dock with Harajuku</String>
-  <String id="34218">Chase Rockford</String>
-  <String id="34219">Chase Rockford</String>
-  <String id="34220">Chase Rockford</String>
-  <String id="34221">Chase Rockford</String>
-  <String id="34222">Go to jumpgate</String>
-  <String id="34223">Use marked jumpgate</String>
-  <String id="34224">Go to waypoint</String>
-  <String id="34225">Go to waypoint</String>
+  <String id="34200">Kusari Destroyer</String>
+  <String id="34201">Kusari Destroyer</String>
+  <String id="34202">Rockford</String>
+  <String id="34203">Wilhelm</String>
+  <String id="34204">Battleship Gneisenau</String>
+  <String id="34205">Launch to space</String>
+  <String id="34206">Use marked tradelane</String>
+  <String id="34207">Dock with Harajuku</String>
+  <String id="34208">Chase Rockford</String>
+  <String id="34209">Chase Rockford</String>
+  <String id="34210">Chase Rockford</String>
+  <String id="34211">Chase Rockford</String>
+  <String id="34212">Go to jumpgate</String>
+  <String id="34213">Use marked jumpgate</String>
+  <String id="34214">Go to waypoint</String>
+  <String id="34215">Go to waypoint</String>
+  <String id="34216">Go to waypoint</String>
+  <String id="34217">Destroy Rheinland ships</String>
+  <String id="34218">Go to waypoint</String>
+  <String id="34219">Go to waypoint</String>
+  <String id="34220">Use marked jumpgate</String>
+  <String id="34221">Go to waypoint</String>
+  <String id="34222">Destroy research containers</String>
+  <String id="34223">Destroy rheinland flagship</String>
+  <String id="34224">Dock with Musashi</String>
+  <String id="34225">Collect artifact</String>
   <String id="34226">Go to waypoint</String>
-  <String id="34227">Destroy Rheinland ships</String>
-  <String id="34228">Go to waypoint</String>
-  <String id="34229">Go to waypoint</String>
-  <String id="34230">Use marked jumpgate</String>
-  <String id="34231">Go to waypoint</String>
-  <String id="34232">Destroy research containers</String>
-  <String id="34233">Destroy rheinland flagship</String>
-  <String id="34234">Dock with Musashi</String>
-  <String id="34235">Collect artifact</String>
-  <String id="34236">Go to waypoint</String>
-  <String id="34237">Go to waypoint</String>
-  <String id="34238">Use marked jumpgate</String>
-  <String id="34239">Use marked tradelane</String>
-  <String id="34240">Dock with Sprague</String>
-  <String id="34241">Mission 11</String>
-  <String id="34242">OBJECTIVE:
+  <String id="34227">Go to waypoint</String>
+  <String id="34228">Use marked jumpgate</String>
+  <String id="34229">Use marked tradelane</String>
+  <String id="34230">Dock with Sprague</String>
+  <String id="34231">Mission 11</String>
+  <String id="34232">OBJECTIVE:
 Help the order to eliminate Rockford.
 
 DIFFICULTY:
@@ -902,109 +876,109 @@ Risky.
 
 REWARD:
 Full clean up of reputation</String>
-  <String id="34243">Kym</String>
-  <String id="34244">Lambda 1</String>
-  <String id="34245">Lambda 2</String>
-  <String id="34246">Lambda 3</String>
-  <String id="34247">Edison Trent</String>
+  <String id="34233">Kym</String>
+  <String id="34234">Lambda 1</String>
+  <String id="34235">Lambda 2</String>
+  <String id="34236">Lambda 3</String>
+  <String id="34237">Edison Trent</String>
+  <String id="34238">Rheinland Cruiser</String>
+  <String id="34239">Rheinland Cruiser</String>
+  <String id="34240">Rheinland Cruiser</String>
+  <String id="34241">Rheinland Cruiser</String>
+  <String id="34242">Kusari Destroyer</String>
+  <String id="34243">Kusari Destroyer</String>
+  <String id="34244">Kusari Destroyer</String>
+  <String id="34245">Kusari Destroyer</String>
+  <String id="34246">Rheinland Cruiser</String>
+  <String id="34247">Rheinland Cruiser</String>
   <String id="34248">Rheinland Cruiser</String>
-  <String id="34249">Rheinland Cruiser</String>
-  <String id="34250">Rheinland Cruiser</String>
-  <String id="34251">Rheinland Cruiser</String>
-  <String id="34252">Kusari Destroyer</String>
-  <String id="34253">Kusari Destroyer</String>
-  <String id="34254">Kusari Destroyer</String>
-  <String id="34255">Kusari Destroyer</String>
-  <String id="34256">Rheinland Cruiser</String>
-  <String id="34257">Rheinland Cruiser</String>
-  <String id="34258">Rheinland Cruiser</String>
-  <String id="34259">Kusari Destroyer</String>
-  <String id="34260">Kusari Destroyer</String>
-  <String id="34261">Rockford</String>
-  <String id="34262">Wilhelm</String>
-  <String id="34263">Battleship Gneisenau</String>
-  <String id="34264">Nomad Key</String>
-  <String id="34265">Engineer vessel Cochaya</String>
-  <String id="34266">Engineer vessel Sinsene</String>
-  <String id="34267">Engineer vessel Ural</String>
-  <String id="34268">Fort Bush</String>
-  <String id="34269">Fort Jefferson</String>
-  <String id="34270">Fort Alamo</String>
-  <String id="34271">Fort Starmer</String>
-  <String id="34272">Fort Ross</String>
-  <String id="34273">Fort Nox</String>
-  <String id="34274">counter</String>
-  <String id="34275">counter</String>
-  <String id="34276">Osiris' EMI gun</String>
-  <String id="34277">Battleship Logos</String>
-  <String id="34278">Battleship Osiris</String>
-  <String id="34279">Logos' Shield Generator</String>
-  <String id="34280">Logos' Shield Generator</String>
-  <String id="34281">Logos' Control Tower</String>
-  <String id="34282">Logos' Control Tower</String>
-  <String id="34283">Logos' Reactor</String>
-  <String id="34284">Battleship Mutsu</String>
-  <String id="34285">Battleship Connecticut</String>
-  <String id="34286">Amagi Destroyer</String>
-  <String id="34287">Congo Destroyer</String>
-  <String id="34288">Omaha Cruiser</String>
-  <String id="34289">Delaware Cruiser</String>
-  <String id="34290">Utah Cruiser</String>
-  <String id="34291">Battleship Nagato</String>
-  <String id="34292">Battleship Kawachi</String>
-  <String id="34293">Battleship Vermont</String>
-  <String id="34294">Battleship Yamato</String>
-  <String id="34295">Battleship Tosa</String>
-  <String id="34296">Battleship Ise</String>
-  <String id="34297">Katori Destroyer</String>
-  <String id="34298">Shikishima Destroyer</String>
-  <String id="34299">Fuji Destroyer</String>
-  <String id="34300">Chin Yen Destroyer</String>
-  <String id="34301">Tennessee Cruiser</String>
-  <String id="34302">Montana Cruiser</String>
-  <String id="34303">Battleship Osiris</String>
-  <String id="34304">Battleship Nebuchadnezzar</String>
-  <String id="34305">Battleship Brahma</String>
-  <String id="34306">Battleship Caduceus</String>
-  <String id="34307">Battleship Vigilant</String>
-  <String id="34308">Battleship Ganesha</String>
-  <String id="34309">Battleship Ikarus</String>
-  <String id="34310">Battleship Artaxerxes</String>
-  <String id="34311">Battleship Hammer</String>
-  <String id="34312">Battleship Oregon</String>
-  <String id="34313">Battleship Kentucky</String>
-  <String id="34314">Battleship Cincinnati</String>
-  <String id="34315">Battleship Rio-Grande</String>
-  <String id="34316">Armored Transport</String>
-  <String id="34317">Armored Transport</String>
-  <String id="34318">Launch to space</String>
-  <String id="34319">Go to jumpgate</String>
-  <String id="34320">Use marked jumpgate</String>
-  <String id="34321">Go to waypoint</String>
+  <String id="34249">Kusari Destroyer</String>
+  <String id="34250">Kusari Destroyer</String>
+  <String id="34251">Rockford</String>
+  <String id="34252">Wilhelm</String>
+  <String id="34253">Battleship Gneisenau</String>
+  <String id="34254">Nomad Key</String>
+  <String id="34255">Engineer vessel Cochaya</String>
+  <String id="34256">Engineer vessel Sinsene</String>
+  <String id="34257">Engineer vessel Ural</String>
+  <String id="34258">Fort Bush</String>
+  <String id="34259">Fort Jefferson</String>
+  <String id="34260">Fort Alamo</String>
+  <String id="34261">Fort Starmer</String>
+  <String id="34262">Fort Ross</String>
+  <String id="34263">Fort Nox</String>
+  <String id="34264">counter</String>
+  <String id="34265">counter</String>
+  <String id="34266">Osiris' EMI gun</String>
+  <String id="34267">Battleship Logos</String>
+  <String id="34268">Battleship Osiris</String>
+  <String id="34269">Logos' Shield Generator</String>
+  <String id="34270">Logos' Shield Generator</String>
+  <String id="34271">Logos' Control Tower</String>
+  <String id="34272">Logos' Control Tower</String>
+  <String id="34273">Logos' Reactor</String>
+  <String id="34274">Battleship Mutsu</String>
+  <String id="34275">Battleship Connecticut</String>
+  <String id="34276">Amagi Destroyer</String>
+  <String id="34277">Congo Destroyer</String>
+  <String id="34278">Omaha Cruiser</String>
+  <String id="34279">Delaware Cruiser</String>
+  <String id="34280">Utah Cruiser</String>
+  <String id="34281">Battleship Nagato</String>
+  <String id="34282">Battleship Kawachi</String>
+  <String id="34283">Battleship Vermont</String>
+  <String id="34284">Battleship Yamato</String>
+  <String id="34285">Battleship Tosa</String>
+  <String id="34286">Battleship Ise</String>
+  <String id="34287">Katori Destroyer</String>
+  <String id="34288">Shikishima Destroyer</String>
+  <String id="34289">Fuji Destroyer</String>
+  <String id="34290">Chin Yen Destroyer</String>
+  <String id="34291">Tennessee Cruiser</String>
+  <String id="34292">Montana Cruiser</String>
+  <String id="34293">Battleship Osiris</String>
+  <String id="34294">Battleship Nebuchadnezzar</String>
+  <String id="34295">Battleship Brahma</String>
+  <String id="34296">Battleship Caduceus</String>
+  <String id="34297">Battleship Vigilant</String>
+  <String id="34298">Battleship Ganesha</String>
+  <String id="34299">Battleship Ikarus</String>
+  <String id="34300">Battleship Artaxerxes</String>
+  <String id="34301">Battleship Hammer</String>
+  <String id="34302">Battleship Oregon</String>
+  <String id="34303">Battleship Kentucky</String>
+  <String id="34304">Battleship Cincinnati</String>
+  <String id="34305">Battleship Rio-Grande</String>
+  <String id="34306">Armored Transport</String>
+  <String id="34307">Armored Transport</String>
+  <String id="34308">Launch to space</String>
+  <String id="34309">Go to jumpgate</String>
+  <String id="34310">Use marked jumpgate</String>
+  <String id="34311">Go to waypoint</String>
+  <String id="34312">Go to waypoint</String>
+  <String id="34313">Destroy engineering vessels</String>
+  <String id="34314">Go to waypoint</String>
+  <String id="34315">Go to waypoint</String>
+  <String id="34316">Go to waypoint</String>
+  <String id="34317">Go to waypoint</String>
+  <String id="34318">Go to waypoint</String>
+  <String id="34319">Go to waypoint</String>
+  <String id="34320">Destroy engines of Kusari battleships</String>
+  <String id="34321">Enter inside blue sphere of station Enterprise</String>
   <String id="34322">Go to waypoint</String>
-  <String id="34323">Destroy engineering vessels</String>
+  <String id="34323">Go to waypoint</String>
   <String id="34324">Go to waypoint</String>
-  <String id="34325">Go to waypoint</String>
-  <String id="34326">Go to waypoint</String>
-  <String id="34327">Go to waypoint</String>
-  <String id="34328">Go to waypoint</String>
-  <String id="34329">Go to waypoint</String>
-  <String id="34330">Destroy engines of Kusari battleships</String>
-  <String id="34331">Enter inside blue sphere of station Enterprise</String>
-  <String id="34332">Go to waypoint</String>
-  <String id="34333">Go to waypoint</String>
-  <String id="34334">Go to waypoint</String>
-  <String id="34335">Go to Battleship Logos</String>
-  <String id="34336">Wait for the battleship Osiris to arrive</String>
-  <String id="34337">Destroy Logos' shield generator</String>
-  <String id="34338">Destroy Logos' control tower</String>
-  <String id="34339">Destroy Logos' reactor</String>
-  <String id="34340">Defend friendly landing craft</String>
-  <String id="34341">Wait for capture of Yamamoto</String>
-  <String id="34342">Wait for delivery of Yamamoto on Osiris</String>
-  <String id="34343">Dock with Osiris</String>
-  <String id="34344">Mission 12</String>
-  <String id="34345">OBJECTIVE:
+  <String id="34325">Go to Battleship Logos</String>
+  <String id="34326">Wait for the battleship Osiris to arrive</String>
+  <String id="34327">Destroy Logos' shield generator</String>
+  <String id="34328">Destroy Logos' control tower</String>
+  <String id="34329">Destroy Logos' reactor</String>
+  <String id="34330">Defend friendly landing craft</String>
+  <String id="34331">Wait for capture of Yamamoto</String>
+  <String id="34332">Wait for delivery of Yamamoto on Osiris</String>
+  <String id="34333">Dock with Osiris</String>
+  <String id="34334">Mission 12</String>
+  <String id="34335">OBJECTIVE:
 Prevent the destruction of Enterprise station and ASF headquarters.
 
 DIFFICULTY:
@@ -1012,52 +986,62 @@ Save the mankind.
 
 REWARD:
 Survival</String>
-  <String id="34346">Hatcher</String>
-  <String id="34347">Darcy</String>
-  <String id="34348">Alaric</String>
-  <String id="34349">Battleship Mutsu</String>
-  <String id="34350">Battleship Connecticut</String>
-  <String id="34351">Amagi Destroyer</String>
-  <String id="34352">Congo Destroyer</String>
-  <String id="34353">Omaha Cruiser</String>
-  <String id="34354">Delaware Cruiser</String>
-  <String id="34355">Utah Cruiser</String>
-  <String id="34356">Battleship Nagato</String>
-  <String id="34357">Battleship Kawachi</String>
-  <String id="34358">Battleship Vermont</String>
-  <String id="34359">Battleship Yamato</String>
-  <String id="34360">Battleship Tosa</String>
-  <String id="34361">Battleship Ise</String>
-  <String id="34362">Katori Destroyer</String>
-  <String id="34363">Shikishima Destroyer</String>
-  <String id="34364">Fuji Destroyer</String>
-  <String id="34365">Chin Yen Destroyer</String>
-  <String id="34366">Tennessee Cruiser</String>
-  <String id="34367">Montana Cruiser</String>
-  <String id="34368">Battleship Osiris</String>
-  <String id="34369">Battleship Nebuchadnezzar</String>
-  <String id="34370">Battleship Brahma</String>
-  <String id="34371">Battleship Caduceus</String>
-  <String id="34372">Battleship Vigilant</String>
-  <String id="34373">Battleship Ganesha</String>
-  <String id="34374">Battleship Ikarus</String>
-  <String id="34375">Battleship Artaxerxes</String>
-  <String id="34376">Battleship Hammer</String>
-  <String id="34377">Battleship Oregon</String>
-  <String id="34378">Battleship Kentucky</String>
-  <String id="34379">Battleship Cincinnati</String>
-  <String id="34380">Battleship Rio-Grande</String>
-  <String id="34381">Armored Transport</String>
-  <String id="34382">Armored Transport</String>
-  <String id="34383">test</String>
-  <String id="34384">test</String>
-  <String id="34385">test</String>
-  <String id="34386">test</String>
-  <String id="34387">test</String>
-  <String id="34388">test</String>
-  <String id="34389">test</String>
-  <String id="34390">test</String>
-  <String id="34391">test</String>
+  <String id="34336">Hatcher</String>
+  <String id="34337">Darcy</String>
+  <String id="34338">Alaric</String>
+  <String id="34339">Battleship Mutsu</String>
+  <String id="34340">Battleship Connecticut</String>
+  <String id="34341">Amagi Destroyer</String>
+  <String id="34342">Congo Destroyer</String>
+  <String id="34343">Omaha Cruiser</String>
+  <String id="34344">Delaware Cruiser</String>
+  <String id="34345">Utah Cruiser</String>
+  <String id="34346">Battleship Nagato</String>
+  <String id="34347">Battleship Kawachi</String>
+  <String id="34348">Battleship Vermont</String>
+  <String id="34349">Battleship Yamato</String>
+  <String id="34350">Battleship Tosa</String>
+  <String id="34351">Battleship Ise</String>
+  <String id="34352">Katori Destroyer</String>
+  <String id="34353">Shikishima Destroyer</String>
+  <String id="34354">Fuji Destroyer</String>
+  <String id="34355">Chin Yen Destroyer</String>
+  <String id="34356">Tennessee Cruiser</String>
+  <String id="34357">Montana Cruiser</String>
+  <String id="34358">Battleship Osiris</String>
+  <String id="34359">Battleship Nebuchadnezzar</String>
+  <String id="34360">Battleship Brahma</String>
+  <String id="34361">Battleship Caduceus</String>
+  <String id="34362">Battleship Vigilant</String>
+  <String id="34363">Battleship Ganesha</String>
+  <String id="34364">Battleship Ikarus</String>
+  <String id="34365">Battleship Artaxerxes</String>
+  <String id="34366">Battleship Hammer</String>
+  <String id="34367">Battleship Oregon</String>
+  <String id="34368">Battleship Kentucky</String>
+  <String id="34369">Battleship Cincinnati</String>
+  <String id="34370">Battleship Rio-Grande</String>
+  <String id="34371">Armored Transport</String>
+  <String id="34372">Armored Transport</String>
+  <String id="34373">test</String>
+  <String id="34374">test</String>
+  <String id="34375">test</String>
+  <String id="34376">test</String>
+  <String id="34377">test</String>
+  <String id="34378">test</String>
+  <String id="34379">test</String>
+  <String id="34380">test</String>
+  <String id="34381">test</String>
+  <String id="34382">Generator</String>
+  <String id="34383">Generator</String>
+  <String id="34384">Generator</String>
+  <String id="34385">Generator</String>
+  <String id="34386">Generator</String>
+  <String id="34387">Generator</String>
+  <String id="34388">Generator</String>
+  <String id="34389">Generator</String>
+  <String id="34390">Generator</String>
+  <String id="34391">Generator</String>
   <String id="34392">Generator</String>
   <String id="34393">Generator</String>
   <String id="34394">Generator</String>
@@ -1070,26 +1054,26 @@ Survival</String>
   <String id="34401">Generator</String>
   <String id="34402">Generator</String>
   <String id="34403">Generator</String>
-  <String id="34404">Generator</String>
-  <String id="34405">Generator</String>
-  <String id="34406">Generator</String>
-  <String id="34407">Generator</String>
-  <String id="34408">Generator</String>
-  <String id="34409">Generator</String>
-  <String id="34410">Generator</String>
+  <String id="34404">exit</String>
+  <String id="34405">Krieg</String>
+  <String id="34406">Krieg</String>
+  <String id="34407">Krieg</String>
+  <String id="34408">Krieg</String>
+  <String id="34409">Krieg</String>
+  <String id="34410">Hit!</String>
   <String id="34411">Generator</String>
   <String id="34412">Generator</String>
   <String id="34413">Generator</String>
-  <String id="34414">exit</String>
-  <String id="34415">Krieg</String>
-  <String id="34416">Krieg</String>
-  <String id="34417">Krieg</String>
-  <String id="34418">Krieg</String>
-  <String id="34419">Krieg</String>
-  <String id="34420">Hit!</String>
-  <String id="34421">Generator</String>
-  <String id="34422">Generator</String>
-  <String id="34423">Generator</String>
+  <String id="34414">Weapons platform</String>
+  <String id="34415">Weapons platform</String>
+  <String id="34416">Weapons platform</String>
+  <String id="34417">Weapons platform</String>
+  <String id="34418">Weapons platform</String>
+  <String id="34419">Weapons platform</String>
+  <String id="34420">Weapons platform</String>
+  <String id="34421">Weapons platform</String>
+  <String id="34422">Weapons platform</String>
+  <String id="34423">Weapons platform</String>
   <String id="34424">Weapons platform</String>
   <String id="34425">Weapons platform</String>
   <String id="34426">Weapons platform</String>
@@ -1111,31 +1095,31 @@ Survival</String>
   <String id="34442">Weapons platform</String>
   <String id="34443">Weapons platform</String>
   <String id="34444">Weapons platform</String>
-  <String id="34445">Weapons platform</String>
-  <String id="34446">Weapons platform</String>
-  <String id="34447">Weapons platform</String>
-  <String id="34448">Weapons platform</String>
-  <String id="34449">Weapons platform</String>
-  <String id="34450">Weapons platform</String>
-  <String id="34451">Weapons platform</String>
-  <String id="34452">Weapons platform</String>
-  <String id="34453">Weapons platform</String>
-  <String id="34454">Weapons platform</String>
-  <String id="34455">Battleship Osiris</String>
-  <String id="34456">Battleship Osiris</String>
-  <String id="34457">Sphere energy stream</String>
-  <String id="34458">Sphere energy stream</String>
-  <String id="34459">Nomad Battleship</String>
-  <String id="34460">Nomad Battleship</String>
-  <String id="34461">Nomad Battleship</String>
-  <String id="34462">Nomad Battleship</String>
-  <String id="34463">Nomad Battleship</String>
-  <String id="34464">Container with Power Cell</String>
-  <String id="34465">Sphere Wall</String>
-  <String id="34466">Sphere Wall</String>
-  <String id="34467">Sphere Wall</String>
-  <String id="34468">Sphere Wall</String>
-  <String id="34469">Battleship Osiris</String>
+  <String id="34445">Battleship Osiris</String>
+  <String id="34446">Battleship Osiris</String>
+  <String id="34447">Sphere energy stream</String>
+  <String id="34448">Sphere energy stream</String>
+  <String id="34449">Nomad Battleship</String>
+  <String id="34450">Nomad Battleship</String>
+  <String id="34451">Nomad Battleship</String>
+  <String id="34452">Nomad Battleship</String>
+  <String id="34453">Nomad Battleship</String>
+  <String id="34454">Container with Power Cell</String>
+  <String id="34455">Sphere Wall</String>
+  <String id="34456">Sphere Wall</String>
+  <String id="34457">Sphere Wall</String>
+  <String id="34458">Sphere Wall</String>
+  <String id="34459">Battleship Osiris</String>
+  <String id="34460">Nomad Kernel</String>
+  <String id="34461">Nomad Kernel</String>
+  <String id="34462">Nomad Kernel</String>
+  <String id="34463">Nomad Kernel</String>
+  <String id="34464">Nomad Kernel</String>
+  <String id="34465">Nomad Kernel</String>
+  <String id="34466">Nomad Kernel</String>
+  <String id="34467">Nomad Kernel</String>
+  <String id="34468">Nomad Kernel</String>
+  <String id="34469">Nomad Kernel</String>
   <String id="34470">Nomad Kernel</String>
   <String id="34471">Nomad Kernel</String>
   <String id="34472">Nomad Kernel</String>
@@ -1196,86 +1180,86 @@ Survival</String>
   <String id="34527">Nomad Kernel</String>
   <String id="34528">Nomad Kernel</String>
   <String id="34529">Nomad Kernel</String>
-  <String id="34530">Nomad Kernel</String>
-  <String id="34531">Nomad Kernel</String>
-  <String id="34532">Nomad Kernel</String>
-  <String id="34533">Nomad Kernel</String>
-  <String id="34534">Nomad Kernel</String>
-  <String id="34535">Nomad Kernel</String>
-  <String id="34536">Nomad Kernel</String>
-  <String id="34537">Nomad Kernel</String>
-  <String id="34538">Nomad Kernel</String>
-  <String id="34539">Nomad Kernel</String>
-  <String id="34540">Tunnel lock</String>
-  <String id="34541">Tunnel lock</String>
-  <String id="34542">Tunnel lock</String>
-  <String id="34543">Tunnel lock</String>
-  <String id="34544">Tunnel lock</String>
-  <String id="34545">Tunnel lock</String>
-  <String id="34546">Tunnel lock</String>
-  <String id="34547">Tunnel lock</String>
-  <String id="34548">Asteroid</String>
-  <String id="34549">Asteroid</String>
-  <String id="34550">Krieg</String>
-  <String id="34551">Nomad Battleship</String>
-  <String id="34552">Nomad Battleship</String>
-  <String id="34553">Nomad Battleship</String>
-  <String id="34554">Nomad Battleship</String>
-  <String id="34555">Nomad Battleship</String>
-  <String id="34556">Nomad Battleship</String>
-  <String id="34557">Nomad Battleship</String>
-  <String id="34558">Nomad Battleship</String>
-  <String id="34559">Nomad Battleship</String>
-  <String id="34560">Black Hole</String>
-  <String id="34561">Lootbox</String>
-  <String id="34562">Nomad Growth</String>
-  <String id="34563">Nomad Growth</String>
-  <String id="34564">Nomad Growth</String>
-  <String id="34565">Generator</String>
-  <String id="34566">Generator</String>
-  <String id="34567">Generator</String>
-  <String id="34568">Generator</String>
-  <String id="34569">Generator</String>
-  <String id="34570">Generator</String>
-  <String id="34571">Generator</String>
+  <String id="34530">Tunnel lock</String>
+  <String id="34531">Tunnel lock</String>
+  <String id="34532">Tunnel lock</String>
+  <String id="34533">Tunnel lock</String>
+  <String id="34534">Tunnel lock</String>
+  <String id="34535">Tunnel lock</String>
+  <String id="34536">Tunnel lock</String>
+  <String id="34537">Tunnel lock</String>
+  <String id="34538">Asteroid</String>
+  <String id="34539">Asteroid</String>
+  <String id="34540">Krieg</String>
+  <String id="34541">Nomad Battleship</String>
+  <String id="34542">Nomad Battleship</String>
+  <String id="34543">Nomad Battleship</String>
+  <String id="34544">Nomad Battleship</String>
+  <String id="34545">Nomad Battleship</String>
+  <String id="34546">Nomad Battleship</String>
+  <String id="34547">Nomad Battleship</String>
+  <String id="34548">Nomad Battleship</String>
+  <String id="34549">Nomad Battleship</String>
+  <String id="34550">Black Hole</String>
+  <String id="34551">Lootbox</String>
+  <String id="34552">Nomad Growth</String>
+  <String id="34553">Nomad Growth</String>
+  <String id="34554">Nomad Growth</String>
+  <String id="34555">Generator</String>
+  <String id="34556">Generator</String>
+  <String id="34557">Generator</String>
+  <String id="34558">Generator</String>
+  <String id="34559">Generator</String>
+  <String id="34560">Generator</String>
+  <String id="34561">Generator</String>
+  <String id="34562">Weapons platform</String>
+  <String id="34563">Weapons platform</String>
+  <String id="34564">Weapons platform</String>
+  <String id="34565">Weapons platform</String>
+  <String id="34566">Weapons platform</String>
+  <String id="34567">Weapons platform</String>
+  <String id="34568">Weapons platform</String>
+  <String id="34569">Weapons platform</String>
+  <String id="34570">Weapons platform</String>
+  <String id="34571">Weapons platform</String>
   <String id="34572">Weapons platform</String>
   <String id="34573">Weapons platform</String>
-  <String id="34574">Weapons platform</String>
-  <String id="34575">Weapons platform</String>
-  <String id="34576">Weapons platform</String>
-  <String id="34577">Weapons platform</String>
-  <String id="34578">Weapons platform</String>
-  <String id="34579">Weapons platform</String>
-  <String id="34580">Weapons platform</String>
-  <String id="34581">Weapons platform</String>
-  <String id="34582">Weapons platform</String>
-  <String id="34583">Weapons platform</String>
-  <String id="34584">Battleship Missouri</String>
-  <String id="34585">Fire</String>
-  <String id="34586">Battleship Osiris</String>
-  <String id="34587">Launch to space</String>
+  <String id="34574">Battleship Missouri</String>
+  <String id="34575">Fire</String>
+  <String id="34576">Battleship Osiris</String>
+  <String id="34577">Launch to space</String>
+  <String id="34578">Go to waypoint</String>
+  <String id="34579">Go to waypoint</String>
+  <String id="34580">Destroy laser beam generators</String>
+  <String id="34581">Go to waypoint</String>
+  <String id="34582">Go to waypoint</String>
+  <String id="34583">Go to waypoint</String>
+  <String id="34584">Go to waypoint</String>
+  <String id="34585">Go to waypoint</String>
+  <String id="34586">Go to waypoint</String>
+  <String id="34587">Go to waypoint</String>
   <String id="34588">Go to waypoint</String>
   <String id="34589">Go to waypoint</String>
-  <String id="34590">Destroy laser beam generators</String>
-  <String id="34591">Go to waypoint</String>
-  <String id="34592">Go to waypoint</String>
+  <String id="34590">Go to waypoint</String>
+  <String id="34591">Destroy the energy stream</String>
+  <String id="34592">Destroy the energy stream</String>
   <String id="34593">Go to waypoint</String>
   <String id="34594">Go to waypoint</String>
-  <String id="34595">Go to waypoint</String>
-  <String id="34596">Go to waypoint</String>
+  <String id="34595">Destroy container with power cell</String>
+  <String id="34596">Collect power cell</String>
   <String id="34597">Go to waypoint</String>
   <String id="34598">Go to waypoint</String>
-  <String id="34599">Go to waypoint</String>
+  <String id="34599">Dock with Osiris</String>
   <String id="34600">Go to waypoint</String>
-  <String id="34601">Destroy the energy stream</String>
-  <String id="34602">Destroy the energy stream</String>
+  <String id="34601">Go to waypoint</String>
+  <String id="34602">Go to waypoint</String>
   <String id="34603">Go to waypoint</String>
   <String id="34604">Go to waypoint</String>
-  <String id="34605">Destroy container with power cell</String>
-  <String id="34606">Collect power cell</String>
+  <String id="34605">Go to waypoint</String>
+  <String id="34606">Go to waypoint</String>
   <String id="34607">Go to waypoint</String>
   <String id="34608">Go to waypoint</String>
-  <String id="34609">Dock with Osiris</String>
+  <String id="34609">Go to waypoint</String>
   <String id="34610">Go to waypoint</String>
   <String id="34611">Go to waypoint</String>
   <String id="34612">Go to waypoint</String>
@@ -1293,37 +1277,27 @@ Survival</String>
   <String id="34624">Go to waypoint</String>
   <String id="34625">Go to waypoint</String>
   <String id="34626">Go to waypoint</String>
-  <String id="34627">Go to waypoint</String>
-  <String id="34628">Go to waypoint</String>
-  <String id="34629">Go to waypoint</String>
-  <String id="34630">Go to waypoint</String>
-  <String id="34631">Go to waypoint</String>
-  <String id="34632">Go to waypoint</String>
-  <String id="34633">Go to waypoint</String>
-  <String id="34634">Go to waypoint</String>
-  <String id="34635">Go to waypoint</String>
-  <String id="34636">Go to waypoint</String>
-  <String id="34637">Destroy road lock</String>
-  <String id="34638">Destroy road lock</String>
-  <String id="34639">Destroy the core</String>
-  <String id="34640">Destroy road lock</String>
-  <String id="34641">Destroy road lock</String>
-  <String id="34642">Destroy road lock</String>
-  <String id="34643">Destroy road lock</String>
-  <String id="34644">Destroy road lock</String>
-  <String id="34645">Destroy road lock</String>
-  <String id="34646">Destroy the Nomad fighters</String>
-  <String id="34647">Destroy kernel</String>
-  <String id="34648">Collect power cell</String>
-  <String id="34649">Go to the Black Hole</String>
-  <String id="34650">Collect nanobots and shield batteries in nearest location</String>
-  <String id="34651">Go to the Krieg</String>
-  <String id="34652">Defend yourself!</String>
-  <String id="34653">Collect energy of Black Hole</String>
-  <String id="34654">Destroy the Nomad growths on Krieg</String>
-  <String id="34655">Leave Krieg's womb</String>
-  <String id="34656">Mission 13</String>
-  <String id="34657">OBJECTIVE:
+  <String id="34627">Destroy road lock</String>
+  <String id="34628">Destroy road lock</String>
+  <String id="34629">Destroy the core</String>
+  <String id="34630">Destroy road lock</String>
+  <String id="34631">Destroy road lock</String>
+  <String id="34632">Destroy road lock</String>
+  <String id="34633">Destroy road lock</String>
+  <String id="34634">Destroy road lock</String>
+  <String id="34635">Destroy road lock</String>
+  <String id="34636">Destroy the Nomad fighters</String>
+  <String id="34637">Destroy kernel</String>
+  <String id="34638">Collect power cell</String>
+  <String id="34639">Go to the Black Hole</String>
+  <String id="34640">Collect nanobots and shield batteries in nearest location</String>
+  <String id="34641">Go to the Krieg</String>
+  <String id="34642">Defend yourself!</String>
+  <String id="34643">Collect energy of Black Hole</String>
+  <String id="34644">Destroy the Nomad growths on Krieg</String>
+  <String id="34645">Leave Krieg's womb</String>
+  <String id="34646">Mission 13</String>
+  <String id="34647">OBJECTIVE:
 Stop Rockford's plans about Sphere.
 
 DIFFICULTY:
@@ -1331,17 +1305,27 @@ Save the mankind.
 
 REWARD:
 Survival</String>
-  <String id="34658">Mission accomplished</String>
-  <String id="34659">You have successfully completed the main Nomad Legacy campaign! But your mission is not over yet. What could come next? It remains unknown for now!
+  <String id="34648">Mission accomplished</String>
+  <String id="34649">You have completed the main campaign of The Nomad Legacy! Your story is far from over, though. What comes next is still a mystery.
 
-The main character was rescued by a mysterious savior and will learn much about what happened in the world while they were inside the Black Hole. And a lot has happened, because the player experienced an effect similar to Miller's planet and was transported 10 years into the future after entering the Black Hole!
+A stranger rescued Trent from the black hole. He has a lot of catching up to do. As on Miller's planet, time passed differently for him. By the time he emerged, ten years had gone by.
 
-Do you want to find out what happens to the hero next and what other adventures they will have? Then support the project through the methods listed on the website or in the project launcher. You should understand that the lion's share of the work was done by one person, and it was a significant effort, so the author hopes you will help them find the motivation to continue the project.
+Want to find out what happens to Trent next? You can support the project through the website or the launcher. One person did most of the work on this campaign. Your support will help keep the project going.
 
-For now, you can continue your flights in the core worlds of Sirius. Edge and Nomad worlds are currently unavailable, unfortunately. They are under development and would be boring in their current state. Therefore, you can continue exploring the core worlds, upgrade your ship, and wait for future updates. Safe flights!</String>
-  <String id="34660">Collecting of Black Hole's power</String>
-  <String id="34661">Attack the energy clots and collect the resulting concentrate to charge the Nomad energy core with the energy of the Black Hole</String>
-  <String id="34662">Energy of Black Hole</String>
+For now, you can keep exploring the core worlds of Sirius and upgrading your ship. The outer systems and Nomad worlds are still in development and will remain closed until there is more to discover there. Safe flying!</String>
+  <String id="34650">Collecting energy from the black hole</String>
+  <String id="34651">Shoot the energy clusters and collect the concentrate they release to charge the Nomad core with energy from the black hole.</String>
+  <String id="34652">Energy of Black Hole</String>
+  <String id="34653">Clot of Energy</String>
+  <String id="34654">Clot of Energy</String>
+  <String id="34655">Clot of Energy</String>
+  <String id="34656">Clot of Energy</String>
+  <String id="34657">Clot of Energy</String>
+  <String id="34658">Clot of Energy</String>
+  <String id="34659">Clot of Energy</String>
+  <String id="34660">Clot of Energy</String>
+  <String id="34661">Clot of Energy</String>
+  <String id="34662">Clot of Energy</String>
   <String id="34663">Clot of Energy</String>
   <String id="34664">Clot of Energy</String>
   <String id="34665">Clot of Energy</String>
@@ -1366,30 +1350,20 @@ For now, you can continue your flights in the core worlds of Sirius. Edge and No
   <String id="34684">Clot of Energy</String>
   <String id="34685">Clot of Energy</String>
   <String id="34686">Clot of Energy</String>
-  <String id="34687">Clot of Energy</String>
-  <String id="34688">Clot of Energy</String>
-  <String id="34689">Clot of Energy</String>
-  <String id="34690">Clot of Energy</String>
-  <String id="34691">Clot of Energy</String>
-  <String id="34692">Clot of Energy</String>
-  <String id="34693">Clot of Energy</String>
-  <String id="34694">Clot of Energy</String>
-  <String id="34695">Clot of Energy</String>
-  <String id="34696">Clot of Energy</String>
-  <String id="34697">Hatcher</String>
-  <String id="34698">Darcy</String>
-  <String id="34699">Alaric</String>
-  <String id="34700">Alpha 1</String>
-  <String id="34701">Alpha 2</String>
-  <String id="34702">Alpha 3</String>
-  <String id="34703">Alpha 4</String>
-  <String id="34704">Alpha 5</String>
-  <String id="34705">Edison Trent</String>
-  <String id="34706">Krieg</String>
-  <String id="34707">Krieg</String>
-  <String id="34708">Battleship Missouri</String>
-  <String id="34709">Fire</String>
-  <String id="34710">Battleship Osiris</String>
+  <String id="34687">Hatcher</String>
+  <String id="34688">Darcy</String>
+  <String id="34689">Alaric</String>
+  <String id="34690">Alpha 1</String>
+  <String id="34691">Alpha 2</String>
+  <String id="34692">Alpha 3</String>
+  <String id="34693">Alpha 4</String>
+  <String id="34694">Alpha 5</String>
+  <String id="34695">Edison Trent</String>
+  <String id="34696">Krieg</String>
+  <String id="34697">Krieg</String>
+  <String id="34698">Battleship Missouri</String>
+  <String id="34699">Fire</String>
+  <String id="34700">Battleship Osiris</String>
   <String id="33331">Mission 1. Berlin, Brandenburg Outpost</String>
   <String id="32000">Mission 1. Sigma-13. Gas miner Magdeburg</String>
   <String id="33332">Mission 1. Sigma-8, Asteroid field</String>
@@ -1471,7 +1445,7 @@ Flying along, minding my own business, when I get a strange text from a guy name
   <String id="45015">*PERSONAL ENTRY:
 This Wilhelm is some kind of spook. Plays games, erased the message from my PDA. The job seems straightforward, though. Find something, somewhere, and bring it back to Wilhelm. There's an informant who knows what and where. My job is just to keep a low profile—no Rheinland insignia. Shouldn't be too hard.</String>
   <String id="45016">*PERSONAL ENTRY:
-Mining community. Playing asteroid cracker today. These outposts always make you jump through hoops. Won't let you dock until you fetch a platinum chunk. Simple enough. Blast an asteroid apart. If my HUD marks it as the right one, keep hitting it till the platinum core pops out. Then you can dock with the mining barge. Still don't get why they do this. Probably a test, a 'prove you're not a complete idiot' check. Keeps the riff-raff out. Same story with every community—gas miners, scrap processors. All the same. The hacking gigs are more interesting. You crack a local panel by activating the right colored blocks. Easiest one, in my book, is finding a key in a wreck within a minefield. Few know the key shows up on your HUD. Long-range scan, cycle targets with 'T', find the fighter with a blue component, fly to it, grab the key, then dock at the local base. I've heard of desperate freelancers manually checking every wreck. News said a band of black diggers got blown up by mines during their 'excavation.' Here's to the daring adventurers.</String>
+Mining community. Playing asteroid cracker today. These outposts always make you jump through hoops. Won't let you dock until you fetch a platinum chunk. Simple enough. Blast an asteroid apart. If my HUD marks it as the right one, keep hitting it till the platinum core pops out. Then you can dock with the mining barge. Still don't get why they do this. Probably a test, a 'prove you're not a complete idiot' check. Keeps the riff-raff out. Same story with every community—gas miners, scrap processors. All the same. The hacking gigs are more interesting. I open the panel, listen for 'Maximum' and click all four tiles of that color. Easiest one, in my book, is finding a key in a wreck within a minefield. Few know the key shows up on your HUD. Long-range scan, cycle targets with 'T', find the fighter with a blue component, fly over, shoot the key loose and tractor it in. Then I can dock. I've heard of desperate freelancers manually checking every wreck. News said a band of black diggers got blown up by mines during their 'excavation.' Here's to the daring adventurers.</String>
   <String id="45017">*PERSONAL ENTRY:
 Typical hacker type with a laptop. That's our Jacobo. But he seems like a genuine informant, and Wilhelm's name got his attention. He packed his gear fast and is leading me to the right fighter wrecks. Let's move.</String>
   <String id="45018">*PERSONAL ENTRY:
@@ -1613,7 +1587,7 @@ My ship is being prepped for launch. They coated it with a special mimetic mater
   <String id="45086">*PERSONAL ENTRY:
 Made it through the thin gas zone. Now we're in the main nebula cloud. The Xenos littered it with mines; I need to navigate through without blowing up. The key is not to hurry. I can move to the side and wait for shields to recharge. Then proceed smoothly.</String>
   <String id="45087">*PERSONAL ENTRY:
-Another panel hacking task. Same as usual, I just need to find the right color. It's indicated by the word 'maximum'. I need to be careful and aim precisely for the correct colors, or it might trigger the local defense system.</String>
+Another security panel. Same drill as always. Pull up in front of it, stop and hit Hack. Once I hear 'Maximum', I know which color to look for. Four matching tiles and I'm in. Five wrong guesses and I have to start over.</String>
   <String id="45088">*PERSONAL ENTRY:
 The assault on the Xenos base was vigorous. We charged into the central zone, cleared turrets, and kept the base under fire. Then an armored transport with troops arrived. These guys are quick—dealt with the locals in no time and emerged with prisoners. I just need to escort the transport to Musashi and see who this important person they extracted is.</String>
   <String id="45089">*PERSONAL ENTRY:

@@ -1,0 +1,516 @@
+{
+  "schema": 1,
+  "group": "rm0300",
+  "language": "ru",
+  "runtime_connected": false,
+  "contract": {
+    "actor_binding": {
+      "vendor": "freeport_broker",
+      "player": "Player"
+    },
+    "bind_mode": 2,
+    "require_existing_actors": true,
+    "session_cameras": {
+      "vendor": "RpgCamera_vendor",
+      "player": "RpgCamera_player"
+    },
+    "position_actors_once": true,
+    "skip": "current_fragment_only"
+  },
+  "dialogue": {
+    "schema": 1,
+    "id": "rm0300",
+    "status": "authored",
+    "scenario": "trade_reputation_broker",
+    "start": "greeting",
+    "binding": {
+      "vendor": "freeport_broker",
+      "player": "Player"
+    },
+    "casting": {
+      "vendor": "RpgFreeportBroker",
+      "player": "Trent"
+    },
+    "rules": {
+      "reputation": {
+        "enabled": false
+      },
+      "first_greeting": "rm0300_frag0001",
+      "rotation": "shuffle_bag_no_immediate_repeat",
+      "escape_during_speech": "skip_current_fragment"
+    },
+    "fragments": [
+      {
+        "id": "rm0300_frag0001",
+        "role": "vendor",
+        "pool": "greeting",
+        "ru": "Дела с торговцами не ладятся? У меня есть знакомые в гильдии. Могу за тебя поручиться.",
+        "en": "Trouble with the traders? I know a few people in the guild. I could put in a good word for you."
+      },
+      {
+        "id": "rm0300_frag0002",
+        "role": "vendor",
+        "pool": "explanation",
+        "ru": "Подниму твой торговый рейтинг. Штрафы останутся, а с теми, кто выдал лицензию, разбирайся сам.",
+        "en": "I can raise your trade rating. The fines stay on your record. You deal with the people who issued your license."
+      },
+      {
+        "id": "rm0300_frag0003",
+        "role": "vendor",
+        "pool": "quote",
+        "ru": "Вот мои условия. По рукам?",
+        "en": "Here’s my price. Do we have a deal?"
+      },
+      {
+        "id": "rm0300_frag0014",
+        "role": "vendor",
+        "pool": "success",
+        "ru": "Готово. Твой торговый рейтинг я поднял. За самой лицензией тебе к торговцу.",
+        "en": "Done. I’ve raised your trade rating. See a trader for the license itself."
+      },
+      {
+        "id": "rm0300_frag0005",
+        "role": "vendor",
+        "pool": "enough",
+        "ru": "У тебя и так хватает очков. За что мне с тебя деньги брать?",
+        "en": "Your rating is already high enough. What would I charge you for?"
+      },
+      {
+        "id": "rm0300_frag0006",
+        "role": "vendor",
+        "pool": "no_money",
+        "ru": "У тебя не хватает денег. Возвращайся, когда соберёшь всю сумму.",
+        "en": "You’re short on credits. Come back when you have the full amount."
+      },
+      {
+        "id": "rm0300_frag0007",
+        "role": "vendor",
+        "pool": "changed",
+        "ru": "Погоди. Условия изменились. Давай обсудим это заново.",
+        "en": "Hold on. Things have changed. We need to talk this over again."
+      },
+      {
+        "id": "rm0300_frag0008",
+        "role": "vendor",
+        "pool": "farewell",
+        "ru": "Ну, как знаешь. Я буду здесь.",
+        "en": "Suit yourself. You know where to find me."
+      },
+      {
+        "id": "rm0300_frag0009",
+        "role": "player",
+        "pool": "ask_license",
+        "ru": "Мне хватит допуска к лицензии.",
+        "en": "Just get me enough for a license."
+      },
+      {
+        "id": "rm0300_frag0010",
+        "role": "player",
+        "pool": "ask_normal",
+        "ru": "Хочу восстановить репутацию до нормы.",
+        "en": "I want my trade rating back to normal."
+      },
+      {
+        "id": "rm0300_frag0011",
+        "role": "player",
+        "pool": "ask_explain",
+        "ru": "А что будет с моими штрафами?",
+        "en": "What happens to my fines?"
+      },
+      {
+        "id": "rm0300_frag0012",
+        "role": "player",
+        "pool": "ask_leave",
+        "ru": "Не сейчас.",
+        "en": "Not right now."
+      },
+      {
+        "id": "rm0300_frag0013",
+        "role": "player",
+        "pool": "ask_pay",
+        "ru": "По рукам.",
+        "en": "You have a deal."
+      }
+    ],
+    "nodes": {
+      "greeting": {
+        "pool": "greeting",
+        "choices": "main"
+      },
+      "explanation": {
+        "pool": "explanation",
+        "choices": "main"
+      },
+      "quote": {
+        "pool": "quote",
+        "choices": "deal"
+      },
+      "success": {
+        "pool": "success",
+        "terminal": true
+      },
+      "enough": {
+        "pool": "enough",
+        "terminal": true
+      },
+      "no_money": {
+        "pool": "no_money",
+        "terminal": true
+      },
+      "changed": {
+        "pool": "changed",
+        "terminal": true
+      },
+      "farewell": {
+        "pool": "farewell",
+        "terminal": true
+      }
+    },
+    "choice_sets": {
+      "main": [
+        "license",
+        "normal",
+        "explain",
+        "leave"
+      ],
+      "deal": [
+        "pay",
+        "leave"
+      ]
+    },
+    "choices": {
+      "license": {
+        "pool": "ask_license",
+        "ru": "Мне хватит допуска к лицензии.",
+        "en": "Just get me enough for a license.",
+        "goto": "quote",
+        "action": "quote_trade_license"
+      },
+      "normal": {
+        "pool": "ask_normal",
+        "ru": "Хочу восстановить репутацию до нормы.",
+        "en": "I want my trade rating back to normal.",
+        "goto": "quote",
+        "action": "quote_trade_normal"
+      },
+      "explain": {
+        "pool": "ask_explain",
+        "ru": "А что будет с моими штрафами?",
+        "en": "What happens to my fines?",
+        "goto": "explanation"
+      },
+      "leave": {
+        "pool": "ask_leave",
+        "ru": "Не сейчас.",
+        "en": "Not right now.",
+        "goto": "farewell"
+      },
+      "pay": {
+        "pool": "ask_pay",
+        "ru": "Заплатить {price} кр.  ·  Рейтинг {rating} → {target}",
+        "en": "Pay {price} credits  ·  Rating {rating} → {target}",
+        "goto": "success",
+        "action": "buy_trade_reputation"
+      }
+    }
+  },
+  "fragments": [
+    {
+      "id": "rm0300_frag0001",
+      "role": "vendor",
+      "pool": "greeting",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0001.thn",
+      "sha256": "ec11661e9a2d7e54ab6c2a12afbb1d29819535db09c649f674a91715701d73c2",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0001_l001_vendor.wav",
+      "audio_sha256": "504ee500faf9b4471b7e7d839e73353a75e402e1051bb1597906894bf745d43c",
+      "sound": "DX_rm0300_frag0001_l001_vendor_ru",
+      "speech_seconds": 5.167708333333334,
+      "scene_seconds": 6.617708333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Дела с торговцами не ладятся? У меня есть знакомые в гильдии. Могу за тебя поручиться."
+    },
+    {
+      "id": "rm0300_frag0002",
+      "role": "vendor",
+      "pool": "explanation",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0002.thn",
+      "sha256": "b2c38d232bcfc5bd2a77fc0fb43b1fe802da899699ac46e4baef3900b3c83bf8",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0002_l001_vendor.wav",
+      "audio_sha256": "70dcf68d3ad501f89d8a805e86b8305e9e569db15992a8d3e7e910f190ed8f5e",
+      "sound": "DX_rm0300_frag0002_l001_vendor_ru",
+      "speech_seconds": 5.8449583333333335,
+      "scene_seconds": 7.294958333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Подниму твой торговый рейтинг. Штрафы останутся, а с теми, кто выдал лицензию, разбирайся сам."
+    },
+    {
+      "id": "rm0300_frag0003",
+      "role": "vendor",
+      "pool": "quote",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0003.thn",
+      "sha256": "4cadc20163ed6a519809dedda0b55ff00a72d8ed6e8da1e583841ed2ac037c96",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0003_l001_vendor.wav",
+      "audio_sha256": "370443403f6fb8d040158d1405d4f9a895891e72332496714f407e59f57266ed",
+      "sound": "DX_rm0300_frag0003_l001_vendor_ru",
+      "speech_seconds": 1.687375,
+      "scene_seconds": 3.137375,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Вот мои условия. По рукам?"
+    },
+    {
+      "id": "rm0300_frag0014",
+      "role": "vendor",
+      "pool": "success",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0014.thn",
+      "sha256": "6f81110e9fd9bc714c8c88560680ef5cbe5d7e7df8d140f69fbb31efcd6b1d6c",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0014_l001_vendor.wav",
+      "audio_sha256": "19be519d450c8b403cea7e78fefa3c6c77a344c032c4c770180bf5fc51639841",
+      "sound": "DX_rm0300_frag0014_l001_vendor_ru",
+      "speech_seconds": 4.649625,
+      "scene_seconds": 6.0996250000000005,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Готово. Твой торговый рейтинг я поднял. За самой лицензией тебе к торговцу."
+    },
+    {
+      "id": "rm0300_frag0005",
+      "role": "vendor",
+      "pool": "enough",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0005.thn",
+      "sha256": "bc3a0ac462a08f44f480bb066753cb8536c8b01178c5ad11ad0245c3a4afb6f3",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0005_l001_vendor.wav",
+      "audio_sha256": "6452327323f49c714fc258fb079858a340bfe87e0b05f6f499b48e90b2673102",
+      "sound": "DX_rm0300_frag0005_l001_vendor_ru",
+      "speech_seconds": 3.452,
+      "scene_seconds": 4.901999999999999,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "У тебя и так хватает очков. За что мне с тебя деньги брать?"
+    },
+    {
+      "id": "rm0300_frag0006",
+      "role": "vendor",
+      "pool": "no_money",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0006.thn",
+      "sha256": "025220bb9e5abad730425d440027419ea3a308ae85bd75d7271a0509f152c065",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0006_l001_vendor.wav",
+      "audio_sha256": "c1e32900c898ec1e5c585853af73fa09c766f705e19d84cde3d16763f37a276c",
+      "sound": "DX_rm0300_frag0006_l001_vendor_ru",
+      "speech_seconds": 3.7212916666666667,
+      "scene_seconds": 5.171291666666667,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "У тебя не хватает денег. Возвращайся, когда соберёшь всю сумму."
+    },
+    {
+      "id": "rm0300_frag0007",
+      "role": "vendor",
+      "pool": "changed",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0007.thn",
+      "sha256": "8b183fc90694154d4a16e384491e3dacc7196a37cac1287c142a9da8d7a9a1da",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0007_l001_vendor.wav",
+      "audio_sha256": "14925b959f30ca157768779181da115d11a18522c2b18ebbdb8780e0387150fc",
+      "sound": "DX_rm0300_frag0007_l001_vendor_ru",
+      "speech_seconds": 3.2732916666666667,
+      "scene_seconds": 4.723291666666666,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Погоди. Условия изменились. Давай обсудим это заново."
+    },
+    {
+      "id": "rm0300_frag0008",
+      "role": "vendor",
+      "pool": "farewell",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0008.thn",
+      "sha256": "e3933f8ea7a4ecf3eb0b577b762053055d3b8a4671351d95e4edf7ed871f973c",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0008_l001_vendor.wav",
+      "audio_sha256": "f17769021e9ae9294bc2413db47dac929a162ec823045ed85edecc100b5ab9d1",
+      "sound": "DX_rm0300_frag0008_l001_vendor_ru",
+      "speech_seconds": 1.5800833333333333,
+      "scene_seconds": 3.0300833333333332,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Ну, как знаешь. Я буду здесь."
+    },
+    {
+      "id": "rm0300_frag0009",
+      "role": "player",
+      "pool": "ask_license",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0009.thn",
+      "sha256": "900bfba8dabeed3d1249c1cebf22ae4b7a0c83a3f4316cb785d498857f236bb3",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0009_l001_player.wav",
+      "audio_sha256": "67179d2d1e010f787ea850296c14c8116ec2eb324ae674666f23ddb00008ab7f",
+      "sound": "DX_rm0300_frag0009_l001_player_ru",
+      "speech_seconds": 2.272,
+      "scene_seconds": 3.7219999999999995,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Мне хватит допуска к лицензии."
+    },
+    {
+      "id": "rm0300_frag0010",
+      "role": "player",
+      "pool": "ask_normal",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0010.thn",
+      "sha256": "06d34aea6b5e1b88bd2239ec362506df0d592cfdeddc4087765de37b3a211d2d",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0010_l001_player.wav",
+      "audio_sha256": "fcbcaf3f883f585acf64e9de4d3ebf92c78cdf34ae0352a6f4c2cfcafc8bfe0f",
+      "sound": "DX_rm0300_frag0010_l001_player_ru",
+      "speech_seconds": 2.608375,
+      "scene_seconds": 4.058375,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Хочу восстановить репутацию до нормы."
+    },
+    {
+      "id": "rm0300_frag0011",
+      "role": "player",
+      "pool": "ask_explain",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0011.thn",
+      "sha256": "36b8c7e488b4a3d02983cf9fb0baaf21531cbebd7dd1abf5d684a63c6e869edc",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0011_l001_player.wav",
+      "audio_sha256": "3c8217d5a4242e51d2b462aa83696f190da4d01fa5fa1b9a7ba0ce99a76950da",
+      "sound": "DX_rm0300_frag0011_l001_player_ru",
+      "speech_seconds": 1.8802083333333333,
+      "scene_seconds": 3.330208333333333,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "А что будет с моими штрафами?"
+    },
+    {
+      "id": "rm0300_frag0012",
+      "role": "player",
+      "pool": "ask_leave",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0012.thn",
+      "sha256": "6a97ad0e3a6e16ffb0286acdfc8cc0c36bc591067266e88ca9754b537b846110",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0012_l001_player.wav",
+      "audio_sha256": "1c2e7b0f94174aa0b574ad964a8f84cfe2557cded0bca1a25fd5d26b05811882",
+      "sound": "DX_rm0300_frag0012_l001_player_ru",
+      "speech_seconds": 1.1773333333333333,
+      "scene_seconds": 2.6273333333333335,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "Не сейчас."
+    },
+    {
+      "id": "rm0300_frag0013",
+      "role": "player",
+      "pool": "ask_pay",
+      "path": "SCRIPTS/RPG/rm0300/ru/rm0300_frag0013.thn",
+      "sha256": "85c6261181de23c7f60e5f46c2ef7c707684ac527de4cd49d985efa641feed93",
+      "audio": "AUDIO/MOD/RPG/rm0300/rm0300_frag0013_l001_player.wav",
+      "audio_sha256": "925896909faeb5d18e951a0ca2c98ce6d7cb4f0b4d8840055d0f03667535ae7d",
+      "sound": "DX_rm0300_frag0013_l001_player_ru",
+      "speech_seconds": 0.6362083333333334,
+      "scene_seconds": 2.0862083333333334,
+      "facial_timing": "Character.facial(auto_lip=True)",
+      "text": "По рукам."
+    }
+  ],
+  "gestures": [
+    {
+      "role": "vendor",
+      "step": 0,
+      "path": "SCRIPTS/RPG/rm0300/gestures/vendor_01.thn",
+      "duration": 14.4,
+      "sha256": "24acbced0558b69e359068f4d35102e700e157443e5e224c23975431671a9ca6"
+    },
+    {
+      "role": "vendor",
+      "step": 1,
+      "path": "SCRIPTS/RPG/rm0300/gestures/vendor_02.thn",
+      "duration": 10.15,
+      "sha256": "8dc26eb2379ae3c2b1af8529b1f8245a83e89290dd0915d0d817d7c73c451d39"
+    },
+    {
+      "role": "vendor",
+      "step": 2,
+      "path": "SCRIPTS/RPG/rm0300/gestures/vendor_03.thn",
+      "duration": 10.15,
+      "sha256": "c4fcb5990b51d062dc1ff0bf566ff72548d4ead956ca4954000f03217c81075e"
+    },
+    {
+      "role": "vendor",
+      "step": 3,
+      "path": "SCRIPTS/RPG/rm0300/gestures/vendor_04.thn",
+      "duration": 14.4,
+      "sha256": "24acbced0558b69e359068f4d35102e700e157443e5e224c23975431671a9ca6"
+    },
+    {
+      "role": "vendor",
+      "step": 4,
+      "path": "SCRIPTS/RPG/rm0300/gestures/vendor_05.thn",
+      "duration": 10.15,
+      "sha256": "8dc26eb2379ae3c2b1af8529b1f8245a83e89290dd0915d0d817d7c73c451d39"
+    },
+    {
+      "role": "vendor",
+      "step": 5,
+      "path": "SCRIPTS/RPG/rm0300/gestures/vendor_06.thn",
+      "duration": 10.15,
+      "sha256": "c4fcb5990b51d062dc1ff0bf566ff72548d4ead956ca4954000f03217c81075e"
+    },
+    {
+      "role": "vendor",
+      "step": 6,
+      "path": "SCRIPTS/RPG/rm0300/gestures/vendor_07.thn",
+      "duration": 10.4,
+      "sha256": "7a9cecc21580ee46c95f620a2a15e04c70069864f0c03e38474885fe53da95c5"
+    },
+    {
+      "role": "vendor",
+      "step": 7,
+      "path": "SCRIPTS/RPG/rm0300/gestures/vendor_08.thn",
+      "duration": 10.4,
+      "sha256": "aefa19361514ae42731982baa7617b0b0ddc7157b810c16c862317b8249803f9"
+    },
+    {
+      "role": "player",
+      "step": 0,
+      "path": "SCRIPTS/RPG/rm0300/gestures/player_01.thn",
+      "duration": 14.4,
+      "sha256": "ad101b339a81a29f1dde78cea72f43e7455854d89a3582a4e69e0f3108a815f5"
+    },
+    {
+      "role": "player",
+      "step": 1,
+      "path": "SCRIPTS/RPG/rm0300/gestures/player_02.thn",
+      "duration": 10.15,
+      "sha256": "75894e334c66c5295c28591c58a240451d7e209ab8834d49c570aac3eff958b3"
+    },
+    {
+      "role": "player",
+      "step": 2,
+      "path": "SCRIPTS/RPG/rm0300/gestures/player_03.thn",
+      "duration": 10.15,
+      "sha256": "04c74550bc445148e7e2164d5510b7258905ff5539462fa29249206a29e75213"
+    },
+    {
+      "role": "player",
+      "step": 3,
+      "path": "SCRIPTS/RPG/rm0300/gestures/player_04.thn",
+      "duration": 14.4,
+      "sha256": "ad101b339a81a29f1dde78cea72f43e7455854d89a3582a4e69e0f3108a815f5"
+    },
+    {
+      "role": "player",
+      "step": 4,
+      "path": "SCRIPTS/RPG/rm0300/gestures/player_05.thn",
+      "duration": 10.15,
+      "sha256": "75894e334c66c5295c28591c58a240451d7e209ab8834d49c570aac3eff958b3"
+    },
+    {
+      "role": "player",
+      "step": 5,
+      "path": "SCRIPTS/RPG/rm0300/gestures/player_06.thn",
+      "duration": 10.15,
+      "sha256": "04c74550bc445148e7e2164d5510b7258905ff5539462fa29249206a29e75213"
+    },
+    {
+      "role": "player",
+      "step": 6,
+      "path": "SCRIPTS/RPG/rm0300/gestures/player_07.thn",
+      "duration": 10.4,
+      "sha256": "080ba30e1651912c10e3b56437b8da463a9c1779516fa451665ecf3c29e5e657"
+    },
+    {
+      "role": "player",
+      "step": 7,
+      "path": "SCRIPTS/RPG/rm0300/gestures/player_08.thn",
+      "duration": 10.4,
+      "sha256": "f16fbab30e398535f39f1bade8ae287e742867068e636d8fd4b89b4156506173"
+    }
+  ],
+  "gesture_sequence": "SEQUENCE_MALE_STAND_RHAND_ALT2"
+}

@@ -532,35 +532,30 @@ class Misson13(ingame_mission.IngameMission):
                     'развивать свой корабль и ждать будущих обновлений. Удачных полётов!'
                 ],
                 [
-                    'You have successfully completed the main Nomad Legacy campaign! '
-                    'But your mission is not over yet. What could come next? It remains unknown for now!',
+                    'You have completed the main campaign of The Nomad Legacy! Your story is far from over, though. What '
+                    'comes next is still a mystery.',
 
-                    'The main character was rescued by a mysterious savior and will '
-                    'learn much about what happened in the world while they were inside '
-                    'the Black Hole. And a lot has happened, because the player experienced '
-                    'an effect similar to Miller\'s planet and was transported 10 years into the future after entering the Black Hole!',
+                    "A stranger rescued Trent from the black hole. He has a lot of catching up to do. As on Miller's "
+                    'planet, time passed differently for him. By the time he emerged, ten years had gone by.',
 
-                    'Do you want to find out what happens to the hero next and what other '
-                    'adventures they will have? Then support the project through the methods '
-                    'listed on the website or in the project launcher. You should understand that '
-                    'the lion\'s share of the work was done by one person, '
-                    'and it was a significant effort, so the author hopes you will help them find the motivation to continue the project.',
+                    'Want to find out what happens to Trent next? You can support the project through the website or the '
+                    'launcher. One person did most of the work on this campaign. Your support will help keep the project '
+                    'going.',
 
-                    'For now, you can continue your flights in the core worlds of Sirius. '
-                    'Edge and Nomad worlds are currently unavailable, unfortunately. '
-                    'They are under development and would be boring in their current state. '
-                    'Therefore, you can continue exploring the core worlds, upgrade your ship, and wait for future updates. Safe flights!'
+                    'For now, you can keep exploring the core worlds of Sirius and upgrading your ship. The outer systems '
+                    'and Nomad worlds are still in development and will remain closed until there is more to discover '
+                    'there. Safe flying!',
                 ]),
             ),
 
             TextDialog(
-                self, 'collect_power', MS('Сбор энергии Чёрной дыры', 'Collecting of Black Hole\'s power'),
+                self, 'collect_power', MS('Сбор энергии Чёрной дыры', 'Collecting energy from the black hole'),
                 ru_content=MultiText([
                     'Атакуйте сгустки энергии и собирайте полученный концентрат, чтобы загрузить '
                     'номадское энергоядро энергией Чёрной дыры.'
                 ],[
-                    'Attack the energy clots and collect the resulting concentrate '
-                    'to charge the Nomad energy core with the energy of the Black Hole'
+                    'Shoot the energy clusters and collect the concentrate they release to charge the Nomad core with '
+                    'energy from the black hole.',
                 ]),
             ),
         ]

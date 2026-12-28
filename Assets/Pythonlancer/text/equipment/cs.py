@@ -394,5 +394,5 @@ DEVICES = {
 }
 
 CLOAK_INFO_1 = 'Udrží vaši loď dlouho neviditelnou.'
-CLOAK_INFO_2 = 'Lze osadit jen do slotu pro protiopatření.'
-CLOAK_INFO_3 = 'Maskování přepnete druhou klávesovou zkratkou pro „Vlečný paprsek (vše) / Maskování“. Zkratka musí obsahovat klávesu Ctrl.'
+CLOAK_INFO_2 = "Instaluje se do slotu pro speciální vybavení."
+CLOAK_INFO_3 = "Kliknutím na ikonu maskování ve speciálním vybavení zařízení zapneš nebo vypneš."

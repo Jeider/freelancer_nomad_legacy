@@ -9,7 +9,7 @@ from story.gameplay import names as N
 from story.gameplay import objectives as O
 from story.gameplay.tools import (
     Point, Obj, Conn, NNObj, Ship, Solar, DockableBattleshipSolar, Capital, Patrol, Direct, DRY_RUN, Trigger,
-    SaveState, MultiLine
+    SaveState, MultiLine, MultiText, TextDialog
 )
 from story.gameplay.ingame_thorn import IngameThorn, GENERIC_TWO_POINT
 
@@ -270,6 +270,46 @@ class Misson10(ingame_mission.IngameMission):
         ]
     ).get_content()
 
+    def get_dialogs(self):
+        return [
+            TextDialog(
+                self, 'hacking', MS('Взлом', 'Hacking'),
+                ru_content=MultiText([
+                    '<RDL><PUSH/>'
+                    '<TEXT>Чтобы начать взлом вы должны подлететь прямо к взламываемой панели и выбрать кнопку "взломать" в вашем спецоборудовании.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/hack01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Откроется панель взлома. Нажимайте на кнопки и ищите нужный цвет. Ближний цвет будет назван "максимальным", другие цвета говорят дальность до искомого цвета. '
+                    'Используйте полузнок, чтобы определить ближайшие цвета. Выберите режим показа символов в случае, если хотите упростить задачу или у вас проблемы с восприятием цветов.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/hack02.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>В случае ошибки панель взлома перезапустится. В случае успеха ключ попадёт в ваш трюм автоматически.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>'
+
+                ],[
+                    '<RDL><PUSH/>'
+                    '<TEXT>Approach the panel from the front. Stop within 100 m, point your ship at the panel and select "Hack" '
+                    'under Special equipment.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/hack01.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Click a tile and listen for "Maximum". That is the color you need. Other signals tell you how close '
+                    'the color is. The longer the bar under a tile, the closer the match. Use the arrows to scroll through '
+                    'the colors. Turn on symbols to tell similar colors apart by shape and number.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="center"/>'
+                    '<IMAGE src="infocards/hack02.jpg" width="70&#37;"/><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<TEXT>Click all four tiles of the matching color. Five mistakes reset the panel and change the code. The '
+                    'panel closes automatically when the hack is complete.</TEXT><PARA/><PARA/>'
+                    '<JUST loc="left"/>'
+                    '<POP/></RDL>',
+                ]),
+            ),
+        ]
+
     def get_save_states(self):
         return [
             SaveState(self, 'inside_nebula', MS('Ксеносы. Внутри главной туманности', 'Xenos. Inside main nebula')),
@@ -324,10 +364,6 @@ class Misson10(ingame_mission.IngameMission):
 
         defined_points.extend([
             Solar(self, S.xen, 'xenos_control01_door', ru_name=MS('Дверь', 'Door'), archetype='space_door_lock2_destroyable'),
-            Solar(self, S.xen, 'xenos_control_hack_layer_valid', ru_name=hack, archetype='m10_hacker_01_valid'),
-            Solar(self, S.xen, 'xenos_control_hack_layer_3', ru_name=hack, archetype='m10_hacker_01_layer_03'),
-            Solar(self, S.xen, 'xenos_control_hack_layer_2', ru_name=hack, archetype='m10_hacker_01_layer_02'),
-            Solar(self, S.xen, 'xenos_control_hack_layer_1', ru_name=hack, archetype='m10_hacker_01_layer_01'),
 
             Solar(self, S.xen, 'xenos_launch_musashi', ru_name=N.MUSASHI,
                   base='xen_99_base', archetype='k_battleship'),
@@ -358,7 +394,7 @@ class Misson10(ingame_mission.IngameMission):
             NNObj(self, O.GOTO, name='point_control', target='point_control'),
 
             NNObj(self, MS('Уничтожьте дверь', 'Destroy the door'), name='destroy_door', target='xenos_control01_door'),
-            NNObj(self, MS('Взломайте панель управления', 'Hack control panel'), name='hack_the_system'),
+            NNObj(self, MS('Взломайте панель управления', 'Hack the control panel'), name='hack_the_system'),
 
             NNObj(self, MS('Доберитесь до места встречи с Дерси и звеном Локи', 'Go to rendezvous point with Darcy and Loki wing'),
                   name='prepare_point', target='prepare_point'),

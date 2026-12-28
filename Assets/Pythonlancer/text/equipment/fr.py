@@ -394,5 +394,5 @@ DEVICES = {
 }
 
 CLOAK_INFO_1 = 'Rend votre vaisseau invisible pendant une longue période.'
-CLOAK_INFO_2 = 'S’installe uniquement à l’emplacement des contre-mesures.'
-CLOAK_INFO_3 = 'Activez ou désactivez le camouflage avec le second raccourci de « Rayon tracteur (tout) / Camouflage ». La combinaison doit inclure Ctrl.'
+CLOAK_INFO_2 = "S’installe dans un emplacement pour équipement spécial."
+CLOAK_INFO_3 = "Cliquez sur l’icône de camouflage dans les équipements spéciaux pour activer ou désactiver le dispositif."
